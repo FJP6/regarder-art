@@ -121,6 +121,29 @@ html body header.ra-site-header.ra-site-header .ra-languages a{box-sizing:border
 #artist-directory .portrait-strip em{font-size:1.65em}
 #artist-directory .period-heading{grid-column:1/-1;display:flex;align-items:center;gap:1rem;margin:1rem 0 0;color:#173c63;font:600 italic clamp(26px,3vw,38px)/1.15 "Cormorant Garamond",Georgia,serif!important}
 #artist-directory .period-heading:after{content:"";height:1px;flex:1;background:#aa7554}
+</style><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600&family=Space+Grotesk:wght@400;500;600&display=swap"><style>
+#artist-directory{font-family:"Space Grotesk",Arial,sans-serif}
+#artist-directory .hero h1{font-family:"Cormorant Garamond",Georgia,serif;font-weight:500}
+#artist-directory #artists{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:0 32px}
+#artist-directory #artists .card{position:relative;background:transparent!important;border:0!important;border-bottom:1px solid #d9d0c3!important;border-radius:0!important;box-shadow:none!important;min-height:155px;display:flex;flex-direction:row-reverse;align-items:center;padding:18px 0;gap:10px}
+#artist-directory .card .card-image{width:30%;flex:0 0 30%;height:115px;background:transparent!important;border:0!important}
+#artist-directory .card .card-image img{width:100%;height:100%;object-fit:contain}
+#artist-directory .card .card-body{flex:1;min-width:0;padding:0!important}
+#artist-directory .card .name-line h2{font:600 25px/1.05 "Cormorant Garamond",Georgia,serif;color:#142f43;margin:4px 0}
+#artist-directory .card .discipline{font-size:10px;letter-spacing:.08em;text-transform:uppercase;color:#76513b}
+#artist-directory .card .dates{font-size:11px;color:#666;margin:4px 0 9px}
+#artist-directory .card .hook{margin:0;line-height:1.2}
+#artist-directory .signature-0{display:block;font:500 19px/1.15 "Cormorant Garamond",Georgia,serif;color:#142f43}
+#artist-directory .signature-1{display:block;font:italic 17px/1.2 "Cormorant Garamond",Georgia,serif;color:#76513b}
+#artist-directory .artist-link{margin:0!important}
+#artist-directory .artist-link a{font-size:0}
+#artist-directory .artist-link a:after{content:"";position:absolute;inset:0}
+#artist-directory .card:hover .name-line h2{text-decoration:underline;text-underline-offset:4px}
+#artist-directory #artists .period-heading{grid-column:1/-1;display:block!important;font:500 32px/1.15 "Cormorant Garamond",Georgia,serif!important;color:#142f43;margin:36px 0 8px;padding:12px 0;border-bottom:1px solid #a77b5c}
+#artist-directory .period-heading small{display:block;font:500 11px "Space Grotesk",Arial,sans-serif;letter-spacing:.12em;color:#76513b;margin-bottom:5px}
+#artist-directory .period-heading:after{display:none}
+@media(max-width:950px){#artist-directory #artists{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:580px){#artist-directory #artists{grid-template-columns:1fr}}
 </style></head><body data-ra-section="artistes" style="--section-accent:#193E63"><header class="ra-site-header"><nav aria-label="Main navigation" class="ra-nav"><a class="ra-brand" href="index.html">REGARDER L’ART</a><div class="ra-links"><a href="parcours.html">Renaissance Journey</a><a aria-current="page" href="artistes.html">Artists</a><a href="regards-croises.html">Art in Dialogue</a><a href="lieux.html">Places &amp; Museums</a><a href="ressources.html">Listen &amp; Watch</a><a href="hors-parcours.html">Travel Journals</a><a href="a-propos.html">About</a></div><div aria-label="Language / Langue" class="ra-languages"><a href="../artistes.html" lang="fr">FR</a><a aria-current="page" href="artistes.html" lang="en">EN</a></div></nav></header><main class="wrap" id="artist-directory"><section class="hero ra-section-intro"><h1>The artists</h1><p class="lead">One name, one work, one way of seeing.</p></section><figure class="portrait-strip">
 <img src="/images/antonello-de-messine/antonello-condottiere.jpg" alt="Antonello de Messine — The Condottiere">
 <img src="/images/ghirlandaio/vieillard-jeune-garcon.jpg" alt="Ghirlandaio — An Old Man and His Grandson">
@@ -129,22 +152,10 @@ html body header.ra-site-header.ra-site-header .ra-languages a{box-sizing:border
 const $=id=>document.getElementById(id),normal=s=>String(s||'').normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase(),esc=s=>String(s||'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 let discipline='all',limit=12;const labels={peinture:'Painting',architecture:'Architecture',sculpture:'Sculpture'};
 function selected(){const q=normal($('search').value.trim());const rows=artists.filter(a=>(discipline==='all'||a.discipline===discipline)&&(!q||normal(a.name).includes(q)));rows.sort((a,b)=>$('sort').value==='chronological'?(a.chronologyOrder-b.chronologyOrder):$('sort').value==='recent'?(b.addedAt.localeCompare(a.addedAt)||a.sortName.localeCompare(b.sortName,'en')):a.sortName.localeCompare(b.sortName,'en'));return rows;}
-const periodTitles = ["Early beginnings","Florence in motion","New horizons"];
-function addPeriodHeadings(visibleArtists) {
-  if ($('sort').value !== 'chronological') return;
-  let previous = -1;
-  const cards = $('artists').querySelectorAll('article');
-  visibleArtists.forEach((artist, index) => {
-    const order = artist.chronologyOrder;
-    const period = order < 2 ? 0 : order < 10 ? 1 : 2;
-    if (period === previous) return;
-    previous = period;
-    const heading = document.createElement('h2');
-    heading.className = 'period-heading';
-    heading.textContent = periodTitles[period];
-    cards[index].before(heading);
-  });
-}
-function render(){const rows=selected();$('chronology-note').hidden=$('sort').value!=='chronological';$('artists').innerHTML=rows.slice(0,limit).map(a=>(function card206(a,en){const links=a.links?.length?a.links:[{title:a.pageTitle||a.name,url:a.link}];return `<article class="card"><div class="card-image"><img loading="lazy" src="${esc(a.image)}" alt="${esc(a.alt||a.name)}"></div><div class="card-body"><p class="discipline">${esc(({peinture:en?'Painting':'Peinture',sculpture:en?'Sculpture':'Sculpture',architecture:en?'Architecture':'Architecture'})[a.discipline]||a.discipline)}</p><div class="name-line"><h2>${esc(a.name)}</h2></div><p class="dates">${esc(a.dates)}</p><p class="hook">${esc(a.description)}</p>${links.map(l=>`<p><a href="${esc(l.url)}">${esc(l.title)} →</a></p>`).join('')}</div></article>`})(a,true)).join('');$('count').textContent=rows.length+" artists to discover";$('empty').hidden=rows.length>0;$('more').hidden=rows.length<=limit;document.querySelectorAll('[data-filter]').forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.filter===discipline)));}
+const signatures={"cimabue":["The sacred","takes human form."],"giotto":["Gestures","become words."],"brunelleschi":["Space","finds its measure."],"donatello":["Matter","comes alive."],"fra-angelico":["Silence","before the word."],"masaccio":["Bodies","inhabit space."],"uccello":["Geometry","meets imagination."],"fra-filippo-lippi":["Two angels","and a smile."],"alberti":["Antiquity","inspires invention."],"piero-della-francesca":["Geometry","becomes harmony."],"mantegna":["A ceiling","opens onto the sky."],"antonello-de-messine":["A face","a light, a presence."],"botticelli":["The line","becomes poetry."],"filippino-lippi":["Imagination","disturbs the balance."],"verrocchio":["A gesture","held in suspense."],"perugin":["Harmony","in every gesture."],"ghirlandaio":["Sacred stories","familiar faces."],"leonard-de-vinci":["The visible","reveals inner life."],"bellini":["Light","becomes presence."]};
+const periodTitles=["The origins of the Renaissance","The great inventions","The Renaissance takes shape","Towards the High Renaissance"];
+const periodDates=["1250 — 1400","1400 — 1450","1450 — 1490","1490 — 1520"];
+function addPeriodHeadings(rows){let previous="";const cards=$('artists').querySelectorAll('article');rows.forEach((a,i)=>{const mode=$('sort').value;const p=a.chronologyOrder<2?0:a.chronologyOrder<9?1:a.chronologyOrder<17?2:3;const key=mode==='chronological'?String(p):mode==='alpha'?a.sortName[0].toUpperCase():"";if(!key||key===previous)return;previous=key;const h=document.createElement('h2');h.className='period-heading';if(mode==='chronological'){h.innerHTML='<small>'+periodDates[p]+'</small><span>'+periodTitles[p]+'</span>'}else h.textContent=key;cards[i].before(h);});}
+function render(){const rows=selected();$('chronology-note').hidden=$('sort').value!=='chronological';$('artists').innerHTML=rows.map(a=>(function card206(a,en){const links=a.links?.length?a.links:[{title:a.pageTitle||a.name,url:a.link}];return `<article class="card"><div class="card-image"><img loading="lazy" src="${esc(a.image)}" alt="${esc(a.alt||a.name)}"></div><div class="card-body"><p class="discipline">${esc(({peinture:en?'Painting':'Peinture',sculpture:en?'Sculpture':'Sculpture',architecture:en?'Architecture':'Architecture'})[a.discipline]||a.discipline)}</p><div class="name-line"><h2>${esc(a.name)}</h2></div><p class="dates">${esc(a.dates)}</p><p class="hook">${(signatures[a.link.split("/").pop().replace(".html","")]||[a.description,""]).map((v,i)=>`<span class="signature-${i}">${esc(v)}</span>`).join("")}</p>${links.map(l=>`<p class="artist-link"><a href="${esc(l.url)}" aria-label="${esc(a.name)}">↗</a></p>`).join('')}</div></article>`})(a,true)).join('');addPeriodHeadings(rows);$('count').textContent=rows.length+" artists to discover";$('empty').hidden=rows.length>0;$('more').hidden=true;document.querySelectorAll('[data-filter]').forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.filter===discipline)));}
 document.querySelectorAll('[data-filter]').forEach(b=>b.addEventListener('click',()=>{discipline=b.dataset.filter;limit=12;render();}));$('search').addEventListener('input',()=>{limit=12;render();});$('sort').addEventListener('change',()=>{limit=12;render();});$('reset').addEventListener('click',()=>{discipline='all';limit=12;$('search').value='';$('sort').value='chronological';render();});$('more').addEventListener('click',()=>{limit+=12;render();});document.querySelectorAll('[data-filter]').forEach(b=>{b.querySelector('span').textContent=b.dataset.filter==='all'?artists.length:artists.filter(a=>a.discipline===b.dataset.filter).length;});render();
 </script></body></html>
