@@ -24,3 +24,13 @@ main.wrap h2{font:500 clamp(32px,4vw,52px)/1.08 "Cormorant Garamond",Georgia,ser
 .ra-theme-editorial .human-tile{display:flex!important}
 #artistes-parcours{background:#eeeae1!important;padding:40px!important;text-align:center;border:0!important;border-radius:0!important}
 @media(max-width:700px){main.wrap{padding:0 16px 40px!important}main.wrap .ra-section-intro,.ra-theme-editorial{grid-template-columns:1fr!important}.ra-journey-hero{min-height:260px}.ra-theme-editorial:nth-of-type(even) .ra-theme-picture{order:0}#artistes-parcours{padding:24px!important}}
+
+/* Distinguish the prologue, thematic section and individual journeys. */
+main.wrap .prelude{background:#eeebe2!important;padding:26px 32px!important;margin:0 auto 48px!important;max-width:850px!important;border-left:3px solid #87978a!important}
+main.wrap .prelude h2{font-size:clamp(26px,3vw,34px)!important;margin:0 0 12px!important}
+#thematiques>.kicker{background:#36564a!important;color:#fffaf0!important;padding:24px 32px 6px!important;margin:0!important}
+#thematiques>h2{background:#36564a!important;color:#fffaf0!important;padding:4px 32px 12px!important;margin:0!important;font-size:clamp(36px,4.5vw,56px)!important}
+#thematiques>p.small{background:#36564a!important;color:#fffaf0!important;padding:0 32px 26px!important;margin:0 0 16px!important;max-width:none!important}
+.ra-theme-copy h3{font-size:clamp(30px,3.4vw,44px)!important}
+.ra-theme-index{display:inline-block;font-size:15px!important;font-weight:600!important;border-bottom:2px solid #87978a;padding-bottom:6px}
+@media(max-width:700px){#thematiques>.kicker,#thematiques>h2,#thematiques>p.small{padding-left:20px!important;padding-right:20px!important}main.wrap .prelude{padding:22px!important}}
