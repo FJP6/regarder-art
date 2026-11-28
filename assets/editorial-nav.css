@@ -1,0 +1,9 @@
+
+html body header.ra-site-header .ra-nav{display:grid!important;grid-template-columns:1fr auto 1fr!important;gap:12px!important;padding:20px 28px 12px!important;max-width:1180px!important}
+html body header.ra-site-header .ra-brand{grid-column:2;grid-row:1;font:500 38px/1.05 "Cormorant Garamond",Georgia,serif!important;letter-spacing:-.045em!important;text-transform:none!important}
+html body header.ra-site-header .ra-languages{grid-column:3;grid-row:1;justify-self:end}
+html body header.ra-site-header .ra-languages a{background:transparent!important;border:0!important;border-radius:0!important;color:#fffaf0!important;font:400 13px "Space Grotesk",Arial,sans-serif!important;min-width:25px!important}
+html body header.ra-site-header .ra-languages a[aria-current=page]{border-bottom:1px solid #fffaf0!important;font-weight:600!important}
+html body header.ra-site-header .ra-links{grid-column:1/-1;grid-row:2;border-top:1px solid #ffffff40;padding-top:10px!important;gap:clamp(12px,2vw,28px)!important;flex-wrap:wrap!important}
+html body header.ra-site-header .ra-links a{font:400 14px/1.5 "Space Grotesk",Arial,sans-serif!important}
+@media(max-width:600px){html body header.ra-site-header .ra-nav{padding:15px 12px 10px!important;grid-template-columns:1fr auto!important}html body header.ra-site-header .ra-brand{grid-column:1;justify-self:start;font-size:32px!important}html body header.ra-site-header .ra-languages{grid-column:2}html body header.ra-site-header .ra-links{gap:8px 15px!important}html body header.ra-site-header .ra-links a{font-size:12px!important}}
