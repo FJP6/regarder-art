@@ -283,6 +283,16 @@ body.ra-home h1,body.ra-home h2,body.ra-home h3{font-family:"Cormorant Garamond"
 .ra-home .home-listening h2,.ra-home .home-listening h3,.ra-home .home-listening p{color:#fff!important}
 .ra-home .home-listening .kicker,.ra-home .home-listening a{color:#f1d4ad!important}
 .ra-home footer{background:#171717;color:#fff}
+</style><style>
+.ra-home .home-trailer[data-phase="trailer"][data-glance="leonardo"] .ra-pupil-motion{animation:ra-pupil-cena 6s ease-in-out both}
+.ra-home .home-trailer[data-phase="trailer"][data-glance="resources"] .ra-pupil-motion{animation:ra-pupil-resources 6s ease-in-out both}
+.ra-home .home-trailer[data-phase="trailer"][data-glance="leonardo"] .home-trailer-scene.is-current .home-trailer-reflection{animation:ra-reflection-cena 6s ease-in-out both}
+.ra-home .home-trailer[data-phase="trailer"][data-glance="resources"] .home-trailer-scene.is-current .home-trailer-reflection{animation:ra-reflection-resources 6s ease-in-out both}
+@keyframes ra-pupil-cena{0%,24%,78%,100%{transform:translate(0,0)}43%,58%{transform:translate(5px,-2px)}}
+@keyframes ra-pupil-resources{0%,24%,78%,100%{transform:translate(0,0)}43%,58%{transform:translate(-5px,2px)}}
+@keyframes ra-reflection-cena{0%,24%,78%,100%{mask-position:0 0,0 0;-webkit-mask-position:0 0,0 0}43%,58%{mask-position:0 0,5px -2px;-webkit-mask-position:0 0,5px -2px}}
+@keyframes ra-reflection-resources{0%,24%,78%,100%{mask-position:0 0,0 0;-webkit-mask-position:0 0,0 0}43%,58%{mask-position:0 0,-5px 2px;-webkit-mask-position:0 0,-5px 2px}}
+@media(prefers-reduced-motion:reduce){.ra-home .home-trailer .ra-pupil-motion,.ra-home .home-trailer .home-trailer-reflection{animation:none!important}}
 </style></head><body class="ra-home"><header class="ra-site-header"><nav aria-label="Main navigation" class="ra-nav"><a class="ra-brand" href="index.html">REGARDER L’ART</a><div class="ra-links"><a href="parcours.html">Renaissance Journey</a><a href="artistes.html">Artists</a><a href="regards-croises.html">Art in Dialogue</a><a href="lieux.html">Places &amp; Museums</a><a href="ressources.html">Listen &amp; Watch</a><a href="hors-parcours.html">Travel Journals</a><a href="a-propos.html">About</a></div><div aria-label="Language / Langue" class="ra-languages"><a href="../index.html" lang="fr">FR</a><a aria-current="page" href="index.html" lang="en">EN</a></div></nav></header><main>
 <section class="home-trailer" data-phase="intro" aria-label="Regarder l’Art trailer">
  <h1 class="sr-only">Regarder l’Art: learn to see, dare to look</h1>
@@ -373,6 +383,7 @@ body.ra-home h1,body.ra-home h2,body.ra-home h3{font-family:"Cormorant Garamond"
   const outgoing=scenes.find(scene=>scene.classList.contains("is-current"));
   if(outgoing&&outgoing!==scenes[index]){outgoing.style.setProperty("--outgoing-transform",getComputedStyle(outgoing.querySelector(".home-trailer-image")).transform);}
   current=index;
+  trailer.dataset.glance=scenes[index].classList.contains("home-trailer-leonardo")?"leonardo":scenes[index].classList.contains("home-trailer-resources")?"resources":"none";
   scenes.forEach((scene,pos)=>{
    const active=pos===current;
    scene.classList.toggle("is-outgoing",!active&&scene===outgoing);
