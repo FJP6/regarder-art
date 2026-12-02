@@ -59,4 +59,4 @@ full.addEventListener('dblclick',e=>{e.preventDefault();changeScale(scale>1?1:2.
 document.addEventListener('click',e=>{const im=e.target.closest?.('.journey img[data-zoom]');if(im){e.preventDefault();e.stopImmediatePropagation();open(im)}else if(e.target===z||e.target.closest?.('#carnetImageZoom [data-close-zoom]')){e.preventDefault();e.stopImmediatePropagation();close()}},true);
 document.addEventListener('keydown',e=>{if(!z.hidden&&e.key==='Escape'){e.preventDefault();close()}else if(!z.hidden&&e.key==='Tab'){e.preventDefault();z.querySelector('button').focus()}else if(e.target.matches?.('.journey img[data-zoom]')&&(e.key==='Enter'||e.key===' ')){e.preventDefault();open(e.target)}});
 document.querySelectorAll('.journey img[data-zoom]').forEach(im=>{im.tabIndex=0});
-})();</script></body></html>
+})();</script><script defer src="/assets/site-footer.js"></script></body></html>

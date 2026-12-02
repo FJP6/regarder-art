@@ -1,5 +1,19 @@
 [
   {
+    "date": "2026-11-30",
+    "type": "new",
+    "fr": {
+      "title": "La Joconde — Un portrait, mille regards",
+      "description": "De Raphaël à Duchamp, découvrez comment les artistes nous invitent à regarder autrement le sourire, le paysage et la célébrité du portrait de Léonard de Vinci.",
+      "url": "la-joconde.html"
+    },
+    "en": {
+      "title": "Mona Lisa — One Portrait, a Thousand Perspectives",
+      "description": "From Raphael to Duchamp, discover how artists invite us to look afresh at the smile, the landscape and the fame of Leonardo da Vinci’s portrait.",
+      "url": "la-joconde.html"
+    }
+  },
+  {
     "date": "2026-11-28",
     "type": "new",
     "fr": {
