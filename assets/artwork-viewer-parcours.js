@@ -1,3 +1,6 @@
+
+/* Load the common site footer, independently of analytics or artwork viewing. */
+(function(){if(document.querySelector('script[data-ra-footer-loader],script[src$="/assets/site-footer.js"],script[src="assets/site-footer.js"]'))return;var s=document.createElement('script');s.src='/assets/site-footer.js';s.defer=true;s.setAttribute('data-ra-footer-loader','');document.head.appendChild(s);})();
 /* Regarder l’Art — shared artwork viewer, no external dependency. */
 (()=>{'use strict';
 const dialog=document.getElementById('artist-zoom');if(!dialog)return;
