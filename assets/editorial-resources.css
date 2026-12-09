@@ -63,3 +63,8 @@ html body[data-ra-section="ressources"] #mediatheque .media-hero .ct-photo img {
     max-height: none!important;
   }
 }
+
+html body[data-ra-section="ressources"] main.media-library .media-panel .ra-editorial-card[hidden],
+html body[data-ra-section="ressources"] main.media-library .media-panel[hidden] {
+  display: none !important;
+}
