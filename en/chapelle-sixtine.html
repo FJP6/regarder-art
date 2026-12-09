@@ -685,8 +685,8 @@ body>.site-preview .site-art[data-work-layout="image-right"]>.site-notes{order:1
 .ra-trace-svg{position:absolute;inset:0;width:100%;height:100%;overflow:hidden;pointer-events:none}
 .ra-trace-stage [data-trace-layer][hidden]{display:none!important}
 .ra-trace-text-layer{position:absolute;inset:0;display:block;container-type:inline-size;pointer-events:none}
-.ra-trace-text{position:absolute;display:grid;place-items:center;overflow:hidden;border:1px solid currentColor;border-radius:3px;padding:min(1cqw,4px);text-align:center;font-size:clamp(8px,var(--trace-text-size),48px);line-height:1.2;white-space:pre-wrap;overflow-wrap:anywhere}
-.ra-trace-text-content{display:block;width:100%;max-height:100%;overflow:hidden}
+.ra-trace-text{position:absolute;display:grid;place-items:center;overflow:hidden;border:min(.1cqw,1px) solid currentColor;border-radius:3px;padding:min(.4cqw,4px);text-align:center;font-size:min(var(--trace-text-size),48px);line-height:1.2;white-space:pre-wrap;overflow-wrap:anywhere;-webkit-text-size-adjust:none;text-size-adjust:none}
+.ra-trace-text-content{display:block;width:100%}
 .ra-trace-text-content:empty::before{content:attr(data-placeholder)}
 .trace-drawing .ra-trace-text-layer{z-index:1}
 .trace-drawing>svg{z-index:2}
@@ -934,4 +934,4 @@ body>.site-preview .site-art[data-work-layout="image-right"]>.site-notes{order:1
  const b=e.target.closest('[data-trace-step]');if(!b)return;const figure=b.closest('figure'),n=Number(b.dataset.traceStep);if(!figure)return;
  if(n>=0||n===-2){const original=figure.previousElementSibling?.querySelector('[data-annotation-view="original"]');if(original?.getAttribute('aria-pressed')==='false')original.click()}
  figure.querySelectorAll('[data-trace-step]').forEach(x=>x.setAttribute('aria-pressed',String(x===b)));figure.querySelectorAll('[data-trace-layer]').forEach(x=>x.toggleAttribute('hidden',Number(x.dataset.traceLayer)!==n));figure.querySelectorAll('[data-trace-comment]').forEach(x=>x.hidden=Number(x.dataset.traceComment)!==n);traceApplyCropV5(figure,b);});
- document.querySelectorAll('[data-trace-step][aria-pressed="true"]').forEach(b=>traceApplyCropV5(b.closest('figure'),b));})();</script></body></html>
+ document.querySelectorAll('[data-trace-step][aria-pressed="true"]').forEach(b=>traceApplyCropV5(b.closest('figure'),b));})();</script><script src="../assets/trace-text-fit.js" defer></script></body></html>
