@@ -1,0 +1,27 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 2
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Main,Liberation Sans,54,&H00FFFFFF,&H00FFFFFF,&H00151515,&H80151515,-1,0,0,0,100,100,0,0,1,3,1.5,2,70,100,210,1
+Style: Meta,Liberation Sans,30,&H00FFFFFF,&H00FFFFFF,&H00151515,&H80151515,0,0,0,0,100,100,0,0,1,2,1,8,50,100,80,1
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 1,0:00:00.00,0:00:06.00,Main,,0,0,0,,{\an2\pos(530,1710)\fad(100,100)}Un dragon terrorise\Nla ville de Silène.
+Dialogue: 1,0:00:06.00,0:00:11.00,Main,,0,0,0,,{\an2\pos(530,1710)\fad(100,100)}Après les moutons, on lui livre\Ndes enfants tirés au sort.
+Dialogue: 1,0:00:11.00,0:00:16.00,Main,,0,0,0,,{\an2\pos(530,1710)\fad(100,100)}Un jour, le sort désigne\Nla fille du roi.
+Dialogue: 1,0:00:16.00,0:00:22.00,Main,,0,0,0,,{\an2\pos(530,1710)\fad(100,100)}Georges accourt.\ND’un coup de lance,\Nil blesse le monstre.
+Dialogue: 1,0:00:22.00,0:00:28.00,Main,,0,0,0,,{\an2\pos(530,1710)\fad(100,100)}Puis il demande à la princesse\Nde l’attacher avec sa ceinture.
+Dialogue: 1,0:00:28.00,0:00:33.00,Main,,0,0,0,,{\an2\pos(530,1710)\fad(100,100)}Elle peut le conduire en ville :\Nle dragon est devenu docile.
+Dialogue: 1,0:00:33.00,0:00:39.00,Main,,0,0,0,,{\an2\pos(530,1710)\fad(100,100)}Mais ici, Georges frappe encore :\NLe peintre réunit deux instants.
+Dialogue: 1,0:00:39.00,0:00:44.00,Main,,0,0,0,,{\an2\pos(530,1710)\fad(100,100)}Paolo Uccello peint cette scène\Nvers 1470, à la Renaissance.
+Dialogue: 1,0:00:44.00,0:00:49.00,Main,,0,0,0,,{\an2\pos(530,1710)\fad(100,100)}Formé chez le sculpteur Ghiberti,\Nil explore la profondeur en peinture.
+Dialogue: 1,0:00:49.00,0:00:55.00,Main,,0,0,0,,{\an8\pos(530,160)\fad(100,100)}Suivez les bandes de végétation :\Nelles se resserrent vers l’horizon.
+Dialogue: 1,0:00:55.00,0:01:01.00,Main,,0,0,0,,{\an8\pos(530,160)\fad(100,100)}C’est la perspective : le sol plat\Nsemble s’éloigner devant vous.
+Dialogue: 1,0:01:01.00,0:01:06.00,Main,,0,0,0,,{\an2\pos(530,1710)\fad(100,100)}Mais le nuage en spirale\Nvous ramène au merveilleux.
+Dialogue: 1,0:01:06.00,0:01:10.00,Main,,0,0,0,,{\an2\pos(530,1710)\fad(100,100)}Sa signification précise\Nreste incertaine.
+Dialogue: 1,0:01:10.00,0:01:18.00,Main,,0,0,0,,{\an2\pos(530,1710)\fad(100,100)}Uccello rend un monde fabuleux\Npresque accessible à vos pas.
+Dialogue: 0,0:00:00.00,0:00:11.00,Meta,,0,0,0,,{\fad(150,200)}La Légende dorée
+Dialogue: 0,0:00:39.00,0:00:49.00,Meta,,0,0,0,,{\fad(150,200)}Paolo Uccello · vers 1470
