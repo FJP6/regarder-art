@@ -92,73 +92,73 @@
       0.6363636363636364,
       6.49090909090909,
       "Pourquoi ces oreilles d’âne ?",
-      1040
+      1210
     ],
     [
       7.127272727272726,
       13.618181818181817,
       "Elles symbolisent l’incapacité\ndu roi à bien juger.",
-      1040
+      1210
     ],
     [
       14.472727272727273,
       21.327272727272728,
       "L’Ignorance et le Soupçon\nlui parlent à l’oreille.",
-      1040
+      1210
     ],
     [
       21.918181818181818,
       26.645454545454545,
       "Il condamne sans écouter.",
-      1040
+      1210
     ],
     [
       27.466666666666665,
       34.0,
       "La Calomnie prend les traits\nd’une belle femme.",
-      1040
+      1210
     ],
     [
       34.583333333333336,
       40.650000000000006,
       "La Fraude et la Tromperie\nla parent.",
-      1040
+      1210
     ],
     [
       41.47272727272727,
       47.61818181818182,
       "Au sol, un innocent\nimplore la justice.",
-      1040
+      1210
     ],
     [
       48.20909090909091,
       53.64545454545455,
       "Personne ne semble l’écouter.",
-      1040
+      1210
     ],
     [
       54.49230769230769,
       61.63076923076923,
       "Seul le Repentir se tourne\nvers la Vérité.",
-      1040
+      1210
     ],
     [
       62.246153846153845,
       69.63076923076923,
       "Nue, elle lève un doigt\nvers le ciel.",
-      1040
+      1210
     ],
     [
       70.56666666666666,
       77.93333333333334,
       "Vers 1495, Botticelli réinvente\nun tableau perdu de l’Antiquité.",
-      1040
+      1210
     ],
     [
       78.5,
       86.66,
       "Il donne un corps aux idées\npour montrer comment naît l’injustice.",
-      1040
+      1210
     ]
   ],
   "music_start": 74,
@@ -166,12 +166,12 @@
   "credits_start": 94,
   "caption_safe": [
     100,
-    1020,
+    1190,
     850,
-    1280
+    1430
   ],
   "caption_anchor": [
     475,
-    1040
+    1210
   ]
 }
