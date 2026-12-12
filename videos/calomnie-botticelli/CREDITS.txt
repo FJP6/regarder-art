@@ -1,0 +1,28 @@
+REGARDER L’ART — La Calomnie d’Apelle / The Calumny of Apelles
+
+Œuvre / Artwork
+Sandro Botticelli, La Calomnie d’Apelle / The Calumny of Apelles, vers / c. 1495.
+Galerie des Offices / Uffizi Gallery, Florence.
+Reproduction authentique provenant de calomnie.jpg dans FJP6/regarder-art.
+La peinture n’est ni générée ni reconstituée. Les mouvements sont des changements de cadrage ; les textes disposent d’un assombrissement local pour la lisibilité.
+
+Musique / Music
+‘The Illusionist’ by Scott Buckley - released under CC-BY 4.0. www.scottbuckley.com.au
+
+Page officielle et conditions d’attribution :
+https://www.scottbuckley.com.au/library/the-illusionist/
+https://creativecommons.org/licenses/by/4.0/
+
+Fichier téléchargé depuis le site officiel :
+https://www.scottbuckley.com.au/library/wp-content/uploads/2019/07/sb_theillusionist.mp3
+
+Extrait utilisé dans les deux versions : 01:14 à 02:54.
+Volume adapté, fondu d’entrée de 1,2 seconde et fondu de sortie de 8 secondes.
+
+Le crédit musical figure sur l’écran final et doit aussi être conservé dans la description des publications.
+
+Identité et références
+Œil : assets/images/oeil-regarder-art.webp du dépôt.
+Écriture : assets/fonts/caveat.ttf du dépôt.
+Couleurs et frise : capsule videos/printemps-botticelli/printemps-botticelli-muet-frise.mp4 du dépôt.
+Les quatre dates sont placées sur un axe de 16 pixels par année.
