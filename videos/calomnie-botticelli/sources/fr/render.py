@@ -22,7 +22,8 @@ def font(size, script=False, bold=False):
 # Camera coordinates refer to the unmodified 2048 × 1371 source.
 # Quintic easing keeps position, speed and acceleration continuous at anchors.
 keys=[
- (0,1640,580,300),(4,1650,585,330),(11,1720,680,960),
+ # Wider opening preserves the ears without magnifying the low-resolution face.
+ (0,1640,580,720),(4,1650,585,780),(11,1720,680,960),
  (16,1720,620,720),(22,1510,720,850),
  (28,1210,820,960),(34,1090,740,820),
  (40,1100,1000,742),(45,880,1070,590),

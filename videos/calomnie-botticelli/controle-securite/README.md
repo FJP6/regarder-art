@@ -1,6 +1,6 @@
 # Contrôle des zones de sécurité — FR / EN
 
-Correction des deux capsules de 100 secondes à partir du commit `03be3ae00caac1e91de2872ab41edccba7de1b54`.
+Contrôle des deux capsules de 100 secondes après élargissement du plan initial, à partir du commit `afcafae7b438276bce7f03a4a6254470b9106182`, qui contient la correction des zones de sécurité.
 
 ## Textes sur l’œuvre
 
@@ -15,6 +15,10 @@ Le voile sombre accompagne les textes : plateau Y=1020–1280, transitions diffu
 
 Les rectangles verts sont des repères de contrôle ajoutés aux planches uniquement. Ils ne figurent pas dans les vidéos livrées.
 
+## Ouverture élargie
+
+Les vues à 0, 3, 7 et 13 secondes permettent de vérifier le visage du roi, ses oreilles et la continuité du recul : [FR](ouverture-fr.jpg), [EN](ouverture-en.jpg). Ces images sont décodées des nouveaux MP4.
+
 ## Frise et crédits
 
 Avec l’autorisation de l’auteur, les éléments exposés aux interfaces ont été remontés et recentrés. Les textes tiennent dans **X=100–850, Y=280–1470**, zone de prudence commune aux écrans finaux. Les œuvres, artistes, dates, commentaires, crédits, couleurs et durées sont conservés. Les noms, dates et commentaires de la frise conservent leurs tailles d’origine ; l’espacement chronologique reste proportionnel à 16 pixels par année.
@@ -28,7 +32,7 @@ Les mesures des écrans finaux figurent également dans les deux fichiers JSON.
 
 ## Éléments préservés et vérifications
 
-Les coordonnées de caméra et leur interpolation sont identiques aux sources d’origine. Les textes, leurs horaires, la durée de 100 secondes, l’entrée de frise à 87 secondes et l’entrée des crédits à 94 secondes sont conservés. Le rendu bilingue utilise les mêmes images de caméra pour les deux langues. Les pistes audio existantes sont copiées directement, sans réencodage.
+Le plan initial sur le roi est élargi à la demande de l’auteur : hauteur de champ de 720 puis 780 pixels source, au lieu de 300 puis 330. Les centres, les horaires et l’interpolation sont conservés. Dès 14 secondes, toutes les coordonnées de caméra sont identiques à la version précédente. Les textes, leurs horaires, la durée de 100 secondes, l’entrée de frise à 87 secondes et l’entrée des crédits à 94 secondes sont conservés. Le rendu bilingue utilise les mêmes images de caméra pour les deux langues. Les pistes audio existantes sont copiées directement, sans réencodage.
 
 Le [bilan technique](verification.json) contient les durées, le nombre d’images, les empreintes des flux audio et les résultats des contrôles de limites. Les deux fichiers sont décodés intégralement pour détecter les erreurs de lecture.
 

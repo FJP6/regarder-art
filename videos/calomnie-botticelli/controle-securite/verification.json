@@ -1,5 +1,5 @@
 {
-  "source_commit": "03be3ae00caac1e91de2872ab41edccba7de1b54",
+  "source_commit": "afcafae7b438276bce7f03a4a6254470b9106182",
   "caption_safe": [
     100,
     1020,
@@ -16,6 +16,17 @@
     850,
     1470
   ],
+  "opening_change": {
+    "source_crop_heights_before": [
+      300,
+      330
+    ],
+    "source_crop_heights_after": [
+      720,
+      780
+    ],
+    "unchanged_from_seconds": 14
+  },
   "languages": {
     "fr": {
       "metadata": {
@@ -41,7 +52,7 @@
         ],
         "format": {
           "duration": "100.000000",
-          "size": "50116049"
+          "size": "50113043"
         }
       },
       "full_decode": "passed",
@@ -51,12 +62,14 @@
       "audio_original": "SHA256=aea1d606b78b35b1baca2401413e65481b761a1259e38b22657d60af7365d40c",
       "audio_corrected": "SHA256=aea1d606b78b35b1baca2401413e65481b761a1259e38b22657d60af7365d40c",
       "audio_identical": true,
-      "mp4_sha256": "a54634bed25c7f69bfe2d87d59c86c68e232439ba1380e1c13e6334e4a3187b2",
-      "camera_coordinates_identical": true,
+      "mp4_sha256": "ff899ffe2f3ae35ad41587f94d35b4e95577899f24805b1821d7520f3048f4c5",
+      "camera_identical_from_seconds": 14,
+      "camera_centers_and_timing_identical": true,
       "camera_interpolation_identical": true,
       "caption_timing_identical": true,
       "caption_words_identical": true,
-      "visual_review": "12 phrases, frise et crédits décodés du MP4 contrôlés"
+      "end_screen_source_images_identical": true,
+      "visual_review": "passed — 12 phrases, ouverture à 0/3/7/13 s, frise et crédits décodés du MP4 contrôlés"
     },
     "en": {
       "metadata": {
@@ -82,7 +95,7 @@
         ],
         "format": {
           "duration": "100.000000",
-          "size": "50147114"
+          "size": "50118796"
         }
       },
       "full_decode": "passed",
@@ -92,12 +105,14 @@
       "audio_original": "SHA256=aea1d606b78b35b1baca2401413e65481b761a1259e38b22657d60af7365d40c",
       "audio_corrected": "SHA256=aea1d606b78b35b1baca2401413e65481b761a1259e38b22657d60af7365d40c",
       "audio_identical": true,
-      "mp4_sha256": "282363a6e2f3a740968c73543f129b51c3665bcaebb0f2974cb58778c39bec3c",
-      "camera_coordinates_identical": true,
+      "mp4_sha256": "2f1c9eb632a1326ec216ca284bb8e86a5e64d77ec9742222f40eda98c19ec819",
+      "camera_identical_from_seconds": 14,
+      "camera_centers_and_timing_identical": true,
       "camera_interpolation_identical": true,
       "caption_timing_identical": true,
       "caption_words_identical": true,
-      "visual_review": "12 phrases, frise et crédits décodés du MP4 contrôlés"
+      "end_screen_source_images_identical": true,
+      "visual_review": "passed — 12 phrases, ouverture à 0/3/7/13 s, frise et crédits décodés du MP4 contrôlés"
     }
   }
 }
