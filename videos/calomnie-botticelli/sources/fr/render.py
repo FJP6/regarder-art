@@ -127,9 +127,10 @@ def camera(t):
     scale=ch/H
     return painting.transform((W,H),Image.Transform.AFFINE,(scale,0,cx-cw/2,0,scale,cy-ch/2),Image.Resampling.BICUBIC,fillcolor=BG)
 
-# Fixed caption block: x=100..850, y=1190..1430. Keep Caveat Bold.
+# Caption safe area stays fixed. Two-line blocks sit 12 px lower; keep Caveat Bold.
 CAPTION_SAFE=(100,1190,850,1430)
 CAPTION_POSITION=(475,1210)
+MULTILINE_OFFSET=12
 caption_checks=[]
 layers=[]
 for index,(start,stop,s,y) in enumerate(texts):
@@ -147,15 +148,17 @@ for index,(start,stop,s,y) in enumerate(texts):
             candidates=sorted(options,key=lambda t:abs(measure.textlength(t.split('\n')[0],font=f)-measure.textlength(t.split('\n')[-1],font=f)))
         if not candidates:continue
         displayed=candidates[0]
+        offset=MULTILINE_OFFSET if '\n' in displayed else 0
+        position=(CAPTION_POSITION[0],CAPTION_POSITION[1]+offset)
         layer=Image.new('RGBA',(W,H));d=ImageDraw.Draw(layer)
-        d.multiline_text((477,1213),displayed,font=f,fill=(0,0,0,235),anchor='ma',align='center',spacing=9,stroke_width=3)
+        d.multiline_text((position[0]+2,position[1]+3),displayed,font=f,fill=(0,0,0,235),anchor='ma',align='center',spacing=9,stroke_width=3)
         layer=layer.filter(ImageFilter.GaussianBlur(5));d=ImageDraw.Draw(layer)
-        d.multiline_text(CAPTION_POSITION,displayed,font=f,fill=WHITE,anchor='ma',align='center',spacing=9,stroke_width=1,stroke_fill=(25,25,20,160))
+        d.multiline_text(position,displayed,font=f,fill=WHITE,anchor='ma',align='center',spacing=9,stroke_width=1,stroke_fill=(25,25,20,160))
         box=layer.getbbox()  # Includes the complete shadow, not only the glyphs.
         if box and box[0]>=100 and box[1]>=1190 and box[2]<=850 and box[3]<=1430:break
     else:raise ValueError(('Caption cannot fit',s))
-    caption_checks.append({'phrase':index+1,'start':start,'end':stop,'text':s,'displayed':displayed,'font':'Caveat Bold','size':size,'anchor':list(CAPTION_POSITION),'bbox_including_shadow':list(box)})
-    layers.append((start,stop,layer))
+    caption_checks.append({'phrase':index+1,'start':start,'end':stop,'text':s,'displayed':displayed,'font':'Caveat Bold','size':size,'anchor':list(position),'bbox_including_shadow':list(box)})
+    layers.append((start,stop,layer,offset))
 
 # Move the same adaptive diffuse veil with its caption, keeping its animation.
 veil=Image.new('RGBA',(W,H),(0,0,0,0))
@@ -167,15 +170,17 @@ for y in range(H):
     else:v=(1550-y)/120
     values.append(round(255*max(0,min(1,v))))
 mask.putdata(values);mask=mask.resize((W,H))
-ROI=(0,1070,W,1550)
-roi_mask=mask.crop(ROI)
-roi_layers=[(a,b,layer.crop(ROI)) for a,b,layer in layers]
+ROI=(0,1070,W,1550+MULTILINE_OFFSET)
+shifted_mask=Image.new('L',(W,H))
+shifted_mask.paste(mask,(0,MULTILINE_OFFSET))
+roi_masks={0:mask.crop(ROI),MULTILINE_OFFSET:shifted_mask.crop(ROI)}
+roi_layers=[(a,b,layer.crop(ROI),offset) for a,b,layer,offset in layers]
 
 def frame(t, base=None):
     if t>=94:return credits.copy()
     if t>=87:return end.copy()
     im=(camera(t) if base is None else base).copy()
-    for start,stop,layer in roi_layers:
+    for start,stop,layer,offset in roi_layers:
         if start<=t<stop:
             alpha=min(1,(t-start)/.35,(stop-t)/.35)
             lum=ImageStat.Stat(im.convert('L').crop(CAPTION_SAFE).resize((1,1))).mean[0]
@@ -183,7 +188,7 @@ def frame(t, base=None):
             region=im.crop(ROI).convert('RGBA')
             if strength>0:
                 dark=Image.new('RGBA',region.size,(0,0,0,0))
-                dark.putalpha(roi_mask.point(lambda a:int(a*strength)))
+                dark.putalpha(roi_masks[offset].point(lambda a:int(a*strength)))
                 region=Image.alpha_composite(region,dark)
             if alpha<1:
                 layer=layer.copy();layer.putalpha(layer.getchannel('A').point(lambda a:int(a*alpha)))
@@ -205,7 +210,7 @@ def previews():
 
 if __name__=='__main__':
     previews()
-    (ROOT/'montage.json').write_text(json.dumps({'fps':FPS,'duration':100,'camera':keys,'texts':texts,'music_start':74,'timeline_start':87,'credits_start':94,'caption_safe':CAPTION_SAFE,'caption_anchor':CAPTION_POSITION},ensure_ascii=False,indent=2))
+    (ROOT/'montage.json').write_text(json.dumps({'fps':FPS,'duration':100,'camera':keys,'texts':texts,'music_start':74,'timeline_start':87,'credits_start':94,'caption_safe':CAPTION_SAFE,'caption_anchor':CAPTION_POSITION,'two_line_offset':MULTILINE_OFFSET,'caption_layout':caption_checks},ensure_ascii=False,indent=2))
     if '--previews' in sys.argv:sys.exit()
     cmd=['ffmpeg','-hide_banner','-loglevel','warning','-y','-f','rawvideo','-pix_fmt','rgb24','-s',f'{W}x{H}','-r',str(FPS),'-i','-',
          '-ss','74','-i',str(A/'music.mp3'),'-map','0:v','-map','1:a',

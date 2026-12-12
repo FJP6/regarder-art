@@ -98,37 +98,37 @@
       7.127272727272726,
       13.618181818181817,
       "They symbolise the king’s inability\nto judge wisely.",
-      1210
+      1222
     ],
     [
       14.472727272727273,
       21.327272727272728,
       "Ignorance and Suspicion\nwhisper in his ears.",
-      1210
+      1222
     ],
     [
       21.918181818181818,
       26.645454545454545,
       "He condemns without listening.",
-      1210
+      1222
     ],
     [
       27.466666666666665,
       34.0,
       "Calumny takes the form\nof a beautiful woman.",
-      1210
+      1222
     ],
     [
       34.583333333333336,
       40.650000000000006,
       "Fraud and Deceit\nadorn her.",
-      1210
+      1222
     ],
     [
       41.47272727272727,
       47.61818181818182,
       "On the ground, an innocent man\npleads for justice.",
-      1210
+      1222
     ],
     [
       48.20909090909091,
@@ -140,25 +140,25 @@
       54.49230769230769,
       61.63076923076923,
       "Only Repentance turns\ntowards Truth.",
-      1210
+      1222
     ],
     [
       62.246153846153845,
       69.63076923076923,
       "Naked, she points a finger\ntowards heaven.",
-      1210
+      1222
     ],
     [
       70.56666666666666,
       77.93333333333334,
       "Around 1495, Botticelli reimagines\na lost painting from antiquity.",
-      1210
+      1222
     ],
     [
       78.5,
       86.66,
       "He gives ideas human form\nto show how injustice is born.",
-      1210
+      1222
     ]
   ],
   "music_start": 74,
@@ -173,5 +173,6 @@
   "caption_anchor": [
     475,
     1210
-  ]
+  ],
+  "two_line_offset": 12
 }

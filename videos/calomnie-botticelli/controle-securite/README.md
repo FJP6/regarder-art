@@ -1,12 +1,12 @@
 # Contrôle des zones de sécurité — FR / EN
 
-Contrôle des deux capsules de 100 secondes après abaissement des textes selon la capture TikTok fournie, à partir du commit `5883b9d1ab523dcefae1f5870a892000acbd0b5f`. Le cadrage élargi du roi et la frise précédente sont conservés.
+Contrôle des deux capsules de 100 secondes après abaissement complémentaire des blocs de deux lignes à partir du commit `72c97fb7f218de40114b171cb45d896171be0f64`. Le cadrage élargi du roi et la frise précédente sont conservés.
 
 ## Textes sur l’œuvre
 
-Les douze phrases de chaque langue utilisent la même position fixe : ancre **X=475, Y=1210**. Chaque bloc, y compris les pixels de son ombre diffuse, reste entièrement dans **X=100–850, Y=1190–1430**. La police reste **Caveat Bold**. Les mots et les minutages restent identiques ; seuls les retours à la ligne et la taille sont adaptés à la largeur disponible.
+Les blocs utilisent deux positions fixes : **X=475, Y=1210 pour une ligne**, et **X=475, Y=1222 pour deux lignes**. Les blocs de deux lignes et leur voile sont descendus de 12 pixels ; les blocs d’une ligne, la police, les tailles et les retours à la ligne restent identiques. Chaque bloc, y compris les pixels de son ombre diffuse, reste entièrement dans **X=100–850, Y=1190–1430**. La police reste **Caveat Bold**. Les mots et les minutages restent identiques ; seuls les retours à la ligne et la taille sont adaptés à la largeur disponible.
 
-Le voile sombre accompagne les textes : plateau Y=1190–1430, transitions diffuses de Y=1070 à 1550. La mesure de luminosité est effectuée dans la nouvelle zone des mots. Les apparitions et disparitions gardent leur durée de 0,35 seconde.
+Le voile sombre accompagne les textes : plateau Y=1190–1430, transitions diffuses de Y=1070 à 1550 pour une ligne ; l’ensemble du voile est décalé de 12 pixels vers le bas pour deux lignes. La mesure de luminosité est effectuée dans la nouvelle zone des mots. Les apparitions et disparitions gardent leur durée de 0,35 seconde.
 
 - [Mesures des douze phrases françaises](mesures-fr.json).
 - [Mesures des douze phrases anglaises](mesures-en.json).
