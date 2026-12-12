@@ -1,15 +1,15 @@
 {
   "caption_safe": [
     100,
-    1020,
+    1190,
     850,
-    1280
+    1430
   ],
   "end_screen_safe": [
     100,
     280,
     850,
-    1470
+    1370
   ],
   "phrases": [
     {
@@ -22,13 +22,13 @@
       "size": 74,
       "anchor": [
         475,
-        1040
+        1210
       ],
       "bbox_including_shadow": [
         123,
-        1046,
+        1216,
         849,
-        1147
+        1317
       ]
     },
     {
@@ -41,13 +41,13 @@
       "size": 72,
       "anchor": [
         475,
-        1040
+        1210
       ],
       "bbox_including_shadow": [
         117,
-        1048,
+        1218,
         850,
-        1233
+        1403
       ]
     },
     {
@@ -60,13 +60,13 @@
       "size": 76,
       "anchor": [
         475,
-        1040
+        1210
       ],
       "bbox_including_shadow": [
         136,
-        1048,
+        1218,
         827,
-        1238
+        1408
       ]
     },
     {
@@ -79,13 +79,13 @@
       "size": 76,
       "anchor": [
         475,
-        1040
+        1210
       ],
       "bbox_including_shadow": [
         123,
-        1051,
+        1221,
         834,
-        1135
+        1305
       ]
     },
     {
@@ -98,13 +98,13 @@
       "size": 76,
       "anchor": [
         475,
-        1040
+        1210
       ],
       "bbox_including_shadow": [
         159,
-        1048,
+        1218,
         805,
-        1231
+        1401
       ]
     },
     {
@@ -117,13 +117,13 @@
       "size": 76,
       "anchor": [
         475,
-        1040
+        1210
       ],
       "bbox_including_shadow": [
         214,
-        1048,
+        1218,
         754,
-        1242
+        1412
       ]
     },
     {
@@ -136,13 +136,13 @@
       "size": 76,
       "anchor": [
         475,
-        1040
+        1210
       ],
       "bbox_including_shadow": [
         220,
-        1049,
+        1219,
         749,
-        1240
+        1410
       ]
     },
     {
@@ -155,13 +155,13 @@
       "size": 76,
       "anchor": [
         475,
-        1040
+        1210
       ],
       "bbox_including_shadow": [
         262,
-        1050,
+        1220,
         700,
-        1226
+        1396
       ]
     },
     {
@@ -174,13 +174,13 @@
       "size": 76,
       "anchor": [
         475,
-        1040
+        1210
       ],
       "bbox_including_shadow": [
         198,
-        1048,
+        1218,
         765,
-        1228
+        1398
       ]
     },
     {
@@ -193,13 +193,13 @@
       "size": 76,
       "anchor": [
         475,
-        1040
+        1210
       ],
       "bbox_including_shadow": [
         258,
-        1045,
+        1215,
         704,
-        1239
+        1409
       ]
     },
     {
@@ -212,13 +212,13 @@
       "size": 67,
       "anchor": [
         475,
-        1040
+        1210
       ],
       "bbox_including_shadow": [
         117,
-        1046,
+        1216,
         843,
-        1224
+        1394
       ]
     },
     {
@@ -231,13 +231,13 @@
       "size": 62,
       "anchor": [
         475,
-        1040
+        1210
       ],
       "bbox_including_shadow": [
         118,
-        1047,
+        1217,
         842,
-        1211
+        1381
       ]
     }
   ],
@@ -246,161 +246,170 @@
       "screen": "timeline",
       "text": "REGARDER L’ART",
       "bbox": [
-        343,
-        380,
-        607,
-        400
-      ]
+        324,
+        395,
+        626,
+        418
+      ],
+      "font_size": 32
     },
     {
       "screen": "timeline",
       "text": "Au fil de la Renaissance",
       "bbox": [
-        258,
-        425,
-        696,
-        471
-      ]
+        234,
+        465,
+        720,
+        515
+      ],
+      "font_size": 60
     },
     {
       "screen": "timeline",
       "text": "Vers 1460",
       "bbox": [
-        103,
-        490,
-        238,
-        510
-      ]
+        102,
+        580,
+        258,
+        603
+      ],
+      "font_size": 31
     },
     {
       "screen": "timeline",
       "text": "Piero della Francesca",
       "bbox": [
-        294,
-        482,
-        763,
-        512
-      ]
+        315,
+        557,
+        832,
+        590
+      ],
+      "font_size": 43
     },
     {
       "screen": "timeline",
       "text": "Construire l’espace",
+      "displayed": "Construire l’espace",
       "bbox": [
-        294,
-        530,
-        593,
-        560
-      ]
+        315,
+        617,
+        682,
+        654
+      ],
+      "font_size": 38
     },
     {
       "screen": "timeline",
       "text": "Vers 1465",
       "bbox": [
-        103,
-        570,
-        238,
-        590
-      ]
+        102,
+        645,
+        258,
+        668
+      ],
+      "font_size": 31
     },
     {
       "screen": "timeline",
       "text": "Fra Filippo Lippi",
       "bbox": [
-        294,
-        562,
-        648,
-        600
-      ]
+        315,
+        742,
+        705,
+        784
+      ],
+      "font_size": 43
     },
     {
       "screen": "timeline",
       "text": "Humaniser le sacré",
+      "displayed": "Humaniser le sacré",
       "bbox": [
-        294,
-        609,
-        593,
-        634
-      ]
+        315,
+        801,
+        682,
+        831
+      ],
+      "font_size": 38
     },
     {
       "screen": "timeline",
       "text": "Vers 1495",
       "bbox": [
-        103,
-        1050,
-        238,
-        1070
-      ]
+        102,
+        1035,
+        258,
+        1058
+      ],
+      "font_size": 31
     },
     {
       "screen": "timeline",
       "text": "Sandro Botticelli",
       "bbox": [
-        294,
-        1042,
-        661,
-        1072
-      ]
+        315,
+        937,
+        719,
+        970
+      ],
+      "font_size": 43
     },
     {
       "screen": "timeline",
       "text": "Donner un corps aux idées",
+      "displayed": "Donner un corps aux idées",
       "bbox": [
-        294,
-        1089,
-        711,
-        1120
-      ]
+        315,
+        996,
+        826,
+        1034
+      ],
+      "font_size": 38
     },
     {
       "screen": "timeline",
       "text": "Vers 1511",
       "bbox": [
-        103,
-        1306,
-        238,
-        1326
-      ]
+        102,
+        1243,
+        258,
+        1266
+      ],
+      "font_size": 31
     },
     {
       "screen": "timeline",
       "text": "Michel-Ange",
       "bbox": [
-        294,
-        1298,
-        565,
-        1336
-      ]
+        315,
+        1137,
+        614,
+        1179
+      ],
+      "font_size": 43
     },
     {
       "screen": "timeline",
       "text": "Donner corps au divin",
+      "displayed": "Donner corps au divin",
       "bbox": [
-        294,
-        1346,
-        636,
-        1376
-      ]
+        315,
+        1197,
+        734,
+        1234
+      ],
+      "font_size": 38
     },
     {
       "screen": "timeline",
       "text": "Retrouvez les autres capsules",
       "bbox": [
-        250,
-        1388,
-        704,
-        1430
-      ]
-    },
-    {
-      "screen": "timeline",
-      "text": "REGARDER L’ART",
-      "bbox": [
-        343,
-        1440,
-        607,
-        1460
-      ]
+        231,
+        1320,
+        724,
+        1365
+      ],
+      "font_size": 50
     },
     {
       "screen": "credits",
@@ -410,7 +419,8 @@
         650,
         586,
         716
-      ]
+      ],
+      "font_size": 84
     },
     {
       "screen": "credits",
@@ -420,7 +430,8 @@
         820,
         766,
         867
-      ]
+      ],
+      "font_size": 49
     },
     {
       "screen": "credits",
@@ -430,7 +441,8 @@
         910,
         722,
         937
-      ]
+      ],
+      "font_size": 35
     },
     {
       "screen": "credits",
@@ -440,57 +452,63 @@
         975,
         705,
         1003
-      ]
+      ],
+      "font_size": 32
     },
     {
       "screen": "credits",
       "text": "MUSIQUE",
       "bbox": [
         409,
-        1100,
+        1075,
         540,
-        1122
-      ]
+        1097
+      ],
+      "font_size": 25
     },
     {
       "screen": "credits",
       "text": "‘The Illusionist’ by Scott Buckley",
       "bbox": [
         159,
-        1160,
+        1120,
         792,
-        1198
-      ]
+        1158
+      ],
+      "font_size": 39
     },
     {
       "screen": "credits",
       "text": "released under CC-BY 4.0",
       "bbox": [
         265,
-        1230,
+        1185,
         685,
-        1255
-      ]
+        1210
+      ],
+      "font_size": 33
     },
     {
       "screen": "credits",
       "text": "www.scottbuckley.com.au",
       "bbox": [
         262,
-        1290,
+        1245,
         688,
-        1322
-      ]
+        1277
+      ],
+      "font_size": 33
     },
     {
       "screen": "credits",
       "text": "REGARDER L’ART",
       "bbox": [
         296,
-        1400,
+        1320,
         654,
-        1429
-      ]
+        1349
+      ],
+      "font_size": 38
     }
   ]
 }

@@ -1,20 +1,20 @@
 {
-  "source_commit": "03be3ae00caac1e91de2872ab41edccba7de1b54",
+  "source_commit": "afcafae7b438276bce7f03a4a6254470b9106182",
   "caption_safe": [
     100,
-    1020,
+    1190,
     850,
-    1280
+    1430
   ],
   "caption_anchor": [
     475,
-    1040
+    1210
   ],
   "end_screen_safe": [
     100,
     280,
     850,
-    1470
+    1370
   ],
   "languages": {
     "fr": {
@@ -41,22 +41,24 @@
         ],
         "format": {
           "duration": "100.000000",
-          "size": "50116049"
+          "size": "50566147"
         }
       },
       "full_decode": "passed",
       "phrases_checked": 12,
       "caption_bounds": "passed",
       "end_screen_bounds": "passed",
+      "end_screen_collisions": "none (8 px margin)",
       "audio_original": "SHA256=aea1d606b78b35b1baca2401413e65481b761a1259e38b22657d60af7365d40c",
       "audio_corrected": "SHA256=aea1d606b78b35b1baca2401413e65481b761a1259e38b22657d60af7365d40c",
       "audio_identical": true,
-      "mp4_sha256": "a54634bed25c7f69bfe2d87d59c86c68e232439ba1380e1c13e6334e4a3187b2",
+      "mp4_sha256": "9bbeae3e67b3ece6937db31ce9d60b0dfa50215f3932ec565befad793ea529f8",
       "camera_coordinates_identical": true,
       "camera_interpolation_identical": true,
       "caption_timing_identical": true,
       "caption_words_identical": true,
-      "visual_review": "12 phrases, frise et crédits décodés du MP4 contrôlés"
+      "caption_shift_y": 170,
+      "visual_review": "12 phrases, frise et crédits du MP4 contrôlés ; aperçu téléphone 324 × 576 examiné"
     },
     "en": {
       "metadata": {
@@ -82,22 +84,24 @@
         ],
         "format": {
           "duration": "100.000000",
-          "size": "50147114"
+          "size": "50598068"
         }
       },
       "full_decode": "passed",
       "phrases_checked": 12,
       "caption_bounds": "passed",
       "end_screen_bounds": "passed",
+      "end_screen_collisions": "none (8 px margin)",
       "audio_original": "SHA256=aea1d606b78b35b1baca2401413e65481b761a1259e38b22657d60af7365d40c",
       "audio_corrected": "SHA256=aea1d606b78b35b1baca2401413e65481b761a1259e38b22657d60af7365d40c",
       "audio_identical": true,
-      "mp4_sha256": "282363a6e2f3a740968c73543f129b51c3665bcaebb0f2974cb58778c39bec3c",
+      "mp4_sha256": "546db0d615456b7c5d35cbe2fba22956b72e75f4ecb8ad2abe90def765699da4",
       "camera_coordinates_identical": true,
       "camera_interpolation_identical": true,
       "caption_timing_identical": true,
       "caption_words_identical": true,
-      "visual_review": "12 phrases, frise et crédits décodés du MP4 contrôlés"
+      "caption_shift_y": 170,
+      "visual_review": "12 phrases, frise et crédits du MP4 contrôlés ; aperçu téléphone 324 × 576 examiné"
     }
   }
 }

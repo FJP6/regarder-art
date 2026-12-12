@@ -25,4 +25,4 @@ Identité et références
 Œil : assets/images/oeil-regarder-art.webp du dépôt.
 Écriture : assets/fonts/caveat.ttf du dépôt.
 Couleurs et frise : capsule videos/printemps-botticelli/printemps-botticelli-muet-frise.mp4 du dépôt.
-Les quatre dates sont placées sur un axe de 16 pixels par année.
+Les quatre dates sont placées sur un axe de 13 pixels par année. Les noms et commentaires sont espacés dans des blocs distincts, reliés aux repères exacts des dates pour éviter les superpositions.

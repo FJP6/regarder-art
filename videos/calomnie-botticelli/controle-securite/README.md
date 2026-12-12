@@ -1,12 +1,14 @@
 # Contrôle des zones de sécurité — FR / EN
 
-Correction des deux capsules de 100 secondes à partir du commit `03be3ae00caac1e91de2872ab41edccba7de1b54`.
+Correction des deux capsules de 100 secondes à partir du commit `afcafae7b438276bce7f03a4a6254470b9106182`.
 
 ## Textes sur l’œuvre
 
-Les douze phrases de chaque langue utilisent la même position fixe : ancre **X=475, Y=1040**. Chaque bloc, y compris les pixels de son ombre diffuse, reste entièrement dans **X=100–850, Y=1020–1280**. La police reste **Caveat Bold**. Les mots et les minutages restent identiques ; seuls les retours à la ligne et la taille sont adaptés à la largeur disponible.
+La zone précédente Y=1020–1280 était trop haute sur la capture TikTok fournie. Le bloc a été descendu de 170 pixels pour se placer au-dessus du nom du compte, sans rejoindre la légende de l’application.
 
-Le voile sombre accompagne les textes : plateau Y=1020–1280, transitions diffuses de Y=900 à 1400. La mesure de luminosité est effectuée dans la nouvelle zone des mots. Les apparitions et disparitions gardent leur durée de 0,35 seconde.
+Les douze phrases de chaque langue utilisent la même position fixe : ancre **X=475, Y=1210**. Chaque bloc, y compris les pixels de son ombre diffuse, reste entièrement dans **X=100–850, Y=1190–1430**. La police reste **Caveat Bold**. Les mots et les minutages restent identiques ; seuls les retours à la ligne et la taille sont adaptés à la largeur disponible.
+
+Le voile sombre accompagne les textes : plateau Y=1190–1430, transitions diffuses de Y=1070 à 1550. La mesure de luminosité est effectuée dans la nouvelle zone des mots. Les apparitions et disparitions gardent leur durée de 0,35 seconde.
 
 - [Mesures des douze phrases françaises](mesures-fr.json).
 - [Mesures des douze phrases anglaises](mesures-en.json).
@@ -15,9 +17,16 @@ Le voile sombre accompagne les textes : plateau Y=1020–1280, transitions diffu
 
 Les rectangles verts sont des repères de contrôle ajoutés aux planches uniquement. Ils ne figurent pas dans les vidéos livrées.
 
+## Aperçus à taille téléphone
+
+- [Français, panneaux de 324 × 576 pixels](telephone-fr.jpg).
+- [English, panels of 324 × 576 pixels](telephone-en.jpg).
+
+Ces aperçus proviennent des MP4 finaux et servent à vérifier la lisibilité à petite taille, en plus des mesures numériques.
+
 ## Frise et crédits
 
-Avec l’autorisation de l’auteur, les éléments exposés aux interfaces ont été remontés et recentrés. Les textes tiennent dans **X=100–850, Y=280–1470**, zone de prudence commune aux écrans finaux. Les œuvres, artistes, dates, commentaires, crédits, couleurs et durées sont conservés. Les noms, dates et commentaires de la frise conservent leurs tailles d’origine ; l’espacement chronologique reste proportionnel à 16 pixels par année.
+Avec l’autorisation de l’auteur, les éléments exposés aux interfaces ont été remontés et recentrés. Les textes tiennent dans **X=100–850, Y=280–1370**, zone de prudence commune aux écrans finaux. Les œuvres, artistes, dates, commentaires, crédits, couleurs et durées sont conservés. Les noms passent à 43 px, les commentaires à 38 px et les dates à 31 px. Les quatre blocs sont espacés indépendamment des dates, avec des traits de rappel. L’espacement des repères chronologiques reste proportionnel à 13 pixels par année. Tous les rectangles de texte sont contrôlés deux à deux, avec une marge de 8 px, afin de rejeter toute superposition.
 
 - [Frise française décodée du MP4](frise-fr.jpg).
 - [Frise anglaise décodée du MP4](frise-en.jpg).

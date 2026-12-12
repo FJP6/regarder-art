@@ -30,18 +30,18 @@ keys=[
  (58,260,650,900),(70,1024,685.5,2048*16/9),(73,1024,685.5,2048*16/9)]
 
 texts=[
- (0.5,5.1,'Why the donkey’s ears?',1040),
- (5.6,10.7,'They symbolise the king’s inability\nto judge wisely.',1040),
- (11.4,17.2,'Ignorance and Suspicion\nwhisper in his ears.',1040),
- (17.7,21.7,'He condemns without listening.',1040),
- (22.4,28.0,'Calumny takes the form\nof a beautiful woman.',1040),
- (28.5,33.7,'Fraud and Deceit\nadorn her.',1040),
- (34.4,39.6,'On the ground, an innocent man\npleads for justice.',1040),
- (40.1,44.7,'No one seems to hear him.',1040),
- (45.4,51.2,'Only Repentance turns\ntowards Truth.',1040),
- (51.7,57.7,'Naked, she points a finger\ntowards heaven.',1040),
- (58.5,65.0,'Around 1495, Botticelli reimagines\na lost painting from antiquity.',1040),
- (65.5,72.7,'He gives ideas human form\nto show how injustice is born.',1040)]
+ (0.5,5.1,'Why the donkey’s ears?',1210),
+ (5.6,10.7,'They symbolise the king’s inability\nto judge wisely.',1210),
+ (11.4,17.2,'Ignorance and Suspicion\nwhisper in his ears.',1210),
+ (17.7,21.7,'He condemns without listening.',1210),
+ (22.4,28.0,'Calumny takes the form\nof a beautiful woman.',1210),
+ (28.5,33.7,'Fraud and Deceit\nadorn her.',1210),
+ (34.4,39.6,'On the ground, an innocent man\npleads for justice.',1210),
+ (40.1,44.7,'No one seems to hear him.',1210),
+ (45.4,51.2,'Only Repentance turns\ntowards Truth.',1210),
+ (51.7,57.7,'Naked, she points a finger\ntowards heaven.',1210),
+ (58.5,65.0,'Around 1495, Botticelli reimagines\na lost painting from antiquity.',1210),
+ (65.5,72.7,'He gives ideas human form\nto show how injustice is born.',1210)]
 
 # Add fourteen observation seconds; retain seven seconds of timeline and
 # reserve six seconds for the complete on-screen credits (100 seconds total).
@@ -52,44 +52,57 @@ def retime(t):
         if a<=t<=b:return c+(t-a)*(d-c)/(b-a)
     return t
 keys=[(retime(t),cx,cy,ch) for t,cx,cy,ch in keys]
-texts=[(retime(a),retime(b),s,1040) for a,b,s,y in texts]
+texts=[(retime(a),retime(b),s,1210) for a,b,s,y in texts]
 
 # Common conservative interface-safe area for the two end screens.
-END_SAFE=(100,280,850,1470)
+END_SAFE=(100,280,850,1370)
 layout_checks=[]
 def checked_text(draw,xy,s,f,fill,anchor=None,screen='timeline'):
     box=draw.textbbox(xy,s,font=f,anchor=anchor)
-    assert box[0]>=100 and box[1]>=280 and box[2]<=850 and box[3]<=1470, (s,box)
-    layout_checks.append({'screen':screen,'text':s,'bbox':list(box)})
+    assert box[0]>=100 and box[1]>=280 and box[2]<=850 and box[3]<=1370, (s,box)
+    layout_checks.append({'screen':screen,'text':s,'bbox':list(box),'font_size':f.size})
     draw.text(xy,s,font=f,fill=fill,anchor=anchor)
 
 def centered(draw,xy,s,f,fill,screen='timeline'):
     checked_text(draw,xy,s,f,fill,'mt',screen)
 
+def checked_comment(draw,xy,s,fill):
+    f=font(38)
+    words=s.split()
+    if draw.textlength(s,font=f)<=520:displayed=s
+    else:
+        variants=[' '.join(words[:i])+'\n'+' '.join(words[i:]) for i in range(1,len(words))]
+        variants=[v for v in variants if max(draw.textlength(line,font=f) for line in v.split('\n'))<=520]
+        assert variants, s
+        displayed=min(variants,key=lambda v:abs(draw.textlength(v.split('\n')[0],font=f)-draw.textlength(v.split('\n')[-1],font=f)))
+    box=draw.multiline_textbbox(xy,displayed,font=f,anchor='la',spacing=8)
+    assert box[0]>=100 and box[1]>=280 and box[2]<=850 and box[3]<=1370,(s,box)
+    layout_checks.append({'screen':'timeline','text':s,'displayed':displayed,'bbox':list(box),'font_size':38})
+    draw.multiline_text(xy,displayed,font=f,fill=fill,anchor='la',spacing=8)
+
 def ending():
     im=Image.new('RGB',(W,H),BG); d=ImageDraw.Draw(im)
     eye=Image.open(A/'eye.webp').convert('RGB');eye.thumbnail((200,95),Image.Resampling.LANCZOS)
     im.paste(eye,((950-eye.width)//2,280))
-    centered(d,(475,380),'REGARDER L’ART',font(28,bold=True),WHITE)
-    d.line((435,415,515,415),fill=GOLD,width=5)
-    centered(d,(475,425),'Through the Renaissance',font(54,script=True),WHITE)
-    # 16 px/year: keep exactly proportional gaps of 5, 30 and 16 years.
-    d.line((260,480,260,1375),fill='#66716a',width=3)
-    rows=[(1460,'Piero della Francesca','Constructing space'),
-          (1465,'Fra Filippo Lippi','Humanising the sacred'),
-          (1495,'Sandro Botticelli','Giving ideas human form'),
-          (1511,'Michelangelo','Giving the divine human form')]
-    for year,name,comment in rows:
-        y=500+(year-1460)*16; col=GOLD if year==1495 else WHITE
-        d.line((260,y,282,y),fill=col,width=3)
+    centered(d,(475,395),'REGARDER L’ART',font(32,bold=True),WHITE)
+    d.line((435,440,515,440),fill=GOLD,width=5)
+    centered(d,(475,465),'Through the Renaissance',font(60,script=True),WHITE)
+    # Date ticks remain exactly proportional (13 pixels/year).
+    # Labels occupy separate spacious rows, connected to the true date ticks.
+    d.line((278,570,278,1275),fill='#66716a',width=4)
+    rows=[(1460,'Piero della Francesca','Constructing space',550),
+          (1465,'Fra Filippo Lippi','Humanising the sacred',735),
+          (1495,'Sandro Botticelli','Giving ideas human form',930),
+          (1511,'Michelangelo','Giving the divine human form',1130)]
+    for year,name,comment,label_y in rows:
+        tick_y=590+(year-1460)*13; col=GOLD if year==1495 else WHITE
+        d.line((278,tick_y,300,label_y+24),fill=col,width=2)
         radius=9 if year==1495 else 5
-        d.ellipse((260-radius,y-radius,260+radius,y+radius),fill=col)
-        checked_text(d,(238,y-10),f'c. {year}',font(27),col,'rt')
-        checked_text(d,(294,y-25),name,font(39,bold=True),col)
-        checked_text(d,(294,y+25),comment,font(31),col if year==1495 else '#bdc5be')
-    d.line((365,1379,585,1379),fill='#66716a',width=2)
-    centered(d,(475,1388),'Discover the other episodes',font(46,script=True),WHITE)
-    centered(d,(475,1440),'REGARDER L’ART',font(28,bold=True),WHITE)
+        d.ellipse((278-radius,tick_y-radius,278+radius,tick_y+radius),fill=col)
+        checked_text(d,(258,tick_y-10),f'c. {year}',font(31),col,'rt')
+        checked_text(d,(315,label_y),name,font(43,bold=True),col)
+        checked_comment(d,(315,label_y+60),comment,col if year==1495 else '#bdc5be')
+    centered(d,(475,1320),'Discover the other episodes',font(50,script=True),WHITE)
     return im
 
 end=ending();end.save(ROOT/'frise-finale.png')
@@ -102,16 +115,23 @@ def credit_screen():
     centered(d,(475,820),'The Calumny of Apelles',font(49,bold=True),WHITE,screen='credits')
     centered(d,(475,910),'Sandro Botticelli · c. 1495',font(35),WHITE,screen='credits')
     centered(d,(475,975),'Uffizi Gallery, Florence',font(32),'#bdc5be',screen='credits')
-    d.line((365,1050,585,1050),fill=GOLD,width=2)
-    centered(d,(475,1100),'MUSIC',font(25,bold=True),GOLD,screen='credits')
-    centered(d,(475,1160),'‘The Illusionist’ by Scott Buckley',font(39),WHITE,screen='credits')
-    centered(d,(475,1230),'released under CC-BY 4.0',font(33),WHITE,screen='credits')
-    centered(d,(475,1290),'www.scottbuckley.com.au',font(33),WHITE,screen='credits')
-    centered(d,(475,1400),'REGARDER L’ART',font(38,bold=True),WHITE,screen='credits')
+    d.line((365,1040,585,1040),fill=GOLD,width=2)
+    centered(d,(475,1075),'MUSIC',font(25,bold=True),GOLD,screen='credits')
+    centered(d,(475,1120),'‘The Illusionist’ by Scott Buckley',font(39),WHITE,screen='credits')
+    centered(d,(475,1185),'released under CC-BY 4.0',font(33),WHITE,screen='credits')
+    centered(d,(475,1245),'www.scottbuckley.com.au',font(33),WHITE,screen='credits')
+    centered(d,(475,1320),'REGARDER L’ART',font(38,bold=True),WHITE,screen='credits')
     return im
 
 
 credits=credit_screen();credits.save(ROOT/'credits.png')
+
+for i,a in enumerate(layout_checks):
+    for b in layout_checks[i+1:]:
+        if a['screen']!=b['screen']:continue
+        x1,y1,x2,y2=a['bbox'];u1,v1,u2,v2=b['bbox']
+        assert not (x1<u2+8 and x2+8>u1 and y1<v2+8 and y2+8>v1), ('Text collision',a,b)
+
 
 def camera(t):
     for a,b in zip(keys,keys[1:]):
@@ -126,9 +146,9 @@ def camera(t):
     scale=ch/H
     return painting.transform((W,H),Image.Transform.AFFINE,(scale,0,cx-cw/2,0,scale,cy-ch/2),Image.Resampling.BICUBIC,fillcolor=BG)
 
-# Fixed caption block: x=100..850, y=1020..1280. Keep Caveat Bold.
-CAPTION_SAFE=(100,1020,850,1280)
-CAPTION_POSITION=(475,1040)
+# Fixed caption block: x=100..850, y=1190..1430. Keep Caveat Bold.
+CAPTION_SAFE=(100,1190,850,1430)
+CAPTION_POSITION=(475,1210)
 caption_checks=[]
 layers=[]
 for index,(start,stop,s,y) in enumerate(texts):
@@ -147,11 +167,11 @@ for index,(start,stop,s,y) in enumerate(texts):
         if not candidates:continue
         displayed=candidates[0]
         layer=Image.new('RGBA',(W,H));d=ImageDraw.Draw(layer)
-        d.multiline_text((477,1043),displayed,font=f,fill=(0,0,0,235),anchor='ma',align='center',spacing=9,stroke_width=3)
+        d.multiline_text((477,1213),displayed,font=f,fill=(0,0,0,235),anchor='ma',align='center',spacing=9,stroke_width=3)
         layer=layer.filter(ImageFilter.GaussianBlur(5));d=ImageDraw.Draw(layer)
         d.multiline_text(CAPTION_POSITION,displayed,font=f,fill=WHITE,anchor='ma',align='center',spacing=9,stroke_width=1,stroke_fill=(25,25,20,160))
         box=layer.getbbox()  # Includes the complete shadow, not only the glyphs.
-        if box and box[0]>=100 and box[1]>=1020 and box[2]<=850 and box[3]<=1280:break
+        if box and box[0]>=100 and box[1]>=1190 and box[2]<=850 and box[3]<=1430:break
     else:raise ValueError(('Caption cannot fit',s))
     caption_checks.append({'phrase':index+1,'start':start,'end':stop,'text':s,'displayed':displayed,'font':'Caveat Bold','size':size,'anchor':list(CAPTION_POSITION),'bbox_including_shadow':list(box)})
     layers.append((start,stop,layer))
@@ -160,13 +180,13 @@ for index,(start,stop,s,y) in enumerate(texts):
 veil=Image.new('RGBA',(W,H),(0,0,0,0))
 mask=Image.new('L',(1,H)); values=[]
 for y in range(H):
-    if y<900 or y>1400:v=0
-    elif y<1020:v=(y-900)/120
-    elif y<1280:v=1
-    else:v=(1400-y)/120
+    if y<1070 or y>1550:v=0
+    elif y<1190:v=(y-1070)/120
+    elif y<1430:v=1
+    else:v=(1550-y)/120
     values.append(round(255*max(0,min(1,v))))
 mask.putdata(values);mask=mask.resize((W,H))
-ROI=(0,900,W,1400)
+ROI=(0,1070,W,1550)
 roi_mask=mask.crop(ROI)
 roi_layers=[(a,b,layer.crop(ROI)) for a,b,layer in layers]
 
@@ -187,7 +207,7 @@ def frame(t, base=None):
             if alpha<1:
                 layer=layer.copy();layer.putalpha(layer.getchannel('A').point(lambda a:int(a*alpha)))
             region=Image.alpha_composite(region,layer)
-            im.paste(region.convert('RGB'),(0,900))
+            im.paste(region.convert('RGB'),(0,1070))
     return im
 
 def previews():
