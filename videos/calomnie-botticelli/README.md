@@ -2,6 +2,8 @@
 
 **Sandro Botticelli, vers 1495 — versions française et anglaise de 100 secondes.**
 
+**Statut : capsule publiée — confirmation de l’auteur le 12 décembre 2026.** Les réglages ci-dessous sont conservés comme référence pour les prochains montages. Cette mise à jour concerne uniquement la fiche de la capsule : aucun nouvel export ni aucune republication ne sont demandés.
+
 ## Télécharger les vidéos
 
 - [Français — MP4, 1 min 40](calomnie-botticelli-fr-100s.mp4?raw=true)
@@ -11,7 +13,7 @@
 
 ![Aperçu français](apercu-fr.jpg)
 
-## Montage validé
+## Montage et réglages de référence
 
 La peinture authentique est parcourue de droite à gauche. Aucun personnage n’est animé, aucun élément n’est généré ni déformé. Le premier plan est élargi sur le roi et ses conseillères pour limiter le grossissement de la reproduction : hauteur de champ de 720 pixels source au départ, puis 780 pixels à 5,09 secondes, au lieu de 300 et 330. Le mouvement rejoint le cadrage existant à 14 secondes. Après examen de la capture TikTok fournie par l’auteur, les textes et leur voile ont été abaissés de 170 pixels. Les textes sur l’œuvre utilisent Caveat Bold et deux positions fixes communes aux deux langues : ancre X=475, Y=1210 pour une ligne et Y=1222 pour deux lignes, dans la zone X=100–850, Y=1190–1430. Les blocs de deux lignes et leur voile sont abaissés de 12 pixels supplémentaires, sans changement de taille ni de retour à la ligne. Les retours à la ligne et la taille s’adaptent à chaque phrase pour que les lettres et leur ombre restent entièrement dans cette zone. Le voile sombre local et diffus accompagne ce déplacement et s’adapte à la luminosité sous les mots.
 
@@ -46,4 +48,4 @@ Pour refaire les deux exports avec Python, Pillow et FFmpeg installés : `python
 
 Les textes anglais, la frise et les crédits sont traduits ; la marque **REGARDER L’ART** est conservée.
 
-Ce dossier constitue une livraison dans le dépôt. La publication sur les réseaux sociaux n’est pas effectuée.
+Ce dossier conserve les fichiers de livraison et les réglages de référence de la capsule, publiée sur les réseaux sociaux par l’auteur.
