@@ -1,0 +1,496 @@
+{
+  "caption_safe": [
+    100,
+    1020,
+    850,
+    1280
+  ],
+  "end_screen_safe": [
+    100,
+    280,
+    850,
+    1470
+  ],
+  "phrases": [
+    {
+      "phrase": 1,
+      "start": 0.6363636363636364,
+      "end": 6.49090909090909,
+      "text": "Why the donkey’s ears?",
+      "displayed": "Why the donkey’s ears?",
+      "font": "Caveat Bold",
+      "size": 76,
+      "anchor": [
+        475,
+        1040
+      ],
+      "bbox_including_shadow": [
+        168,
+        1045,
+        809,
+        1150
+      ]
+    },
+    {
+      "phrase": 2,
+      "start": 7.127272727272726,
+      "end": 13.618181818181817,
+      "text": "They symbolise the king’s inability\nto judge wisely.",
+      "displayed": "They symbolise the king’s\ninability to judge wisely.",
+      "font": "Caveat Bold",
+      "size": 76,
+      "anchor": [
+        475,
+        1040
+      ],
+      "bbox_including_shadow": [
+        151,
+        1049,
+        822,
+        1243
+      ]
+    },
+    {
+      "phrase": 3,
+      "start": 14.472727272727273,
+      "end": 21.327272727272728,
+      "text": "Ignorance and Suspicion\nwhisper in his ears.",
+      "displayed": "Ignorance and Suspicion\nwhisper in his ears.",
+      "font": "Caveat Bold",
+      "size": 76,
+      "anchor": [
+        475,
+        1040
+      ],
+      "bbox_including_shadow": [
+        143,
+        1048,
+        815,
+        1241
+      ]
+    },
+    {
+      "phrase": 4,
+      "start": 21.918181818181818,
+      "end": 26.645454545454545,
+      "text": "He condemns without listening.",
+      "displayed": "He condemns\nwithout listening.",
+      "font": "Caveat Bold",
+      "size": 76,
+      "anchor": [
+        475,
+        1040
+      ],
+      "bbox_including_shadow": [
+        245,
+        1047,
+        716,
+        1239
+      ]
+    },
+    {
+      "phrase": 5,
+      "start": 27.466666666666665,
+      "end": 34.0,
+      "text": "Calumny takes the form\nof a beautiful woman.",
+      "displayed": "Calumny takes the form\nof a beautiful woman.",
+      "font": "Caveat Bold",
+      "size": 76,
+      "anchor": [
+        475,
+        1040
+      ],
+      "bbox_including_shadow": [
+        160,
+        1047,
+        804,
+        1233
+      ]
+    },
+    {
+      "phrase": 6,
+      "start": 34.583333333333336,
+      "end": 40.650000000000006,
+      "text": "Fraud and Deceit\nadorn her.",
+      "displayed": "Fraud and Deceit\nadorn her.",
+      "font": "Caveat Bold",
+      "size": 76,
+      "anchor": [
+        475,
+        1040
+      ],
+      "bbox_including_shadow": [
+        242,
+        1047,
+        729,
+        1226
+      ]
+    },
+    {
+      "phrase": 7,
+      "start": 41.47272727272727,
+      "end": 47.61818181818182,
+      "text": "On the ground, an innocent man\npleads for justice.",
+      "displayed": "On the ground, an innocent\nman pleads for justice.",
+      "font": "Caveat Bold",
+      "size": 73,
+      "anchor": [
+        475,
+        1040
+      ],
+      "bbox_including_shadow": [
+        124,
+        1050,
+        846,
+        1236
+      ]
+    },
+    {
+      "phrase": 8,
+      "start": 48.20909090909091,
+      "end": 53.64545454545455,
+      "text": "No one seems to hear him.",
+      "displayed": "No one seems to hear him.",
+      "font": "Caveat Bold",
+      "size": 76,
+      "anchor": [
+        475,
+        1040
+      ],
+      "bbox_including_shadow": [
+        126,
+        1045,
+        834,
+        1138
+      ]
+    },
+    {
+      "phrase": 9,
+      "start": 54.49230769230769,
+      "end": 61.63076923076923,
+      "text": "Only Repentance turns\ntowards Truth.",
+      "displayed": "Only Repentance\nturns towards Truth.",
+      "font": "Caveat Bold",
+      "size": 76,
+      "anchor": [
+        475,
+        1040
+      ],
+      "bbox_including_shadow": [
+        197,
+        1049,
+        767,
+        1228
+      ]
+    },
+    {
+      "phrase": 10,
+      "start": 62.246153846153845,
+      "end": 69.63076923076923,
+      "text": "Naked, she points a finger\ntowards heaven.",
+      "displayed": "Naked, she points a\nfinger towards heaven.",
+      "font": "Caveat Bold",
+      "size": 76,
+      "anchor": [
+        475,
+        1040
+      ],
+      "bbox_including_shadow": [
+        173,
+        1045,
+        786,
+        1239
+      ]
+    },
+    {
+      "phrase": 11,
+      "start": 70.56666666666666,
+      "end": 77.93333333333334,
+      "text": "Around 1495, Botticelli reimagines\na lost painting from antiquity.",
+      "displayed": "Around 1495, Botticelli reimagines\na lost painting from antiquity.",
+      "font": "Caveat Bold",
+      "size": 60,
+      "anchor": [
+        475,
+        1040
+      ],
+      "bbox_including_shadow": [
+        111,
+        1044,
+        850,
+        1207
+      ]
+    },
+    {
+      "phrase": 12,
+      "start": 78.5,
+      "end": 86.66,
+      "text": "He gives ideas human form\nto show how injustice is born.",
+      "displayed": "He gives ideas human form to\nshow how injustice is born.",
+      "font": "Caveat Bold",
+      "size": 70,
+      "anchor": [
+        475,
+        1040
+      ],
+      "bbox_including_shadow": [
+        118,
+        1045,
+        845,
+        1230
+      ]
+    }
+  ],
+  "end_screens": [
+    {
+      "screen": "timeline",
+      "text": "REGARDER L’ART",
+      "bbox": [
+        343,
+        380,
+        607,
+        400
+      ]
+    },
+    {
+      "screen": "timeline",
+      "text": "Through the Renaissance",
+      "bbox": [
+        239,
+        425,
+        714,
+        476
+      ]
+    },
+    {
+      "screen": "timeline",
+      "text": "c. 1460",
+      "bbox": [
+        137,
+        490,
+        238,
+        510
+      ]
+    },
+    {
+      "screen": "timeline",
+      "text": "Piero della Francesca",
+      "bbox": [
+        294,
+        482,
+        763,
+        512
+      ]
+    },
+    {
+      "screen": "timeline",
+      "text": "Constructing space",
+      "bbox": [
+        294,
+        530,
+        593,
+        560
+      ]
+    },
+    {
+      "screen": "timeline",
+      "text": "c. 1465",
+      "bbox": [
+        137,
+        570,
+        238,
+        590
+      ]
+    },
+    {
+      "screen": "timeline",
+      "text": "Fra Filippo Lippi",
+      "bbox": [
+        294,
+        562,
+        648,
+        600
+      ]
+    },
+    {
+      "screen": "timeline",
+      "text": "Humanising the sacred",
+      "bbox": [
+        294,
+        610,
+        652,
+        640
+      ]
+    },
+    {
+      "screen": "timeline",
+      "text": "c. 1495",
+      "bbox": [
+        137,
+        1050,
+        238,
+        1070
+      ]
+    },
+    {
+      "screen": "timeline",
+      "text": "Sandro Botticelli",
+      "bbox": [
+        294,
+        1042,
+        661,
+        1072
+      ]
+    },
+    {
+      "screen": "timeline",
+      "text": "Giving ideas human form",
+      "bbox": [
+        294,
+        1090,
+        685,
+        1120
+      ]
+    },
+    {
+      "screen": "timeline",
+      "text": "c. 1511",
+      "bbox": [
+        137,
+        1306,
+        238,
+        1326
+      ]
+    },
+    {
+      "screen": "timeline",
+      "text": "Michelangelo",
+      "bbox": [
+        294,
+        1298,
+        586,
+        1336
+      ]
+    },
+    {
+      "screen": "timeline",
+      "text": "Giving the divine human form",
+      "bbox": [
+        294,
+        1346,
+        758,
+        1376
+      ]
+    },
+    {
+      "screen": "timeline",
+      "text": "Discover the other episodes",
+      "bbox": [
+        261,
+        1388,
+        693,
+        1433
+      ]
+    },
+    {
+      "screen": "timeline",
+      "text": "REGARDER L’ART",
+      "bbox": [
+        343,
+        1440,
+        607,
+        1460
+      ]
+    },
+    {
+      "screen": "credits",
+      "text": "Credits",
+      "bbox": [
+        372,
+        650,
+        585,
+        716
+      ]
+    },
+    {
+      "screen": "credits",
+      "text": "The Calumny of Apelles",
+      "bbox": [
+        151,
+        820,
+        800,
+        868
+      ]
+    },
+    {
+      "screen": "credits",
+      "text": "Sandro Botticelli · c. 1495",
+      "bbox": [
+        250,
+        910,
+        701,
+        937
+      ]
+    },
+    {
+      "screen": "credits",
+      "text": "Uffizi Gallery, Florence",
+      "bbox": [
+        294,
+        975,
+        655,
+        1006
+      ]
+    },
+    {
+      "screen": "credits",
+      "text": "MUSIC",
+      "bbox": [
+        430,
+        1100,
+        521,
+        1118
+      ]
+    },
+    {
+      "screen": "credits",
+      "text": "‘The Illusionist’ by Scott Buckley",
+      "bbox": [
+        159,
+        1160,
+        792,
+        1198
+      ]
+    },
+    {
+      "screen": "credits",
+      "text": "released under CC-BY 4.0",
+      "bbox": [
+        265,
+        1230,
+        685,
+        1255
+      ]
+    },
+    {
+      "screen": "credits",
+      "text": "www.scottbuckley.com.au",
+      "bbox": [
+        262,
+        1290,
+        688,
+        1322
+      ]
+    },
+    {
+      "screen": "credits",
+      "text": "REGARDER L’ART",
+      "bbox": [
+        296,
+        1400,
+        654,
+        1429
+      ]
+    }
+  ]
+}

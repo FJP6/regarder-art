@@ -1,0 +1,103 @@
+{
+  "source_commit": "03be3ae00caac1e91de2872ab41edccba7de1b54",
+  "caption_safe": [
+    100,
+    1020,
+    850,
+    1280
+  ],
+  "caption_anchor": [
+    475,
+    1040
+  ],
+  "end_screen_safe": [
+    100,
+    280,
+    850,
+    1470
+  ],
+  "languages": {
+    "fr": {
+      "metadata": {
+        "programs": [],
+        "stream_groups": [],
+        "streams": [
+          {
+            "codec_name": "h264",
+            "codec_type": "video",
+            "width": 1080,
+            "height": 1920,
+            "r_frame_rate": "30/1",
+            "duration": "100.000000",
+            "nb_frames": "3000"
+          },
+          {
+            "codec_name": "aac",
+            "codec_type": "audio",
+            "r_frame_rate": "0/0",
+            "duration": "100.000000",
+            "nb_frames": "4689"
+          }
+        ],
+        "format": {
+          "duration": "100.000000",
+          "size": "50116049"
+        }
+      },
+      "full_decode": "passed",
+      "phrases_checked": 12,
+      "caption_bounds": "passed",
+      "end_screen_bounds": "passed",
+      "audio_original": "SHA256=aea1d606b78b35b1baca2401413e65481b761a1259e38b22657d60af7365d40c",
+      "audio_corrected": "SHA256=aea1d606b78b35b1baca2401413e65481b761a1259e38b22657d60af7365d40c",
+      "audio_identical": true,
+      "mp4_sha256": "a54634bed25c7f69bfe2d87d59c86c68e232439ba1380e1c13e6334e4a3187b2",
+      "camera_coordinates_identical": true,
+      "camera_interpolation_identical": true,
+      "caption_timing_identical": true,
+      "caption_words_identical": true,
+      "visual_review": "12 phrases, frise et crédits décodés du MP4 contrôlés"
+    },
+    "en": {
+      "metadata": {
+        "programs": [],
+        "stream_groups": [],
+        "streams": [
+          {
+            "codec_name": "h264",
+            "codec_type": "video",
+            "width": 1080,
+            "height": 1920,
+            "r_frame_rate": "30/1",
+            "duration": "100.000000",
+            "nb_frames": "3000"
+          },
+          {
+            "codec_name": "aac",
+            "codec_type": "audio",
+            "r_frame_rate": "0/0",
+            "duration": "100.000000",
+            "nb_frames": "4689"
+          }
+        ],
+        "format": {
+          "duration": "100.000000",
+          "size": "50147114"
+        }
+      },
+      "full_decode": "passed",
+      "phrases_checked": 12,
+      "caption_bounds": "passed",
+      "end_screen_bounds": "passed",
+      "audio_original": "SHA256=aea1d606b78b35b1baca2401413e65481b761a1259e38b22657d60af7365d40c",
+      "audio_corrected": "SHA256=aea1d606b78b35b1baca2401413e65481b761a1259e38b22657d60af7365d40c",
+      "audio_identical": true,
+      "mp4_sha256": "282363a6e2f3a740968c73543f129b51c3665bcaebb0f2974cb58778c39bec3c",
+      "camera_coordinates_identical": true,
+      "camera_interpolation_identical": true,
+      "caption_timing_identical": true,
+      "caption_words_identical": true,
+      "visual_review": "12 phrases, frise et crédits décodés du MP4 contrôlés"
+    }
+  }
+}

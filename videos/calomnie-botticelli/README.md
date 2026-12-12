@@ -13,7 +13,9 @@
 
 ## Montage validé
 
-La peinture authentique est parcourue de droite à gauche. Aucun personnage n’est animé, aucun élément n’est généré ni déformé. Le premier plan est resserré sur la tête du roi. Les textes sur l’œuvre apparaissent toujours en bas, à la même hauteur ; un voile sombre local et diffus s’adapte à la luminosité sous les phrases.
+La peinture authentique est parcourue de droite à gauche. Aucun personnage n’est animé, aucun élément n’est généré ni déformé. Le premier plan est resserré sur la tête du roi. Les textes sur l’œuvre utilisent Caveat Bold et une position fixe commune aux deux langues : ancre X=475, Y=1040, dans la zone X=100–850, Y=1020–1280. Les retours à la ligne et la taille s’adaptent à chaque phrase pour que les lettres et leur ombre restent entièrement dans cette zone. Le voile sombre local et diffus accompagne ce déplacement et s’adapte à la luminosité sous les mots.
+
+La frise et les crédits ont également été repositionnés, avec l’accord de l’auteur, pour conserver leurs textes dans X=100–850, Y=280–1470. Le contenu, les couleurs, la mise en évidence de Botticelli et les durées sont conservés ; les informations principales de la frise gardent leurs tailles d’origine. Les cadrages, les mouvements, les fondus des textes, la durée de 100 secondes et les pistes audio sont préservés.
 
 Le montage initial de 80 secondes a été allongé de 20 secondes : 14 secondes supplémentaires sur l’œuvre et 6 secondes de crédits. La frise conserve ses 7 secondes et respecte les écarts entre 1460, 1465, 1495 et 1511. Botticelli apparaît en doré.
 
@@ -38,8 +40,9 @@ Le montage initial de 80 secondes a été allongé de 20 secondes : 14 secondes 
 - Écrans de crédits : [FR](credits-fr.png), [EN](credits-en.png).
 - Sources de rendu : [FR](sources/fr/render.py), [EN](sources/en/render.py).
 - [Empreintes SHA-256](SHA256SUMS.txt).
+- [Contrôle des zones de sécurité FR / EN](controle-securite/README.md), avec mesures de chaque phrase et planches visuelles issues des MP4.
 
-Pour refaire un export avec Python, Pillow et FFmpeg installés : `python sources/fr/render.py` ou `python sources/en/render.py`. Les résultats sont écrits dans le dossier de langue correspondant. Les ressources communes se trouvent dans `sources/assets/`.
+Pour refaire les deux exports avec Python, Pillow et FFmpeg installés : `python sources/render-bilingual.py`. Ce rendu réutilise les mêmes images de caméra pour les deux langues et copie directement les pistes audio des MP4 existants, sans les réencoder. Les résultats sont écrits dans `sources/fr/` et `sources/en/` pour vérification avant remplacement des fichiers de livraison. Les rendus autonomes `python sources/fr/render.py` et `python sources/en/render.py` restent disponibles ; ils reconstruisent la musique depuis sa source. Les ressources communes se trouvent dans `sources/assets/`.
 
 Les textes anglais, la frise et les crédits sont traduits ; la marque **REGARDER L’ART** est conservée.
 

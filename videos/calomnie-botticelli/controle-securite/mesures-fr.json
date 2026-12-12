@@ -1,0 +1,496 @@
+{
+  "caption_safe": [
+    100,
+    1020,
+    850,
+    1280
+  ],
+  "end_screen_safe": [
+    100,
+    280,
+    850,
+    1470
+  ],
+  "phrases": [
+    {
+      "phrase": 1,
+      "start": 0.6363636363636364,
+      "end": 6.49090909090909,
+      "text": "Pourquoi ces oreilles d’âne ?",
+      "displayed": "Pourquoi ces oreilles d’âne ?",
+      "font": "Caveat Bold",
+      "size": 74,
+      "anchor": [
+        475,
+        1040
+      ],
+      "bbox_including_shadow": [
+        123,
+        1046,
+        849,
+        1147
+      ]
+    },
+    {
+      "phrase": 2,
+      "start": 7.127272727272726,
+      "end": 13.618181818181817,
+      "text": "Elles symbolisent l’incapacité\ndu roi à bien juger.",
+      "displayed": "Elles symbolisent l’incapacité\ndu roi à bien juger.",
+      "font": "Caveat Bold",
+      "size": 72,
+      "anchor": [
+        475,
+        1040
+      ],
+      "bbox_including_shadow": [
+        117,
+        1048,
+        850,
+        1233
+      ]
+    },
+    {
+      "phrase": 3,
+      "start": 14.472727272727273,
+      "end": 21.327272727272728,
+      "text": "L’Ignorance et le Soupçon\nlui parlent à l’oreille.",
+      "displayed": "L’Ignorance et le Soupçon\nlui parlent à l’oreille.",
+      "font": "Caveat Bold",
+      "size": 76,
+      "anchor": [
+        475,
+        1040
+      ],
+      "bbox_including_shadow": [
+        136,
+        1048,
+        827,
+        1238
+      ]
+    },
+    {
+      "phrase": 4,
+      "start": 21.918181818181818,
+      "end": 26.645454545454545,
+      "text": "Il condamne sans écouter.",
+      "displayed": "Il condamne sans écouter.",
+      "font": "Caveat Bold",
+      "size": 76,
+      "anchor": [
+        475,
+        1040
+      ],
+      "bbox_including_shadow": [
+        123,
+        1051,
+        834,
+        1135
+      ]
+    },
+    {
+      "phrase": 5,
+      "start": 27.466666666666665,
+      "end": 34.0,
+      "text": "La Calomnie prend les traits\nd’une belle femme.",
+      "displayed": "La Calomnie prend les\ntraits d’une belle femme.",
+      "font": "Caveat Bold",
+      "size": 76,
+      "anchor": [
+        475,
+        1040
+      ],
+      "bbox_including_shadow": [
+        159,
+        1048,
+        805,
+        1231
+      ]
+    },
+    {
+      "phrase": 6,
+      "start": 34.583333333333336,
+      "end": 40.650000000000006,
+      "text": "La Fraude et la Tromperie\nla parent.",
+      "displayed": "La Fraude et la\nTromperie la parent.",
+      "font": "Caveat Bold",
+      "size": 76,
+      "anchor": [
+        475,
+        1040
+      ],
+      "bbox_including_shadow": [
+        214,
+        1048,
+        754,
+        1242
+      ]
+    },
+    {
+      "phrase": 7,
+      "start": 41.47272727272727,
+      "end": 47.61818181818182,
+      "text": "Au sol, un innocent\nimplore la justice.",
+      "displayed": "Au sol, un innocent\nimplore la justice.",
+      "font": "Caveat Bold",
+      "size": 76,
+      "anchor": [
+        475,
+        1040
+      ],
+      "bbox_including_shadow": [
+        220,
+        1049,
+        749,
+        1240
+      ]
+    },
+    {
+      "phrase": 8,
+      "start": 48.20909090909091,
+      "end": 53.64545454545455,
+      "text": "Personne ne semble l’écouter.",
+      "displayed": "Personne ne\nsemble l’écouter.",
+      "font": "Caveat Bold",
+      "size": 76,
+      "anchor": [
+        475,
+        1040
+      ],
+      "bbox_including_shadow": [
+        262,
+        1050,
+        700,
+        1226
+      ]
+    },
+    {
+      "phrase": 9,
+      "start": 54.49230769230769,
+      "end": 61.63076923076923,
+      "text": "Seul le Repentir se tourne\nvers la Vérité.",
+      "displayed": "Seul le Repentir se\ntourne vers la Vérité.",
+      "font": "Caveat Bold",
+      "size": 76,
+      "anchor": [
+        475,
+        1040
+      ],
+      "bbox_including_shadow": [
+        198,
+        1048,
+        765,
+        1228
+      ]
+    },
+    {
+      "phrase": 10,
+      "start": 62.246153846153845,
+      "end": 69.63076923076923,
+      "text": "Nue, elle lève un doigt\nvers le ciel.",
+      "displayed": "Nue, elle lève un\ndoigt vers le ciel.",
+      "font": "Caveat Bold",
+      "size": 76,
+      "anchor": [
+        475,
+        1040
+      ],
+      "bbox_including_shadow": [
+        258,
+        1045,
+        704,
+        1239
+      ]
+    },
+    {
+      "phrase": 11,
+      "start": 70.56666666666666,
+      "end": 77.93333333333334,
+      "text": "Vers 1495, Botticelli réinvente\nun tableau perdu de l’Antiquité.",
+      "displayed": "Vers 1495, Botticelli réinvente\nun tableau perdu de l’Antiquité.",
+      "font": "Caveat Bold",
+      "size": 67,
+      "anchor": [
+        475,
+        1040
+      ],
+      "bbox_including_shadow": [
+        117,
+        1046,
+        843,
+        1224
+      ]
+    },
+    {
+      "phrase": 12,
+      "start": 78.5,
+      "end": 86.66,
+      "text": "Il donne un corps aux idées\npour montrer comment naît l’injustice.",
+      "displayed": "Il donne un corps aux idées pour\nmontrer comment naît l’injustice.",
+      "font": "Caveat Bold",
+      "size": 62,
+      "anchor": [
+        475,
+        1040
+      ],
+      "bbox_including_shadow": [
+        118,
+        1047,
+        842,
+        1211
+      ]
+    }
+  ],
+  "end_screens": [
+    {
+      "screen": "timeline",
+      "text": "REGARDER L’ART",
+      "bbox": [
+        343,
+        380,
+        607,
+        400
+      ]
+    },
+    {
+      "screen": "timeline",
+      "text": "Au fil de la Renaissance",
+      "bbox": [
+        258,
+        425,
+        696,
+        471
+      ]
+    },
+    {
+      "screen": "timeline",
+      "text": "Vers 1460",
+      "bbox": [
+        103,
+        490,
+        238,
+        510
+      ]
+    },
+    {
+      "screen": "timeline",
+      "text": "Piero della Francesca",
+      "bbox": [
+        294,
+        482,
+        763,
+        512
+      ]
+    },
+    {
+      "screen": "timeline",
+      "text": "Construire l’espace",
+      "bbox": [
+        294,
+        530,
+        593,
+        560
+      ]
+    },
+    {
+      "screen": "timeline",
+      "text": "Vers 1465",
+      "bbox": [
+        103,
+        570,
+        238,
+        590
+      ]
+    },
+    {
+      "screen": "timeline",
+      "text": "Fra Filippo Lippi",
+      "bbox": [
+        294,
+        562,
+        648,
+        600
+      ]
+    },
+    {
+      "screen": "timeline",
+      "text": "Humaniser le sacré",
+      "bbox": [
+        294,
+        609,
+        593,
+        634
+      ]
+    },
+    {
+      "screen": "timeline",
+      "text": "Vers 1495",
+      "bbox": [
+        103,
+        1050,
+        238,
+        1070
+      ]
+    },
+    {
+      "screen": "timeline",
+      "text": "Sandro Botticelli",
+      "bbox": [
+        294,
+        1042,
+        661,
+        1072
+      ]
+    },
+    {
+      "screen": "timeline",
+      "text": "Donner un corps aux idées",
+      "bbox": [
+        294,
+        1089,
+        711,
+        1120
+      ]
+    },
+    {
+      "screen": "timeline",
+      "text": "Vers 1511",
+      "bbox": [
+        103,
+        1306,
+        238,
+        1326
+      ]
+    },
+    {
+      "screen": "timeline",
+      "text": "Michel-Ange",
+      "bbox": [
+        294,
+        1298,
+        565,
+        1336
+      ]
+    },
+    {
+      "screen": "timeline",
+      "text": "Donner corps au divin",
+      "bbox": [
+        294,
+        1346,
+        636,
+        1376
+      ]
+    },
+    {
+      "screen": "timeline",
+      "text": "Retrouvez les autres capsules",
+      "bbox": [
+        250,
+        1388,
+        704,
+        1430
+      ]
+    },
+    {
+      "screen": "timeline",
+      "text": "REGARDER L’ART",
+      "bbox": [
+        343,
+        1440,
+        607,
+        1460
+      ]
+    },
+    {
+      "screen": "credits",
+      "text": "Crédits",
+      "bbox": [
+        372,
+        650,
+        586,
+        716
+      ]
+    },
+    {
+      "screen": "credits",
+      "text": "La Calomnie d’Apelle",
+      "bbox": [
+        185,
+        820,
+        766,
+        867
+      ]
+    },
+    {
+      "screen": "credits",
+      "text": "Sandro Botticelli · vers 1495",
+      "bbox": [
+        227,
+        910,
+        722,
+        937
+      ]
+    },
+    {
+      "screen": "credits",
+      "text": "Galerie des Offices, Florence",
+      "bbox": [
+        246,
+        975,
+        705,
+        1003
+      ]
+    },
+    {
+      "screen": "credits",
+      "text": "MUSIQUE",
+      "bbox": [
+        409,
+        1100,
+        540,
+        1122
+      ]
+    },
+    {
+      "screen": "credits",
+      "text": "‘The Illusionist’ by Scott Buckley",
+      "bbox": [
+        159,
+        1160,
+        792,
+        1198
+      ]
+    },
+    {
+      "screen": "credits",
+      "text": "released under CC-BY 4.0",
+      "bbox": [
+        265,
+        1230,
+        685,
+        1255
+      ]
+    },
+    {
+      "screen": "credits",
+      "text": "www.scottbuckley.com.au",
+      "bbox": [
+        262,
+        1290,
+        688,
+        1322
+      ]
+    },
+    {
+      "screen": "credits",
+      "text": "REGARDER L’ART",
+      "bbox": [
+        296,
+        1400,
+        654,
+        1429
+      ]
+    }
+  ]
+}
