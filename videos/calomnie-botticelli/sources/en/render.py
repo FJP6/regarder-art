@@ -31,18 +31,18 @@ keys=[
  (58,260,650,900),(70,1024,685.5,2048*16/9),(73,1024,685.5,2048*16/9)]
 
 texts=[
- (0.5,5.1,'Why the donkey’s ears?',1040),
- (5.6,10.7,'They symbolise the king’s inability\nto judge wisely.',1040),
- (11.4,17.2,'Ignorance and Suspicion\nwhisper in his ears.',1040),
- (17.7,21.7,'He condemns without listening.',1040),
- (22.4,28.0,'Calumny takes the form\nof a beautiful woman.',1040),
- (28.5,33.7,'Fraud and Deceit\nadorn her.',1040),
- (34.4,39.6,'On the ground, an innocent man\npleads for justice.',1040),
- (40.1,44.7,'No one seems to hear him.',1040),
- (45.4,51.2,'Only Repentance turns\ntowards Truth.',1040),
- (51.7,57.7,'Naked, she points a finger\ntowards heaven.',1040),
- (58.5,65.0,'Around 1495, Botticelli reimagines\na lost painting from antiquity.',1040),
- (65.5,72.7,'He gives ideas human form\nto show how injustice is born.',1040)]
+ (0.5,5.1,'Why the donkey’s ears?',1210),
+ (5.6,10.7,'They symbolise the king’s inability\nto judge wisely.',1210),
+ (11.4,17.2,'Ignorance and Suspicion\nwhisper in his ears.',1210),
+ (17.7,21.7,'He condemns without listening.',1210),
+ (22.4,28.0,'Calumny takes the form\nof a beautiful woman.',1210),
+ (28.5,33.7,'Fraud and Deceit\nadorn her.',1210),
+ (34.4,39.6,'On the ground, an innocent man\npleads for justice.',1210),
+ (40.1,44.7,'No one seems to hear him.',1210),
+ (45.4,51.2,'Only Repentance turns\ntowards Truth.',1210),
+ (51.7,57.7,'Naked, she points a finger\ntowards heaven.',1210),
+ (58.5,65.0,'Around 1495, Botticelli reimagines\na lost painting from antiquity.',1210),
+ (65.5,72.7,'He gives ideas human form\nto show how injustice is born.',1210)]
 
 # Add fourteen observation seconds; retain seven seconds of timeline and
 # reserve six seconds for the complete on-screen credits (100 seconds total).
@@ -53,7 +53,7 @@ def retime(t):
         if a<=t<=b:return c+(t-a)*(d-c)/(b-a)
     return t
 keys=[(retime(t),cx,cy,ch) for t,cx,cy,ch in keys]
-texts=[(retime(a),retime(b),s,1040) for a,b,s,y in texts]
+texts=[(retime(a),retime(b),s,1210) for a,b,s,y in texts]
 
 # Common conservative interface-safe area for the two end screens.
 END_SAFE=(100,280,850,1470)
@@ -127,9 +127,9 @@ def camera(t):
     scale=ch/H
     return painting.transform((W,H),Image.Transform.AFFINE,(scale,0,cx-cw/2,0,scale,cy-ch/2),Image.Resampling.BICUBIC,fillcolor=BG)
 
-# Fixed caption block: x=100..850, y=1020..1280. Keep Caveat Bold.
-CAPTION_SAFE=(100,1020,850,1280)
-CAPTION_POSITION=(475,1040)
+# Fixed caption block: x=100..850, y=1190..1430. Keep Caveat Bold.
+CAPTION_SAFE=(100,1190,850,1430)
+CAPTION_POSITION=(475,1210)
 caption_checks=[]
 layers=[]
 for index,(start,stop,s,y) in enumerate(texts):
@@ -148,11 +148,11 @@ for index,(start,stop,s,y) in enumerate(texts):
         if not candidates:continue
         displayed=candidates[0]
         layer=Image.new('RGBA',(W,H));d=ImageDraw.Draw(layer)
-        d.multiline_text((477,1043),displayed,font=f,fill=(0,0,0,235),anchor='ma',align='center',spacing=9,stroke_width=3)
+        d.multiline_text((477,1213),displayed,font=f,fill=(0,0,0,235),anchor='ma',align='center',spacing=9,stroke_width=3)
         layer=layer.filter(ImageFilter.GaussianBlur(5));d=ImageDraw.Draw(layer)
         d.multiline_text(CAPTION_POSITION,displayed,font=f,fill=WHITE,anchor='ma',align='center',spacing=9,stroke_width=1,stroke_fill=(25,25,20,160))
         box=layer.getbbox()  # Includes the complete shadow, not only the glyphs.
-        if box and box[0]>=100 and box[1]>=1020 and box[2]<=850 and box[3]<=1280:break
+        if box and box[0]>=100 and box[1]>=1190 and box[2]<=850 and box[3]<=1430:break
     else:raise ValueError(('Caption cannot fit',s))
     caption_checks.append({'phrase':index+1,'start':start,'end':stop,'text':s,'displayed':displayed,'font':'Caveat Bold','size':size,'anchor':list(CAPTION_POSITION),'bbox_including_shadow':list(box)})
     layers.append((start,stop,layer))
@@ -161,13 +161,13 @@ for index,(start,stop,s,y) in enumerate(texts):
 veil=Image.new('RGBA',(W,H),(0,0,0,0))
 mask=Image.new('L',(1,H)); values=[]
 for y in range(H):
-    if y<900 or y>1400:v=0
-    elif y<1020:v=(y-900)/120
-    elif y<1280:v=1
-    else:v=(1400-y)/120
+    if y<1070 or y>1550:v=0
+    elif y<1190:v=(y-1070)/120
+    elif y<1430:v=1
+    else:v=(1550-y)/120
     values.append(round(255*max(0,min(1,v))))
 mask.putdata(values);mask=mask.resize((W,H))
-ROI=(0,900,W,1400)
+ROI=(0,1070,W,1550)
 roi_mask=mask.crop(ROI)
 roi_layers=[(a,b,layer.crop(ROI)) for a,b,layer in layers]
 
@@ -188,7 +188,7 @@ def frame(t, base=None):
             if alpha<1:
                 layer=layer.copy();layer.putalpha(layer.getchannel('A').point(lambda a:int(a*alpha)))
             region=Image.alpha_composite(region,layer)
-            im.paste(region.convert('RGB'),(0,900))
+            im.paste(region.convert('RGB'),(0,1070))
     return im
 
 def previews():

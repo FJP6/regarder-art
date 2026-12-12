@@ -1,14 +1,14 @@
 {
-  "source_commit": "afcafae7b438276bce7f03a4a6254470b9106182",
+  "source_commit": "5883b9d1ab523dcefae1f5870a892000acbd0b5f",
   "caption_safe": [
     100,
-    1020,
+    1190,
     850,
-    1280
+    1430
   ],
   "caption_anchor": [
     475,
-    1040
+    1210
   ],
   "end_screen_safe": [
     100,
@@ -16,17 +16,8 @@
     850,
     1470
   ],
-  "opening_change": {
-    "source_crop_heights_before": [
-      300,
-      330
-    ],
-    "source_crop_heights_after": [
-      720,
-      780
-    ],
-    "unchanged_from_seconds": 14
-  },
+  "caption_shift_pixels": 170,
+  "camera_change": "none; wider opening retained",
   "languages": {
     "fr": {
       "metadata": {
@@ -52,7 +43,7 @@
         ],
         "format": {
           "duration": "100.000000",
-          "size": "50113043"
+          "size": "50568867"
         }
       },
       "full_decode": "passed",
@@ -62,14 +53,14 @@
       "audio_original": "SHA256=aea1d606b78b35b1baca2401413e65481b761a1259e38b22657d60af7365d40c",
       "audio_corrected": "SHA256=aea1d606b78b35b1baca2401413e65481b761a1259e38b22657d60af7365d40c",
       "audio_identical": true,
-      "mp4_sha256": "ff899ffe2f3ae35ad41587f94d35b4e95577899f24805b1821d7520f3048f4c5",
-      "camera_identical_from_seconds": 14,
+      "mp4_sha256": "6282ee4bfd314b2070a828c5935c0510c4904f6fce8dd2a87f3a9394bb9f48cb",
+      "camera_identical_for_full_duration": true,
       "camera_centers_and_timing_identical": true,
       "camera_interpolation_identical": true,
       "caption_timing_identical": true,
       "caption_words_identical": true,
       "end_screen_source_images_identical": true,
-      "visual_review": "passed — 12 phrases, ouverture à 0/3/7/13 s, frise et crédits décodés du MP4 contrôlés"
+      "visual_review": "passed — 12 phrases décodées du MP4 contrôlées avec gabarit TikTok approximatif issu de la capture fournie ; déplacement de 170 px, aucun autre changement de mise en page"
     },
     "en": {
       "metadata": {
@@ -95,7 +86,7 @@
         ],
         "format": {
           "duration": "100.000000",
-          "size": "50118796"
+          "size": "50593797"
         }
       },
       "full_decode": "passed",
@@ -105,14 +96,20 @@
       "audio_original": "SHA256=aea1d606b78b35b1baca2401413e65481b761a1259e38b22657d60af7365d40c",
       "audio_corrected": "SHA256=aea1d606b78b35b1baca2401413e65481b761a1259e38b22657d60af7365d40c",
       "audio_identical": true,
-      "mp4_sha256": "2f1c9eb632a1326ec216ca284bb8e86a5e64d77ec9742222f40eda98c19ec819",
-      "camera_identical_from_seconds": 14,
+      "mp4_sha256": "e1eac3307c34e963c994b78311cb3abeb3d5188f78ef1ab24bda05b343e7fb3d",
+      "camera_identical_for_full_duration": true,
       "camera_centers_and_timing_identical": true,
       "camera_interpolation_identical": true,
       "caption_timing_identical": true,
       "caption_words_identical": true,
       "end_screen_source_images_identical": true,
-      "visual_review": "passed — 12 phrases, ouverture à 0/3/7/13 s, frise et crédits décodés du MP4 contrôlés"
+      "visual_review": "passed — 12 phrases décodées du MP4 contrôlées avec gabarit TikTok approximatif issu de la capture fournie ; déplacement de 170 px, aucun autre changement de mise en page"
     }
+  },
+  "capture_reference": {
+    "type": "approximate interface layout inferred from the supplied TikTok screenshot",
+    "account_top_approx": 1445,
+    "right_button_column_left_approx": 914,
+    "minimum_caption_clearance_to_account_pixels": 32
   }
 }
