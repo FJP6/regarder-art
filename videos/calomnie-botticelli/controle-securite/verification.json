@@ -16,6 +16,7 @@
     850,
     1470
   ],
+<<<<<<< Updated upstream
   "caption_anchors": {
     "one_line": [
       475,
@@ -25,6 +26,18 @@
       475,
       1222
     ]
+=======
+  "opening_change": {
+    "source_crop_heights_before": [
+      300,
+      330
+    ],
+    "source_crop_heights_after": [
+      720,
+      780
+    ],
+    "unchanged_from_seconds": 14
+>>>>>>> Stashed changes
   },
   "two_line_shift_pixels": 12,
   "camera_change": "none; wider opening retained",

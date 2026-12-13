@@ -16,11 +16,15 @@ Le voile sombre accompagne les textes : plateau Y=1190–1430, transitions diffu
 Les rectangles verts sont des repères de contrôle ajoutés aux planches uniquement. Ils ne figurent pas dans les vidéos livrées.
 
 ## Ouverture élargie
+
 Les vues à 0, 3, 7 et 13 secondes permettent de vérifier le visage du roi, ses oreilles et la continuité du recul : [FR](ouverture-fr.jpg), [EN](ouverture-en.jpg). Ces images sont décodées des nouveaux MP4.
 
+<<<<<<< Updated upstream
 ## Gabarit TikTok de la capture fournie
 
 Les aperçus verticaux [FR](position-tiktok-fr.jpg) et [EN](position-tiktok-en.jpg) montrent la phrase de la capture. Les planches [FR](telephone-fr.jpg) et [EN](telephone-en.jpg) montrent les douze phrases dans un gabarit d’interface approximatif fondé sur la capture fournie. Le nom du compte commence vers Y=1445 ; le bloc de texte reste au-dessus. La colonne de boutons à droite est également matérialisée. Ces vues ne sont pas des publications de test dans TikTok.
+=======
+>>>>>>> Stashed changes
 ## Frise et crédits
 
 Avec l’autorisation de l’auteur, les éléments exposés aux interfaces ont été remontés et recentrés. Les textes tiennent dans **X=100–850, Y=280–1470**, zone de prudence commune aux écrans finaux. Les œuvres, artistes, dates, commentaires, crédits, couleurs et durées sont conservés. Les noms, dates et commentaires de la frise conservent leurs tailles d’origine ; l’espacement chronologique reste proportionnel à 16 pixels par année.
