@@ -1,0 +1,2133 @@
+{
+  "version": "20.9.12",
+  "artist": {
+    "name": "Chambres de Raphaël",
+    "slug": "chambres-raphael",
+    "artistKey": "chambres-raphael",
+    "dates": "1508–1524",
+    "discipline": "peinture",
+    "portrait": "",
+    "pageTitle": "Les Chambres de Raphaël — Quand la peinture donne forme à la pensée",
+    "pageTitleEN": "The Raphael Rooms — When painting gives shape to thought",
+    "thesis": "Quand la peinture donne forme à la pensée",
+    "thesisEN": "When painting gives shape to thought",
+    "intro": "Quatre salles, quatre manières de transformer un mur en espace de pensée, de récit et de pouvoir. Entrons dans les appartements pontificaux pour découvrir comment Raphaël et son atelier inventent une peinture à l’échelle de l’architecture.",
+    "introEN": "Four rooms, four ways of turning a wall into a space for thought, narrative and power. Enter the papal apartments to discover how Raphael and his workshop devised painting on an architectural scale.",
+    "bio": "",
+    "bioEN": "",
+    "takeaway": "De la perspective de la Signature aux corps de Constantin, le décor ne se contente jamais de remplir un mur : il organise notre regard. Raphaël invente des relations entre les figures, les lieux et les idées ; son atelier prolonge cette invention.",
+    "takeawayEN": "From the perspective of the Segnatura to the bodies in the Hall of Constantine, decoration never merely fills a wall: it directs our gaze. Raphael invents relationships between figures, spaces and ideas; his workshop extends that invention."
+  },
+  "library": [
+    {
+      "id": "ecole-athenes",
+      "artist": "Raphaël / Raphael",
+      "title": "L’École d’Athènes",
+      "titleEN": "The School of Athens",
+      "image": "images/chambres-raphael/ecole-athenes.jpg",
+      "date": "1509–1511",
+      "city": "Vatican",
+      "museum": "Stanza della Segnatura · Musei Vaticani",
+      "technique": "Fresque",
+      "techniqueEN": "Fresco",
+      "publishPlace": false,
+      "publishCredit": true,
+      "personalPhoto": false,
+      "credit": {
+        "artist": "Raphaël / Raphael",
+        "photographer": "Photographe non identifié / Photographer unidentified",
+        "source": "Wikimedia Commons",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:%22The_School_of_Athens%22_by_Raffaello_Sanzio_da_Urbino.jpg",
+        "license": "Domaine public / Public domain · PDM 1.0"
+      },
+      "createMuseum": false,
+      "official": "https://www.museivaticani.va/content/museivaticani/en/collezioni/musei/stanze-di-raffaello/stanza-della-segnatura/scuola-di-atene.html"
+    },
+    {
+      "id": "dispute",
+      "artist": "Raphaël / Raphael",
+      "title": "La Dispute du Saint-Sacrement",
+      "titleEN": "The Disputation of the Holy Sacrament",
+      "image": "images/chambres-raphael/dispute.jpg",
+      "date": "1509",
+      "city": "Vatican",
+      "museum": "Stanza della Segnatura · Musei Vaticani",
+      "technique": "Fresque",
+      "techniqueEN": "Fresco",
+      "publishPlace": false,
+      "publishCredit": true,
+      "personalPhoto": false,
+      "credit": {
+        "artist": "Raphaël / Raphael",
+        "photographer": "Photographe non identifié / Photographer unidentified",
+        "source": "Wikimedia Commons",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Raphael1a.jpg",
+        "license": "Domaine public / Public domain · PDM 1.0"
+      },
+      "createMuseum": false,
+      "official": "https://www.museivaticani.va/content/museivaticani/en/collezioni/musei/stanze-di-raffaello/stanza-della-segnatura/disputa-del-ss--sacramento.html"
+    },
+    {
+      "id": "parnasse",
+      "artist": "Raphaël / Raphael",
+      "title": "Le Parnasse",
+      "titleEN": "Parnassus",
+      "image": "images/chambres-raphael/parnasse.jpg",
+      "date": "1510–1511",
+      "city": "Vatican",
+      "museum": "Stanza della Segnatura · Musei Vaticani",
+      "technique": "Fresque",
+      "techniqueEN": "Fresco",
+      "publishPlace": false,
+      "publishCredit": true,
+      "personalPhoto": false,
+      "credit": {
+        "artist": "Raphaël / Raphael",
+        "photographer": "Photographe non identifié / Photographer unidentified",
+        "source": "Wikimedia Commons",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Raphael_-_The_Parnassus.jpg",
+        "license": "Domaine public / Public domain · PDM 1.0"
+      },
+      "createMuseum": false,
+      "official": "https://www.museivaticani.va/content/museivaticani/en/collezioni/musei/stanze-di-raffaello/stanza-della-segnatura/parnaso.html"
+    },
+    {
+      "id": "vertus",
+      "artist": "Raphaël et atelier / Raphael and workshop",
+      "title": "Les Vertus et la Loi",
+      "titleEN": "The Virtues and the Law",
+      "image": "images/chambres-raphael/vertus.jpg",
+      "date": "1511",
+      "city": "Vatican",
+      "museum": "Stanza della Segnatura · Musei Vaticani",
+      "technique": "Fresque",
+      "techniqueEN": "Fresco",
+      "publishPlace": false,
+      "publishCredit": true,
+      "personalPhoto": false,
+      "credit": {
+        "artist": "Raphaël et atelier / Raphael and workshop",
+        "photographer": "Photographe non identifié / Photographer unidentified",
+        "source": "Wikimedia Commons",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Raphael_-_Cardinal_and_Theological_Virtues.jpg",
+        "license": "Domaine public / Public domain · PDM 1.0"
+      },
+      "createMuseum": false,
+      "official": "https://www.museivaticani.va/content/museivaticani/en/collezioni/musei/stanze-di-raffaello/stanza-della-segnatura/virtu-cardinali-e-teologali-e-la-legge.html"
+    },
+    {
+      "id": "expulsion",
+      "artist": "Raphaël / Raphael",
+      "title": "Héliodore chassé du Temple",
+      "titleEN": "The Expulsion of Heliodorus",
+      "image": "images/chambres-raphael/expulsion.jpg",
+      "date": "1511–1512",
+      "city": "Vatican",
+      "museum": "Stanza di Eliodoro · Musei Vaticani",
+      "technique": "Fresque",
+      "techniqueEN": "Fresco",
+      "publishPlace": false,
+      "publishCredit": true,
+      "personalPhoto": false,
+      "credit": {
+        "artist": "Raphaël / Raphael",
+        "photographer": "Photographe non identifié / Photographer unidentified",
+        "source": "Wikimedia Commons",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Raphael_-_The_Expulsion_of_Heliodorus_from_the_Temple.jpg",
+        "license": "Domaine public / Public domain · PDM 1.0"
+      },
+      "createMuseum": false,
+      "official": "https://www.museivaticani.va/content/museivaticani/en/collezioni/musei/stanze-di-raffaello/stanza-di-eliodoro/cacciata-di-eliodoro-dal-tempio.html"
+    },
+    {
+      "id": "bolsena",
+      "artist": "Raphaël / Raphael",
+      "title": "La Messe de Bolsena",
+      "titleEN": "The Mass at Bolsena",
+      "image": "images/chambres-raphael/bolsena.jpg",
+      "date": "1511–1512",
+      "city": "Vatican",
+      "museum": "Stanza di Eliodoro · Musei Vaticani",
+      "technique": "Fresque",
+      "techniqueEN": "Fresco",
+      "publishPlace": false,
+      "publishCredit": true,
+      "personalPhoto": false,
+      "credit": {
+        "artist": "Raphaël / Raphael",
+        "photographer": "Photographe non identifié / Photographer unidentified",
+        "source": "Wikimedia Commons",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Raphael_-_The_Mass_at_Bolsena.jpg",
+        "license": "Domaine public / Public domain · PDM 1.0"
+      },
+      "createMuseum": false,
+      "official": "https://www.museivaticani.va/content/museivaticani/en/collezioni/musei/stanze-di-raffaello/stanza-di-eliodoro/messa-di-bolsena.html"
+    },
+    {
+      "id": "pierre",
+      "artist": "Raphaël / Raphael",
+      "title": "La Délivrance de saint Pierre",
+      "titleEN": "The Liberation of Saint Peter",
+      "image": "images/chambres-raphael/pierre.jpg",
+      "date": "1513–1514",
+      "city": "Vatican",
+      "museum": "Stanza di Eliodoro · Musei Vaticani",
+      "technique": "Fresque",
+      "techniqueEN": "Fresco",
+      "publishPlace": false,
+      "publishCredit": true,
+      "personalPhoto": false,
+      "credit": {
+        "artist": "Raphaël / Raphael",
+        "photographer": "Photographe non identifié / Photographer unidentified",
+        "source": "Wikimedia Commons",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Raphael_-_Deliverance_of_Saint_Peter.jpg",
+        "license": "Domaine public / Public domain · PDM 1.0"
+      },
+      "createMuseum": false,
+      "official": "https://www.museivaticani.va/content/museivaticani/en/collezioni/musei/stanze-di-raffaello/stanza-di-eliodoro/liberazione-di-san-pietro.html"
+    },
+    {
+      "id": "attila",
+      "artist": "Raphaël et atelier / Raphael and workshop",
+      "title": "La Rencontre de Léon le Grand et d’Attila",
+      "titleEN": "The Meeting of Leo the Great and Attila",
+      "image": "images/chambres-raphael/attila.jpg",
+      "date": "1514",
+      "city": "Vatican",
+      "museum": "Stanza di Eliodoro · Musei Vaticani",
+      "technique": "Fresque",
+      "techniqueEN": "Fresco",
+      "publishPlace": false,
+      "publishCredit": true,
+      "personalPhoto": false,
+      "credit": {
+        "artist": "Raphaël et atelier / Raphael and workshop",
+        "photographer": "Photographe non identifié / Photographer unidentified",
+        "source": "Wikimedia Commons",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Raphael_-_The_Meeting_of_Leo_the_Great_and_Attila.jpg",
+        "license": "Domaine public / Public domain · PDM 1.0"
+      },
+      "createMuseum": false,
+      "official": "https://www.museivaticani.va/content/museivaticani/en/collezioni/musei/stanze-di-raffaello/stanza-di-eliodoro/incontro-di-leone-magno-con-attila.html"
+    },
+    {
+      "id": "incendie",
+      "artist": "Raphaël et atelier / Raphael and workshop",
+      "title": "L’Incendie du Borgo",
+      "titleEN": "The Fire in the Borgo",
+      "image": "images/chambres-raphael/incendie.jpg",
+      "date": "1514",
+      "city": "Vatican",
+      "museum": "Stanza dell’Incendio di Borgo · Musei Vaticani",
+      "technique": "Fresque",
+      "techniqueEN": "Fresco",
+      "publishPlace": false,
+      "publishCredit": true,
+      "personalPhoto": false,
+      "credit": {
+        "artist": "Raphaël et atelier / Raphael and workshop",
+        "photographer": "Photographe non identifié / Photographer unidentified",
+        "source": "Wikimedia Commons",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Raphael_-_Fire_in_the_Borgo.jpg",
+        "license": "Domaine public / Public domain · PDM 1.0"
+      },
+      "createMuseum": false,
+      "official": "https://www.museivaticani.va/content/museivaticani/en/collezioni/musei/stanze-di-raffaello/stanza-dell-incendio-di-borgo/incendio-di-borgo.html"
+    },
+    {
+      "id": "ostie",
+      "artist": "Raphaël et atelier / Raphael and workshop",
+      "title": "La Bataille d’Ostie",
+      "titleEN": "The Battle of Ostia",
+      "image": "images/chambres-raphael/ostie.jpg",
+      "date": "1514–1515",
+      "city": "Vatican",
+      "museum": "Stanza dell’Incendio di Borgo · Musei Vaticani",
+      "technique": "Fresque",
+      "techniqueEN": "Fresco",
+      "publishPlace": false,
+      "publishCredit": true,
+      "personalPhoto": false,
+      "credit": {
+        "artist": "Raphaël et atelier / Raphael and workshop",
+        "photographer": "Photographe non identifié / Photographer unidentified",
+        "source": "Wikimedia Commons",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Raphael_-_Battle_of_Ostia.jpg",
+        "license": "Domaine public / Public domain · PDM 1.0"
+      },
+      "createMuseum": false,
+      "official": "https://www.museivaticani.va/content/museivaticani/en/collezioni/musei/stanze-di-raffaello/stanza-dell-incendio-di-borgo/battaglia-di-ostia.html"
+    },
+    {
+      "id": "charlemagne",
+      "artist": "Raphaël et atelier / Raphael and workshop",
+      "title": "Le Couronnement de Charlemagne",
+      "titleEN": "The Coronation of Charlemagne",
+      "image": "images/chambres-raphael/charlemagne.jpg",
+      "date": "1516–1517",
+      "city": "Vatican",
+      "museum": "Stanza dell’Incendio di Borgo · Musei Vaticani",
+      "technique": "Fresque",
+      "techniqueEN": "Fresco",
+      "publishPlace": false,
+      "publishCredit": true,
+      "personalPhoto": false,
+      "credit": {
+        "artist": "Raphaël et atelier / Raphael and workshop",
+        "photographer": "Photographe non identifié / Photographer unidentified",
+        "source": "Wikimedia Commons",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Raphael_-_Coronation_of_Charlemagne.jpg",
+        "license": "Domaine public / Public domain · PDM 1.0"
+      },
+      "createMuseum": false,
+      "official": "https://www.museivaticani.va/content/museivaticani/en/collezioni/musei/stanze-di-raffaello/stanza-dell-incendio-di-borgo/incoronazione-di-carlo-magno.html"
+    },
+    {
+      "id": "serment",
+      "artist": "Raphaël et atelier / Raphael and workshop",
+      "title": "Le Serment de Léon III",
+      "titleEN": "The Oath of Leo III",
+      "image": "images/chambres-raphael/serment.jpg",
+      "date": "1516–1517",
+      "city": "Vatican",
+      "museum": "Stanza dell’Incendio di Borgo · Musei Vaticani",
+      "technique": "Fresque",
+      "techniqueEN": "Fresco",
+      "publishPlace": false,
+      "publishCredit": true,
+      "personalPhoto": false,
+      "credit": {
+        "artist": "Raphaël et atelier / Raphael and workshop",
+        "photographer": "Photographe non identifié / Photographer unidentified",
+        "source": "Wikimedia Commons",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Raphael_-_Oath_of_Leo_III.jpg",
+        "license": "Domaine public / Public domain · PDM 1.0"
+      },
+      "createMuseum": false,
+      "official": "https://www.museivaticani.va/content/museivaticani/en/collezioni/musei/stanze-di-raffaello/stanza-dell-incendio-di-borgo/giustificazione-di-leone-iii.html"
+    },
+    {
+      "id": "vision",
+      "artist": "Atelier de Raphaël / Workshop of Raphael",
+      "title": "La Vision de la Croix",
+      "titleEN": "The Vision of the Cross",
+      "image": "images/chambres-raphael/vision.jpg",
+      "date": "1520–1524",
+      "city": "Vatican",
+      "museum": "Sala di Costantino · Musei Vaticani",
+      "technique": "Fresque",
+      "techniqueEN": "Fresco",
+      "publishPlace": false,
+      "publishCredit": true,
+      "personalPhoto": false,
+      "credit": {
+        "artist": "Atelier de Raphaël / Workshop of Raphael",
+        "photographer": "Photographe non identifié / Photographer unidentified",
+        "source": "Wikimedia Commons",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:School_of_Raphael_-_Vision_of_the_Cross.jpg",
+        "license": "Domaine public / Public domain · PDM 1.0"
+      },
+      "createMuseum": false,
+      "official": "https://www.museivaticani.va/content/museivaticani/en/collezioni/musei/stanze-di-raffaello/sala-di-costantino/visione-della-croce.html"
+    },
+    {
+      "id": "milvius",
+      "artist": "Giulio Romano · Atelier de Raphaël / Workshop of Raphael",
+      "title": "La Bataille du pont Milvius",
+      "titleEN": "The Battle of the Milvian Bridge",
+      "image": "images/chambres-raphael/milvius.jpg",
+      "date": "1520–1524",
+      "city": "Vatican",
+      "museum": "Sala di Costantino · Musei Vaticani",
+      "technique": "Fresque",
+      "techniqueEN": "Fresco",
+      "publishPlace": false,
+      "publishCredit": true,
+      "personalPhoto": false,
+      "credit": {
+        "artist": "Giulio Romano · Atelier de Raphaël / Workshop of Raphael",
+        "photographer": "Photographe non identifié / Photographer unidentified",
+        "source": "Wikimedia Commons",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Giulio_Romano_-_The_Battle_of_the_Milvian_Bridge.jpg",
+        "license": "Domaine public / Public domain · PDM 1.0"
+      },
+      "createMuseum": false,
+      "official": "https://www.museivaticani.va/content/museivaticani/en/collezioni/musei/stanze-di-raffaello/sala-di-costantino/battaglia-di-costantino-contro-massenzio.html"
+    },
+    {
+      "id": "bapteme",
+      "artist": "Gianfrancesco Penni · Atelier de Raphaël / Workshop of Raphael",
+      "title": "Le Baptême de Constantin",
+      "titleEN": "The Baptism of Constantine",
+      "image": "images/chambres-raphael/bapteme.jpg",
+      "date": "1523–1524",
+      "city": "Vatican",
+      "museum": "Sala di Costantino · Musei Vaticani",
+      "technique": "Fresque",
+      "techniqueEN": "Fresco",
+      "publishPlace": false,
+      "publishCredit": true,
+      "personalPhoto": false,
+      "credit": {
+        "artist": "Gianfrancesco Penni · Atelier de Raphaël / Workshop of Raphael",
+        "photographer": "Photographe non identifié / Photographer unidentified",
+        "source": "Wikimedia Commons",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Giannfrancesco_Penni_-_Baptism_of_Constantine.jpg",
+        "license": "Domaine public / Public domain · PDM 1.0"
+      },
+      "createMuseum": false,
+      "official": "https://www.museivaticani.va/content/museivaticani/en/collezioni/musei/stanze-di-raffaello/sala-di-costantino/battesimo-di-costantino.html"
+    },
+    {
+      "id": "donation",
+      "artist": "Atelier de Raphaël / Workshop of Raphael",
+      "title": "La Donation de Constantin",
+      "titleEN": "The Donation of Constantine",
+      "image": "images/chambres-raphael/donation.jpg",
+      "date": "1523–1524",
+      "city": "Vatican",
+      "museum": "Sala di Costantino · Musei Vaticani",
+      "technique": "Fresque",
+      "techniqueEN": "Fresco",
+      "publishPlace": false,
+      "publishCredit": true,
+      "personalPhoto": false,
+      "credit": {
+        "artist": "Atelier de Raphaël / Workshop of Raphael",
+        "photographer": "Photographe non identifié / Photographer unidentified",
+        "source": "Wikimedia Commons",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:School_of_Raphael_-_Donation_of_Rome.jpg",
+        "license": "Domaine public / Public domain · PDM 1.0"
+      },
+      "createMuseum": false,
+      "official": "https://www.museivaticani.va/content/museivaticani/en/collezioni/musei/stanze-di-raffaello/sala-di-costantino/donazione-di-roma.html"
+    },
+    {
+      "id": "voute-signature",
+      "artist": "Raphaël et atelier / Raphael and workshop",
+      "title": "Voûte — Signature",
+      "titleEN": "Ceiling — Segnatura",
+      "image": "images/chambres-raphael/voute-signature.jpg",
+      "date": "1508–1511",
+      "city": "Vatican",
+      "museum": "Stanza della Segnatura · Musei Vaticani",
+      "technique": "Fresque",
+      "techniqueEN": "Fresco",
+      "publishPlace": false,
+      "publishCredit": true,
+      "personalPhoto": false,
+      "credit": {
+        "artist": "Raphaël et atelier / Raphael and workshop",
+        "photographer": "Photographe non identifié / Photographer unidentified",
+        "source": "Wikimedia Commons",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Raphael_-_Ceiling_of_the_Selling_Room.jpg",
+        "license": "Domaine public / Public domain · PDM 1.0"
+      },
+      "createMuseum": false,
+      "official": "https://www.museivaticani.va/content/museivaticani/en/collezioni/musei/stanze-di-raffaello/stanza-della-segnatura/volta.html"
+    },
+    {
+      "id": "voute-heliodore",
+      "artist": "Raphaël et atelier / Raphael and workshop",
+      "title": "Voûte — Héliodore",
+      "titleEN": "Ceiling — Heliodorus",
+      "image": "images/chambres-raphael/voute-heliodore.jpg",
+      "date": "1513–1514",
+      "city": "Vatican",
+      "museum": "Stanza di Eliodoro · Musei Vaticani",
+      "technique": "Fresque",
+      "techniqueEN": "Fresco",
+      "publishPlace": false,
+      "publishCredit": true,
+      "personalPhoto": false,
+      "credit": {
+        "artist": "Raphaël et atelier / Raphael and workshop",
+        "photographer": "Photographe non identifié / Photographer unidentified",
+        "source": "Wikimedia Commons",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Raphael_-_Ceiling_of_the_Room_of_Eliodorus.jpg",
+        "license": "Domaine public / Public domain · PDM 1.0"
+      },
+      "createMuseum": false,
+      "official": "https://www.museivaticani.va/content/museivaticani/en/collezioni/musei/stanze-di-raffaello/stanza-di-eliodoro/volta.html"
+    },
+    {
+      "id": "voute-borgo",
+      "artist": "Pietro Vannucci (Le Pérugin / Perugino)",
+      "title": "Voûte — Incendie du Borgo",
+      "titleEN": "Ceiling — Fire in the Borgo",
+      "image": "images/chambres-raphael/voute-borgo.jpg",
+      "date": "1508",
+      "city": "Vatican",
+      "museum": "Stanza dell’Incendio di Borgo · Musei Vaticani",
+      "technique": "Fresque",
+      "techniqueEN": "Fresco",
+      "publishPlace": false,
+      "publishCredit": true,
+      "personalPhoto": false,
+      "credit": {
+        "artist": "Pietro Vannucci (Le Pérugin / Perugino)",
+        "photographer": "Photographe non identifié / Photographer unidentified",
+        "source": "Wikimedia Commons",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Perugino_-_Ceiling_of_the_Room_of_Fire_in_the_Borgo.jpg",
+        "license": "Domaine public / Public domain · PDM 1.0"
+      },
+      "createMuseum": false,
+      "official": "https://www.museivaticani.va/content/museivaticani/en/collezioni/musei/stanze-di-raffaello/stanza-dell-incendio-di-borgo/volta.html"
+    },
+    {
+      "id": "voute-constantin",
+      "artist": "Tommaso Laureti",
+      "title": "Voûte — Constantin",
+      "titleEN": "Ceiling — Constantine",
+      "image": "images/chambres-raphael/voute-constantin.jpg",
+      "date": "1582–1585",
+      "city": "Vatican",
+      "museum": "Sala di Costantino · Musei Vaticani",
+      "technique": "Fresque",
+      "techniqueEN": "Fresco",
+      "publishPlace": false,
+      "publishCredit": true,
+      "personalPhoto": false,
+      "credit": {
+        "artist": "Tommaso Laureti",
+        "photographer": "Photographe non identifié / Photographer unidentified",
+        "source": "Wikimedia Commons",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tommaso_Laureti_-_Ceiling_of_Room_of_Constantine.jpg",
+        "license": "Domaine public / Public domain · PDM 1.0"
+      },
+      "createMuseum": false,
+      "official": "https://www.museivaticani.va/content/museivaticani/en/collezioni/musei/stanze-di-raffaello/sala-di-costantino/trionfo-cristianesimo-sul-paganesimo.html"
+    },
+    {
+      "id": "vue-signature",
+      "artist": "0ro1",
+      "title": "Vue générale — Signature",
+      "titleEN": "General view — Segnatura",
+      "image": "images/chambres-raphael/vue-signature.jpg",
+      "date": "s. d. / n.d.",
+      "city": "Vatican",
+      "museum": "Stanza della Segnatura · Musei Vaticani",
+      "technique": "Photographie",
+      "techniqueEN": "Photograph",
+      "publishPlace": false,
+      "publishCredit": true,
+      "personalPhoto": false,
+      "credit": {
+        "artist": "0ro1",
+        "photographer": "0ro1",
+        "source": "Wikimedia Commons",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:1_Estancia_del_Sello_%28Vista_general_I%29.jpg",
+        "license": "CC BY-SA 3.0 · https://creativecommons.org/licenses/by-sa/3.0/"
+      },
+      "createMuseum": false,
+      "official": "https://www.museivaticani.va/content/museivaticani/en/collezioni/musei/stanze-di-raffaello/stanza-della-segnatura/stanza-della-segnatura.html"
+    },
+    {
+      "id": "vue-heliodore",
+      "artist": "0ro1",
+      "title": "Vue générale — Héliodore",
+      "titleEN": "General view — Heliodorus",
+      "image": "images/chambres-raphael/vue-heliodore.jpg",
+      "date": "s. d. / n.d.",
+      "city": "Vatican",
+      "museum": "Stanza di Eliodoro · Musei Vaticani",
+      "technique": "Photographie",
+      "techniqueEN": "Photograph",
+      "publishPlace": false,
+      "publishCredit": true,
+      "personalPhoto": false,
+      "credit": {
+        "artist": "0ro1",
+        "photographer": "0ro1",
+        "source": "Wikimedia Commons",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:8_Estancia_de_Heliodoro_%28Vista_general_I%29.jpg",
+        "license": "CC BY-SA 3.0 · https://creativecommons.org/licenses/by-sa/3.0/"
+      },
+      "createMuseum": false,
+      "official": "https://www.museivaticani.va/content/museivaticani/en/collezioni/musei/stanze-di-raffaello/stanza-di-eliodoro/stanza-di-eliodoro.html"
+    },
+    {
+      "id": "vue-borgo",
+      "artist": "0ro1",
+      "title": "Vue générale — Incendie du Borgo",
+      "titleEN": "General view — Fire in the Borgo",
+      "image": "images/chambres-raphael/vue-borgo.png",
+      "date": "s. d. / n.d.",
+      "city": "Vatican",
+      "museum": "Stanza dell’Incendio di Borgo · Musei Vaticani",
+      "technique": "Photographie",
+      "techniqueEN": "Photograph",
+      "publishPlace": false,
+      "publishCredit": true,
+      "personalPhoto": false,
+      "credit": {
+        "artist": "0ro1",
+        "photographer": "0ro1",
+        "source": "Wikimedia Commons",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:15_Estancia_del_Incendio_del_Borgo_%28Vista_general_I%29.png",
+        "license": "CC BY-SA 3.0 · https://creativecommons.org/licenses/by-sa/3.0/"
+      },
+      "createMuseum": false,
+      "official": "https://www.museivaticani.va/content/museivaticani/en/collezioni/musei/stanze-di-raffaello/stanza-dell-incendio-di-borgo/stanza-dell-incendio-di-borgo.html"
+    },
+    {
+      "id": "vue-constantin",
+      "artist": "0ro1",
+      "title": "Vue générale — Constantin",
+      "titleEN": "General view — Constantine",
+      "image": "images/chambres-raphael/vue-constantin.jpg",
+      "date": "s. d. / n.d.",
+      "city": "Vatican",
+      "museum": "Sala di Costantino · Musei Vaticani",
+      "technique": "Photographie",
+      "techniqueEN": "Photograph",
+      "publishPlace": false,
+      "publishCredit": true,
+      "personalPhoto": false,
+      "credit": {
+        "artist": "0ro1",
+        "photographer": "0ro1",
+        "source": "Wikimedia Commons",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:113d_Sala_de_Constantino_%28Vista%2C_d%29.jpg",
+        "license": "CC BY-SA 3.0 · https://creativecommons.org/licenses/by-sa/3.0/"
+      },
+      "createMuseum": false,
+      "official": "https://www.museivaticani.va/content/museivaticani/en/collezioni/musei/stanze-di-raffaello/sala-di-costantino/stanza-di-costantino.html"
+    }
+  ],
+  "sections": [
+    {
+      "id": "ensemble",
+      "type": "libre",
+      "anchor": "ensemble",
+      "title": "Entrer dans les appartements pontificaux",
+      "titleEN": "Entering the papal apartments",
+      "layout": "stacked",
+      "collapsible": "no",
+      "initialOpen": "no",
+      "blocks": [
+        {
+          "title": "Un chantier au cœur de Rome",
+          "titleEN": "A project at the heart of Rome",
+          "text": "À partir de 1508, sous Jules II, Raphaël participe au renouvellement des appartements du palais. Michel-Ange travaille alors à la voûte de la Sixtine et Bramante au chantier de Saint-Pierre. Les décors se poursuivent sous Léon X et après la mort de Raphaël en 1520.",
+          "textEN": "From 1508, under Julius II, Raphael took part in redecorating the palace apartments. Michelangelo was working on the Sistine ceiling and Bramante on St Peter’s. Decoration continued under Leo X and after Raphael’s death in 1520.",
+          "workId": "",
+          "image": ""
+        },
+        {
+          "title": "Quatre espaces à parcourir",
+          "titleEN": "Four spaces to explore",
+          "text": "Notre parcours suit la chronologie des décors : Signature, Héliodore, Incendie du Borgo, Constantin. Ce n’est pas nécessairement l’ordre de visite actuel. Regardez les ouvertures réelles et les architectures fictives : elles font partie de la composition.",
+          "textEN": "Our route follows the chronology of decoration: Segnatura, Heliodorus, Fire in the Borgo, Constantine. This is not necessarily the current visitor route. Notice real openings and fictive architecture: they are part of the composition.",
+          "workId": "",
+          "image": "images/chambres-raphael/plan.png",
+          "caption": "Disposition des salles, sans échelle. Les numéros suivent le dossier.",
+          "captionEN": "Room sequence, not to scale. Numbers follow the reading order."
+        }
+      ]
+    },
+    {
+      "id": "signature",
+      "type": "libre",
+      "anchor": "signature",
+      "title": "La Chambre de la Signature — 1508–1511",
+      "titleEN": "Room of the Segnatura — 1508–1511",
+      "layout": "stacked",
+      "collapsible": "no",
+      "initialOpen": "no",
+      "blocks": [
+        {
+          "title": "Lire la salle",
+          "titleEN": "Reading the room",
+          "text": "La bibliothèque de Jules II met en relation théologie, philosophie, poésie et justice. Sur la voûte, les personnifications annoncent les domaines représentés sur les murs.",
+          "textEN": "Julius II’s library brings theology, philosophy, poetry and justice together. On the ceiling, personifications announce the subjects represented on the walls.",
+          "workId": "vue-signature",
+          "image": "",
+          "caption": "Vue générale — Signature · 0ro1 · CC BY-SA 3.0",
+          "captionEN": "General view — Segnatura · 0ro1 · CC BY-SA 3.0"
+        },
+        {
+          "title": "Voûte — Signature",
+          "titleEN": "Ceiling — Segnatura",
+          "text": "Philosophie, Théologie, Poésie et Justice occupent quatre médaillons. Reliez chacun au mur qui lui correspond.",
+          "textEN": "Philosophy, Theology, Poetry and Justice occupy four roundels. Match each one to the wall below.",
+          "workId": "voute-signature",
+          "image": "",
+          "guidedSteps": [
+            {
+              "title": "Structure de la voûte",
+              "titleEN": "Ceiling design",
+              "text": "Suivez les quatre médaillons autour du centre, puis associez-les aux parois.",
+              "textEN": "Follow the four roundels around the centre and match them to the walls.",
+              "shapes": [
+                {
+                  "type": "ellipse",
+                  "x1": 41,
+                  "y1": 13,
+                  "x2": 61,
+                  "y2": 36,
+                  "width": 2.5,
+                  "color": "#00e9ff",
+                  "opacity": 0.94
+                },
+                {
+                  "type": "ellipse",
+                  "x1": 19,
+                  "y1": 38,
+                  "x2": 39,
+                  "y2": 61,
+                  "width": 2.5,
+                  "color": "#00e9ff",
+                  "opacity": 0.94
+                },
+                {
+                  "type": "ellipse",
+                  "x1": 62,
+                  "y1": 38,
+                  "x2": 82,
+                  "y2": 61,
+                  "width": 2.5,
+                  "color": "#00e9ff",
+                  "opacity": 0.94
+                },
+                {
+                  "type": "ellipse",
+                  "x1": 41,
+                  "y1": 63,
+                  "x2": 61,
+                  "y2": 87,
+                  "width": 2.5,
+                  "color": "#00e9ff",
+                  "opacity": 0.94
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "section-ecole-athenes",
+      "type": "oeuvre",
+      "workId": "ecole-athenes",
+      "title": "L’École d’Athènes — La perspective organise le débat",
+      "titleEN": "The School of Athens — Perspective organises debate",
+      "layout": "stacked",
+      "look": "Suivez les corniches et les caissons vers les deux figures centrales. Platon pointe vers le haut, Aristote tend la main devant lui. En bas, des groupes lisent, écrivent et démontrent.",
+      "lookEN": "Follow the cornices and coffers towards the two central figures. Plato points upwards; Aristotle extends his hand before him. Below, groups read, write and demonstrate.",
+      "understand": "La perspective donne une unité spatiale à des activités intellectuelles différentes. Les gestes des deux philosophes suggèrent deux orientations de la pensée, sans réduire leurs philosophies à ces seuls gestes.",
+      "understandEN": "Perspective gives spatial unity to different intellectual activities. The philosophers’ gestures suggest two orientations of thought without reducing their philosophies to those gestures.",
+      "guidedSteps": [
+        {
+          "title": "Perspective et gestes",
+          "titleEN": "Perspective and gestures",
+          "text": "Les deux lignes indiquent la direction des corniches. Comparez les mains de Platon, à gauche, et d’Aristote, à droite.",
+          "textEN": "The two lines suggest the direction of the cornices. Compare Plato’s hand on the left with Aristotle’s on the right.",
+          "shapes": [
+            {
+              "type": "line",
+              "x1": 18,
+              "y1": 12,
+              "x2": 51,
+              "y2": 49,
+              "width": 2.5,
+              "color": "#ffba26",
+              "opacity": 0.94
+            },
+            {
+              "type": "line",
+              "x1": 84,
+              "y1": 12,
+              "x2": 51,
+              "y2": 49,
+              "width": 2.5,
+              "color": "#ffba26",
+              "opacity": 0.94
+            },
+            {
+              "type": "ellipse",
+              "x1": 44,
+              "y1": 42,
+              "x2": 59,
+              "y2": 63,
+              "width": 2.5,
+              "color": "#00e9ff",
+              "opacity": 0.94
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "recit-ecole-athenes",
+      "type": "libre",
+      "anchor": "recit-ecole-athenes",
+      "title": "Pour aller plus loin — L’École d’Athènes",
+      "titleEN": "Further reading — The School of Athens",
+      "layout": "stacked",
+      "collapsible": "no",
+      "initialOpen": "no",
+      "blocks": [
+        {
+          "title": "Que se joue-t-il sous nos yeux ?",
+          "titleEN": "What is unfolding before our eyes?",
+          "text": "Platon et Aristote ne sont pas réunis ici dans un événement historique : Raphaël imagine une assemblée des penseurs antiques. Plusieurs identifications secondaires restent discutées.",
+          "textEN": "Plato and Aristotle are not shown at a historical gathering: Raphael imagines an assembly of ancient thinkers. Several secondary identifications remain debated.",
+          "workId": "ecole-athenes",
+          "image": "",
+          "detailCrop": {
+            "x": 0.37,
+            "y": 0.36,
+            "w": 0.29,
+            "h": 0.32,
+            "ratio": 1.2887989203778678,
+            "image": "images/chambres-raphael/ecole-athenes.jpg"
+          },
+          "caption": "Détail · Deux gestes",
+          "captionEN": "Detail · Two gestures"
+        }
+      ]
+    },
+    {
+      "id": "section-dispute",
+      "type": "oeuvre",
+      "workId": "dispute",
+      "title": "La Dispute du Saint-Sacrement — Relier deux mondes",
+      "titleEN": "The Disputation of the Holy Sacrament — Connecting two worlds",
+      "layout": "stacked",
+      "look": "Repérez l’hostie sur l’autel, puis remontez vers la colombe, le Christ et Dieu le Père. Comparez les groupes animés du bas avec la disposition céleste.",
+      "lookEN": "Locate the host on the altar, then look upwards towards the dove, Christ and God the Father. Compare the animated groups below with the celestial arrangement.",
+      "understand": "Un axe vertical relie le rite terrestre à la vision divine. Les courbes des assemblées donnent une forme visible à une relation théologique invisible.",
+      "understandEN": "A vertical axis connects earthly ritual to divine vision. The curved assemblies give visible form to an invisible theological relationship.",
+      "guidedSteps": [
+        {
+          "title": "De l’autel au Père",
+          "titleEN": "From altar to Father",
+          "text": "Partez du petit disque blanc. À quelle hauteur le cercle de l’hostie trouve-t-il un écho ?",
+          "textEN": "Start at the small white disc. Where higher up do you see the circular shape of the host repeated?",
+          "shapes": [
+            {
+              "type": "arrow",
+              "x1": 50,
+              "y1": 62,
+              "x2": 50,
+              "y2": 10,
+              "width": 2.5,
+              "color": "#ffba26",
+              "opacity": 0.94
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "recit-dispute",
+      "type": "libre",
+      "anchor": "recit-dispute",
+      "title": "Pour aller plus loin — La Dispute du Saint-Sacrement",
+      "titleEN": "Further reading — The Disputation of the Holy Sacrament",
+      "layout": "stacked",
+      "collapsible": "no",
+      "initialOpen": "no",
+      "blocks": [
+        {
+          "title": "Que se joue-t-il sous nos yeux ?",
+          "titleEN": "What is unfolding before our eyes?",
+          "text": "Dans la doctrine catholique, l’eucharistie rend présent le Christ sous les espèces du pain et du vin. Le titre traditionnel de Dispute ne signifie pas que tous les personnages se querellent.",
+          "textEN": "In Catholic doctrine, the Eucharist makes Christ present under the appearances of bread and wine. The traditional title Disputation does not mean that everyone is arguing.",
+          "workId": "dispute",
+          "image": "",
+          "detailCrop": {
+            "x": 0.34,
+            "y": 0.06,
+            "w": 0.33,
+            "h": 0.65,
+            "ratio": 1.3325558147284238,
+            "image": "images/chambres-raphael/dispute.jpg"
+          },
+          "caption": "Détail · De l’autel au Père",
+          "captionEN": "Detail · From altar to Father"
+        }
+      ]
+    },
+    {
+      "id": "section-parnasse",
+      "type": "oeuvre",
+      "workId": "parnasse",
+      "title": "Le Parnasse — Composer autour d’une fenêtre",
+      "titleEN": "Parnassus — Composing around a window",
+      "layout": "stacked",
+      "look": "Au-dessus de la fenêtre, trouvez Apollon et son instrument. Suivez les groupes de poètes et de muses qui descendent de chaque côté.",
+      "lookEN": "Above the window, find Apollo and his instrument. Follow the groups of poets and muses descending on either side.",
+      "understand": "L’ouverture réelle devient le relief d’une montagne imaginaire. La contrainte architecturale structure la réunion des poètes de différentes époques.",
+      "understandEN": "The real opening becomes the contour of an imaginary mountain. The architectural constraint structures a gathering of poets from different ages.",
+      "guidedSteps": [
+        {
+          "title": "Autour d’Apollon",
+          "titleEN": "Around Apollo",
+          "text": "Les deux pentes encadrent la baie. Cachez la fenêtre du regard pour retrouver le profil de la colline.",
+          "textEN": "The two slopes frame the opening. Imagine the window covered to trace the outline of the hill.",
+          "shapes": [
+            {
+              "type": "arrow",
+              "x1": 47,
+              "y1": 29,
+              "x2": 14,
+              "y2": 69,
+              "width": 2.5,
+              "color": "#ffba26",
+              "opacity": 0.94
+            },
+            {
+              "type": "arrow",
+              "x1": 56,
+              "y1": 29,
+              "x2": 88,
+              "y2": 69,
+              "width": 2.5,
+              "color": "#ffba26",
+              "opacity": 0.94
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "recit-parnasse",
+      "type": "libre",
+      "anchor": "recit-parnasse",
+      "title": "Pour aller plus loin — Le Parnasse",
+      "titleEN": "Further reading — Parnassus",
+      "layout": "stacked",
+      "collapsible": "no",
+      "initialOpen": "no",
+      "blocks": [
+        {
+          "title": "Que se joue-t-il sous nos yeux ?",
+          "titleEN": "What is unfolding before our eyes?",
+          "text": "Le Parnasse est associé à Apollon et aux Muses, protectrices des arts. Raphaël rapproche notamment Homère et Dante.",
+          "textEN": "Parnassus is associated with Apollo and the Muses, patrons of the arts. Raphael brings together figures including Homer and Dante.",
+          "workId": "parnasse",
+          "image": "",
+          "detailCrop": {
+            "x": 0.27,
+            "y": 0.16,
+            "w": 0.48,
+            "h": 0.43,
+            "ratio": 1.3280053280053281,
+            "image": "images/chambres-raphael/parnasse.jpg"
+          },
+          "caption": "Détail · Autour d’Apollon",
+          "captionEN": "Detail · Around Apollo"
+        }
+      ]
+    },
+    {
+      "id": "section-vertus",
+      "type": "oeuvre",
+      "workId": "vertus",
+      "title": "Les Vertus et la Loi — Donner un corps à la justice",
+      "titleEN": "The Virtues and the Law — Giving justice a body",
+      "layout": "stacked",
+      "look": "Regardez les trois figures féminines de la lunette et les scènes juridiques de part et d’autre de la fenêtre.",
+      "lookEN": "Look at the three female figures in the lunette and the legal scenes on either side of the window.",
+      "understand": "Le décor articule les qualités morales et leur application institutionnelle. La division du mur permet de distinguer les deux traditions juridiques.",
+      "understandEN": "The decoration links moral qualities to their institutional application. The division of the wall distinguishes two legal traditions.",
+      "guidedSteps": [
+        {
+          "title": "Les trois Vertus",
+          "titleEN": "The three Virtues",
+          "text": "Sous les trois figures, la fenêtre sépare Justinien à gauche de Grégoire IX à droite.",
+          "textEN": "Below the three figures, the window separates Justinian on the left from Gregory IX on the right.",
+          "shapes": [
+            {
+              "type": "ellipse",
+              "x1": 23,
+              "y1": 5,
+              "x2": 77,
+              "y2": 35,
+              "width": 2.5,
+              "color": "#00e9ff",
+              "opacity": 0.94
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "recit-vertus",
+      "type": "libre",
+      "anchor": "recit-vertus",
+      "title": "Pour aller plus loin — Les Vertus et la Loi",
+      "titleEN": "Further reading — The Virtues and the Law",
+      "layout": "stacked",
+      "collapsible": "no",
+      "initialOpen": "no",
+      "blocks": [
+        {
+          "title": "Que se joue-t-il sous nos yeux ?",
+          "titleEN": "What is unfolding before our eyes?",
+          "text": "Force, Prudence et Tempérance accompagnent les scènes liées au droit civil et au droit canonique ; la Justice figure dans la voûte.",
+          "textEN": "Fortitude, Prudence and Temperance accompany scenes relating to civil and canon law; Justice appears on the ceiling.",
+          "workId": "vertus",
+          "image": "",
+          "detailCrop": {
+            "x": 0.17,
+            "y": 0.04,
+            "w": 0.65,
+            "h": 0.34,
+            "ratio": 1.334450402144772,
+            "image": "images/chambres-raphael/vertus.jpg"
+          },
+          "caption": "Détail · Les trois Vertus",
+          "captionEN": "Detail · The three Virtues"
+        }
+      ]
+    },
+    {
+      "id": "heliodore",
+      "type": "libre",
+      "anchor": "heliodore",
+      "title": "La Chambre d’Héliodore — 1511–1514",
+      "titleEN": "Room of Heliodorus — 1511–1514",
+      "layout": "stacked",
+      "collapsible": "no",
+      "initialOpen": "no",
+      "blocks": [
+        {
+          "title": "Lire la salle",
+          "titleEN": "Reading the room",
+          "text": "Dans cette salle d’audiences, les récits mettent en scène la protection divine et l’autorité de l’Église. Les épisodes bibliques de la voûte prolongent cette idée.",
+          "textEN": "In this audience room, narratives stage divine protection and the authority of the Church. Biblical episodes on the ceiling extend this theme.",
+          "workId": "vue-heliodore",
+          "image": "",
+          "caption": "Vue générale — Héliodore · 0ro1 · CC BY-SA 3.0",
+          "captionEN": "General view — Heliodorus · 0ro1 · CC BY-SA 3.0"
+        },
+        {
+          "title": "Voûte — Héliodore",
+          "titleEN": "Ceiling — Heliodorus",
+          "text": "Autour du centre, suivez les quatre récits de Noé, du sacrifice d’Isaac, du buisson ardent et du songe de Jacob. Les arcs conservent des éléments du premier décor.",
+          "textEN": "Around the centre, follow the stories of Noah, the sacrifice of Isaac, the burning bush and Jacob’s dream. The arches retain parts of the earlier decoration.",
+          "workId": "voute-heliodore",
+          "image": "",
+          "guidedSteps": [
+            {
+              "title": "Structure de la voûte",
+              "titleEN": "Ceiling design",
+              "text": "Les diagonales séparent les quatre champs narratifs. Repérez les changements d’orientation.",
+              "textEN": "The diagonals divide the four narrative fields. Notice how their orientation changes.",
+              "shapes": [
+                {
+                  "type": "line",
+                  "x1": 20,
+                  "y1": 9,
+                  "x2": 80,
+                  "y2": 91,
+                  "width": 2.5,
+                  "color": "#ffba26",
+                  "opacity": 0.94
+                },
+                {
+                  "type": "line",
+                  "x1": 80,
+                  "y1": 9,
+                  "x2": 20,
+                  "y2": 91,
+                  "width": 2.5,
+                  "color": "#ffba26",
+                  "opacity": 0.94
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "section-expulsion",
+      "type": "oeuvre",
+      "workId": "expulsion",
+      "title": "Héliodore chassé du Temple — Déplacer le centre de l’action",
+      "titleEN": "The Expulsion of Heliodorus — Moving action away from the centre",
+      "layout": "stacked",
+      "look": "Le centre du temple reste relativement dégagé. À droite, un cavalier et deux jeunes hommes renversent Héliodore ; à gauche, Jules II observe.",
+      "lookEN": "The centre of the temple remains relatively open. On the right, a horseman and two young men overthrow Heliodorus; on the left, Julius II watches.",
+      "understand": "Raphaël dissocie le centre architectural du foyer dramatique. Le vide accentue la violence de l’irruption latérale.",
+      "understandEN": "Raphael separates the architectural centre from the dramatic focus. Empty space intensifies the sudden action at the side.",
+      "guidedSteps": [
+        {
+          "title": "La chute d’Héliodore",
+          "titleEN": "The fall of Heliodorus",
+          "text": "Laissez le centre vide derrière vous et suivez le cheval jusqu’au corps renversé.",
+          "textEN": "Move away from the open centre and follow the horse down to the fallen figure.",
+          "shapes": [
+            {
+              "type": "arrow",
+              "x1": 50,
+              "y1": 61,
+              "x2": 80,
+              "y2": 74,
+              "width": 2.5,
+              "color": "#ffba26",
+              "opacity": 0.94
+            },
+            {
+              "type": "ellipse",
+              "x1": 65,
+              "y1": 42,
+              "x2": 93,
+              "y2": 79,
+              "width": 2.5,
+              "color": "#00e9ff",
+              "opacity": 0.94
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "recit-expulsion",
+      "type": "libre",
+      "anchor": "recit-expulsion",
+      "title": "Pour aller plus loin — Héliodore chassé du Temple",
+      "titleEN": "Further reading — The Expulsion of Heliodorus",
+      "layout": "stacked",
+      "collapsible": "no",
+      "initialOpen": "no",
+      "blocks": [
+        {
+          "title": "Que se joue-t-il sous nos yeux ?",
+          "titleEN": "What is unfolding before our eyes?",
+          "text": "Dans le deuxième livre des Maccabées, Héliodore tente de saisir le trésor du Temple de Jérusalem et se heurte à une intervention divine.",
+          "textEN": "In the Second Book of Maccabees, Heliodorus attempts to seize the treasure of the Temple in Jerusalem and encounters divine intervention.",
+          "workId": "expulsion",
+          "image": "",
+          "detailCrop": {
+            "x": 0.53,
+            "y": 0.36,
+            "w": 0.43,
+            "h": 0.48,
+            "ratio": 1.3298934753661784,
+            "image": "images/chambres-raphael/expulsion.jpg"
+          },
+          "caption": "Détail · La chute d’Héliodore",
+          "captionEN": "Detail · The fall of Heliodorus"
+        }
+      ]
+    },
+    {
+      "id": "section-bolsena",
+      "type": "oeuvre",
+      "workId": "bolsena",
+      "title": "La Messe de Bolsena — Rendre le miracle tangible",
+      "titleEN": "The Mass at Bolsena — Making a miracle tangible",
+      "layout": "stacked",
+      "look": "Cherchez le prêtre à l’autel, puis le pape agenouillé en face. Observez les réactions contrastées des témoins.",
+      "lookEN": "Find the priest at the altar, then the kneeling pope opposite him. Observe the contrasting reactions of the witnesses.",
+      "understand": "La précision des portraits et des attitudes inscrit le miracle dans un monde crédible. La fenêtre sépare et relie les groupes.",
+      "understandEN": "Precise portraits and attitudes place the miracle in a credible world. The window separates and connects the groups.",
+      "guidedSteps": [
+        {
+          "title": "De part et d’autre de l’autel",
+          "titleEN": "Across the altar",
+          "text": "Les regards franchissent l’autel. Le prêtre et Jules II semblent proches malgré l’écart qui les sépare.",
+          "textEN": "The gazes cross the altar. The priest and Julius II seem close despite the gap between them.",
+          "shapes": [
+            {
+              "type": "arrow",
+              "x1": 37,
+              "y1": 35,
+              "x2": 49,
+              "y2": 43,
+              "width": 2.5,
+              "color": "#ffba26",
+              "opacity": 0.94
+            },
+            {
+              "type": "arrow",
+              "x1": 68,
+              "y1": 35,
+              "x2": 54,
+              "y2": 43,
+              "width": 2.5,
+              "color": "#ffba26",
+              "opacity": 0.94
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "recit-bolsena",
+      "type": "libre",
+      "anchor": "recit-bolsena",
+      "title": "Pour aller plus loin — La Messe de Bolsena",
+      "titleEN": "Further reading — The Mass at Bolsena",
+      "layout": "stacked",
+      "collapsible": "no",
+      "initialOpen": "no",
+      "blocks": [
+        {
+          "title": "Que se joue-t-il sous nos yeux ?",
+          "titleEN": "What is unfolding before our eyes?",
+          "text": "Selon la tradition, une hostie aurait saigné lors d’une messe célébrée à Bolsena en 1263, dissipant les doutes du prêtre. Jules II est introduit dans ce récit antérieur à son époque.",
+          "textEN": "According to tradition, a host bled during a Mass at Bolsena in 1263, dispelling the priest’s doubts. Julius II is inserted into a story predating him.",
+          "workId": "bolsena",
+          "image": "",
+          "detailCrop": {
+            "x": 0.26,
+            "y": 0.25,
+            "w": 0.51,
+            "h": 0.34,
+            "ratio": 1.332,
+            "image": "images/chambres-raphael/bolsena.jpg"
+          },
+          "caption": "Détail · De part et d’autre de l’autel",
+          "captionEN": "Detail · Across the altar"
+        }
+      ]
+    },
+    {
+      "id": "section-pierre",
+      "type": "oeuvre",
+      "workId": "pierre",
+      "title": "La Délivrance de saint Pierre — La lumière raconte",
+      "titleEN": "The Liberation of Saint Peter — Light tells the story",
+      "layout": "stacked",
+      "look": "Au centre, l’ange illumine la prison. À droite, il conduit Pierre dehors ; à gauche, les gardes s’agitent sous la lune et les torches.",
+      "lookEN": "At the centre, the angel illuminates the prison. On the right, he leads Peter out; on the left, guards stir under moonlight and torches.",
+      "understand": "Trois moments coexistent sur le même mur. Les sources lumineuses différencient les épisodes et guident le regard dans la nuit.",
+      "understandEN": "Three moments coexist on one wall. Light sources distinguish the episodes and guide the eye through the night.",
+      "guidedSteps": [
+        {
+          "title": "La lumière derrière les barreaux",
+          "titleEN": "Light behind the bars",
+          "text": "Lisez du centre vers la droite puis revenez à gauche. Où la lumière découpe-t-elle le mieux les silhouettes ?",
+          "textEN": "Read from the centre to the right, then return to the left. Where does the light outline the figures most clearly?",
+          "shapes": [
+            {
+              "type": "ellipse",
+              "x1": 37,
+              "y1": 34,
+              "x2": 59,
+              "y2": 60,
+              "width": 2.5,
+              "color": "#00e9ff",
+              "opacity": 0.94
+            },
+            {
+              "type": "ellipse",
+              "x1": 77,
+              "y1": 34,
+              "x2": 91,
+              "y2": 65,
+              "width": 2.5,
+              "color": "#00e9ff",
+              "opacity": 0.94
+            },
+            {
+              "type": "ellipse",
+              "x1": 15,
+              "y1": 36,
+              "x2": 26,
+              "y2": 53,
+              "width": 2.5,
+              "color": "#00e9ff",
+              "opacity": 0.94
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "recit-pierre",
+      "type": "libre",
+      "anchor": "recit-pierre",
+      "title": "Pour aller plus loin — La Délivrance de saint Pierre",
+      "titleEN": "Further reading — The Liberation of Saint Peter",
+      "layout": "stacked",
+      "collapsible": "no",
+      "initialOpen": "no",
+      "blocks": [
+        {
+          "title": "Que se joue-t-il sous nos yeux ?",
+          "titleEN": "What is unfolding before our eyes?",
+          "text": "Les Actes des Apôtres racontent que Pierre, emprisonné sur ordre d’Hérode, est libéré par un ange.",
+          "textEN": "The Acts of the Apostles recount how Peter, imprisoned on Herod’s orders, is freed by an angel.",
+          "workId": "pierre",
+          "image": "",
+          "detailCrop": {
+            "x": 0.33,
+            "y": 0.22,
+            "w": 0.34,
+            "h": 0.4,
+            "ratio": 1.3340006673340006,
+            "image": "images/chambres-raphael/pierre.jpg"
+          },
+          "caption": "Détail · La lumière derrière les barreaux",
+          "captionEN": "Detail · Light behind the bars"
+        }
+      ]
+    },
+    {
+      "id": "section-attila",
+      "type": "oeuvre",
+      "workId": "attila",
+      "title": "La Rencontre de Léon le Grand et d’Attila — Opposer deux attitudes",
+      "titleEN": "The Meeting of Leo the Great and Attila — Contrasting two attitudes",
+      "layout": "stacked",
+      "look": "Comparez le cortège pontifical à gauche avec les cavaliers agités à droite. Levez les yeux vers Pierre et Paul armés d’épées.",
+      "lookEN": "Compare the papal procession on the left with the agitated horsemen on the right. Look up at Peter and Paul holding swords.",
+      "understand": "Le contraste entre stabilité et agitation transforme une rencontre diplomatique en affirmation visuelle de l’autorité spirituelle.",
+      "understandEN": "The contrast between stability and agitation turns a diplomatic encounter into a visual assertion of spiritual authority.",
+      "guidedSteps": [
+        {
+          "title": "Les apôtres dans le ciel",
+          "titleEN": "The apostles in the sky",
+          "text": "Au-dessus des cavaliers, les deux épées donnent une direction au regard.",
+          "textEN": "Above the riders, the two swords guide the eye.",
+          "shapes": [
+            {
+              "type": "arrow",
+              "x1": 58,
+              "y1": 55,
+              "x2": 38,
+              "y2": 26,
+              "width": 2.5,
+              "color": "#ffba26",
+              "opacity": 0.94
+            },
+            {
+              "type": "ellipse",
+              "x1": 22,
+              "y1": 15,
+              "x2": 51,
+              "y2": 39,
+              "width": 2.5,
+              "color": "#00e9ff",
+              "opacity": 0.94
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "recit-attila",
+      "type": "libre",
+      "anchor": "recit-attila",
+      "title": "Pour aller plus loin — La Rencontre de Léon le Grand et d’Attila",
+      "titleEN": "Further reading — The Meeting of Leo the Great and Attila",
+      "layout": "stacked",
+      "collapsible": "no",
+      "initialOpen": "no",
+      "blocks": [
+        {
+          "title": "Que se joue-t-il sous nos yeux ?",
+          "titleEN": "What is unfolding before our eyes?",
+          "text": "En 452, Léon Ier rencontre Attila. L’apparition des apôtres relève de la tradition légendaire ; la fresque donne au pape les traits de Léon X.",
+          "textEN": "In 452 Leo I met Attila. The appearance of the apostles belongs to legendary tradition; the fresco gives the pope the features of Leo X.",
+          "workId": "attila",
+          "image": "",
+          "detailCrop": {
+            "x": 0.17,
+            "y": 0.12,
+            "w": 0.45,
+            "h": 0.33,
+            "ratio": 1.3323343323343324,
+            "image": "images/chambres-raphael/attila.jpg"
+          },
+          "caption": "Détail · Les apôtres dans le ciel",
+          "captionEN": "Detail · The apostles in the sky"
+        }
+      ]
+    },
+    {
+      "id": "borgo",
+      "type": "libre",
+      "anchor": "borgo",
+      "title": "La Chambre de l’Incendie du Borgo — 1514–1517",
+      "titleEN": "Room of the Fire in the Borgo — 1514–1517",
+      "layout": "stacked",
+      "collapsible": "no",
+      "initialOpen": "no",
+      "blocks": [
+        {
+          "title": "Lire la salle",
+          "titleEN": "Reading the room",
+          "text": "Sous Léon X, les épisodes de papes portant le nom de Léon construisent une mémoire pontificale. La voûte antérieure du Pérugin est conservée.",
+          "textEN": "Under Leo X, episodes involving popes named Leo construct a papal memory. Perugino’s earlier ceiling is retained.",
+          "workId": "vue-borgo",
+          "image": "",
+          "caption": "Vue générale — Incendie du Borgo · 0ro1 · CC BY-SA 3.0",
+          "captionEN": "General view — Fire in the Borgo · 0ro1 · CC BY-SA 3.0"
+        },
+        {
+          "title": "Voûte — Incendie du Borgo",
+          "titleEN": "Ceiling — Fire in the Borgo",
+          "text": "Jules II commande cette voûte au Pérugin en 1508. Suivez les quatre cadres circulaires avant de redescendre vers les murs peints sous Léon X.",
+          "textEN": "Julius II commissioned this ceiling from Perugino in 1508. Follow the four circular frames before looking down at the walls painted under Leo X.",
+          "workId": "voute-borgo",
+          "image": "",
+          "guidedSteps": [
+            {
+              "title": "Structure de la voûte",
+              "titleEN": "Ceiling design",
+              "text": "Ici, quatre grands cercles se resserrent autour d’un petit médaillon.",
+              "textEN": "Here four large circles cluster around a small roundel.",
+              "shapes": [
+                {
+                  "type": "ellipse",
+                  "x1": 36,
+                  "y1": 4,
+                  "x2": 63,
+                  "y2": 36,
+                  "width": 2.5,
+                  "color": "#00e9ff",
+                  "opacity": 0.94
+                },
+                {
+                  "type": "ellipse",
+                  "x1": 36,
+                  "y1": 63,
+                  "x2": 63,
+                  "y2": 96,
+                  "width": 2.5,
+                  "color": "#00e9ff",
+                  "opacity": 0.94
+                },
+                {
+                  "type": "ellipse",
+                  "x1": 11,
+                  "y1": 32,
+                  "x2": 37,
+                  "y2": 65,
+                  "width": 2.5,
+                  "color": "#00e9ff",
+                  "opacity": 0.94
+                },
+                {
+                  "type": "ellipse",
+                  "x1": 62,
+                  "y1": 32,
+                  "x2": 88,
+                  "y2": 65,
+                  "width": 2.5,
+                  "color": "#00e9ff",
+                  "opacity": 0.94
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "section-incendie",
+      "type": "oeuvre",
+      "workId": "incendie",
+      "title": "L’Incendie du Borgo — Le corps devient récit",
+      "titleEN": "The Fire in the Borgo — The body becomes narrative",
+      "layout": "stacked",
+      "look": "Au premier plan, repérez l’homme portant un vieillard, la femme tendant un enfant et les figures qui fuient. Le pape apparaît au loin.",
+      "lookEN": "In the foreground, find the man carrying an elderly figure, the woman holding out a child and the fleeing figures. The pope appears in the distance.",
+      "understand": "Les corps monumentaux rendent le danger sensible avant même que le spectateur identifie le miracle. Le groupe du vieillard évoque Énée portant Anchise.",
+      "understandEN": "Monumental bodies make danger palpable before the viewer identifies the miracle. The elderly man’s group recalls Aeneas carrying Anchises.",
+      "guidedSteps": [
+        {
+          "title": "Porter le vieillard",
+          "titleEN": "Carrying the old man",
+          "text": "Comparez le poids du groupe à gauche à la petite silhouette qui bénit la foule au loin.",
+          "textEN": "Compare the weight of the group on the left with the tiny figure blessing the crowd in the distance.",
+          "shapes": [
+            {
+              "type": "ellipse",
+              "x1": 7,
+              "y1": 50,
+              "x2": 29,
+              "y2": 92,
+              "width": 2.5,
+              "color": "#00e9ff",
+              "opacity": 0.94
+            },
+            {
+              "type": "arrow",
+              "x1": 43,
+              "y1": 75,
+              "x2": 58,
+              "y2": 37,
+              "width": 2.5,
+              "color": "#ffba26",
+              "opacity": 0.94
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "recit-incendie",
+      "type": "libre",
+      "anchor": "recit-incendie",
+      "title": "Pour aller plus loin — L’Incendie du Borgo",
+      "titleEN": "Further reading — The Fire in the Borgo",
+      "layout": "stacked",
+      "collapsible": "no",
+      "initialOpen": "no",
+      "blocks": [
+        {
+          "title": "Que se joue-t-il sous nos yeux ?",
+          "titleEN": "What is unfolding before our eyes?",
+          "text": "Selon le récit pontifical, Léon IV aurait arrêté un incendie du quartier du Borgo en 847 par sa bénédiction.",
+          "textEN": "According to the papal account, Leo IV stopped a fire in the Borgo district in 847 through his blessing.",
+          "workId": "incendie",
+          "image": "",
+          "detailCrop": {
+            "x": 0.05,
+            "y": 0.4,
+            "w": 0.33,
+            "h": 0.54,
+            "ratio": 1.3307794803464357,
+            "image": "images/chambres-raphael/incendie.jpg"
+          },
+          "caption": "Détail · Porter le vieillard",
+          "captionEN": "Detail · Carrying the old man"
+        }
+      ]
+    },
+    {
+      "id": "section-ostie",
+      "type": "oeuvre",
+      "workId": "ostie",
+      "title": "La Bataille d’Ostie — Montrer la victoire par ses conséquences",
+      "titleEN": "The Battle of Ostia — Showing victory through its consequences",
+      "layout": "stacked",
+      "look": "Observez le pape assis à gauche, les prisonniers conduits devant lui et les navires au loin.",
+      "lookEN": "Observe the seated pope on the left, prisoners brought before him and ships in the distance.",
+      "understand": "Le premier plan donne la priorité aux conséquences de la bataille plutôt qu’au seul combat naval.",
+      "understandEN": "The foreground prioritises the consequences of battle rather than naval combat alone.",
+      "guidedSteps": [
+        {
+          "title": "Les captifs au premier plan",
+          "titleEN": "Captives in the foreground",
+          "text": "Remontez la file des prisonniers vers le pape. La bataille navale tient dans la bande supérieure.",
+          "textEN": "Follow the line of prisoners towards the pope. The naval battle fills only the upper strip.",
+          "shapes": [
+            {
+              "type": "arrow",
+              "x1": 83,
+              "y1": 63,
+              "x2": 23,
+              "y2": 56,
+              "width": 2.5,
+              "color": "#ffba26",
+              "opacity": 0.94
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "recit-ostie",
+      "type": "libre",
+      "anchor": "recit-ostie",
+      "title": "Pour aller plus loin — La Bataille d’Ostie",
+      "titleEN": "Further reading — The Battle of Ostia",
+      "layout": "stacked",
+      "collapsible": "no",
+      "initialOpen": "no",
+      "blocks": [
+        {
+          "title": "Que se joue-t-il sous nos yeux ?",
+          "titleEN": "What is unfolding before our eyes?",
+          "text": "En 849, une coalition de forces maritimes italiennes repousse une flotte musulmane près d’Ostie. Le décor célèbre la protection de Rome sous Léon IV.",
+          "textEN": "In 849, a coalition of Italian maritime forces repelled a Muslim fleet near Ostia. The decoration celebrates Rome’s protection under Leo IV.",
+          "workId": "ostie",
+          "image": "",
+          "detailCrop": {
+            "x": 0.29,
+            "y": 0.42,
+            "w": 0.6,
+            "h": 0.39,
+            "ratio": 1.3332222592469176,
+            "image": "images/chambres-raphael/ostie.jpg"
+          },
+          "caption": "Détail · Les captifs au premier plan",
+          "captionEN": "Detail · Captives in the foreground"
+        }
+      ]
+    },
+    {
+      "id": "section-charlemagne",
+      "type": "oeuvre",
+      "workId": "charlemagne",
+      "title": "Le Couronnement de Charlemagne — Mettre en scène un rituel",
+      "titleEN": "The Coronation of Charlemagne — Staging a ritual",
+      "layout": "stacked",
+      "look": "Repérez le souverain agenouillé, le pape et les rangées de témoins dans l’espace de la basilique.",
+      "lookEN": "Find the kneeling ruler, the pope and the rows of witnesses within the basilica.",
+      "understand": "L’architecture et les positions hiérarchisées rendent visible la relation entre autorité impériale et pontificale.",
+      "understandEN": "Architecture and hierarchical positions make the relationship between imperial and papal authority visible.",
+      "guidedSteps": [
+        {
+          "title": "Le couronnement",
+          "titleEN": "The coronation",
+          "text": "Suivez les rangées de témoins jusqu’à l’espace réservé au souverain et au pape.",
+          "textEN": "Follow the rows of witnesses to the space reserved for the ruler and the pope.",
+          "shapes": [
+            {
+              "type": "ellipse",
+              "x1": 45,
+              "y1": 29,
+              "x2": 72,
+              "y2": 61,
+              "width": 2.5,
+              "color": "#00e9ff",
+              "opacity": 0.94
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "recit-charlemagne",
+      "type": "libre",
+      "anchor": "recit-charlemagne",
+      "title": "Pour aller plus loin — Le Couronnement de Charlemagne",
+      "titleEN": "Further reading — The Coronation of Charlemagne",
+      "layout": "stacked",
+      "collapsible": "no",
+      "initialOpen": "no",
+      "blocks": [
+        {
+          "title": "Que se joue-t-il sous nos yeux ?",
+          "titleEN": "What is unfolding before our eyes?",
+          "text": "À Noël 800, Léon III couronne Charlemagne empereur à Rome. La fresque transpose cet événement dans les préoccupations politiques du XVIe siècle.",
+          "textEN": "On Christmas Day 800, Leo III crowned Charlemagne emperor in Rome. The fresco reframes the event through sixteenth-century political concerns.",
+          "workId": "charlemagne",
+          "image": "",
+          "detailCrop": {
+            "x": 0.36,
+            "y": 0.23,
+            "w": 0.43,
+            "h": 0.49,
+            "ratio": 1.3344459279038718,
+            "image": "images/chambres-raphael/charlemagne.jpg"
+          },
+          "caption": "Détail · Le couronnement",
+          "captionEN": "Detail · The coronation"
+        }
+      ]
+    },
+    {
+      "id": "section-serment",
+      "type": "oeuvre",
+      "workId": "serment",
+      "title": "Le Serment de Léon III — Organiser les témoins",
+      "titleEN": "The Oath of Leo III — Organising witnesses",
+      "layout": "stacked",
+      "look": "Suivez les regards et les gestes des dignitaires vers le pape qui prête serment.",
+      "lookEN": "Follow the dignitaries’ gazes and gestures towards the pope taking his oath.",
+      "understand": "La disposition cérémonielle transforme un acte juridique en spectacle public de légitimité.",
+      "understandEN": "The ceremonial arrangement turns a legal act into a public spectacle of legitimacy.",
+      "guidedSteps": [
+        {
+          "title": "Le serment au-dessus de la baie",
+          "titleEN": "The oath above the opening",
+          "text": "Les deux groupes latéraux ramènent le regard au-dessus de l’ouverture réelle.",
+          "textEN": "The groups on either side draw the eye back above the actual opening.",
+          "shapes": [
+            {
+              "type": "arrow",
+              "x1": 19,
+              "y1": 41,
+              "x2": 46,
+              "y2": 32,
+              "width": 2.5,
+              "color": "#ffba26",
+              "opacity": 0.94
+            },
+            {
+              "type": "arrow",
+              "x1": 81,
+              "y1": 42,
+              "x2": 56,
+              "y2": 32,
+              "width": 2.5,
+              "color": "#ffba26",
+              "opacity": 0.94
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "recit-serment",
+      "type": "libre",
+      "anchor": "recit-serment",
+      "title": "Pour aller plus loin — Le Serment de Léon III",
+      "titleEN": "Further reading — The Oath of Leo III",
+      "layout": "stacked",
+      "collapsible": "no",
+      "initialOpen": "no",
+      "blocks": [
+        {
+          "title": "Que se joue-t-il sous nos yeux ?",
+          "titleEN": "What is unfolding before our eyes?",
+          "text": "En 800, Léon III prête un serment de purification face aux accusations portées contre lui. Le programme insiste sur le statut particulier de l’autorité pontificale.",
+          "textEN": "In 800, Leo III swore an oath of purgation in response to accusations against him. The programme emphasises the special status of papal authority.",
+          "workId": "serment",
+          "image": "",
+          "detailCrop": {
+            "x": 0.28,
+            "y": 0.12,
+            "w": 0.43,
+            "h": 0.46,
+            "ratio": 1.3332222592469176,
+            "image": "images/chambres-raphael/serment.jpg"
+          },
+          "caption": "Détail · Le serment au-dessus de la baie",
+          "captionEN": "Detail · The oath above the opening"
+        }
+      ]
+    },
+    {
+      "id": "constantin",
+      "type": "libre",
+      "anchor": "constantin",
+      "title": "La Salle de Constantin — vers 1517–1524",
+      "titleEN": "Hall of Constantine — vers 1517–1524",
+      "layout": "stacked",
+      "collapsible": "no",
+      "initialOpen": "no",
+      "blocks": [
+        {
+          "title": "Lire la salle",
+          "titleEN": "Reading the room",
+          "text": "Conçue pour les grandes cérémonies, la salle est achevée par les collaborateurs de Raphaël après sa mort. Le décor mural évoque des tapisseries monumentales ; le plafond visible appartient à une campagne ultérieure.",
+          "textEN": "Designed for major ceremonies, the hall was completed by Raphael’s collaborators after his death. The wall decoration evokes monumental tapestries; the visible ceiling belongs to a later campaign.",
+          "workId": "vue-constantin",
+          "image": "",
+          "caption": "Vue générale — Constantin · 0ro1 · CC BY-SA 3.0",
+          "captionEN": "General view — Constantine · 0ro1 · CC BY-SA 3.0"
+        },
+        {
+          "title": "Voûte — Constantin",
+          "titleEN": "Ceiling — Constantine",
+          "text": "De 1582 à 1585, Tommaso Laureti peint cette voûte. Dans le Triomphe du christianisme sur le paganisme, les lignes du pavement conduisent vers le crucifix.",
+          "textEN": "Tommaso Laureti painted this ceiling between 1582 and 1585. In the Triumph of Christianity over Paganism, the lines of the pavement lead towards the crucifix.",
+          "workId": "voute-constantin",
+          "image": "",
+          "guidedSteps": [
+            {
+              "title": "Structure de la voûte",
+              "titleEN": "Ceiling design",
+              "text": "Suivez le pavement du premier plan vers le fond de l’architecture feinte.",
+              "textEN": "Follow the pavement from the foreground into the painted architecture.",
+              "shapes": [
+                {
+                  "type": "line",
+                  "x1": 28,
+                  "y1": 64,
+                  "x2": 50,
+                  "y2": 48,
+                  "width": 2.5,
+                  "color": "#ffba26",
+                  "opacity": 0.94
+                },
+                {
+                  "type": "line",
+                  "x1": 72,
+                  "y1": 64,
+                  "x2": 50,
+                  "y2": 48,
+                  "width": 2.5,
+                  "color": "#ffba26",
+                  "opacity": 0.94
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "section-vision",
+      "type": "oeuvre",
+      "workId": "vision",
+      "title": "La Vision de la Croix — Faire regarder vers le ciel",
+      "titleEN": "The Vision of the Cross — Directing eyes towards the sky",
+      "layout": "stacked",
+      "look": "Suivez les gestes de Constantin et des soldats vers le signe céleste au-dessus du camp.",
+      "lookEN": "Follow the gestures of Constantine and the soldiers towards the celestial sign above the camp.",
+      "understand": "Les regards et les bras construisent une diagonale qui relie le monde militaire à une apparition.",
+      "understandEN": "Gazes and arms form a diagonal linking the military world to an apparition.",
+      "guidedSteps": [
+        {
+          "title": "Le signe dans le ciel",
+          "titleEN": "The sign in the sky",
+          "text": "Passez de la main tendue de Constantin au signe rouge sur fond clair.",
+          "textEN": "Move from Constantine’s outstretched hand to the red sign against the pale sky.",
+          "shapes": [
+            {
+              "type": "arrow",
+              "x1": 42,
+              "y1": 43,
+              "x2": 51,
+              "y2": 29,
+              "width": 2.5,
+              "color": "#ffba26",
+              "opacity": 0.94
+            },
+            {
+              "type": "ellipse",
+              "x1": 45,
+              "y1": 22,
+              "x2": 58,
+              "y2": 36,
+              "width": 2.5,
+              "color": "#00e9ff",
+              "opacity": 0.94
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "recit-vision",
+      "type": "libre",
+      "anchor": "recit-vision",
+      "title": "Pour aller plus loin — La Vision de la Croix",
+      "titleEN": "Further reading — The Vision of the Cross",
+      "layout": "stacked",
+      "collapsible": "no",
+      "initialOpen": "no",
+      "blocks": [
+        {
+          "title": "Que se joue-t-il sous nos yeux ?",
+          "titleEN": "What is unfolding before our eyes?",
+          "text": "Les traditions chrétiennes rapportent un signe divin associé à la victoire de Constantin sur Maxence en 312 ; les récits anciens divergent sur ses circonstances.",
+          "textEN": "Christian traditions describe a divine sign associated with Constantine’s victory over Maxentius in 312; ancient accounts differ on its circumstances.",
+          "workId": "vision",
+          "image": "",
+          "detailCrop": {
+            "x": 0.29,
+            "y": 0.17,
+            "w": 0.42,
+            "h": 0.48,
+            "ratio": 1.544998068752414,
+            "image": "images/chambres-raphael/vision.jpg"
+          },
+          "caption": "Détail · Le signe dans le ciel",
+          "captionEN": "Detail · The sign in the sky"
+        }
+      ]
+    },
+    {
+      "id": "section-milvius",
+      "type": "oeuvre",
+      "workId": "milvius",
+      "title": "La Bataille du pont Milvius — Organiser une foule en mouvement",
+      "titleEN": "The Battle of the Milvian Bridge — Organising a moving crowd",
+      "layout": "stacked",
+      "look": "Repérez Constantin à cheval, les combattants et les figures entraînées vers le fleuve.",
+      "lookEN": "Find Constantine on horseback, the combatants and the figures swept towards the river.",
+      "understand": "Les chevauchements et les directions opposées produisent une impression de tumulte, tandis que le souverain fournit un repère dans la foule.",
+      "understandEN": "Overlapping figures and opposing directions create turmoil, while the ruler provides a focal point in the crowd.",
+      "guidedSteps": [
+        {
+          "title": "Le cheval blanc",
+          "titleEN": "The white horse",
+          "text": "Du cheval clair, descendez vers les hommes dans l’eau à droite. Le mouvement change de direction.",
+          "textEN": "From the pale horse, look down towards the men in the water on the right. The movement changes direction.",
+          "shapes": [
+            {
+              "type": "ellipse",
+              "x1": 42,
+              "y1": 40,
+              "x2": 63,
+              "y2": 68,
+              "width": 2.5,
+              "color": "#00e9ff",
+              "opacity": 0.94
+            },
+            {
+              "type": "arrow",
+              "x1": 61,
+              "y1": 51,
+              "x2": 82,
+              "y2": 73,
+              "width": 2.5,
+              "color": "#ffba26",
+              "opacity": 0.94
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "recit-milvius",
+      "type": "libre",
+      "anchor": "recit-milvius",
+      "title": "Pour aller plus loin — La Bataille du pont Milvius",
+      "titleEN": "Further reading — The Battle of the Milvian Bridge",
+      "layout": "stacked",
+      "collapsible": "no",
+      "initialOpen": "no",
+      "blocks": [
+        {
+          "title": "Que se joue-t-il sous nos yeux ?",
+          "titleEN": "What is unfolding before our eyes?",
+          "text": "La victoire de Constantin sur Maxence en 312 marque un tournant politique. La composition est réalisée par l’atelier de Raphaël, notamment Giulio Romano.",
+          "textEN": "Constantine’s victory over Maxentius in 312 marks a political turning point. The composition was executed by Raphael’s workshop, notably Giulio Romano.",
+          "workId": "milvius",
+          "image": "",
+          "detailCrop": {
+            "x": 0.32,
+            "y": 0.33,
+            "w": 0.38,
+            "h": 0.4,
+            "ratio": 1.536304264310411,
+            "image": "images/chambres-raphael/milvius.jpg"
+          },
+          "caption": "Détail · Le cheval blanc",
+          "captionEN": "Detail · The white horse"
+        }
+      ]
+    },
+    {
+      "id": "section-bapteme",
+      "type": "oeuvre",
+      "workId": "bapteme",
+      "title": "Le Baptême de Constantin — Centrer le regard sur un rite",
+      "titleEN": "The Baptism of Constantine — Focusing attention on a rite",
+      "layout": "stacked",
+      "look": "Repérez la cuve baptismale et le souverain agenouillé. Les figures et l’architecture encadrent le geste du baptême.",
+      "lookEN": "Find the baptismal font and the kneeling ruler. Figures and architecture frame the baptismal gesture.",
+      "understand": "Le dispositif spatial donne au rite une solennité publique et fait du corps impérial le centre de la cérémonie.",
+      "understandEN": "The spatial arrangement gives the rite public solemnity and makes the imperial body the centre of the ceremony.",
+      "guidedSteps": [
+        {
+          "title": "L’empereur à genoux",
+          "titleEN": "The emperor kneeling",
+          "text": "Les colonnes verticales font ressortir la posture agenouillée du souverain.",
+          "textEN": "The upright columns emphasise the ruler’s kneeling posture.",
+          "shapes": [
+            {
+              "type": "ellipse",
+              "x1": 40,
+              "y1": 54,
+              "x2": 59,
+              "y2": 91,
+              "width": 2.5,
+              "color": "#00e9ff",
+              "opacity": 0.94
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "recit-bapteme",
+      "type": "libre",
+      "anchor": "recit-bapteme",
+      "title": "Pour aller plus loin — Le Baptême de Constantin",
+      "titleEN": "Further reading — The Baptism of Constantine",
+      "layout": "stacked",
+      "collapsible": "no",
+      "initialOpen": "no",
+      "blocks": [
+        {
+          "title": "Que se joue-t-il sous nos yeux ?",
+          "titleEN": "What is unfolding before our eyes?",
+          "text": "La fresque suit la légende du baptême par Sylvestre à Rome. Historiquement, Constantin est baptisé peu avant sa mort en 337, près de Nicomédie.",
+          "textEN": "The fresco follows the legend of baptism by Sylvester in Rome. Historically, Constantine was baptised shortly before his death in 337, near Nicomedia.",
+          "workId": "bapteme",
+          "image": "",
+          "detailCrop": {
+            "x": 0.32,
+            "y": 0.48,
+            "w": 0.34,
+            "h": 0.44,
+            "ratio": 1.540686463555727,
+            "image": "images/chambres-raphael/bapteme.jpg"
+          },
+          "caption": "Détail · L’empereur à genoux",
+          "captionEN": "Detail · The emperor kneeling"
+        }
+      ]
+    },
+    {
+      "id": "section-donation",
+      "type": "oeuvre",
+      "workId": "donation",
+      "title": "La Donation de Constantin — Visualiser un transfert de pouvoir",
+      "titleEN": "The Donation of Constantine — Visualising a transfer of power",
+      "layout": "stacked",
+      "look": "Cherchez le geste de remise au pape et les témoins disposés dans la basilique.",
+      "lookEN": "Find the gesture of presentation to the pope and the witnesses arranged within the basilica.",
+      "understand": "La cérémonie donne une apparence concrète à une revendication politique abstraite.",
+      "understandEN": "The ceremony gives concrete appearance to an abstract political claim.",
+      "guidedSteps": [
+        {
+          "title": "La remise de la statuette",
+          "titleEN": "Presenting the statuette",
+          "text": "Cherchez la petite statuette dorée offerte au pape. Elle représente Rome.",
+          "textEN": "Look for the small golden statuette offered to the pope. It represents Rome.",
+          "shapes": [
+            {
+              "type": "ellipse",
+              "x1": 28,
+              "y1": 48,
+              "x2": 48,
+              "y2": 69,
+              "width": 2.5,
+              "color": "#00e9ff",
+              "opacity": 0.94
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "recit-donation",
+      "type": "libre",
+      "anchor": "recit-donation",
+      "title": "Pour aller plus loin — La Donation de Constantin",
+      "titleEN": "Further reading — The Donation of Constantine",
+      "layout": "stacked",
+      "collapsible": "no",
+      "initialOpen": "no",
+      "blocks": [
+        {
+          "title": "Que se joue-t-il sous nos yeux ?",
+          "titleEN": "What is unfolding before our eyes?",
+          "text": "La Donation de Constantin est un faux document médiéval attribuant au pape des privilèges impériaux. Lorenzo Valla en démontre la fausseté au XVe siècle. La fresque représente la tradition, non un fait établi.",
+          "textEN": "The Donation of Constantine is a forged medieval document granting imperial privileges to the pope. Lorenzo Valla demonstrated its falsity in the fifteenth century. The fresco depicts the tradition, not an established event.",
+          "workId": "donation",
+          "image": "",
+          "detailCrop": {
+            "x": 0.24,
+            "y": 0.43,
+            "w": 0.31,
+            "h": 0.3,
+            "ratio": 1.536716647443291,
+            "image": "images/chambres-raphael/donation.jpg"
+          },
+          "caption": "Détail · La remise de la statuette",
+          "captionEN": "Detail · Presenting the statuette"
+        }
+      ]
+    },
+    {
+      "id": "comparaisons",
+      "type": "libre",
+      "anchor": "comparaisons",
+      "title": "Regards croisés",
+      "titleEN": "Comparative perspectives",
+      "layout": "stacked",
+      "collapsible": "no",
+      "initialOpen": "no",
+      "blocks": [
+        {
+          "title": "Du centre au décentrement",
+          "titleEN": "From centre to off-centre",
+          "text": "Comparez l’École d’Athènes et Héliodore : dans la première, les lignes conduisent vers les philosophes ; dans la seconde, l’action se déplace vers le bord.",
+          "textEN": "Compare the School of Athens and Heliodorus: in the former, lines lead towards the philosophers; in the latter, action shifts to the edge.",
+          "workId": "",
+          "image": ""
+        },
+        {
+          "title": "Raphaël et Michel-Ange",
+          "titleEN": "Raphael and Michelangelo",
+          "text": "Comparez les corps de l’Incendie du Borgo aux figures de la voûte de la Sixtine. La musculature et les torsions servent ici à raconter une urgence collective.",
+          "textEN": "Compare the bodies in the Fire in the Borgo with figures on the Sistine ceiling. Musculature and twisting poses here convey a collective emergency.",
+          "workId": "",
+          "image": ""
+        },
+        {
+          "title": "Architecture réelle et fictive",
+          "titleEN": "Real and fictive architecture",
+          "text": "Comparez les fenêtres du Parnasse et de la Délivrance : l’une structure une montagne, l’autre divise les moments du récit.",
+          "textEN": "Compare the windows of Parnassus and the Liberation: one structures a mountain, the other divides narrative moments.",
+          "workId": "",
+          "image": ""
+        }
+      ]
+    },
+    {
+      "id": "observation",
+      "type": "libre",
+      "anchor": "observation",
+      "title": "À vous de regarder",
+      "titleEN": "Your turn to look",
+      "layout": "stacked",
+      "collapsible": "no",
+      "initialOpen": "no",
+      "blocks": [
+        {
+          "title": "Où convergent les lignes ?",
+          "titleEN": "Where do the lines converge?",
+          "text": "Dans l’École d’Athènes, prolongez mentalement les lignes de profondeur : elles conduisent vers le groupe central.",
+          "textEN": "In the School of Athens, mentally extend the receding lines: they lead towards the central group.",
+          "workId": "",
+          "image": ""
+        },
+        {
+          "title": "Combien de moments ?",
+          "titleEN": "How many moments?",
+          "text": "Dans la Délivrance de saint Pierre, retrouvez les trois épisodes distincts : l’ange dans la prison, la sortie et les gardes alertés.",
+          "textEN": "In the Liberation of Saint Peter, find three distinct episodes: the angel in prison, the escape and the alerted guards.",
+          "workId": "",
+          "image": ""
+        },
+        {
+          "title": "Histoire ou légende ?",
+          "titleEN": "History or legend?",
+          "text": "Comparez le Baptême et la Donation de Constantin : les images célèbrent des traditions dont il faut distinguer la réalité historique.",
+          "textEN": "Compare the Baptism and Donation of Constantine: the images celebrate traditions that must be distinguished from historical reality.",
+          "workId": "",
+          "image": ""
+        }
+      ]
+    }
+  ],
+  "medallions": [],
+  "recognize": [],
+  "quiz": {
+    "enabled": false
+  },
+  "artistLinks": [
+    {
+      "title": "Raphaël",
+      "titleEN": "Raphael",
+      "description": "Découvrir le peintre.",
+      "descriptionEN": "Discover the painter.",
+      "url": "raphael.html"
+    }
+  ],
+  "resources": [],
+  "appearance": {
+    "mainColor": "#87633e",
+    "secondaryColor": "#34312F",
+    "pageBackground": "#F5F2ED",
+    "understandBackground": "#E7E1D7",
+    "understandAccent": "#87633e",
+    "workLayout": "stacked",
+    "font": "Tahoma",
+    "bannerStyle": "light",
+    "showPortrait": false,
+    "headingColor": "#34312F",
+    "titleColor": "#34312F",
+    "introColor": "#34312F",
+    "portraitStyle": "classic",
+    "compactHero": true,
+    "sectionNavigation": "yes"
+  },
+  "publication": {
+    "artists": "none",
+    "paths": "none",
+    "news": "none",
+    "sitemap": "auto"
+  }
+}
