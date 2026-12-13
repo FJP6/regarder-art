@@ -1,0 +1,35 @@
+name: Périmètre des ateliers
+on:
+  pull_request:
+    types: [opened, synchronize, reopened, labeled, unlabeled, edited]
+permissions:
+  contents: read
+jobs:
+  verifier:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+          filter: blob:none
+          ref: ${{ github.event.pull_request.head.sha }}
+      - name: Vérifier avec les règles de la branche cible
+        env:
+          BRANCHE: ${{ github.head_ref }}
+          MAINTENANCE: ${{ contains(github.event.pull_request.labels.*.name, 'maintenance-site') }}
+          BASE: ${{ github.event.pull_request.base.sha }}
+        run: |
+          set -eu
+          base=$(git merge-base "$BASE" HEAD)
+          if [[ "$BRANCHE" =~ ^atelier/([a-z]+)/([a-z0-9-]+)$ ]]; then
+            atelier=${BASH_REMATCH[1]}
+            projet=${BASH_REMATCH[2]}
+            git show "$BASE:controle/verifier.py" > "$RUNNER_TEMP/verifier.py"
+            git show "$BASE:controle/perimetres.json" > "$RUNNER_TEMP/perimetres.json"
+            python3 -I "$RUNNER_TEMP/verifier.py" "$atelier" "$projet" --base "$base"
+          elif [[ "$BRANCHE" != atelier/* && "$MAINTENANCE" == true ]]; then
+            echo "Maintenance du site hors atelier, soumise à revue distincte."
+          else
+            echo "Branche attendue atelier/<atelier>/<projet>. Maintenance à valider séparément."
+            exit 1
+          fi

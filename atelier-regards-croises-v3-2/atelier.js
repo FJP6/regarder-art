@@ -92,7 +92,32 @@ let body=`${nav}<section class="hero" style="--accent:${esc(data.accent)}"><p>${
 return (head+body).replaceAll('<\\/script>','</script>')}
 // ZIP writer (STORE) for offline browsers, without external dependencies.
 function crc32(buf){let c=~0;for(let b of buf){c^=b;for(let k=0;k<8;k++)c=c&1?(c>>>1)^0xedb88320:c>>>1}return(~c)>>>0}
-function packZIP(entries){let enc=new TextEncoder(),local=[],central=[],offset=0;let u16=(a,v)=>{a.push(v&255,(v>>>8)&255)},u32=(a,v)=>{u16(a,v&65535);u16(a,v>>>16)};for(let [name,bytes] of entries){let n=enc.encode(name),crc=crc32(bytes),l=[];u32(l,0x04034b50);u16(l,20);u16(l,0x800);u16(l,0);u16(l,0);u16(l,0);u32(l,crc);u32(l,bytes.length);u32(l,bytes.length);u16(l,n.length);u16(l,0);local.push(new Uint8Array(l),n,bytes);let c=[];u32(c,0x02014b50);u16(c,20);u16(c,20);u16(c,0x800);u16(c,0);u16(c,0);u16(c,0);u32(c,crc);u32(c,bytes.length);u32(c,bytes.length);u16(c,n.length);u16(c,0);u16(c,0);u16(c,0);u16(c,0);u32(c,0);u32(c,offset);central.push(new Uint8Array(c),n);offset+=l.length+n.length+bytes.length}let clen=central.reduce((a,b)=>a+b.length,0),end=[];u32(end,0x06054b50);u16(end,0);u16(end,0);u16(end,entries.length);u16(end,entries.length);u32(end,clen);u32(end,offset);u16(end,0);return new Blob([...local,...central,new Uint8Array(end)],{type:'application/zip'})}
+
+function verifierExport(entries){
+ const slug=slugify(data.slug||data.title_fr), pages=new Set([slug]), atelier='regards';
+ const projets=["la-joconde", "halloween"];
+ const sections=[];
+ if(!/^[a-z0-9]+(?:-[a-z0-9]+)*$/.test(slug) ||
+    (!projets.includes(slug) && (["toulouse-lautrec-complement", "toulouse-lautrec", "ressources", "botticelli", "lieux", "albi-en-images-complement", "cathedrale-complement", "bellini", "parcours-peinture", "antonello-de-messine", "alberti", "parcours", "a-propos", "ghirlandaio", "carnets-de-visite", "cimabue", "mantegna", "verrocchio", "donatello", "parcours-sculpture", "atelier-artistes-charte-2026-zoom-cadrage", "albi", "cathedrale", "artistes", "brunelleschi", "fra-angelico", "parcours-sciences", "halloween", "regards-croises", "guide-navigation", "parcours-architecture", "nouveautes", "parcours-corps", "leonard-de-vinci", "contact", "chapelle-sixtine", "albi-en-images", "parcours-homme", "raphael", "la-joconde", "parcours-homme-en", "michel-ange", "parcours-sciences-en", "giotto", "hors-parcours", "uccello", "piero-della-francesca", "index", "atelier-carnets-V3-4", "masaccio", "parcours-figures", "credits", "fra-filippo-lippi", "google51d4c2f9fdfa4827", "atelier-dossiers-chapelle-sixtine-reperes-V6-2", "parcours-antiquite", "filippino-lippi", "Donatello", "perugin"].includes(slug)||/^(atelier|recit|parcours|decouverte)-/.test(slug))))
+   throw Error('Identifiant hors périmètre : '+slug);
+ if(atelier==='carnets') for(const id of data.sections.map(s=>s.id)){
+   if(!sections.includes(id)&&!id.startsWith(slug+'-'))throw Error('Section hors périmètre : '+id);
+   pages.add(id);pages.add(id+'-complement');
+ }
+ const dir='assets/images/regards-croises/'+slug+'/';
+ const seen=new Set();
+ for(const [path] of entries){
+   const relative=path.replace(/^en\//,'');
+   const page=relative.endsWith('.html') && pages.has(relative.slice(0,-5));
+   const story=['recit-','decouverte-'].some(prefix=>relative.startsWith(prefix+slug+'-') && /^[a-z0-9-]+\.html$/.test(relative));
+   const photo=path.startsWith(dir)&&/\.(png|jpe?g|gif|webp|avif)$/i.test(path);
+   if(seen.has(path.toLowerCase())||path.split('/').some(v=>!v||v.startsWith('.')||/[\\:%?#]/.test(v))||
+      !(page||photo||(atelier!=='carnets'&&story)))throw Error('Export bloqué hors périmètre : '+path);
+   seen.add(path.toLowerCase());
+ }
+ if(!seen.size)throw Error('Aucun fichier éditorial modifié.');
+}
+function packZIP(entries){verifierExport(entries);let enc=new TextEncoder(),local=[],central=[],offset=0;let u16=(a,v)=>{a.push(v&255,(v>>>8)&255)},u32=(a,v)=>{u16(a,v&65535);u16(a,v>>>16)};for(let [name,bytes] of entries){let n=enc.encode(name),crc=crc32(bytes),l=[];u32(l,0x04034b50);u16(l,20);u16(l,0x800);u16(l,0);u16(l,0);u16(l,0);u32(l,crc);u32(l,bytes.length);u32(l,bytes.length);u16(l,n.length);u16(l,0);local.push(new Uint8Array(l),n,bytes);let c=[];u32(c,0x02014b50);u16(c,20);u16(c,20);u16(c,0x800);u16(c,0);u16(c,0);u16(c,0);u32(c,crc);u32(c,bytes.length);u32(c,bytes.length);u16(c,n.length);u16(c,0);u16(c,0);u16(c,0);u16(c,0);u32(c,0);u32(c,offset);central.push(new Uint8Array(c),n);offset+=l.length+n.length+bytes.length}let clen=central.reduce((a,b)=>a+b.length,0),end=[];u32(end,0x06054b50);u16(end,0);u16(end,0);u16(end,entries.length);u16(end,entries.length);u32(end,clen);u32(end,offset);u16(end,0);return new Blob([...local,...central,new Uint8Array(end)],{type:'application/zip'})}
 function bytesFromDataURL(uri){let [header,b64]=uri.split(',');let raw=atob(b64),out=new Uint8Array(raw.length);for(let i=0;i<raw.length;i++)out[i]=raw.charCodeAt(i);let ext=(header.match(/image\/(png|jpeg|webp|gif)/)||[])[1]||'png';return {bytes:out,ext:ext==='jpeg'?'jpg':ext}}
 $('export').onclick=()=>{let {errors,warnings}=validate();if(errors.length){$('validation').textContent='Export bloqué :\n• '+errors.join('\n• ');q('details:last-of-type').open=true;alert('Corrige les champs manquants indiqués dans la rubrique 5.');return}let slug=slugify(data.slug||data.title_fr),enc=new TextEncoder(),entries=[],paths=new Map(),stories=[];function add(path,content){entries.push([path,typeof content==='string'?enc.encode(content):content])}let dir=`assets/images/regards-croises/${slug}/`;
 data.works.forEach((w,i)=>{let b=bytesFromDataURL(w.image),path=dir+`oeuvre-${i+1}.${b.ext}`;add(path,b.bytes);paths.set(w.id,path);w.medallions.forEach((m,j)=>{let b2=bytesFromDataURL(m.image),img=dir+`recit-${i+1}-${j+1}.${b2.ext}`;add(img,b2.bytes);let icon=dir+medTypes[m.type][2];if(!entries.some(([n])=>n===icon))add(icon,ICON_BYTES[m.type]);let base=`recit-${slug}-${i+1}-${j+1}.html`;let st={id:m.id,icon,path:{fr:base,en:'en/'+base}};stories.push(st);add(base,storyHTML(m,'fr',img,icon));add('en/'+base,storyHTML(m,'en','../'+img,'../'+icon))})});

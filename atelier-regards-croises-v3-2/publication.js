@@ -43,10 +43,7 @@ function rcMount(){
  const panel=document.createElement('details');panel.id='rc-publication';panel.open=true;
  panel.innerHTML=`<summary>7 · Publier sur GitHub</summary><div class="body"><p class="help">L’Atelier fait foi. Le site importé sert à préserver les autres contenus et à détecter ce qui est déjà publié.</p>
  <h3>Le site actuel</h3><label>Choisir le dossier du site</label><input id="rc-folder" type="file" webkitdirectory directory multiple><label>Ou choisir les pages et fichiers de publication séparément</label><input id="rc-files" type="file" accept=".html,.htm,.json,.xml,.css,.js" multiple><p class="help" id="rc-file-count">Aucun fichier du site chargé.</p>
- <h3>Les éléments à mettre à jour</h3><label><input type="checkbox" data-rc-option="credits"> Mettre à jour les crédits FR et EN</label><p class="help">Seules les photographies cochées dans Œuvres et Médaillons sont concernées. Décocher ne supprime aucun crédit publié.</p>
- <label>Cartouche dans Regards croisés — FR et EN</label><select data-rc-option="card"><option value="none">Ne rien modifier</option><option value="add">Ajouter ou actualiser le cartouche</option></select><label>Cartouche existant à rendre disponible, si nécessaire</label><select data-rc-option="card_target" id="rc-card-target"><option value="">Repérer le même lien / créer un nouveau cartouche</option></select><p class="help">Pour Halloween, choisissez le cartouche « Monstres, sorcières et autres créatures » après avoir chargé le site. Les autres thèmes restent conservés.</p>
- <label>Cartouche dans Nouveautés</label><select data-rc-option="news"><option value="none">Ne pas publier dans les nouveautés</option><option value="new">Nouvelle fiche</option><option value="updated">Fiche mise à jour</option></select><label>Date de publication</label><input type="date" data-rc-option="date"><div class="two"><div><label>Texte court FR (facultatif si sous-titre renseigné)</label><textarea rows="3" data-rc-option="description_fr" placeholder="Le sous-titre de la fiche est réutilisé par défaut."></textarea></div><div><label>Short text EN</label><textarea rows="3" data-rc-option="description_en" placeholder="The page subtitle is used by default."></textarea></div></div><p class="help">Le titre et le lien viennent de la fiche. Les anciennes annonces sont conservées dans assets/nouveautes.json.</p>
- <label><input type="checkbox" data-rc-option="sitemap"> Actualiser le sitemap s’il est fourni</label><button type="button" id="rc-check" class="subtle">Vérifier avant export</button><button type="button" id="rc-export" class="gold">Télécharger le ZIP des fichiers modifiés</button><div id="rc-status" role="status" aria-live="polite">Chargez le site et vérifiez la fiche avant publication.</div></div>`;
+ <p>Fiche, récits et images uniquement. Les pages communes sont gérées séparément. Vérifier le ZIP avec controle/verifier.py.</p><button type="button" id="rc-check" class="subtle">Vérifier avant export</button><button type="button" id="rc-export" class="gold">Télécharger le ZIP des fichiers modifiés</button><div id="rc-status" role="status" aria-live="polite">Chargez le site et vérifiez la fiche avant publication.</div></div>`;
  q('aside.editor').append(panel);
  panel.addEventListener('input',e=>{const el=e.target;if(el.dataset.rcOption)rcOptions()[el.dataset.rcOption]=el.type==='checkbox'?el.checked:el.value});
  panel.addEventListener('change',e=>{const el=e.target;if(el.dataset.rcOption)rcOptions()[el.dataset.rcOption]=el.type==='checkbox'?el.checked:el.value});
@@ -182,7 +179,7 @@ function rcMergeSitemap(source,slug){
  return new XMLSerializer().serializeToString(doc);
 }
 async function rcBuild(){
- const alerts=validate(),p=rcOptions(),sources=await rcSources(alerts),all=new Map(),paths=new Map(),medImages=new Map(),stories=[];
+ const alerts=validate(),p={...rcOptions(),card:"none",news:"none"},sources=await rcSources(alerts),all=new Map(),paths=new Map(),medImages=new Map(),stories=[];
  const slug=slugify(data.slug||data.title_fr),add=(name,content)=>all.set(name,typeof content==='string'?rcEnc.encode(content):content);
  const ids=data.works.flatMap(w=>[w.id,...w.medallions.map(m=>m.id)]);
  if(ids.some(id=>!id)||new Set(ids).size!==ids.length)alerts.errors.push('Identifiants des œuvres ou médaillons absents ou en double dans le JSON.');
@@ -218,22 +215,7 @@ async function rcBuild(){
   }
   add(path,rcSerialize(doc));
  }
- for(const [path,content]of Object.entries(RC_VIEWER_ASSETS))if(!sources.has(path))add(path,content);
- async function merge(path,fn){
-  if(!sources.has(path)){alerts.errors.push('Fichier actuel indispensable absent : '+path);return}
-  try{add(path,fn(await sources.get(path).text()))}catch(e){alerts.errors.push(path+' : '+e.message)}
- }
- if(p.credits&&rows.length){
-  await merge('credits.html',s=>rcMergeCredits(s,false,rows,alerts));
-  if(sources.has('en/credits.html'))await merge('en/credits.html',s=>rcMergeCredits(s,true,rows,alerts));
-  else if(sources.has('credits.html')){
-   const doc=rcParse(await sources.get('credits.html').text());doc.documentElement.lang='en';doc.querySelectorAll('script').forEach(el=>el.remove());doc.body.innerHTML='<main class="wrap"><h1>Sources &amp; credits</h1><p><a href="../credits.html">Complete site credits in French →</a></p></main>';
-   add('en/credits.html',rcMergeCredits(rcSerialize(doc),true,rows,alerts));alerts.warnings.push('en/credits.html sera créée pour ces œuvres, avec un lien vers les crédits complets en français.');
-  }
- }
- if(p.card!=='none')for(const en of [false,true])await merge((en?'en/':'')+'regards-croises.html',s=>rcMergeCard(s,en,slug));
- if(p.news!=='none')await merge('assets/nouveautes.json',s=>rcMergeNews(s,slug));
- if(p.sitemap){if(sources.has('sitemap.xml'))await merge('sitemap.xml',s=>rcMergeSitemap(s,slug));else alerts.warnings.push('Sitemap non fourni : il ne sera pas modifié.')}
+ alerts.warnings.push('Fiche, récits et photos uniquement. Index et crédits à traiter séparément.');
  const entries=new Map();
  for(const [path,bytes]of all){const previous=sources.get(path);if(!previous||!rcSame(bytes,new Uint8Array(await previous.arrayBuffer())))entries.set(path,bytes)}
  await rcCheckLinks(all,sources,alerts);
