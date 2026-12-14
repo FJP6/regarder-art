@@ -1,7 +1,7 @@
 {
   "duration": 26,
   "fps": 30,
-  "approval": "Jérôme: faire les vidéos des frises à part, tableaux + site + crédits",
+  "approval": "Jérôme: frise sur toute la colonne, sans musique",
   "screens": [
     {
       "start": 0,
@@ -25,11 +25,5 @@
       "screen": "credits"
     }
   ],
-  "music": {
-    "file": "Dust on the Score.mp3",
-    "start": 65,
-    "end": 91,
-    "artist": "cedex33",
-    "source": "User upload; made with Suno"
-  }
+  "audio": "NONE — user will add music"
 }

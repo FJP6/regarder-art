@@ -1,4 +1,4 @@
-"""Run --previews first. Timeline video deliberately requires separate approval.
+"""Silent bilingual capsule and full-canvas timeline, revised at Jérôme’s request.
 Dependencies: Pillow, ffmpeg. All outputs stay inside this capsule's directory.
 """
 from pathlib import Path
@@ -7,8 +7,6 @@ import json, math, subprocess, sys, hashlib
 
 ROOT=Path(__file__).resolve().parent.parent
 A=ROOT/'sources/assets'
-MUSIC=A/'Dust on the Score.mp3'
-MUSIC_CREDIT='Dust on the Score — cedex33, créé avec Suno, fourni par Jérôme. Extrait, volume et fondus adaptés.'
 W,H,FPS=1080,1920,30
 BG=(24,25,24); WHITE='#fffdf5'; GOLD='#dfc17d'
 painting=Image.open(A/'painting.jpg').convert('RGB')
@@ -34,12 +32,10 @@ segments=[
  (61,65,'Il peint le silence.','He paints silence.')]
 keys=[(0,.73,.40,PH/1.35),(6,.73,.48,PH/1.42),
  (13,.74,.53,PH/1.48),(20,.43,.48,PH/1.30),
- # Jérôme's correction: at 30 s, show both complete figures and the column.
- # The horizontal crop (x=130..1150) contains Gabriel's wings and Mary's seat.
- # Neutral space preserves the fresco's proportions in the vertical canvas.
- (27,.41,.52,PH/1.45),(30,.50,.78,1020*H/W),
- (34,.50,.78,1020*H/W),(42,.50,.78,1020*H/W),
- (49,.50,.78,1020*H/W),(53,.50,.80,1100*H/W),(57,.50,.84,PW*H/W),
+ # Immersive 22-second move: Gabriel -> column -> Mary, with only 5.5% zoom.
+ # No intermediate camera stops, and no neutral borders before the final reveal.
+ (27,.50,.50,PH/1.03),(49,.73,.50,PH/1.09),
+ (53,.64,.50,PH),(57,.50,.84,PW*H/W),
  (61,.50,.84,PW*H/W),(65,.50,.84,PW*H/W*1.012)]
 def ease(u):return u*u*u*(10+u*(-15+6*u))
 def camera(t):
@@ -107,7 +103,9 @@ def frame(t,lang,base=None):
 timeline_checks=[]
 def checked(d,xy,s,f,col,anchor=None):
     box=d.textbbox(xy,s,font=f,anchor=anchor)
-    assert box[0]>=108 and box[1]>=288 and box[2]<=842 and box[3]<=1362,(s,box)
+    # Jérôme explicitly requested use of the whole vertical canvas, even when
+    # TikTok's interface overlaps it. Only a 32 px physical margin remains.
+    assert box[0]>=32 and box[1]>=64 and box[2]<=1048 and box[3]<=1872,(s,box)
     # Each text must be separated by at least 8 px from every other text.
     for other in timeline_checks:
         b=other['bbox']
@@ -120,27 +118,27 @@ def timeline(lang,visible=4):
     timeline_checks=[]
     im=Image.new('RGB',(W,H),BG);d=ImageDraw.Draw(im)
     title=['Comprendre la Renaissance,','une œuvre à la fois'] if lang=='FR' else ['Understanding the Renaissance,','one artwork at a time']
-    for i,line in enumerate(title):checked(d,(475,288+i*57),line,font(43,True),WHITE,'mt')
-    checked(d,(475,414),'Peindre le silence' if lang=='FR' else 'Painting Silence',font(55,True),GOLD,'mt')
+    for i,line in enumerate(title):checked(d,(540,80+i*76),line,font(62,True),WHITE,'mt')
+    checked(d,(540,258),'Peindre le silence' if lang=='FR' else 'Painting Silence',font(78,True),GOLD,'mt')
     names=['Fra Angelico','Paolo Uccello','Andrea Mantegna','Sandro Botticelli']
     dates=['1440–1450 · ≈1445','≈1470','≈1483','≈1495']
     fr=['Faire de la perspective\nun espace de\ncontemplation','Expérimenter les lois\nde la perspective','Réinventer la représentation\ndu corps','Faire revivre les\nallégories antiques']
     en=['Use perspective to create\na space for contemplation','Experiment with the laws\nof perspective','Reinvent the depiction\nof the human body','Revive classical\nallegories']
-    rows=[500,753,967,1170];years=[1445,1470,1483,1495]
-    # The axis is strictly proportional (14.4 pixels per year). Callouts
+    rows=[390,870,1220,1570];years=[1445,1470,1483,1495]
+    # The axis is strictly proportional (24.4 pixels per year). Callouts
     # separate label blocks from their true positions without faking dates.
-    if visible>1:d.line((282,530,282,530+(years[visible-1]-1445)*14.4),fill='#66716a',width=7)
+    if visible>1:d.line((310,440,310,440+(years[visible-1]-1445)*24.4),fill='#66716a',width=9)
     for i,(name,year,y) in enumerate(zip(names,years,rows)):
         if i>=visible:continue
-        col=GOLD if i==0 else WHITE;ay=530+(year-1445)*14.4
-        d.ellipse((273,ay-9,291,ay+9),fill=col)
-        d.line((282,ay,298,ay,306,y+30),fill=col,width=3)
-        art=Image.open(A/f'timeline-{i}.jpg').convert('RGB');art.thumbnail((142,150),Image.Resampling.LANCZOS)
-        im.paste(art,(108+(142-art.width)//2,y+25))
-        checked(d,(314,y),name,font(43,bold=True),col)
-        checked(d,(314,y+57),dates[i],font(31),col)
+        col=GOLD if i==0 else WHITE;ay=440+(year-1445)*24.4
+        d.ellipse((298,ay-12,322,ay+12),fill=col)
+        d.line((310,ay,332,ay,342,y+38),fill=col,width=4)
+        art=Image.open(A/f'timeline-{i}.jpg').convert('RGB');art.thumbnail((240,245),Image.Resampling.LANCZOS)
+        im.paste(art,(40+(240-art.width)//2,y+72))
+        checked(d,(350,y),name,font(54,bold=True),col)
+        checked(d,(350,y+78),dates[i],font(41),col)
         for k,line in enumerate((fr if lang=='FR' else en)[i].split('\n')):
-            checked(d,(314,y+102+k*46),line,font(36),col if i==0 else '#d3d5ce')
+            checked(d,(350,y+148+k*62),line,font(46),col if i==0 else '#d3d5ce')
     return im,timeline_checks.copy()
 
 def previews():
@@ -157,17 +155,17 @@ def previews():
         for width in [324,360]:im.resize((width,width*16//9),Image.Resampling.LANCZOS).save(ROOT/'apercus'/f'Frise-{lang}-{width}.png')
         (ROOT/'controles'/f'frise-rectangles-{lang}.json').write_text(json.dumps(boxes,ensure_ascii=False,indent=2))
     (ROOT/'controles'/'texte-rectangles.json').write_text(json.dumps(checks,ensure_ascii=False,indent=2))
-    (ROOT/'sources'/'montage.json').write_text(json.dumps(dict(duration=65,fps=FPS,width=W,height=H,camera=keys,segments=segments,text=checks,music=dict(file=MUSIC.name,source='User upload, Suno',art_excerpt=[0,65],ending_excerpt=[65,91]),timeline=dict(status='APPROVED_BY_USER_REQUEST',duration=26,chronology=[0,10],website=[10,16],credits=[16,26],reveals=[0,1.3,2.6,3.9],final_reading_hold=5.65)),ensure_ascii=False,indent=2))
+    (ROOT/'sources'/'montage.json').write_text(json.dumps(dict(duration=65,fps=FPS,width=W,height=H,camera=keys,segments=segments,text=checks,audio='NONE — user will add music',timeline=dict(status='FULL_CANVAS_REQUESTED_BY_USER',safe_area=[32,64,1048,1872],duration=26,chronology=[0,10],website=[10,16],credits=[16,26],reveals=[0,1.3,2.6,3.9],final_reading_hold=5.65)),ensure_ascii=False,indent=2))
 
 def render():
     # Shared camera calculation, two independent language encoders.
     processes=[]
     for lang in ['FR','EN']:
         cmd=['ffmpeg','-hide_banner','-loglevel','error','-y','-f','rawvideo','-pix_fmt','rgb24','-s','1080x1920','-r','30','-i','-',
-            '-i',str(MUSIC),'-map','0:v','-map','1:a','-c:v','libx264','-preset','veryfast','-crf','19','-threads','2','-pix_fmt','yuv420p',
-            '-af','volume=0.65,afade=t=in:st=0:d=2,afade=t=out:st=59:d=6','-c:a','aac','-b:a','192k','-ar','48000','-t','65','-movflags','+faststart',
+            '-map','0:v','-an','-c:v','libx264','-preset','veryfast','-crf','19','-threads','2','-pix_fmt','yuv420p',
+            '-t','65','-movflags','+faststart',
             '-metadata','title='+('Fra Angelico : Peindre le silence' if lang=='FR' else 'Fra Angelico: Painting Silence'),
-            '-metadata',MUSIC_CREDIT+' | Painting: Fra Angelico, Museo di San Marco. Reproduction: Gleb Simonov, Wikimedia Commons, Public domain. Music excerpt: 0-65s.',
+            '-metadata','comment=Silent export. Painting: Fra Angelico, Museo di San Marco. Reproduction: Gleb Simonov, Wikimedia Commons, Public domain.',
             str(ROOT/f'Capsule artistique {lang}.mp4')]
         processes.append((lang,subprocess.Popen(cmd,stdin=subprocess.PIPE)))
     for i in range(65*FPS):
