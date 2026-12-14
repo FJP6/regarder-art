@@ -1,173 +1,222 @@
 [
   {
-    "text": "Understanding the Renaissance,",
+    "text": "THE ITALIAN",
     "bbox": [
-      198,
-      80,
-      882,
-      136
-    ]
+      100,
+      204,
+      584,
+      255
+    ],
+    "size": 70
   },
   {
-    "text": "one artwork at a time",
+    "text": "RENAISSANCE",
     "bbox": [
-      310,
-      156,
-      774,
-      202
-    ]
+      100,
+      286,
+      650,
+      339
+    ],
+    "size": 70
   },
   {
-    "text": "Painting Silence",
+    "text": "1420 — 1520",
     "bbox": [
-      325,
-      258,
-      759,
-      330
-    ]
+      100,
+      395,
+      356,
+      424
+    ],
+    "size": 38
+  },
+  {
+    "text": "≈1445",
+    "bbox": [
+      88,
+      565.0,
+      233,
+      594.0
+    ],
+    "size": 40
   },
   {
     "text": "Fra Angelico",
     "bbox": [
-      350,
-      400,
-      727,
-      453
-    ]
-  },
-  {
-    "text": "1440–1450 · ≈1445",
-    "bbox": [
-      350,
-      476,
-      757,
-      507
-    ]
+      490,
+      560.0,
+      839,
+      609.0
+    ],
+    "size": 50
   },
   {
     "text": "Use perspective to create",
     "bbox": [
-      350,
-      546,
-      941,
-      591
-    ]
+      490,
+      628.0,
+      1004,
+      666.0
+    ],
+    "size": 40
   },
   {
     "text": "a space for contemplation",
     "bbox": [
-      350,
-      608,
-      952,
-      653
-    ]
-  },
-  {
-    "text": "Paolo Uccello",
-    "bbox": [
-      350,
-      880,
-      755,
-      922
-    ]
+      490,
+      676.0,
+      1014,
+      714.0
+    ],
+    "size": 40
   },
   {
     "text": "≈1470",
     "bbox": [
-      350,
-      956,
-      489,
-      987
-    ]
+      88,
+      1024.0,
+      233,
+      1054.0
+    ],
+    "size": 40
+  },
+  {
+    "text": "Paolo Uccello",
+    "bbox": [
+      490,
+      1020.0,
+      865,
+      1059.0
+    ],
+    "size": 50
   },
   {
     "text": "Experiment with the laws",
     "bbox": [
-      350,
-      1026,
-      935,
-      1071
-    ]
+      490,
+      1088.0,
+      999,
+      1126.0
+    ],
+    "size": 40
   },
   {
     "text": "of perspective",
     "bbox": [
-      350,
-      1088,
-      678,
-      1133
-    ]
-  },
-  {
-    "text": "Andrea Mantegna",
-    "bbox": [
-      350,
-      1230,
-      892,
-      1283
-    ]
+      490,
+      1136.0,
+      776,
+      1174.0
+    ],
+    "size": 40
   },
   {
     "text": "≈1483",
     "bbox": [
-      350,
-      1306,
-      489,
-      1337
-    ]
+      88,
+      1263.1999999999998,
+      233,
+      1293.1999999999998
+    ],
+    "size": 40
   },
   {
-    "text": "Reinvent the depiction",
+    "text": "Andrea Mantegna",
     "bbox": [
-      350,
-      1376,
-      870,
-      1421
-    ]
+      490,
+      1259.1999999999998,
+      992,
+      1308.1999999999998
+    ],
+    "size": 50
   },
   {
-    "text": "of the human body",
+    "text": "Reinvent the depiction of",
     "bbox": [
-      350,
-      1438,
-      788,
-      1483
-    ]
+      490,
+      1327.1999999999998,
+      995,
+      1365.1999999999998
+    ],
+    "size": 40
   },
   {
-    "text": "Sandro Botticelli",
+    "text": "the human body",
     "bbox": [
-      350,
-      1580,
-      858,
-      1622
-    ]
+      490,
+      1375.1999999999998,
+      820,
+      1413.1999999999998
+    ],
+    "size": 40
   },
   {
     "text": "≈1495",
     "bbox": [
-      350,
-      1656,
-      489,
+      88,
+      1484.0,
+      233,
+      1514.0
+    ],
+    "size": 40
+  },
+  {
+    "text": "Sandro Botticelli",
+    "bbox": [
+      490,
+      1480.0,
+      960,
+      1519.0
+    ],
+    "size": 50
+  },
+  {
+    "text": "Revive classical allegories",
+    "bbox": [
+      490,
+      1548.0,
+      1011,
+      1586.0
+    ],
+    "size": 40
+  },
+  {
+    "text": "Understanding the Renaissance,",
+    "bbox": [
+      100,
+      1655,
+      635,
       1687
-    ]
+    ],
+    "size": 33
   },
   {
-    "text": "Revive classical",
+    "text": "one artwork at a time",
     "bbox": [
-      350,
-      1726,
-      712,
-      1761
-    ]
+      100,
+      1698,
+      458,
+      1723
+    ],
+    "size": 33
   },
   {
-    "text": "allegories",
+    "text": "REGARDER L’ART",
     "bbox": [
-      350,
-      1788,
-      573,
-      1833
-    ]
+      100,
+      1770,
+      344,
+      1790
+    ],
+    "size": 28
+  },
+  {
+    "text": "Learn to see, dare to look.",
+    "bbox": [
+      100,
+      1820,
+      467,
+      1845
+    ],
+    "size": 28
   }
 ]

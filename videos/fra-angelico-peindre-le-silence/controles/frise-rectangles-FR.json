@@ -1,182 +1,232 @@
 [
   {
-    "text": "Comprendre la Renaissance,",
+    "text": "LA RENAISSANCE",
     "bbox": [
-      243,
-      80,
-      836,
-      137
-    ]
+      100,
+      204,
+      773,
+      257
+    ],
+    "size": 70
   },
   {
-    "text": "une œuvre à la fois",
+    "text": "ITALIENNE",
     "bbox": [
-      343,
-      156,
-      742,
-      204
-    ]
+      100,
+      286,
+      506,
+      337
+    ],
+    "size": 70
   },
   {
-    "text": "Peindre le silence",
+    "text": "1420 — 1520",
     "bbox": [
-      316,
-      258,
-      771,
-      316
-    ]
+      100,
+      395,
+      356,
+      424
+    ],
+    "size": 38
+  },
+  {
+    "text": "≈1445",
+    "bbox": [
+      88,
+      565.0,
+      233,
+      594.0
+    ],
+    "size": 40
   },
   {
     "text": "Fra Angelico",
     "bbox": [
-      350,
-      400,
-      727,
-      453
-    ]
+      490,
+      560.0,
+      839,
+      609.0
+    ],
+    "size": 50
   },
   {
-    "text": "1440–1450 · ≈1445",
+    "text": "Faire de la perspective un",
     "bbox": [
-      350,
-      476,
-      757,
-      507
-    ]
+      490,
+      628.0,
+      1007,
+      666.0
+    ],
+    "size": 40
   },
   {
-    "text": "Faire de la perspective",
+    "text": "espace de contemplation",
     "bbox": [
-      350,
-      546,
-      871,
-      591
-    ]
-  },
-  {
-    "text": "un espace de",
-    "bbox": [
-      350,
-      608,
-      658,
-      653
-    ]
-  },
-  {
-    "text": "contemplation",
-    "bbox": [
-      350,
-      670,
-      682,
-      715
-    ]
-  },
-  {
-    "text": "Paolo Uccello",
-    "bbox": [
-      350,
-      880,
-      755,
-      922
-    ]
+      490,
+      676.0,
+      996,
+      714.0
+    ],
+    "size": 40
   },
   {
     "text": "≈1470",
     "bbox": [
-      350,
-      956,
-      489,
-      987
-    ]
+      88,
+      1024.0,
+      233,
+      1054.0
+    ],
+    "size": 40
   },
   {
-    "text": "Expérimenter les lois",
+    "text": "Paolo Uccello",
     "bbox": [
-      350,
-      1024,
-      835,
-      1071
-    ]
+      490,
+      1020.0,
+      865,
+      1059.0
+    ],
+    "size": 50
   },
   {
-    "text": "de la perspective",
+    "text": "Expérimenter les lois de la",
     "bbox": [
-      350,
-      1088,
-      747,
-      1133
-    ]
+      490,
+      1088.0,
+      1023,
+      1128.0
+    ],
+    "size": 40
   },
   {
-    "text": "Andrea Mantegna",
+    "text": "perspective",
     "bbox": [
-      350,
-      1230,
-      892,
-      1283
-    ]
+      490,
+      1136.0,
+      724,
+      1174.0
+    ],
+    "size": 40
   },
   {
     "text": "≈1483",
     "bbox": [
-      350,
-      1306,
-      489,
-      1337
-    ]
+      88,
+      1263.1999999999998,
+      233,
+      1293.1999999999998
+    ],
+    "size": 40
   },
   {
-    "text": "Réinventer la représentation",
+    "text": "Andrea Mantegna",
     "bbox": [
-      350,
-      1374,
-      1008,
-      1421
-    ]
+      490,
+      1259.1999999999998,
+      992,
+      1308.1999999999998
+    ],
+    "size": 50
   },
   {
-    "text": "du corps",
+    "text": "Réinventer la",
     "bbox": [
-      350,
-      1438,
-      549,
-      1483
-    ]
+      490,
+      1327.1999999999998,
+      756,
+      1359.1999999999998
+    ],
+    "size": 40
   },
   {
-    "text": "Sandro Botticelli",
+    "text": "représentation du corps",
     "bbox": [
-      350,
-      1580,
-      858,
-      1622
-    ]
+      490,
+      1375.1999999999998,
+      969,
+      1415.1999999999998
+    ],
+    "size": 40
   },
   {
     "text": "≈1495",
     "bbox": [
-      350,
-      1656,
-      489,
+      88,
+      1484.0,
+      233,
+      1514.0
+    ],
+    "size": 40
+  },
+  {
+    "text": "Sandro Botticelli",
+    "bbox": [
+      490,
+      1480.0,
+      960,
+      1519.0
+    ],
+    "size": 50
+  },
+  {
+    "text": "Faire revivre les allégories",
+    "bbox": [
+      490,
+      1548.0,
+      1013,
+      1588.0
+    ],
+    "size": 40
+  },
+  {
+    "text": "antiques",
+    "bbox": [
+      490,
+      1596.0,
+      663,
+      1634.0
+    ],
+    "size": 40
+  },
+  {
+    "text": "Comprendre la Renaissance,",
+    "bbox": [
+      100,
+      1655,
+      571,
       1687
-    ]
+    ],
+    "size": 33
   },
   {
-    "text": "Faire revivre les",
+    "text": "une œuvre à la fois",
     "bbox": [
-      350,
-      1726,
-      713,
-      1761
-    ]
+      100,
+      1698,
+      419,
+      1724
+    ],
+    "size": 33
   },
   {
-    "text": "allégories antiques",
+    "text": "REGARDER L’ART",
     "bbox": [
-      350,
-      1786,
-      787,
-      1833
-    ]
+      100,
+      1770,
+      344,
+      1790
+    ],
+    "size": 28
+  },
+  {
+    "text": "Apprendre à voir, oser regarder.",
+    "bbox": [
+      100,
+      1820,
+      549,
+      1848
+    ],
+    "size": 28
   }
 ]

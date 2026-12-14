@@ -29,3 +29,9 @@ Jérôme préfère le cadrage immersif initial et demande un déplacement/zoom t
 Contrôle des exports muets : décodage complet réussi, 1950 images par capsule de 65 s et 780 images par fin de 26 s. Aucune piste audio dans les quatre conteneurs. Capsule artistique FR : 23573689 octets, Capsule artistique EN : 23528423 octets, Frise chronologique FR : 856166 octets, Frise chronologique EN : 856770 octets.
 
 Dépôt distant en attente : Git refuse l’identification (« Invalid username or token »). La connexion GitHub de l’application reste lisible et permet de créer de petits objets, mais son transport limite les requêtes à 16 Mio et ne permet pas l’envoi de ces MP4 en base64. Aucun déplacement de la branche distante effectué ; les quatre fichiers vérifiés et les sources sont conservés localement.
+
+## 2026-12-14 — modèle Lippi V4 et dézoom méditatif
+
+Jérôme demande le modèle de frise joint, avec les tableaux en miniature et sans traits décalés. Nouveau module de mise en page : colonne pleine claire, dates intégrées, noms en face, miniatures entre la date et l’artiste, style bleu nuit du modèle. La capsule Fra Angelico conserve ses quatre œuvres. Dézoom final de 22 secondes (39–61 s), centré progressivement sans saut de cadrage ; maintien immobile de la fresque entière sur 61–65 s. Quatre MP4 muets.
+
+Contrôle final : quatre MP4 décodés intégralement, sans erreur ni piste audio ; capsules 65 s / 1950 images, fins 26 s / 780 images, H.264 yuv420p et faststart. Dézoom de 39 à 61 s et maintien fixe sur 61–65 s ; déplacement maximal projeté d’un bord de fresque inférieur à 4 px par image, contrôle dans controles/camera-calm.json. Capsule artistique FR = 24053290 octets, Capsule artistique EN = 24101047 octets, Frise chronologique FR = 794549 octets, Frise chronologique EN = 794069 octets.

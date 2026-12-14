@@ -35,8 +35,12 @@ Ces comparaisons établissent les reproductions de référence correspondantes ;
 
 ## Police
 
-`assets/fonts/caveat.ttf` du dépôt ; identique au fichier de la Calomnie (SHA-1 `7eebc2bf2bbfbd51b0dba7eaee8fd8f7b51a382a`). Instance **Bold**, taille fixe 76 px pour toutes les légendes artistiques ; aucune réduction pour faire entrer le texte. Licence OFL conservée dans `sources/assets/caveat-license.txt`. Frise : Caveat Bold pour les titres, DejaVu Sans pour les noms, dates et commentaires.
+`assets/fonts/caveat.ttf` du dépôt ; identique au fichier de la Calomnie (SHA-1 `7eebc2bf2bbfbd51b0dba7eaee8fd8f7b51a382a`). Instance **Bold**, taille fixe 76 px pour toutes les légendes artistiques ; aucune réduction pour faire entrer le texte. Licence OFL conservée dans `sources/assets/caveat-license.txt`. Frise : DejaVu Sans pour le titre, les noms, dates et commentaires, conformément au modèle joint. Les autres écrans de fin gardent Caveat Bold pour leurs titres et DejaVu Sans pour leurs textes.
 
 ## Identité du site
 
 L’œil est le fichier existant `assets/images/oeil-regarder-art.webp` du dépôt, copié sans transformation autre que le redimensionnement. Son utilisation dans l’écran de valorisation du site répond à la demande explicite de Jérôme ; aucune nouvelle image générée. Site FR : https://regarder-art.fr/fra-angelico.html ; site EN : https://regarder-art.fr/en/fra-angelico.html.
+
+## Modèle de la frise
+
+Présentation adaptée de la vidéo « Frise_Renaissance_Lippi_V4.mp4 » fournie par Jérôme dans cette conversation. La bande de fond sans texte est relevée sur le bord gauche de sa première image ; aucune œuvre n’est générée ou recolorée. Les quatre reproductions miniatures restent celles documentées ci-dessus.

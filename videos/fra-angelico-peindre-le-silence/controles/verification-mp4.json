@@ -1,8 +1,8 @@
 {
   "Capsule artistique FR": {
     "path": "Capsule artistique FR.mp4",
-    "bytes": 23573689,
-    "sha256": "9d9d2dbed2b925d99366200bd1f927ec814efa173b5c24f116e476fc85132149",
+    "bytes": 24053290,
+    "sha256": "a4665609502db52e3186ba46961b282e29f67e8c69c67edf22d523c995955f1f",
     "probe": {
       "streams": [
         {
@@ -35,7 +35,7 @@
           "start_time": "0.000000",
           "duration_ts": 998400,
           "duration": "65.000000",
-          "bit_rate": "2898615",
+          "bit_rate": "2957546",
           "bits_per_raw_sample": "8",
           "nb_frames": "1950",
           "extradata_size": 46,
@@ -77,8 +77,8 @@
         "format_long_name": "QuickTime / MOV",
         "start_time": "0.000000",
         "duration": "65.000000",
-        "size": "23573689",
-        "bit_rate": "2901377",
+        "size": "24053290",
+        "bit_rate": "2960404",
         "probe_score": 100,
         "tags": {
           "major_brand": "isom",
@@ -99,25 +99,25 @@
       {
         "type": "moov",
         "offset": 32,
-        "size": 22391
+        "size": 23175
       },
       {
         "type": "free",
-        "offset": 22423,
+        "offset": 23207,
         "size": 8
       },
       {
         "type": "mdat",
-        "offset": 22431,
-        "size": 23551258
+        "offset": 23215,
+        "size": 24030075
       }
     ],
     "full_decode": "PASS"
   },
   "Capsule artistique EN": {
     "path": "Capsule artistique EN.mp4",
-    "bytes": 23528423,
-    "sha256": "785cfab774a5242f2589dd7d3245078659485a66d75d81e27cec5223eeee7290",
+    "bytes": 24101047,
+    "sha256": "814a028f3e1f048cadbfd47443a95e51e658499b04e71bfddf49e2e9f4b18a96",
     "probe": {
       "streams": [
         {
@@ -150,7 +150,7 @@
           "start_time": "0.000000",
           "duration_ts": 998400,
           "duration": "65.000000",
-          "bit_rate": "2893043",
+          "bit_rate": "2963426",
           "bits_per_raw_sample": "8",
           "nb_frames": "1950",
           "extradata_size": 46,
@@ -192,8 +192,8 @@
         "format_long_name": "QuickTime / MOV",
         "start_time": "0.000000",
         "duration": "65.000000",
-        "size": "23528423",
-        "bit_rate": "2895805",
+        "size": "24101047",
+        "bit_rate": "2966282",
         "probe_score": 100,
         "tags": {
           "major_brand": "isom",
@@ -214,25 +214,25 @@
       {
         "type": "moov",
         "offset": 32,
-        "size": 22396
+        "size": 23156
       },
       {
         "type": "free",
-        "offset": 22428,
+        "offset": 23188,
         "size": 8
       },
       {
         "type": "mdat",
-        "offset": 22436,
-        "size": 23505987
+        "offset": 23196,
+        "size": 24077851
       }
     ],
     "full_decode": "PASS"
   },
   "Frise chronologique FR": {
     "path": "Frise chronologique FR.mp4",
-    "bytes": 856166,
-    "sha256": "6afe4ead98a4e827e9df85e99516c2233b16ffc49f5d6af65e220b385e4db628",
+    "bytes": 794549,
+    "sha256": "b24077ba6df371d18c867f457108bb6bda7f1a1432ef5a205e8ef9046331cf69",
     "probe": {
       "streams": [
         {
@@ -265,7 +265,7 @@
           "start_time": "0.000000",
           "duration_ts": 399360,
           "duration": "26.000000",
-          "bit_rate": "260272",
+          "bit_rate": "241330",
           "bits_per_raw_sample": "8",
           "nb_frames": "780",
           "extradata_size": 46,
@@ -307,8 +307,8 @@
         "format_long_name": "QuickTime / MOV",
         "start_time": "0.000000",
         "duration": "26.000000",
-        "size": "856166",
-        "bit_rate": "263435",
+        "size": "794549",
+        "bit_rate": "244476",
         "probe_score": 100,
         "tags": {
           "major_brand": "isom",
@@ -329,25 +329,25 @@
       {
         "type": "moov",
         "offset": 32,
-        "size": 10234
+        "size": 10178
       },
       {
         "type": "free",
-        "offset": 10266,
+        "offset": 10210,
         "size": 8
       },
       {
         "type": "mdat",
-        "offset": 10274,
-        "size": 845892
+        "offset": 10218,
+        "size": 784331
       }
     ],
     "full_decode": "PASS"
   },
   "Frise chronologique EN": {
     "path": "Frise chronologique EN.mp4",
-    "bytes": 856770,
-    "sha256": "0359314556daa481380c30fbd5d15cac3db3c3e809b76e79ffee9f21253717e7",
+    "bytes": 794069,
+    "sha256": "3ceeea6d173e2dc2f4e62a86f45442744e369827a6ae74ad6f4756406e4075ea",
     "probe": {
       "streams": [
         {
@@ -380,7 +380,7 @@
           "start_time": "0.000000",
           "duration_ts": 399360,
           "duration": "26.000000",
-          "bit_rate": "260456",
+          "bit_rate": "241181",
           "bits_per_raw_sample": "8",
           "nb_frames": "780",
           "extradata_size": 46,
@@ -422,8 +422,8 @@
         "format_long_name": "QuickTime / MOV",
         "start_time": "0.000000",
         "duration": "26.000000",
-        "size": "856770",
-        "bit_rate": "263621",
+        "size": "794069",
+        "bit_rate": "244328",
         "probe_score": 100,
         "tags": {
           "major_brand": "isom",
@@ -444,17 +444,17 @@
       {
         "type": "moov",
         "offset": 32,
-        "size": 10238
+        "size": 10182
       },
       {
         "type": "free",
-        "offset": 10270,
+        "offset": 10214,
         "size": 8
       },
       {
         "type": "mdat",
-        "offset": 10278,
-        "size": 846492
+        "offset": 10222,
+        "size": 783847
       }
     ],
     "full_decode": "PASS"

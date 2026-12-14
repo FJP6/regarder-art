@@ -7,17 +7,23 @@ Quatre vidéos séparées, sur demande de Jérôme :
 
 Les quatre fichiers sont au format 1080 × 1920, 30 fps, H.264 yuv420p, MP4 faststart, sans piste audio. Ils peuvent être importés séparément dans Movavi. Aucun test dans l’application propriétaire Movavi n’est revendiqué. Aucun compte social utilisé, aucune publication programmée.
 
-## Cadrage immersif
+## Cadrage méditatif
 
-À la demande de Jérôme, retour au plein écran autour de 30 s. De 27 à 49 s, la caméra glisse très lentement de Gabriel, à travers la colonne, vers Marie, avec un zoom d’environ 6 % seulement. Cette séquence de 22 secondes ne comporte pas d’arrêt intermédiaire ni de dézoom vers une petite reproduction sur fond neutre. Le cadre est rempli de pixels authentiques de la fresque jusqu’à 53 s. La révélation finale de l’œuvre entière reste de 57 à 65 s, avec transition de 53 à 57 s.
+À la demande de Jérôme, l’approche du tableau entier est calme et continue : de 39 à 61 s, un seul dézoom de 22 secondes avec départ et arrivée progressifs, sans coupe ni arrêt intermédiaire. La libération du cadrage vertical est lissée lorsque le tableau cesse de remplir le 9:16, ce qui évite une secousse lors de l’apparition des marges. La fresque entière reste ensuite immobile de 61 à 65 s.
 
-Aperçus : `controles/Immersion-FR.jpg`, `controles/Immersion-EN.jpg`, et `apercus/Immersion-30s-*.png`, `Immersion-38s-*.png`, `Immersion-46s-*.png`. Les anciennes adresses `Correction-30s-*` montrent désormais le cadrage immersif actuel. L’ancre et la police du texte artistique restent inchangées.
+De 27 à 39 s, le mouvement lent entre Gabriel, la colonne et Marie garde le spectateur dans la peinture. Les textes restent à leur ancre initiale. La totalité de la fresque est révélée sans distorsion, sur un fond neutre discret.
 
-## Frise, site et crédits
+Aperçus : `controles/Meditation-FR.jpg`, `controles/Meditation-EN.jpg`, et `apercus/Meditation-39s-*.png`, `Meditation-47s-*.png`, `Meditation-55s-*.png`, `Meditation-61s-*.png`. Les aperçus Immersion et Correction-30s sont actualisés sur le même montage.
 
-La frise est agrandie sur demande explicite de Jérôme : toute la largeur et presque toute la hauteur du 9:16 sont utilisées, avec une marge physique de 32 px seulement. La précédente zone sûre TikTok est abandonnée pour cet écran. Reproductions de 240 px de large (contre 142), noms 54 px (contre 43), dates 41 px (contre 31), commentaires 46 px (contre 36). L’axe reste strictement proportionnel à 24,4 px par année, avec traits de rappel pour les blocs. Les rectangles sont contrôlés dans (32,64)–(1048,1872), avec séparation de 8 px entre textes. Quatre reproductions authentiques, noms, dates et apports artistiques restent visibles simultanément sur l’état final de la chronologie. Axe proportionnel de 1445 à 1495, Fra Angelico doré, autres entrées ivoire ; dispositions FR/EN adaptées au nouveau format agrandi. Apparitions à 0 / 1,3 / 2,6 / 3,9 s, dernier fondu terminé à 4,35 s, maintien jusqu’à 10 s.
+## Frise issue du modèle Lippi V4
 
-L’écran suivant utilise l’œil existant du site, le nom Regarder l’Art, l’adresse regarder-art.fr, le chemin de la fiche en français ou en anglais, et la signature « Apprendre à voir, oser regarder » / « Learn to see, dare to look ». Les crédits terminent chaque vidéo séparée. Durée totale 26 s, transitions de 0,35 s entre les trois écrans.
+Jérôme fournit `Frise_Renaissance_Lippi_V4.mp4` et demande cette présentation avec des tableaux en miniature, sans traits décalés. La nouvelle frise reprend son fond bleu nuit, son en-tête sans empattement, sa colonne claire et pleine à coins arrondis, les dates à l’intérieur et l’entrée courante dorée. **Aucun trait de rappel, aucune ligne coudée, aucun décalage entre les dates et les noms.**
+
+Les quatre œuvres de la capsule Fra Angelico restent représentées, dans leur ordre chronologique. Les miniatures authentiques sont placées entre la colonne des dates et les artistes, sans recadrage ni déformation. Noms 50 px, commentaires 40 px ; séparations contrôlées par rectangles avec marge de 8 px. Les positions des quatre dates sont strictement proportionnelles de 1445 à 1495, à 18,4 px par année. Le titre 1420–1520 situe la période générale, comme dans la référence.
+
+La référence jointe est conservée dans `sources/reference-Frise_Renaissance_Lippi_V4.mp4`. Une bande sans texte au bord gauche de sa première image fournit le fond dégradé, conservé dans `sources/assets/timeline-background-reference.png`. La disposition et les textes sont construits dans `sources/timeline.py`. La signature pédagogique permanente reste dans le pied de la frise.
+
+Les deux vidéos de fin restent séparées : frise 0–10 s, valorisation du site 10–16 s, crédits 16–26 s. Apparitions de la frise à 0 / 1,3 / 2,6 / 3,9 s, dernier fondu terminé à 4,35 s puis maintien jusqu’à 10 s. Les écrans du site et des crédits suivent la frise. Aucun son n’est ajouté.
 
 ## Musique et sources
 

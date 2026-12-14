@@ -55,7 +55,7 @@ def make_previews():
             sheet.paste(im.resize((360,640),Image.Resampling.LANCZOS),(i*360,0))
         sheet.save(ROOT/'controles'/f'planche-fin-{lang}.jpg',quality=94)
     (ROOT/'controles'/'fin-rectangles.json').write_text(json.dumps(rectangles,ensure_ascii=False,indent=2))
-    (ROOT/'sources'/'montage-fin.json').write_text(json.dumps(dict(duration=26,fps=30,approval='Jérôme: frise sur toute la colonne, sans musique',screens=[dict(start=0,end=10,screen='chronology',reveals=[0,1.3,2.6,3.9]),dict(start=10,end=16,screen='website'),dict(start=16,end=26,screen='credits')],audio='NONE — user will add music'),ensure_ascii=False,indent=2))
+    (ROOT/'sources'/'montage-fin.json').write_text(json.dumps(dict(duration=26,fps=30,approval='Jérôme: modèle Lippi V4 avec miniatures, sans traits décalés et sans musique',reference='reference-Frise_Renaissance_Lippi_V4.mp4',screens=[dict(start=0,end=10,screen='chronology',reveals=[0,1.3,2.6,3.9]),dict(start=10,end=16,screen='website'),dict(start=16,end=26,screen='credits')],audio='NONE — user will add music'),ensure_ascii=False,indent=2))
 
 def render():
     for lang in ['FR','EN']:

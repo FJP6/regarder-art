@@ -1,7 +1,7 @@
 {
   "duration": 26,
   "fps": 30,
-  "approval": "Jérôme: frise sur toute la colonne, sans musique",
+  "approval": "Jérôme: modèle Lippi V4 avec miniatures, sans traits décalés et sans musique",
   "screens": [
     {
       "start": 0,
@@ -25,5 +25,6 @@
       "screen": "credits"
     }
   ],
-  "audio": "NONE — user will add music"
+  "audio": "NONE — user will add music",
+  "reference": "reference-Frise_Renaissance_Lippi_V4.mp4"
 }

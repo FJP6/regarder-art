@@ -35,6 +35,10 @@
     "bytes": 4385,
     "sha256": "1f9d81d094273d82f3898a1ee8b598a717d050ecbf5ff7bede105b704880157b"
   },
+  "sources/assets/timeline-background-reference.png": {
+    "bytes": 214,
+    "sha256": "4cc6a988904d5e5f10c16af5d6660df9464647c19a44a86e7f6ae637c1deeb14"
+  },
   "sources/assets/timeline-2.jpg": {
     "bytes": 587720,
     "sha256": "9c07cc6c8708ab9adbe0977bd0e0dfccdb7fa9f8f0bb7febc6fd2f2ae15e505c"
