@@ -4,7 +4,7 @@ blue='#142f43';gold='#ffd283'
 dates=[1425,1445,1495,1511]
 names=['Donatello','Fra Angelico','Sandro Botticelli']
 titles=[['Le Festin d’Hérode','L’Annonciation de San Marco','La Calomnie d’Apelle','La Genèse • Soleil, Lune et plantes'],['The Feast of Herod','The Annunciation at San Marco','The Calumny of Apelles','Genesis • Sun, Moon and Plants']]
-notes=[['Creuser l’espace dans le bronze.','Peindre le silence entre deux êtres.','Faire parler les gestes.','Donner forme à l’invisible.'],['Carving depth into bronze.','Painting the silence between two figures.','Letting gestures speak.','Giving form to the invisible.']]
+notes=[['Creuser l’espace dans le bronze.','Le silence entre deux êtres.','Faire parler les gestes.','Donner forme à l’invisible.'],['Carving depth into bronze.','The silence between two figures.','Letting gestures speak.','Giving form to the invisible.']]
 images=[Image.open('sources/'+p+'.jpg').convert('RGB') for p in ['bronze','painting','botticelli-reference-original','astres','Voute']]
 @lru_cache(None)
 def card(i,l):
@@ -19,19 +19,16 @@ def card(i,l):
  def photo(j,y,w,h):
   p=ImageOps.contain(images[j],(w,h),Image.Resampling.LANCZOS);im.paste(p,(475-p.width//2,y-p.height//2))
  if i<4:
-  txt('Regarder l’Art',320,67,gold)
-  txt(['Au fil de la Renaissance','Through the Renaissance'][l],398,48)
-  d.line((155,465,795,465),'#9dabad',3)
+  txt('Regarder l’Art',315,68,gold)
+  txt(['Voyage dans le temps','A Journey Through Time'][l],381,48)
+  d.line((155,445,795,445),'#a6c2d6',3)
   for j,dt in enumerate(dates):
-   x=round(155+640*(dt-1425)/86);c=gold if i==j else 'white'
-   d.ellipse((x-8,457,x+8,473),c)
-   if i==j:d.ellipse((x-15,450,x+15,480),outline=c,width=2)
-   txt(str(dt),515,46,c,x,98)
-  photo(i,780,748,440)
-  txt((names+[['Michel-Ange','Michelangelo'][l]])[i],1055,65,gold if i==3 else 'white')
-  txt(titles[l][i],1135,56,gold)
-  txt((['vers ','c. '][l])+['1423–1427','1440–1450','1495','1511–1512'][i],1206,45)
-  txt(notes[l][i],1280,52)
+   x=round(155+640*(dt-1425)/86);c=gold if i==j else '#c2daed'
+   d.ellipse((x-12,433,x+12,457),c)
+   txt(str(dt),493,52,c,x,101)
+  txt((names+[['Michel-Ange','Michelangelo'][l]])[i],1122,72,gold)
+  txt(notes[l][i],1210,63)
+  txt(titles[l][i],1300,48,gold if i==3 else '#c2daed')
  elif i==4:
   txt(['PROLONGEZ LA DÉCOUVERTE','CONTINUE YOUR DISCOVERY'][l],326,51,gold)
   txt('Regarder l’Art',427,82)
@@ -46,18 +43,25 @@ def card(i,l):
    txt(t,y,76 if not j else 52 if j in [1,4,6,8] else 44,gold if j in [0,1,4,6,8] else 'white')
  return im
 def timeline(t):
+ i=min(3,int(t/6)) if t<24 else 4 if t<31 else 5
+ if i<4:
+  source=images[i]
+  z=1+.055*ease((t-i*6)/6)
+  x=source.width*(1-1/z)/2;y=source.height*(1-1/z)/2
+  ratio=min(748/source.width,534/source.height)
+  pic=source.resize((round(source.width*ratio),round(source.height*ratio)),Image.Resampling.BICUBIC,box=(x,y,source.width-x,source.height-y))
  for l in range(2):
-  im=card(0,l).copy()
-  for j,b in enumerate([4.5,9,13.5,18,25]):
-   if t>b+.36:im=card(j+1,l).copy()
-   elif t>b-.36:im=Image.blend(im,card(j+1,l),ease((t-b+.36)/.72))
-  if t<18:
-   d=ImageDraw.Draw(im);d.line((106,1350,844,1350),'#84949f',3);d.line((106,1350,106+738*t/18,1350),gold,6)
+  im=card(i,l).copy()
+  if i<4:
+   im.paste(pic,(475-pic.width//2,810-pic.height//2))
+   d=ImageDraw.Draw(im);d.line((106,1350,844,1350),'#84949f',3);d.line((106,1350,106+738*t/24,1350),gold,6)
+  if t<.35:im=Image.blend(Image.new('RGB',im.size),im,ease(t/.35))
+  if t>39.4:im=Image.blend(im,Image.new('RGB',im.size),ease((t-39.4)/.56))
   yield im
 if __name__=='__main__':
  for l,lang in enumerate(['FR','EN']):
   a=Image.new('RGB',(972,1152))
-  for j,t in enumerate([2,7,11,16,21,29]):
+  for j,t in enumerate([3,9,15,21,27,35]):
    p=list(timeline(t))[l];p.save(f'controle/{lang}-{j}.png');a.paste(p.resize((324,576)),(324*(j%3),576*(j//3)))
   a.save('Apercu-'+lang+'.jpg',quality=94)
- if '--final' in sys.argv:render(timeline,'Frise',34)
+ if '--final' in sys.argv:render(timeline,'Frise',40)

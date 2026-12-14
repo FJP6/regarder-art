@@ -22,7 +22,7 @@ Le [calendrier du ministère](https://www.education.gouv.fr/calendrier-scolaire-
 
 ## Textes pour les capsules
 
-Pour la frise diffusée séparément, joindre le crédit « Donatello, photo MatthiasKabel, Wikimedia Commons, redimensionnée / resized, CC BY-SA 3.0 • https://creativecommons.org/licenses/by-sa/3.0/ » et le lien source de credits.md. La frise ne contient pas la musique.
+Pour le film complet ou la frise diffusée séparément, joindre le crédit « Donatello, photo MatthiasKabel, Wikimedia Commons, redimensionnée et recadrée / resized and cropped, CC BY-SA 3.0 • https://creativecommons.org/licenses/by-sa/3.0/ » et le lien source de credits.md. La frise ne contient pas la musique.
 
 ### Facebook · FR
 
