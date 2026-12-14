@@ -174,57 +174,21 @@
       ]
     },
     {
-      "text": "MUSIQUE",
-      "bbox": [
-        402,
-        1025,
-        549,
-        1049
-      ]
-    },
-    {
-      "text": "Dust on the Score",
-      "bbox": [
-        305,
-        1078,
-        645,
-        1107
-      ]
-    },
-    {
-      "text": "cedex33 · créé avec Suno",
-      "bbox": [
-        269,
-        1138,
-        682,
-        1164
-      ]
-    },
-    {
-      "text": "Piste fournie par l’auteur · extrait adapté",
-      "bbox": [
-        188,
-        1192,
-        761,
-        1220
-      ]
-    },
-    {
       "text": "REGARDER L’ART",
       "bbox": [
-        324,
-        1300,
-        626,
-        1323
+        277,
+        1110,
+        673,
+        1142
       ]
     },
     {
       "text": "regarder-art.fr",
       "bbox": [
-        361,
-        1362,
-        589,
-        1393
+        340,
+        1200,
+        610,
+        1237
       ]
     }
   ],
@@ -403,57 +367,21 @@
       ]
     },
     {
-      "text": "MUSIC",
-      "bbox": [
-        424,
-        1025,
-        526,
-        1045
-      ]
-    },
-    {
-      "text": "Dust on the Score",
-      "bbox": [
-        305,
-        1078,
-        645,
-        1107
-      ]
-    },
-    {
-      "text": "cedex33 · created with Suno",
-      "bbox": [
-        246,
-        1138,
-        703,
-        1162
-      ]
-    },
-    {
-      "text": "Track supplied by the creator · edited excerpt",
-      "bbox": [
-        155,
-        1192,
-        794,
-        1219
-      ]
-    },
-    {
       "text": "REGARDER L’ART",
       "bbox": [
-        324,
-        1300,
-        626,
-        1323
+        277,
+        1110,
+        673,
+        1142
       ]
     },
     {
       "text": "regarder-art.fr",
       "bbox": [
-        361,
-        1362,
-        589,
-        1393
+        340,
+        1200,
+        610,
+        1237
       ]
     }
   ]

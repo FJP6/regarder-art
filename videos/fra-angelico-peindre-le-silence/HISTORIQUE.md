@@ -21,3 +21,11 @@ Jérôme demande explicitement de déposer le travail dans le dossier vidéo Git
 À la demande de Jérôme : dézoom achevé à 30 s pour montrer Gabriel et Marie entiers ; maintien du plan large jusqu’à 49 s. Validation explicite de la frise et demande de vidéos séparées avec valorisation du site puis crédits. Durée des fins : 26 s (10 + 6 + 10). Fichier « Dust on the Score » fourni par Jérôme et intégré à la place de Reverie ; crédit cedex33 / Suno. Intro et capsule artistique restent distinctes de la fin ; aucune publication sociale.
 
 Contrôle des quatre nouveaux MP4 : décodage intégral sans erreur, codecs et faststart conformes. Capsules 65 s / 1950 images ; fins 26 s / 780 images. Musique Suno identifiée dans les métadonnées des quatre fichiers ; aucun crédit Scott Buckley dans ces MP4. Tailles : Capsule artistique FR = 21270759 octets, Capsule artistique EN = 21331356 octets, Frise chronologique FR = 1383955 octets, Frise chronologique EN = 1385323 octets.
+
+## 2026-12-14 — retour immersif, frise agrandie et exports muets
+
+Jérôme préfère le cadrage immersif initial et demande un déplacement/zoom très lent entre Gabriel et Marie. Le plan de 27 à 49 s utilise désormais une seule interpolation continue, plein écran, avec un zoom d’environ 6 %. La frise occupe toute la colonne vidéo : reproductions 240 px, noms 54 px, dates 41 px, commentaires 46 px ; marges TikTok volontairement relâchées à la demande de l’auteur. Les quatre MP4 sont rendus sans aucune piste audio ; le crédit musical est retiré des écrans et légendes. Les anciennes pistes restent archivées parmi les sources.
+
+Contrôle des exports muets : décodage complet réussi, 1950 images par capsule de 65 s et 780 images par fin de 26 s. Aucune piste audio dans les quatre conteneurs. Capsule artistique FR : 23573689 octets, Capsule artistique EN : 23528423 octets, Frise chronologique FR : 856166 octets, Frise chronologique EN : 856770 octets.
+
+Dépôt distant en attente : Git refuse l’identification (« Invalid username or token »). La connexion GitHub de l’application reste lisible et permet de créer de petits objets, mais son transport limite les requêtes à 16 Mio et ne permet pas l’envoi de ces MP4 en base64. Aucun déplacement de la branche distante effectué ; les quatre fichiers vérifiés et les sources sont conservés localement.

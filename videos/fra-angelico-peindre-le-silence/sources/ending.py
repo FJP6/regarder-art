@@ -41,12 +41,8 @@ def screen(lang,kind):
                               'Mantegna · Pinacoteca di Brera, Milan',
                               'Botticelli · '+('Galerie des Offices, Florence' if lang=='FR' else 'Uffizi Gallery, Florence')]):line(790+i*48,s,29)
         line(944,'WGA / Wikimedia Commons · '+('domaine public' if lang=='FR' else 'public domain'),28)
-        line(1025,'MUSIQUE' if lang=='FR' else 'MUSIC',28,bold=True,col=GOLD)
-        line(1078,'Dust on the Score',38)
-        line(1138,'cedex33 · '+('créé avec Suno' if lang=='FR' else 'created with Suno'),32)
-        line(1192,'Piste fournie par l’auteur · extrait adapté' if lang=='FR' else 'Track supplied by the creator · edited excerpt',28)
-        line(1300,'REGARDER L’ART',32,bold=True)
-        line(1362,'regarder-art.fr',32,col=GOLD)
+        line(1110,'REGARDER L’ART',42,bold=True)
+        line(1200,'regarder-art.fr',38,col=GOLD)
     rectangles[f'{kind}-{lang}']=boxes
     return im
 
@@ -59,17 +55,17 @@ def make_previews():
             sheet.paste(im.resize((360,640),Image.Resampling.LANCZOS),(i*360,0))
         sheet.save(ROOT/'controles'/f'planche-fin-{lang}.jpg',quality=94)
     (ROOT/'controles'/'fin-rectangles.json').write_text(json.dumps(rectangles,ensure_ascii=False,indent=2))
-    (ROOT/'sources'/'montage-fin.json').write_text(json.dumps(dict(duration=26,fps=30,approval='Jérôme: faire les vidéos des frises à part, tableaux + site + crédits',screens=[dict(start=0,end=10,screen='chronology',reveals=[0,1.3,2.6,3.9]),dict(start=10,end=16,screen='website'),dict(start=16,end=26,screen='credits')],music=dict(file=m['MUSIC'].name,start=65,end=91,artist='cedex33',source='User upload; made with Suno')),ensure_ascii=False,indent=2))
+    (ROOT/'sources'/'montage-fin.json').write_text(json.dumps(dict(duration=26,fps=30,approval='Jérôme: frise sur toute la colonne, sans musique',screens=[dict(start=0,end=10,screen='chronology',reveals=[0,1.3,2.6,3.9]),dict(start=10,end=16,screen='website'),dict(start=16,end=26,screen='credits')],audio='NONE — user will add music'),ensure_ascii=False,indent=2))
 
 def render():
     for lang in ['FR','EN']:
         stages=[timeline(lang,n)[0] for n in range(5)]
         site=screen(lang,'site');credits=screen(lang,'credits')
         cmd=['ffmpeg','-hide_banner','-loglevel','error','-y','-f','rawvideo','-pix_fmt','rgb24','-s','1080x1920','-r','30','-i','-',
-             '-ss','65','-i',str(m['MUSIC']),'-map','0:v','-map','1:a','-c:v','libx264','-preset','veryfast','-crf','19','-threads','2','-pix_fmt','yuv420p',
-             '-af','volume=0.65,afade=t=in:st=0:d=1,afade=t=out:st=23:d=3','-c:a','aac','-b:a','192k','-ar','48000','-t','26','-movflags','+faststart',
+             '-map','0:v','-an','-c:v','libx264','-preset','veryfast','-crf','19','-threads','2','-pix_fmt','yuv420p',
+             '-t','26','-movflags','+faststart',
              '-metadata','title='+('Comprendre la Renaissance' if lang=='FR' else 'Understanding the Renaissance')+' — '+lang,
-             '-metadata','comment=Dust on the Score — cedex33, made with Suno, supplied by the user. Music excerpt 65-91s; volume and fades adjusted. Artwork reproductions: public domain; see CREDITS.md.',
+             '-metadata','comment=Silent export. Artwork reproductions: public domain; see CREDITS.md.',
              str(ROOT/f'Frise chronologique {lang}.mp4')]
         p=subprocess.Popen(cmd,stdin=subprocess.PIPE)
         for i in range(780):

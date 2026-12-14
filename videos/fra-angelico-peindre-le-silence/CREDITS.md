@@ -10,15 +10,11 @@ Vérification du 14 décembre 2026 : le JPEG 1280 × 929 du dépôt est **identi
 
 Sources historiques : https://www.mdpi.com/2077-1444/14/1/36 ; https://www.wga.hu/html_m/a/angelico/09/corridor/annunci.html ; https://regarder-art.fr/fra-angelico.html.
 
-## Musique actuelle — fournie par Jérôme
+## Exports sans musique
 
-**« Dust on the Score » — cedex33 · créé avec Suno.** Fichier joint par Jérôme dans cette conversation, le 14 décembre 2026 ; conservé sous son nom original `sources/assets/Dust on the Score.mp3`.
+À la demande de Jérôme, les quatre MP4 actuels ne contiennent aucune piste audio. La musique sera ajoutée par l’auteur lors de son propre montage. Aucun crédit musical n’est inscrit dans les écrans ni dans les métadonnées des vidéos actuelles.
 
-Métadonnées observées : titre « Dust on the Score », artiste « cedex33 », commentaire « made with suno », durée 192,84 s. Métadonnées techniques complètes dans `sources/musique-suno-metadonnees.json`. L’extension originale est conservée ; FFprobe identifie le conteneur et le codec réels.
-
-L’utilisateur fournit cette piste pour ce montage. Aucun statut Creative Commons ni droit commercial Suno n’est déduit du fichier ; les justificatifs du compte Suno ne sont pas inclus dans la livraison. Aucune publication sociale effectuée.
-
-Capsules : extrait 0–65 s, volume à 65 %, fondu d’entrée 2 s et sortie 6 s. Fins séparées : extrait 65–91 s, volume à 65 %, fondu d’entrée 1 s et sortie 3 s. Les crédits à Scott Buckley et la mention CC BY ont été retirés des vidéos et des légendes actuelles. La précédente piste `music.mp3` et sa preuve de licence sont conservées comme sources historiques, sans être utilisées dans les quatre MP4 actuels.
+Les fichiers « Dust on the Score » (fourni par Jérôme, métadonnées cedex33 / Suno) et « Reverie » (Scott Buckley) sont conservés dans les sources historiques, avec les métadonnées et preuves recueillies lors des versions précédentes. Ils ne sont utilisés par aucun des deux moteurs de rendu actuels. Les exports actuels ne revendiquent aucune licence musicale.
 
 ## Frise : reproductions et sources
 
