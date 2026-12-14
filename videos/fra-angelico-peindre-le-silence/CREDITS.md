@@ -10,15 +10,15 @@ Vérification du 14 décembre 2026 : le JPEG 1280 × 929 du dépôt est **identi
 
 Sources historiques : https://www.mdpi.com/2077-1444/14/1/36 ; https://www.wga.hu/html_m/a/angelico/09/corridor/annunci.html ; https://regarder-art.fr/fra-angelico.html.
 
-## Musique
+## Musique actuelle — fournie par Jérôme
 
-**'Reverie' by Scott Buckley - released under CC-BY 4.0. www.scottbuckley.com.au**
+**« Dust on the Score » — cedex33 · créé avec Suno.** Fichier joint par Jérôme dans cette conversation, le 14 décembre 2026 ; conservé sous son nom original `sources/assets/Dust on the Score.mp3`.
 
-Page de la piste : https://www.scottbuckley.com.au/library/reverie/ ; licence : https://creativecommons.org/licenses/by/4.0/ ; enregistrement de la page dans `sources/musique-candidate.html`.
+Métadonnées observées : titre « Dust on the Score », artiste « cedex33 », commentaire « made with suno », durée 192,84 s. Métadonnées techniques complètes dans `sources/musique-suno-metadonnees.json`. L’extension originale est conservée ; FFprobe identifie le conteneur et le codec réels.
 
-La page autorise explicitement l’utilisation dans tout projet, y compris commercial, avec attribution. CC BY 4.0 permet reproduction, adaptation et synchronisation : utilisable sur TikTok, Instagram, Facebook, YouTube et LinkedIn en conservant le crédit complet dans chaque description. Pour YouTube, le compositeur exige explicitement le crédit dans la description de la vidéo. Ne pas considérer les seules métadonnées MP4 comme un remplacement de cette description. Aucun compte utilisé, aucun envoi social effectué.
+L’utilisateur fournit cette piste pour ce montage. Aucun statut Creative Commons ni droit commercial Suno n’est déduit du fichier ; les justificatifs du compte Suno ne sont pas inclus dans la livraison. Aucune publication sociale effectuée.
 
-Piano, synthétiseur et cordes, sans paroles selon la description de la piste. Extrait 0–65 s du fichier original de 223,713 s ; volume à 65 %, fondu d’entrée 2 s, sortie 6 s. Copie du MP3 source et empreinte conservées. Crédit et lien également présents dans les métadonnées MP4. L’auteur pourra ajouter son écran final séparément.
+Capsules : extrait 0–65 s, volume à 65 %, fondu d’entrée 2 s et sortie 6 s. Fins séparées : extrait 65–91 s, volume à 65 %, fondu d’entrée 1 s et sortie 3 s. Les crédits à Scott Buckley et la mention CC BY ont été retirés des vidéos et des légendes actuelles. La précédente piste `music.mp3` et sa preuve de licence sont conservées comme sources historiques, sans être utilisées dans les quatre MP4 actuels.
 
 ## Frise : reproductions et sources
 
@@ -29,8 +29,18 @@ Les quatre œuvres sont visibles simultanément. Fichiers du dépôt copiés san
 - Andrea Mantegna, *Le Christ mort*, vers 1483 (date indicative), Pinacoteca di Brera, Milan. `images/mantegna/mantegna-christ-mort.jpg`. https://pinacotecabrera.org/en/collezioni/collezione-on-line/lamentation-over-the-dead-christ/.
 - Sandro Botticelli, *La Calomnie d’Apelle*, vers 1495, Galerie des Offices, Florence. `images/botticelli/calomnie.jpg`. https://www.uffizi.it/en/artworks/calumny-botticelli.
 
-Les reproductions de la frise sont celles du dépôt autorisées dans le brief. La provenance fine des fichiers Mantegna et Botticelli n’a pas été établie indépendamment ; elles restent à documenter avant livraison définitive des frises.
+Les reproductions de la frise restent exactement celles du dépôt. Les références Wikimedia correspondantes sont déclarées dans le domaine public :
+
+- Uccello : fiche Commons ci-dessus, provenance Web Gallery of Art ; preuve API dans `sources/uccello-licence-v2.json`.
+- Mantegna : https://commons.wikimedia.org/wiki/File:Andrea_Mantegna_-_The_Lamentation_over_the_Dead_Christ_-_WGA13981.jpg, provenance WGA. Référence conservée dans `sources/assets/mantegna-verification.jpg`, preuve API dans `sources/frise-recherche-licences.json`. Dimensions identiques 1536 × 1316 ; écart RGB RMS du JPEG du dépôt par rapport au JPEG de référence : 2,62 / 1,97 / 3,29 sur 255. Les octets diffèrent, ce n’est pas une identité binaire.
+- Botticelli : https://commons.wikimedia.org/wiki/File:Sandro_Botticelli_La_calumnia_de_Apeles.jpg (également fichier redirigé « Sandro Botticelli 021.jpg »). Référence 3000 × 2009 conservée dans `sources/assets/botticelli-reference-original.jpg`, preuve API dans `sources/botticelli-provenances-v2.json`. Après réduction comparative à 2048 × 1371, écart RGB RMS 5,85 / 5,60 / 6,06 sur 255. Même composition et même cadrage, différences de compression ou de traitement ; aucune identité binaire revendiquée.
+
+Ces comparaisons établissent les reproductions de référence correspondantes ; elles ne reconstituent pas l’historique de téléchargement des deux fichiers du dépôt. Les miniatures rendues utilisent les fichiers du dépôt sans modification chromatique.
 
 ## Police
 
 `assets/fonts/caveat.ttf` du dépôt ; identique au fichier de la Calomnie (SHA-1 `7eebc2bf2bbfbd51b0dba7eaee8fd8f7b51a382a`). Instance **Bold**, taille fixe 76 px pour toutes les légendes artistiques ; aucune réduction pour faire entrer le texte. Licence OFL conservée dans `sources/assets/caveat-license.txt`. Frise : Caveat Bold pour les titres, DejaVu Sans pour les noms, dates et commentaires.
+
+## Identité du site
+
+L’œil est le fichier existant `assets/images/oeil-regarder-art.webp` du dépôt, copié sans transformation autre que le redimensionnement. Son utilisation dans l’écran de valorisation du site répond à la demande explicite de Jérôme ; aucune nouvelle image générée. Site FR : https://regarder-art.fr/fra-angelico.html ; site EN : https://regarder-art.fr/en/fra-angelico.html.

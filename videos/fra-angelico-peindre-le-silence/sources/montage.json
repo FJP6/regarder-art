@@ -35,28 +35,34 @@
       640.6896551724138
     ],
     [
+      30,
+      0.5,
+      0.78,
+      1813.3333333333333
+    ],
+    [
       34,
-      0.51,
-      0.48,
-      844.5454545454545
+      0.5,
+      0.78,
+      1813.3333333333333
     ],
     [
       42,
       0.5,
-      0.5,
-      901.9417475728155
+      0.78,
+      1813.3333333333333
     ],
     [
       49,
-      0.32,
       0.5,
-      884.7619047619047
+      0.78,
+      1813.3333333333333
     ],
     [
       53,
       0.5,
-      0.5,
-      929
+      0.8,
+      1955.5555555555557
     ],
     [
       57,
@@ -541,15 +547,39 @@
       }
     ]
   },
+  "music": {
+    "file": "Dust on the Score.mp3",
+    "source": "User upload, Suno",
+    "art_excerpt": [
+      0,
+      65
+    ],
+    "ending_excerpt": [
+      65,
+      91
+    ]
+  },
   "timeline": {
-    "status": "AWAITING_EXPLICIT_APPROVAL",
-    "duration_planned": 10,
+    "status": "APPROVED_BY_USER_REQUEST",
+    "duration": 26,
+    "chronology": [
+      0,
+      10
+    ],
+    "website": [
+      10,
+      16
+    ],
+    "credits": [
+      16,
+      26
+    ],
     "reveals": [
       0,
       1.3,
       2.6,
       3.9
     ],
-    "final_reading_hold": 6.1
+    "final_reading_hold": 5.65
   }
 }

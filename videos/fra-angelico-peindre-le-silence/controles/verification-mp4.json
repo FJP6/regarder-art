@@ -1,8 +1,8 @@
 {
-  "FR": {
+  "Capsule artistique FR": {
     "path": "Capsule artistique FR.mp4",
-    "bytes": 24824750,
-    "sha256": "65172d8f60f499f9bf8a13f95e30c2bde1af075fc592b7fc2df2e629615627b5",
+    "bytes": 21270759,
+    "sha256": "192baaaa0295e15c7dcf6551c17bf220345e49d848be106556f75af7eb8507e3",
     "probe": {
       "streams": [
         {
@@ -35,7 +35,7 @@
           "start_time": "0.000000",
           "duration_ts": 998400,
           "duration": "65.000000",
-          "bit_rate": "2854229",
+          "bit_rate": "2416043",
           "bits_per_raw_sample": "8",
           "nb_frames": "1950",
           "extradata_size": 46,
@@ -63,8 +63,7 @@
           "tags": {
             "language": "und",
             "handler_name": "VideoHandler",
-            "vendor_id": "[0][0][0][0]",
-            "encoder": "Lavc61.19.101 libx264"
+            "vendor_id": "[0][0][0][0]"
           }
         },
         {
@@ -89,7 +88,7 @@
           "start_time": "0.000000",
           "duration_ts": 3120000,
           "duration": "65.000000",
-          "bit_rate": "192272",
+          "bit_rate": "193023",
           "nb_frames": "3048",
           "extradata_size": 5,
           "disposition": {
@@ -129,8 +128,8 @@
         "format_long_name": "QuickTime / MOV",
         "start_time": "0.000000",
         "duration": "65.000000",
-        "size": "24824750",
-        "bit_rate": "3055353",
+        "size": "21270759",
+        "bit_rate": "2617939",
         "probe_score": 100,
         "tags": {
           "major_brand": "isom",
@@ -138,7 +137,7 @@
           "compatible_brands": "isomiso2avc1mp41",
           "title": "Fra Angelico : Peindre le silence",
           "encoder": "Lavf61.7.103",
-          "comment": "'Reverie' by Scott Buckley - released under CC-BY 4.0. www.scottbuckley.com.au | Painting: Fra Angelico, Museo di San Marco. Reproduction: Gleb Simonov, Wikimedia Commons, Public domain. Music excerpt: 0-65s, fades and volume adjusted."
+          "comment": "Dust on the Score — cedex33, créé avec Suno, fourni par Jérôme. Extrait, volume et fondus adaptés. Music excerpt 0-65s. Painting: Fra Angelico; reproduction Gleb Simonov, Wikimedia Commons, public domain."
         }
       }
     },
@@ -151,25 +150,25 @@
       {
         "type": "moov",
         "offset": 32,
-        "size": 71359
+        "size": 71527
       },
       {
         "type": "free",
-        "offset": 71391,
+        "offset": 71559,
         "size": 8
       },
       {
         "type": "mdat",
-        "offset": 71399,
-        "size": 24753351
+        "offset": 71567,
+        "size": 21199192
       }
     ],
     "full_decode": "PASS"
   },
-  "EN": {
+  "Capsule artistique EN": {
     "path": "Capsule artistique EN.mp4",
-    "bytes": 24829992,
-    "sha256": "8a9297e96aa2ba12433a6279c2edc43f1d556642e8cd667d56eb9dd5fa4ab55f",
+    "bytes": 21331356,
+    "sha256": "92a98258ac08d86e0885f57fc0038f14398e0293e31d9a4b7681579d55b224cf",
     "probe": {
       "streams": [
         {
@@ -202,9 +201,175 @@
           "start_time": "0.000000",
           "duration_ts": 998400,
           "duration": "65.000000",
-          "bit_rate": "2854869",
+          "bit_rate": "2423491",
           "bits_per_raw_sample": "8",
           "nb_frames": "1950",
+          "extradata_size": 46,
+          "disposition": {
+            "default": 1,
+            "dub": 0,
+            "original": 0,
+            "comment": 0,
+            "lyrics": 0,
+            "karaoke": 0,
+            "forced": 0,
+            "hearing_impaired": 0,
+            "visual_impaired": 0,
+            "clean_effects": 0,
+            "attached_pic": 0,
+            "timed_thumbnails": 0,
+            "non_diegetic": 0,
+            "captions": 0,
+            "descriptions": 0,
+            "metadata": 0,
+            "dependent": 0,
+            "still_image": 0,
+            "multilayer": 0
+          },
+          "tags": {
+            "language": "und",
+            "handler_name": "VideoHandler",
+            "vendor_id": "[0][0][0][0]"
+          }
+        },
+        {
+          "index": 1,
+          "codec_name": "aac",
+          "codec_long_name": "AAC (Advanced Audio Coding)",
+          "profile": "LC",
+          "codec_type": "audio",
+          "codec_tag_string": "mp4a",
+          "codec_tag": "0x6134706d",
+          "sample_fmt": "fltp",
+          "sample_rate": "48000",
+          "channels": 2,
+          "channel_layout": "stereo",
+          "bits_per_sample": 0,
+          "initial_padding": 0,
+          "id": "0x2",
+          "r_frame_rate": "0/0",
+          "avg_frame_rate": "0/0",
+          "time_base": "1/48000",
+          "start_pts": 0,
+          "start_time": "0.000000",
+          "duration_ts": 3120000,
+          "duration": "65.000000",
+          "bit_rate": "193023",
+          "nb_frames": "3048",
+          "extradata_size": 5,
+          "disposition": {
+            "default": 1,
+            "dub": 0,
+            "original": 0,
+            "comment": 0,
+            "lyrics": 0,
+            "karaoke": 0,
+            "forced": 0,
+            "hearing_impaired": 0,
+            "visual_impaired": 0,
+            "clean_effects": 0,
+            "attached_pic": 0,
+            "timed_thumbnails": 0,
+            "non_diegetic": 0,
+            "captions": 0,
+            "descriptions": 0,
+            "metadata": 0,
+            "dependent": 0,
+            "still_image": 0,
+            "multilayer": 0
+          },
+          "tags": {
+            "language": "und",
+            "handler_name": "SoundHandler",
+            "vendor_id": "[0][0][0][0]"
+          }
+        }
+      ],
+      "format": {
+        "filename": "/workspace/regarder-art/videos/fra-angelico-peindre-le-silence/Capsule artistique EN.mp4",
+        "nb_streams": 2,
+        "nb_programs": 0,
+        "nb_stream_groups": 0,
+        "format_name": "mov,mp4,m4a,3gp,3g2,mj2",
+        "format_long_name": "QuickTime / MOV",
+        "start_time": "0.000000",
+        "duration": "65.000000",
+        "size": "21331356",
+        "bit_rate": "2625397",
+        "probe_score": 100,
+        "tags": {
+          "major_brand": "isom",
+          "minor_version": "512",
+          "compatible_brands": "isomiso2avc1mp41",
+          "title": "Fra Angelico: Painting Silence",
+          "encoder": "Lavf61.7.103",
+          "comment": "Dust on the Score — cedex33, créé avec Suno, fourni par Jérôme. Extrait, volume et fondus adaptés. Music excerpt 0-65s. Painting: Fra Angelico; reproduction Gleb Simonov, Wikimedia Commons, public domain."
+        }
+      }
+    },
+    "atoms": [
+      {
+        "type": "ftyp",
+        "offset": 0,
+        "size": 32
+      },
+      {
+        "type": "moov",
+        "offset": 32,
+        "size": 71604
+      },
+      {
+        "type": "free",
+        "offset": 71636,
+        "size": 8
+      },
+      {
+        "type": "mdat",
+        "offset": 71644,
+        "size": 21259712
+      }
+    ],
+    "full_decode": "PASS"
+  },
+  "Frise chronologique FR": {
+    "path": "Frise chronologique FR.mp4",
+    "bytes": 1383955,
+    "sha256": "21cf2b1940077136c557ed3d751cbd6c206b5f149a6e29de6cf62c7c1e1ff4ff",
+    "probe": {
+      "streams": [
+        {
+          "index": 0,
+          "codec_name": "h264",
+          "codec_long_name": "H.264 / AVC / MPEG-4 AVC / MPEG-4 part 10",
+          "profile": "High",
+          "codec_type": "video",
+          "codec_tag_string": "avc1",
+          "codec_tag": "0x31637661",
+          "width": 1080,
+          "height": 1920,
+          "coded_width": 1080,
+          "coded_height": 1920,
+          "closed_captions": 0,
+          "film_grain": 0,
+          "has_b_frames": 2,
+          "pix_fmt": "yuv420p",
+          "level": 40,
+          "chroma_location": "left",
+          "field_order": "progressive",
+          "refs": 1,
+          "is_avc": "true",
+          "nal_length_size": "4",
+          "id": "0x1",
+          "r_frame_rate": "30/1",
+          "avg_frame_rate": "30/1",
+          "time_base": "1/15360",
+          "start_pts": 0,
+          "start_time": "0.000000",
+          "duration_ts": 399360,
+          "duration": "26.000000",
+          "bit_rate": "222647",
+          "bits_per_raw_sample": "8",
+          "nb_frames": "780",
           "extradata_size": 46,
           "disposition": {
             "default": 1,
@@ -254,10 +419,10 @@
           "time_base": "1/48000",
           "start_pts": 0,
           "start_time": "0.000000",
-          "duration_ts": 3120000,
-          "duration": "65.000000",
-          "bit_rate": "192272",
-          "nb_frames": "3048",
+          "duration_ts": 1248000,
+          "duration": "26.000000",
+          "bit_rate": "193746",
+          "nb_frames": "1220",
           "extradata_size": 5,
           "disposition": {
             "default": 1,
@@ -288,24 +453,24 @@
         }
       ],
       "format": {
-        "filename": "/workspace/regarder-art/videos/fra-angelico-peindre-le-silence/Capsule artistique EN.mp4",
+        "filename": "/workspace/regarder-art/videos/fra-angelico-peindre-le-silence/Frise chronologique FR.mp4",
         "nb_streams": 2,
         "nb_programs": 0,
         "nb_stream_groups": 0,
         "format_name": "mov,mp4,m4a,3gp,3g2,mj2",
         "format_long_name": "QuickTime / MOV",
         "start_time": "0.000000",
-        "duration": "65.000000",
-        "size": "24829992",
-        "bit_rate": "3055999",
+        "duration": "26.000000",
+        "size": "1383955",
+        "bit_rate": "425832",
         "probe_score": 100,
         "tags": {
           "major_brand": "isom",
           "minor_version": "512",
           "compatible_brands": "isomiso2avc1mp41",
-          "title": "Fra Angelico: Painting Silence",
+          "title": "Comprendre la Renaissance — FR",
           "encoder": "Lavf61.7.103",
-          "comment": "'Reverie' by Scott Buckley - released under CC-BY 4.0. www.scottbuckley.com.au | Painting: Fra Angelico, Museo di San Marco. Reproduction: Gleb Simonov, Wikimedia Commons, Public domain. Music excerpt: 0-65s, fades and volume adjusted."
+          "comment": "Dust on the Score — cedex33, made with Suno, supplied by the user. Music excerpt 65-91s; volume and fades adjusted. Artwork reproductions: public domain; see CREDITS.md."
         }
       }
     },
@@ -318,20 +483,187 @@
       {
         "type": "moov",
         "offset": 32,
-        "size": 71404
+        "size": 30110
       },
       {
         "type": "free",
-        "offset": 71436,
+        "offset": 30142,
         "size": 8
       },
       {
         "type": "mdat",
-        "offset": 71444,
-        "size": 24758548
+        "offset": 30150,
+        "size": 1353805
       }
     ],
     "full_decode": "PASS"
   },
-  "scope": "No pre-existing tracked file modified. New capsule directory only."
+  "Frise chronologique EN": {
+    "path": "Frise chronologique EN.mp4",
+    "bytes": 1385323,
+    "sha256": "0f8a4588f24ce2d31ea98ca754ce19e4aa8999e3120d6f18c183286f000ff610",
+    "probe": {
+      "streams": [
+        {
+          "index": 0,
+          "codec_name": "h264",
+          "codec_long_name": "H.264 / AVC / MPEG-4 AVC / MPEG-4 part 10",
+          "profile": "High",
+          "codec_type": "video",
+          "codec_tag_string": "avc1",
+          "codec_tag": "0x31637661",
+          "width": 1080,
+          "height": 1920,
+          "coded_width": 1080,
+          "coded_height": 1920,
+          "closed_captions": 0,
+          "film_grain": 0,
+          "has_b_frames": 2,
+          "pix_fmt": "yuv420p",
+          "level": 40,
+          "chroma_location": "left",
+          "field_order": "progressive",
+          "refs": 1,
+          "is_avc": "true",
+          "nal_length_size": "4",
+          "id": "0x1",
+          "r_frame_rate": "30/1",
+          "avg_frame_rate": "30/1",
+          "time_base": "1/15360",
+          "start_pts": 0,
+          "start_time": "0.000000",
+          "duration_ts": 399360,
+          "duration": "26.000000",
+          "bit_rate": "223069",
+          "bits_per_raw_sample": "8",
+          "nb_frames": "780",
+          "extradata_size": 46,
+          "disposition": {
+            "default": 1,
+            "dub": 0,
+            "original": 0,
+            "comment": 0,
+            "lyrics": 0,
+            "karaoke": 0,
+            "forced": 0,
+            "hearing_impaired": 0,
+            "visual_impaired": 0,
+            "clean_effects": 0,
+            "attached_pic": 0,
+            "timed_thumbnails": 0,
+            "non_diegetic": 0,
+            "captions": 0,
+            "descriptions": 0,
+            "metadata": 0,
+            "dependent": 0,
+            "still_image": 0,
+            "multilayer": 0
+          },
+          "tags": {
+            "language": "und",
+            "handler_name": "VideoHandler",
+            "vendor_id": "[0][0][0][0]",
+            "encoder": "Lavc61.19.101 libx264"
+          }
+        },
+        {
+          "index": 1,
+          "codec_name": "aac",
+          "codec_long_name": "AAC (Advanced Audio Coding)",
+          "profile": "LC",
+          "codec_type": "audio",
+          "codec_tag_string": "mp4a",
+          "codec_tag": "0x6134706d",
+          "sample_fmt": "fltp",
+          "sample_rate": "48000",
+          "channels": 2,
+          "channel_layout": "stereo",
+          "bits_per_sample": 0,
+          "initial_padding": 0,
+          "id": "0x2",
+          "r_frame_rate": "0/0",
+          "avg_frame_rate": "0/0",
+          "time_base": "1/48000",
+          "start_pts": 0,
+          "start_time": "0.000000",
+          "duration_ts": 1248000,
+          "duration": "26.000000",
+          "bit_rate": "193746",
+          "nb_frames": "1220",
+          "extradata_size": 5,
+          "disposition": {
+            "default": 1,
+            "dub": 0,
+            "original": 0,
+            "comment": 0,
+            "lyrics": 0,
+            "karaoke": 0,
+            "forced": 0,
+            "hearing_impaired": 0,
+            "visual_impaired": 0,
+            "clean_effects": 0,
+            "attached_pic": 0,
+            "timed_thumbnails": 0,
+            "non_diegetic": 0,
+            "captions": 0,
+            "descriptions": 0,
+            "metadata": 0,
+            "dependent": 0,
+            "still_image": 0,
+            "multilayer": 0
+          },
+          "tags": {
+            "language": "und",
+            "handler_name": "SoundHandler",
+            "vendor_id": "[0][0][0][0]"
+          }
+        }
+      ],
+      "format": {
+        "filename": "/workspace/regarder-art/videos/fra-angelico-peindre-le-silence/Frise chronologique EN.mp4",
+        "nb_streams": 2,
+        "nb_programs": 0,
+        "nb_stream_groups": 0,
+        "format_name": "mov,mp4,m4a,3gp,3g2,mj2",
+        "format_long_name": "QuickTime / MOV",
+        "start_time": "0.000000",
+        "duration": "26.000000",
+        "size": "1385323",
+        "bit_rate": "426253",
+        "probe_score": 100,
+        "tags": {
+          "major_brand": "isom",
+          "minor_version": "512",
+          "compatible_brands": "isomiso2avc1mp41",
+          "title": "Understanding the Renaissance — EN",
+          "encoder": "Lavf61.7.103",
+          "comment": "Dust on the Score — cedex33, made with Suno, supplied by the user. Music excerpt 65-91s; volume and fades adjusted. Artwork reproductions: public domain; see CREDITS.md."
+        }
+      }
+    },
+    "atoms": [
+      {
+        "type": "ftyp",
+        "offset": 0,
+        "size": 32
+      },
+      {
+        "type": "moov",
+        "offset": 32,
+        "size": 30106
+      },
+      {
+        "type": "free",
+        "offset": 30138,
+        "size": 8
+      },
+      {
+        "type": "mdat",
+        "offset": 30146,
+        "size": 1355177
+      }
+    ],
+    "full_decode": "PASS"
+  },
+  "scope": "Changes limited to videos/fra-angelico-peindre-le-silence/."
 }

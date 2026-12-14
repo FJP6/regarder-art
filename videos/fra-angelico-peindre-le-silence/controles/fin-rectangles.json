@@ -1,0 +1,460 @@
+{
+  "site-FR": [
+    {
+      "text": "REGARDER L’ART",
+      "bbox": [
+        277,
+        565,
+        673,
+        597
+      ]
+    },
+    {
+      "text": "Prolongez votre regard",
+      "bbox": [
+        245,
+        700,
+        714,
+        754
+      ]
+    },
+    {
+      "text": "La vidéo vous fait regarder une œuvre.",
+      "bbox": [
+        142,
+        820,
+        807,
+        854
+      ]
+    },
+    {
+      "text": "Le site vous invite à aller plus loin.",
+      "bbox": [
+        180,
+        880,
+        769,
+        914
+      ]
+    },
+    {
+      "text": "regarder-art.fr",
+      "bbox": [
+        284,
+        1010,
+        667,
+        1055
+      ]
+    },
+    {
+      "text": "/fra-angelico.html",
+      "bbox": [
+        338,
+        1085,
+        613,
+        1115
+      ]
+    },
+    {
+      "text": "Apprendre à voir,",
+      "bbox": [
+        319,
+        1220,
+        631,
+        1269
+      ]
+    },
+    {
+      "text": "oser regarder.",
+      "bbox": [
+        348,
+        1285,
+        604,
+        1331
+      ]
+    }
+  ],
+  "credits-FR": [
+    {
+      "text": "Crédits",
+      "bbox": [
+        389,
+        300,
+        567,
+        355
+      ]
+    },
+    {
+      "text": "Peindre le silence",
+      "bbox": [
+        250,
+        408,
+        701,
+        442
+      ]
+    },
+    {
+      "text": "Fra Angelico · vers 1440–1450",
+      "bbox": [
+        233,
+        478,
+        717,
+        509
+      ]
+    },
+    {
+      "text": "Fresque · Museo di San Marco, Florence",
+      "bbox": [
+        178,
+        532,
+        772,
+        561
+      ]
+    },
+    {
+      "text": "Reproduction : Gleb Simonov",
+      "bbox": [
+        242,
+        610,
+        708,
+        641
+      ]
+    },
+    {
+      "text": "Wikimedia Commons · domaine public",
+      "bbox": [
+        187,
+        660,
+        763,
+        689
+      ]
+    },
+    {
+      "text": "FRISE",
+      "bbox": [
+        430,
+        740,
+        520,
+        760
+      ]
+    },
+    {
+      "text": "Uccello · National Gallery, Londres",
+      "bbox": [
+        226,
+        790,
+        725,
+        818
+      ]
+    },
+    {
+      "text": "Mantegna · Pinacoteca di Brera, Milan",
+      "bbox": [
+        200,
+        838,
+        750,
+        866
+      ]
+    },
+    {
+      "text": "Botticelli · Galerie des Offices, Florence",
+      "bbox": [
+        190,
+        886,
+        760,
+        911
+      ]
+    },
+    {
+      "text": "WGA / Wikimedia Commons · domaine public",
+      "bbox": [
+        158,
+        944,
+        792,
+        971
+      ]
+    },
+    {
+      "text": "MUSIQUE",
+      "bbox": [
+        402,
+        1025,
+        549,
+        1049
+      ]
+    },
+    {
+      "text": "Dust on the Score",
+      "bbox": [
+        305,
+        1078,
+        645,
+        1107
+      ]
+    },
+    {
+      "text": "cedex33 · créé avec Suno",
+      "bbox": [
+        269,
+        1138,
+        682,
+        1164
+      ]
+    },
+    {
+      "text": "Piste fournie par l’auteur · extrait adapté",
+      "bbox": [
+        188,
+        1192,
+        761,
+        1220
+      ]
+    },
+    {
+      "text": "REGARDER L’ART",
+      "bbox": [
+        324,
+        1300,
+        626,
+        1323
+      ]
+    },
+    {
+      "text": "regarder-art.fr",
+      "bbox": [
+        361,
+        1362,
+        589,
+        1393
+      ]
+    }
+  ],
+  "site-EN": [
+    {
+      "text": "REGARDER L’ART",
+      "bbox": [
+        277,
+        565,
+        673,
+        597
+      ]
+    },
+    {
+      "text": "Keep looking, discover more",
+      "bbox": [
+        203,
+        700,
+        751,
+        754
+      ]
+    },
+    {
+      "text": "The video invites you to look at art.",
+      "bbox": [
+        172,
+        820,
+        778,
+        853
+      ]
+    },
+    {
+      "text": "The website takes you further.",
+      "bbox": [
+        216,
+        880,
+        734,
+        913
+      ]
+    },
+    {
+      "text": "regarder-art.fr",
+      "bbox": [
+        284,
+        1010,
+        667,
+        1055
+      ]
+    },
+    {
+      "text": "/en/fra-angelico.html",
+      "bbox": [
+        313,
+        1085,
+        637,
+        1115
+      ]
+    },
+    {
+      "text": "Learn to see,",
+      "bbox": [
+        359,
+        1220,
+        591,
+        1262
+      ]
+    },
+    {
+      "text": "dare to look.",
+      "bbox": [
+        364,
+        1285,
+        588,
+        1323
+      ]
+    }
+  ],
+  "credits-EN": [
+    {
+      "text": "Credits",
+      "bbox": [
+        389,
+        300,
+        567,
+        355
+      ]
+    },
+    {
+      "text": "Painting Silence",
+      "bbox": [
+        270,
+        408,
+        679,
+        452
+      ]
+    },
+    {
+      "text": "Fra Angelico · c. 1440–1450",
+      "bbox": [
+        253,
+        478,
+        696,
+        509
+      ]
+    },
+    {
+      "text": "Fresco · Museo di San Marco, Florence",
+      "bbox": [
+        189,
+        532,
+        761,
+        558
+      ]
+    },
+    {
+      "text": "Reproduction: Gleb Simonov",
+      "bbox": [
+        247,
+        610,
+        703,
+        641
+      ]
+    },
+    {
+      "text": "Wikimedia Commons · public domain",
+      "bbox": [
+        196,
+        660,
+        754,
+        689
+      ]
+    },
+    {
+      "text": "TIMELINE",
+      "bbox": [
+        401,
+        740,
+        548,
+        760
+      ]
+    },
+    {
+      "text": "Uccello · National Gallery, London",
+      "bbox": [
+        230,
+        790,
+        721,
+        818
+      ]
+    },
+    {
+      "text": "Mantegna · Pinacoteca di Brera, Milan",
+      "bbox": [
+        200,
+        838,
+        750,
+        866
+      ]
+    },
+    {
+      "text": "Botticelli · Uffizi Gallery, Florence",
+      "bbox": [
+        234,
+        886,
+        715,
+        914
+      ]
+    },
+    {
+      "text": "WGA / Wikimedia Commons · public domain",
+      "bbox": [
+        167,
+        944,
+        783,
+        971
+      ]
+    },
+    {
+      "text": "MUSIC",
+      "bbox": [
+        424,
+        1025,
+        526,
+        1045
+      ]
+    },
+    {
+      "text": "Dust on the Score",
+      "bbox": [
+        305,
+        1078,
+        645,
+        1107
+      ]
+    },
+    {
+      "text": "cedex33 · created with Suno",
+      "bbox": [
+        246,
+        1138,
+        703,
+        1162
+      ]
+    },
+    {
+      "text": "Track supplied by the creator · edited excerpt",
+      "bbox": [
+        155,
+        1192,
+        794,
+        1219
+      ]
+    },
+    {
+      "text": "REGARDER L’ART",
+      "bbox": [
+        324,
+        1300,
+        626,
+        1323
+      ]
+    },
+    {
+      "text": "regarder-art.fr",
+      "bbox": [
+        361,
+        1362,
+        589,
+        1393
+      ]
+    }
+  ]
+}

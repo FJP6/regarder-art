@@ -7,6 +7,8 @@ import json, math, subprocess, sys, hashlib
 
 ROOT=Path(__file__).resolve().parent.parent
 A=ROOT/'sources/assets'
+MUSIC=A/'Dust on the Score.mp3'
+MUSIC_CREDIT='Dust on the Score — cedex33, créé avec Suno, fourni par Jérôme. Extrait, volume et fondus adaptés.'
 W,H,FPS=1080,1920,30
 BG=(24,25,24); WHITE='#fffdf5'; GOLD='#dfc17d'
 painting=Image.open(A/'painting.jpg').convert('RGB')
@@ -32,10 +34,12 @@ segments=[
  (61,65,'Il peint le silence.','He paints silence.')]
 keys=[(0,.73,.40,PH/1.35),(6,.73,.48,PH/1.42),
  (13,.74,.53,PH/1.48),(20,.43,.48,PH/1.30),
- (27,.41,.52,PH/1.45),(34,.51,.48,PH/1.10),
- # Keep the hands above the fixed caption area during the architecture shot.
- (42,.50,.50,PH/1.03),(49,.32,.50,PH/1.05),
- (53,.50,.50,PH),(57,.50,.84,PW*H/W),
+ # Jérôme's correction: at 30 s, show both complete figures and the column.
+ # The horizontal crop (x=130..1150) contains Gabriel's wings and Mary's seat.
+ # Neutral space preserves the fresco's proportions in the vertical canvas.
+ (27,.41,.52,PH/1.45),(30,.50,.78,1020*H/W),
+ (34,.50,.78,1020*H/W),(42,.50,.78,1020*H/W),
+ (49,.50,.78,1020*H/W),(53,.50,.80,1100*H/W),(57,.50,.84,PW*H/W),
  (61,.50,.84,PW*H/W),(65,.50,.84,PW*H/W*1.012)]
 def ease(u):return u*u*u*(10+u*(-15+6*u))
 def camera(t):
@@ -44,7 +48,7 @@ def camera(t):
             u=ease((t-a[0])/(b[0]-a[0]));cx,cy,ch=[a[i]+(b[i]-a[i])*u for i in range(1,4)];break
     else:cx,cy,ch=keys[-1][1:]
     cx*=PW;cy*=PH;cw=ch*W/H
-    if t<=53:
+    if ch<=PH:
         cx=max(cw/2,min(PW-cw/2,cx));cy=max(ch/2,min(PH-ch/2,cy))
     scale=ch/H
     return painting.transform((W,H),Image.Transform.AFFINE,(scale,0,cx-cw/2,0,scale,cy-ch/2),Image.Resampling.BICUBIC,fillcolor=BG)
@@ -153,17 +157,17 @@ def previews():
         for width in [324,360]:im.resize((width,width*16//9),Image.Resampling.LANCZOS).save(ROOT/'apercus'/f'Frise-{lang}-{width}.png')
         (ROOT/'controles'/f'frise-rectangles-{lang}.json').write_text(json.dumps(boxes,ensure_ascii=False,indent=2))
     (ROOT/'controles'/'texte-rectangles.json').write_text(json.dumps(checks,ensure_ascii=False,indent=2))
-    (ROOT/'sources'/'montage.json').write_text(json.dumps(dict(duration=65,fps=FPS,width=W,height=H,camera=keys,segments=segments,text=checks,timeline=dict(status='AWAITING_EXPLICIT_APPROVAL',duration_planned=10,reveals=[0,1.3,2.6,3.9],final_reading_hold=6.1)),ensure_ascii=False,indent=2))
+    (ROOT/'sources'/'montage.json').write_text(json.dumps(dict(duration=65,fps=FPS,width=W,height=H,camera=keys,segments=segments,text=checks,music=dict(file=MUSIC.name,source='User upload, Suno',art_excerpt=[0,65],ending_excerpt=[65,91]),timeline=dict(status='APPROVED_BY_USER_REQUEST',duration=26,chronology=[0,10],website=[10,16],credits=[16,26],reveals=[0,1.3,2.6,3.9],final_reading_hold=5.65)),ensure_ascii=False,indent=2))
 
 def render():
     # Shared camera calculation, two independent language encoders.
     processes=[]
     for lang in ['FR','EN']:
         cmd=['ffmpeg','-hide_banner','-loglevel','error','-y','-f','rawvideo','-pix_fmt','rgb24','-s','1080x1920','-r','30','-i','-',
-            '-i',str(A/'music.mp3'),'-map','0:v','-map','1:a','-c:v','libx264','-preset','veryfast','-crf','19','-threads','2','-pix_fmt','yuv420p',
+            '-i',str(MUSIC),'-map','0:v','-map','1:a','-c:v','libx264','-preset','veryfast','-crf','19','-threads','2','-pix_fmt','yuv420p',
             '-af','volume=0.65,afade=t=in:st=0:d=2,afade=t=out:st=59:d=6','-c:a','aac','-b:a','192k','-ar','48000','-t','65','-movflags','+faststart',
             '-metadata','title='+('Fra Angelico : Peindre le silence' if lang=='FR' else 'Fra Angelico: Painting Silence'),
-            '-metadata',"comment='Reverie' by Scott Buckley - released under CC-BY 4.0. www.scottbuckley.com.au | Painting: Fra Angelico, Museo di San Marco. Reproduction: Gleb Simonov, Wikimedia Commons, Public domain. Music excerpt: 0-65s, fades and volume adjusted.",
+            '-metadata',MUSIC_CREDIT+' | Painting: Fra Angelico, Museo di San Marco. Reproduction: Gleb Simonov, Wikimedia Commons, Public domain. Music excerpt: 0-65s.',
             str(ROOT/f'Capsule artistique {lang}.mp4')]
         processes.append((lang,subprocess.Popen(cmd,stdin=subprocess.PIPE)))
     for i in range(65*FPS):
@@ -174,21 +178,11 @@ def render():
         p.stdin.close();assert p.wait()==0,lang
 
 def render_timelines_after_approval():
-    """Never invoke without Jérôme's explicit approval of both preview PNGs."""
-    for lang in ['FR','EN']:
-        stages=[timeline(lang,n)[0] for n in range(5)]
-        cmd=['ffmpeg','-hide_banner','-loglevel','error','-y','-f','rawvideo','-pix_fmt','rgb24','-s','1080x1920','-r','30','-i','-',
-             '-ss','65','-i',str(A/'music.mp3'),'-map','0:v','-map','1:a','-c:v','libx264','-preset','veryfast','-crf','19','-threads','2','-pix_fmt','yuv420p',
-             '-af','volume=0.65,afade=t=in:st=0:d=1,afade=t=out:st=8:d=2','-c:a','aac','-b:a','192k','-ar','48000','-t','10','-movflags','+faststart',
-             '-metadata','title=Understanding the Renaissance — '+lang,
-             '-metadata',"comment='Reverie' by Scott Buckley - released under CC-BY 4.0. www.scottbuckley.com.au | Music excerpt 65-75s; volume and fades adjusted.",
-             str(ROOT/f'Frise chronologique {lang}.mp4')]
-        p=subprocess.Popen(cmd,stdin=subprocess.PIPE)
-        for i in range(300):
-            t=i/30;n=min(3,int(t/1.3));alpha=min(1,max(0,(t-n*1.3)/.45))
-            im=Image.blend(stages[n],stages[n+1],ease(alpha)) if alpha<1 else stages[n+1]
-            p.stdin.write(im.tobytes())
-        p.stdin.close();assert p.wait()==0
+    """User approved the chronology, website and credit sequence."""
+    import runpy
+    ending=runpy.run_path(str(ROOT/'sources'/'ending.py'))
+    ending['make_previews']()
+    ending['render']()
 
 if __name__=='__main__':
     previews()

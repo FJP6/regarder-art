@@ -7,13 +7,25 @@
     "bytes": 364722,
     "sha256": "0340fe9e771bf3dfc6daa19960e14d887e704f0664e0dd1504ed989e019a399e"
   },
+  "sources/assets/Dust on the Score.mp3": {
+    "bytes": 4489219,
+    "sha256": "811b240cbf50ea4aea98f9e6e40d5482029ff9d7c144d4fc9db202d46f54ac9f"
+  },
   "sources/assets/caveat.ttf": {
     "bytes": 403648,
     "sha256": "0bdb6b660482d31531b3945849fba5916b3ef8695da7024a9e6b9ee3c4157988"
   },
+  "sources/assets/botticelli-reference-original.jpg": {
+    "bytes": 2160659,
+    "sha256": "0ba5ab265e39efaff17c3c8629cbe43f1ab336a46ebf356bfa2236441ae8f617"
+  },
   "sources/assets/painting.jpg": {
     "bytes": 364722,
     "sha256": "0340fe9e771bf3dfc6daa19960e14d887e704f0664e0dd1504ed989e019a399e"
+  },
+  "sources/assets/eye.webp": {
+    "bytes": 118036,
+    "sha256": "05e4d019d0416315734b44c36a81bbbdf0e5679ca47c00b68a3c63cd8f9ab5a9"
   },
   "sources/assets/mantegna-verification.jpg": {
     "bytes": 621493,
