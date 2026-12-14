@@ -42,12 +42,13 @@ def shot(i,t):
   return im
  im=blank()
  if i==1:
-  k=ease((t-40)/24);p=crop(i,W,548,.562-.124*k,.5,1.15)
+  k=ease((t-39)/25);p=crop(i,W,1358,.704-.487*k,.484,1.04)
  elif i==2:
-  k=ease((t-63)/10);p=crop(i,W,824,.48+.045*k,.47,1.12+.09*k)
+  k=ease((t-63)/10);p=crop(i,W,1358,.502+.026*k,.493,1.34+.055*k)
  else:
-  k=ease((t-72)/17);p=crop(i,W,838,.286+.09*k,.5-.076*k,1.01+.09*k)
- im.paste(p,(0,805-p.height//2))
+  k=ease((t-72)/17);p=crop(i,W,1358,.189+.194*k,.5-.026*k,1.002+.058*k)
+ im.paste(p)
+ shade(im,1120,1360)
  return im
 rows=[l.strip().split('|') for l in open('plan.txt')]
 def film(t):
