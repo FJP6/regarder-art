@@ -1,0 +1,20 @@
+debut_secondes,fin_secondes,texte,taille_px,boite_texte_avec_ombre
+0.0,6.0,"It all comes down to a
+gesture.",76,"[175, 1233, 788, 1421]"
+6.0,13.0,"Mary crosses her arms
+over her chest.",76,"[162, 1231, 803, 1408]"
+13.0,20.0,"The angel Gabriel tells her
+she will give birth to Jesus.",76,"[125, 1231, 841, 1422]"
+20.0,27.0,"Their gestures echo each
+other.",76,"[154, 1232, 818, 1408]"
+27.0,34.0,A column separates them.,76,"[134, 1219, 824, 1319]"
+34.0,42.0,"Architecture gives rhythm
+to their encounter.",76,"[128, 1231, 835, 1408]"
+42.0,45.5,"Fra Angelico paints this
+scene",76,"[156, 1231, 811, 1408]"
+45.5,49.0,in a Florentine convent.,76,"[161, 1220, 801, 1304]"
+49.0,57.0,"A passageway becomes a
+space for contemplation.",76,"[149, 1231, 813, 1423]"
+57.0,61.0,"Fra Angelico paints more
+than an encounter.",76,"[144, 1231, 821, 1407]"
+61.0,65.0,He paints silence.,76,"[243, 1217, 718, 1318]"

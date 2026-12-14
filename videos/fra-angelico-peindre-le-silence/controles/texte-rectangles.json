@@ -1,0 +1,402 @@
+{
+  "FR": [
+    {
+      "phrase": 1,
+      "start": 0.0,
+      "end": 6.0,
+      "text": "Tout se joue dans un geste.",
+      "font": "Caveat Bold",
+      "size": 76,
+      "anchor": [
+        475,
+        1210
+      ],
+      "bbox": [
+        133,
+        1222,
+        835,
+        1317
+      ]
+    },
+    {
+      "phrase": 2,
+      "start": 6.0,
+      "end": 13.0,
+      "text": "Marie croise les bras sur\nsa poitrine.",
+      "font": "Caveat Bold",
+      "size": 76,
+      "anchor": [
+        475,
+        1222
+      ],
+      "bbox": [
+        142,
+        1231,
+        822,
+        1420
+      ]
+    },
+    {
+      "phrase": 3,
+      "start": 13.0,
+      "end": 20.0,
+      "text": "L’ange Gabriel lui annonce\nqu’elle enfantera Jésus.",
+      "font": "Caveat Bold",
+      "size": 76,
+      "anchor": [
+        475,
+        1222
+      ],
+      "bbox": [
+        130,
+        1230,
+        836,
+        1424
+      ]
+    },
+    {
+      "phrase": 4,
+      "start": 20.0,
+      "end": 27.0,
+      "text": "Leurs gestes se répondent.",
+      "font": "Caveat Bold",
+      "size": 76,
+      "anchor": [
+        475,
+        1210
+      ],
+      "bbox": [
+        129,
+        1218,
+        833,
+        1318
+      ]
+    },
+    {
+      "phrase": 5,
+      "start": 27.0,
+      "end": 34.0,
+      "text": "Une colonne les sépare.",
+      "font": "Caveat Bold",
+      "size": 76,
+      "anchor": [
+        475,
+        1210
+      ],
+      "bbox": [
+        174,
+        1219,
+        788,
+        1318
+      ]
+    },
+    {
+      "phrase": 6,
+      "start": 34.0,
+      "end": 42.0,
+      "text": "L’architecture donne un\nrythme à leur rencontre.",
+      "font": "Caveat Bold",
+      "size": 76,
+      "anchor": [
+        475,
+        1222
+      ],
+      "bbox": [
+        149,
+        1230,
+        813,
+        1425
+      ]
+    },
+    {
+      "phrase": 7,
+      "start": 42.0,
+      "end": 45.5,
+      "text": "Fra Angelico peint cette\nscène",
+      "font": "Caveat Bold",
+      "size": 76,
+      "anchor": [
+        475,
+        1222
+      ],
+      "bbox": [
+        158,
+        1231,
+        808,
+        1407
+      ]
+    },
+    {
+      "phrase": 7,
+      "start": 45.5,
+      "end": 49.0,
+      "text": "dans un couvent florentin.",
+      "font": "Caveat Bold",
+      "size": 76,
+      "anchor": [
+        475,
+        1210
+      ],
+      "bbox": [
+        129,
+        1220,
+        832,
+        1310
+      ]
+    },
+    {
+      "phrase": 8,
+      "start": 49.0,
+      "end": 57.0,
+      "text": "Un lieu de passage devient\nun espace de méditation.",
+      "font": "Caveat Bold",
+      "size": 76,
+      "anchor": [
+        475,
+        1222
+      ],
+      "bbox": [
+        139,
+        1231,
+        831,
+        1424
+      ]
+    },
+    {
+      "phrase": 9,
+      "start": 57.0,
+      "end": 61.0,
+      "text": "Fra Angelico ne peint pas\nseulement une rencontre.",
+      "font": "Caveat Bold",
+      "size": 76,
+      "anchor": [
+        475,
+        1222
+      ],
+      "bbox": [
+        140,
+        1231,
+        825,
+        1407
+      ]
+    },
+    {
+      "phrase": 10,
+      "start": 61.0,
+      "end": 65.0,
+      "text": "Il peint le silence.",
+      "font": "Caveat Bold",
+      "size": 76,
+      "anchor": [
+        475,
+        1210
+      ],
+      "bbox": [
+        238,
+        1221,
+        720,
+        1315
+      ]
+    }
+  ],
+  "EN": [
+    {
+      "phrase": 1,
+      "start": 0.0,
+      "end": 6.0,
+      "text": "It all comes down to a\ngesture.",
+      "font": "Caveat Bold",
+      "size": 76,
+      "anchor": [
+        475,
+        1222
+      ],
+      "bbox": [
+        175,
+        1233,
+        788,
+        1421
+      ]
+    },
+    {
+      "phrase": 2,
+      "start": 6.0,
+      "end": 13.0,
+      "text": "Mary crosses her arms\nover her chest.",
+      "font": "Caveat Bold",
+      "size": 76,
+      "anchor": [
+        475,
+        1222
+      ],
+      "bbox": [
+        162,
+        1231,
+        803,
+        1408
+      ]
+    },
+    {
+      "phrase": 3,
+      "start": 13.0,
+      "end": 20.0,
+      "text": "The angel Gabriel tells her\nshe will give birth to Jesus.",
+      "font": "Caveat Bold",
+      "size": 76,
+      "anchor": [
+        475,
+        1222
+      ],
+      "bbox": [
+        125,
+        1231,
+        841,
+        1422
+      ]
+    },
+    {
+      "phrase": 4,
+      "start": 20.0,
+      "end": 27.0,
+      "text": "Their gestures echo each\nother.",
+      "font": "Caveat Bold",
+      "size": 76,
+      "anchor": [
+        475,
+        1222
+      ],
+      "bbox": [
+        154,
+        1232,
+        818,
+        1408
+      ]
+    },
+    {
+      "phrase": 5,
+      "start": 27.0,
+      "end": 34.0,
+      "text": "A column separates them.",
+      "font": "Caveat Bold",
+      "size": 76,
+      "anchor": [
+        475,
+        1210
+      ],
+      "bbox": [
+        134,
+        1219,
+        824,
+        1319
+      ]
+    },
+    {
+      "phrase": 6,
+      "start": 34.0,
+      "end": 42.0,
+      "text": "Architecture gives rhythm\nto their encounter.",
+      "font": "Caveat Bold",
+      "size": 76,
+      "anchor": [
+        475,
+        1222
+      ],
+      "bbox": [
+        128,
+        1231,
+        835,
+        1408
+      ]
+    },
+    {
+      "phrase": 7,
+      "start": 42.0,
+      "end": 45.5,
+      "text": "Fra Angelico paints this\nscene",
+      "font": "Caveat Bold",
+      "size": 76,
+      "anchor": [
+        475,
+        1222
+      ],
+      "bbox": [
+        156,
+        1231,
+        811,
+        1408
+      ]
+    },
+    {
+      "phrase": 7,
+      "start": 45.5,
+      "end": 49.0,
+      "text": "in a Florentine convent.",
+      "font": "Caveat Bold",
+      "size": 76,
+      "anchor": [
+        475,
+        1210
+      ],
+      "bbox": [
+        161,
+        1220,
+        801,
+        1304
+      ]
+    },
+    {
+      "phrase": 8,
+      "start": 49.0,
+      "end": 57.0,
+      "text": "A passageway becomes a\nspace for contemplation.",
+      "font": "Caveat Bold",
+      "size": 76,
+      "anchor": [
+        475,
+        1222
+      ],
+      "bbox": [
+        149,
+        1231,
+        813,
+        1423
+      ]
+    },
+    {
+      "phrase": 9,
+      "start": 57.0,
+      "end": 61.0,
+      "text": "Fra Angelico paints more\nthan an encounter.",
+      "font": "Caveat Bold",
+      "size": 76,
+      "anchor": [
+        475,
+        1222
+      ],
+      "bbox": [
+        144,
+        1231,
+        821,
+        1407
+      ]
+    },
+    {
+      "phrase": 10,
+      "start": 61.0,
+      "end": 65.0,
+      "text": "He paints silence.",
+      "font": "Caveat Bold",
+      "size": 76,
+      "anchor": [
+        475,
+        1210
+      ],
+      "bbox": [
+        243,
+        1217,
+        718,
+        1318
+      ]
+    }
+  ]
+}

@@ -1,0 +1,42 @@
+{
+  "sources/assets/commons-verification.jpg": {
+    "bytes": 364722,
+    "sha256": "0340fe9e771bf3dfc6daa19960e14d887e704f0664e0dd1504ed989e019a399e"
+  },
+  "sources/assets/timeline-0.jpg": {
+    "bytes": 364722,
+    "sha256": "0340fe9e771bf3dfc6daa19960e14d887e704f0664e0dd1504ed989e019a399e"
+  },
+  "sources/assets/caveat.ttf": {
+    "bytes": 403648,
+    "sha256": "0bdb6b660482d31531b3945849fba5916b3ef8695da7024a9e6b9ee3c4157988"
+  },
+  "sources/assets/painting.jpg": {
+    "bytes": 364722,
+    "sha256": "0340fe9e771bf3dfc6daa19960e14d887e704f0664e0dd1504ed989e019a399e"
+  },
+  "sources/assets/mantegna-verification.jpg": {
+    "bytes": 621493,
+    "sha256": "c79a6d3600828c30edaf224181697ce9c4daa4c88d599a69fdf2da372ef96092"
+  },
+  "sources/assets/caveat-license.txt": {
+    "bytes": 4385,
+    "sha256": "1f9d81d094273d82f3898a1ee8b598a717d050ecbf5ff7bede105b704880157b"
+  },
+  "sources/assets/timeline-2.jpg": {
+    "bytes": 587720,
+    "sha256": "9c07cc6c8708ab9adbe0977bd0e0dfccdb7fa9f8f0bb7febc6fd2f2ae15e505c"
+  },
+  "sources/assets/music.mp3": {
+    "bytes": 8950768,
+    "sha256": "ca1e7194d7d6f49127c77ff2f4011d07182525c826bb7ded3d3944e69ca678d2"
+  },
+  "sources/assets/timeline-3.jpg": {
+    "bytes": 1009453,
+    "sha256": "6fe9491296e174eb63074781f8ddba857b1c8f3580e548b855edd26e6c5216d7"
+  },
+  "sources/assets/timeline-1.jpg": {
+    "bytes": 189216,
+    "sha256": "c16e3dc8df558a79032364b8acb6f3e8f9deb2e20928db681dcd864247958f06"
+  }
+}
