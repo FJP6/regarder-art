@@ -34,7 +34,7 @@
       "pixel_format": "yuv420p",
       "audio": false,
       "decode": "passed",
-      "sha256": "fd49fc0a062ee09c626d5fa5f048c00472951f736392a74c60d9263f8f5c2782"
+      "sha256": "d6088cee92a330c027d92afc9f1f2eb9a360c0a0768943d63ef08019bc792e8f"
     },
     {
       "file": "Capsule-artistique-FR.mp4",
@@ -46,7 +46,7 @@
       "pixel_format": "yuv420p",
       "audio": false,
       "decode": "passed",
-      "sha256": "9801c2bb539ae101e27ad826bceda4be6790ea94142f500c9c5fd4324c566c36"
+      "sha256": "98dd2e140bf206f1b15cc94774f415f04fcfa7baff086631ed1df6ec1d3b53c3"
     },
     {
       "file": "apercus/Frise-EN.mp4",
@@ -73,8 +73,8 @@
       "sha256": "641d0516622b0054f895ec6bbf6ce89a25d29f08e6adbf8762502c8d7554ca10"
     }
   ],
-  "caption_blocks": 58,
+  "caption_blocks": 42,
   "caption_minimum_gap": 8,
   "thumbnail_dimensions": "1080x1920",
-  "note": "Frises validées explicitement par Jérôme ; quatre exports définitifs contrôlés. Lectures normales consignées séparément."
+  "note": "Quatre exports d\u00e9finitifs ; ce contr\u00f4le technique ne remplace pas la lecture consign\u00e9e s\u00e9par\u00e9ment."
 }

@@ -1,16 +1,18 @@
 {
   "FR": {
+    "revision": 2,
     "duration": 90,
     "playbackRate": 1,
-    "ended": "2026-12-16T08:06:21.509Z",
-    "viewport_video": "324x576",
-    "method": "Lecture Chrome complète, observations visuelles ponctuelles, sans saut temporel, sans audio."
+    "started": "2026-12-16T17:55:50.804Z",
+    "ended": "2026-12-16T17:57:20.823Z",
+    "method": "Lecture Chrome complète, sans saut temporel, observations visuelles ponctuelles, 324x576, sans audio."
   },
   "EN": {
+    "revision": 2,
     "duration": 90,
     "playbackRate": 1,
-    "ended": "2026-12-16T08:09:39.597Z",
-    "viewport_video": "324x576",
-    "method": "Lecture Chrome complète, observations visuelles ponctuelles, sans saut temporel, sans audio."
+    "started": "2026-12-16T17:55:50.804Z",
+    "ended": "2026-12-16T17:57:20.824Z",
+    "method": "Lecture Chrome complète, sans saut temporel, observations visuelles ponctuelles, 324x576, sans audio."
   }
 }

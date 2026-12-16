@@ -1,5 +1,6 @@
 {
   "python": "3.12.14",
   "Pillow": "13.0.0",
-  "ffmpeg": "ffmpeg version 7.1.5-0+deb13u1 Copyright (c) 2000-2026 the FFmpeg developers"
+  "ffmpeg": "ffmpeg version 7.1.5-0+deb13u1 Copyright (c) 2000-2026 the FFmpeg developers",
+  "scipy": "1.17.0"
 }

@@ -1,0 +1,1160 @@
+[
+  {
+    "text": "Vous connaissez certainement\nces deux petits anges.",
+    "size": 68,
+    "bbox": [
+      129,
+      1210,
+      843,
+      1363
+    ],
+    "line_boxes": [
+      [
+        130,
+        1222,
+        827,
+        1274
+      ],
+      [
+        228,
+        1286,
+        724,
+        1346
+      ]
+    ],
+    "anchor": [
+      475,
+      1210
+    ]
+  },
+  {
+    "text": "Ces enfants ailés\nsont des putti.",
+    "size": 76,
+    "bbox": [
+      249,
+      1210,
+      719,
+      1383
+    ],
+    "line_boxes": [
+      [
+        255,
+        1222,
+        702,
+        1286
+      ],
+      [
+        290,
+        1298,
+        662,
+        1366
+      ]
+    ],
+    "anchor": [
+      475,
+      1210
+    ]
+  },
+  {
+    "text": "Mais connaissez-vous\nleur tableau d’origine ?",
+    "size": 76,
+    "bbox": [
+      178,
+      1211,
+      795,
+      1381
+    ],
+    "line_boxes": [
+      [
+        196,
+        1222,
+        760,
+        1280
+      ],
+      [
+        185,
+        1292,
+        778,
+        1364
+      ]
+    ],
+    "anchor": [
+      475,
+      1210
+    ]
+  },
+  {
+    "text": "À gauche, saint Sixte.",
+    "size": 76,
+    "bbox": [
+      182,
+      1199,
+      776,
+      1311
+    ],
+    "line_boxes": [
+      [
+        192,
+        1210,
+        759,
+        1294
+      ]
+    ],
+    "anchor": [
+      475,
+      1210
+    ]
+  },
+  {
+    "text": "Un pape martyr\ndu IIIe siècle.",
+    "size": 76,
+    "bbox": [
+      267,
+      1211,
+      702,
+      1381
+    ],
+    "line_boxes": [
+      [
+        272,
+        1222,
+        686,
+        1294
+      ],
+      [
+        293,
+        1306,
+        657,
+        1364
+      ]
+    ],
+    "anchor": [
+      475,
+      1210
+    ]
+  },
+  {
+    "text": "Il désigne les fidèles.",
+    "size": 76,
+    "bbox": [
+      203,
+      1198,
+      755,
+      1294
+    ],
+    "line_boxes": [
+      [
+        213,
+        1210,
+        738,
+        1277
+      ]
+    ],
+    "anchor": [
+      475,
+      1210
+    ]
+  },
+  {
+    "text": "Marie semble\navancer vers eux.",
+    "size": 76,
+    "bbox": [
+      247,
+      1211,
+      713,
+      1345
+    ],
+    "line_boxes": [
+      [
+        303,
+        1222,
+        652,
+        1280
+      ],
+      [
+        254,
+        1292,
+        696,
+        1327
+      ]
+    ],
+    "anchor": [
+      475,
+      1210
+    ]
+  },
+  {
+    "text": "Cette toile était destinée\nau maître-autel d’une église.",
+    "size": 73,
+    "bbox": [
+      126,
+      1211,
+      834,
+      1376
+    ],
+    "line_boxes": [
+      [
+        172,
+        1222,
+        785,
+        1280
+      ],
+      [
+        133,
+        1292,
+        818,
+        1359
+      ]
+    ],
+    "anchor": [
+      475,
+      1210
+    ]
+  },
+  {
+    "text": "Regardez les nuages :\ndes visages apparaissent.",
+    "size": 76,
+    "bbox": [
+      144,
+      1210,
+      817,
+      1386
+    ],
+    "line_boxes": [
+      [
+        204,
+        1222,
+        753,
+        1290
+      ],
+      [
+        151,
+        1302,
+        800,
+        1368
+      ]
+    ],
+    "anchor": [
+      475,
+      1210
+    ]
+  },
+  {
+    "text": "Les rideaux s’ouvrent\nsur une apparition.",
+    "size": 76,
+    "bbox": [
+      200,
+      1211,
+      768,
+      1371
+    ],
+    "line_boxes": [
+      [
+        207,
+        1222,
+        751,
+        1281
+      ],
+      [
+        230,
+        1293,
+        721,
+        1353
+      ]
+    ],
+    "anchor": [
+      475,
+      1210
+    ]
+  },
+  {
+    "text": "Marie avance dans les nuages,\nportant l’Enfant Jésus.",
+    "size": 66,
+    "bbox": [
+      120,
+      1211,
+      834,
+      1371
+    ],
+    "line_boxes": [
+      [
+        131,
+        1222,
+        819,
+        1280
+      ],
+      [
+        216,
+        1292,
+        735,
+        1353
+      ]
+    ],
+    "anchor": [
+      475,
+      1210
+    ]
+  },
+  {
+    "text": "Leurs regards\nsont sérieux.",
+    "size": 76,
+    "bbox": [
+      289,
+      1211,
+      676,
+      1375
+    ],
+    "line_boxes": [
+      [
+        296,
+        1222,
+        659,
+        1292
+      ],
+      [
+        314,
+        1304,
+        637,
+        1357
+      ]
+    ],
+    "anchor": [
+      475,
+      1210
+    ]
+  },
+  {
+    "text": "Quel contraste\navec les putti !",
+    "size": 76,
+    "bbox": [
+      281,
+      1210,
+      692,
+      1383
+    ],
+    "line_boxes": [
+      [
+        287,
+        1222,
+        669,
+        1283
+      ],
+      [
+        291,
+        1295,
+        675,
+        1365
+      ]
+    ],
+    "anchor": [
+      475,
+      1210
+    ]
+  },
+  {
+    "text": "À droite, sainte Barbe,\nreconnaissable à sa tour.",
+    "size": 76,
+    "bbox": [
+      142,
+      1211,
+      820,
+      1379
+    ],
+    "line_boxes": [
+      [
+        177,
+        1222,
+        773,
+        1297
+      ],
+      [
+        148,
+        1309,
+        803,
+        1361
+      ]
+    ],
+    "anchor": [
+      475,
+      1210
+    ]
+  },
+  {
+    "text": "Selon la tradition, son père\nl’aurait enfermée dans une tour.",
+    "size": 63,
+    "bbox": [
+      126,
+      1210,
+      833,
+      1361
+    ],
+    "line_boxes": [
+      [
+        184,
+        1222,
+        771,
+        1281
+      ],
+      [
+        134,
+        1293,
+        817,
+        1344
+      ]
+    ],
+    "anchor": [
+      475,
+      1210
+    ]
+  },
+  {
+    "text": "Elle refuse ensuite\nde renoncer à sa foi.",
+    "size": 76,
+    "bbox": [
+      201,
+      1210,
+      760,
+      1371
+    ],
+    "line_boxes": [
+      [
+        242,
+        1222,
+        714,
+        1283
+      ],
+      [
+        208,
+        1295,
+        743,
+        1353
+      ]
+    ],
+    "anchor": [
+      475,
+      1210
+    ]
+  },
+  {
+    "text": "Sixte et Barbe\nétaient vénérés",
+    "size": 76,
+    "bbox": [
+      271,
+      1210,
+      695,
+      1365
+    ],
+    "line_boxes": [
+      [
+        286,
+        1222,
+        670,
+        1282
+      ],
+      [
+        278,
+        1294,
+        678,
+        1347
+      ]
+    ],
+    "anchor": [
+      475,
+      1210
+    ]
+  },
+  {
+    "text": "dans l’église destinée\nà recevoir ce tableau.",
+    "size": 76,
+    "bbox": [
+      195,
+      1210,
+      766,
+      1376
+    ],
+    "line_boxes": [
+      [
+        212,
+        1222,
+        744,
+        1290
+      ],
+      [
+        202,
+        1302,
+        749,
+        1358
+      ]
+    ],
+    "anchor": [
+      475,
+      1210
+    ]
+  },
+  {
+    "text": "Raphaël nous invite à\nassister à cette apparition.",
+    "size": 74,
+    "bbox": [
+      123,
+      1210,
+      837,
+      1383
+    ],
+    "line_boxes": [
+      [
+        205,
+        1222,
+        750,
+        1289
+      ],
+      [
+        131,
+        1301,
+        821,
+        1365
+      ]
+    ],
+    "anchor": [
+      475,
+      1210
+    ]
+  },
+  {
+    "text": "Les putti ont été ajoutés\nà la fin de la réalisation.",
+    "size": 76,
+    "bbox": [
+      150,
+      1211,
+      812,
+      1383
+    ],
+    "line_boxes": [
+      [
+        162,
+        1222,
+        795,
+        1293
+      ],
+      [
+        157,
+        1305,
+        793,
+        1366
+      ]
+    ],
+    "anchor": [
+      475,
+      1210
+    ]
+  },
+  {
+    "text": "Ajoutés en dernier… les\npremiers dans nos mémoires.",
+    "size": 70,
+    "bbox": [
+      121,
+      1210,
+      834,
+      1380
+    ],
+    "line_boxes": [
+      [
+        198,
+        1222,
+        757,
+        1287
+      ],
+      [
+        133,
+        1299,
+        818,
+        1362
+      ]
+    ],
+    "anchor": [
+      475,
+      1210
+    ]
+  },
+  {
+    "text": "You probably recognise\nthese two little angels.",
+    "size": 76,
+    "bbox": [
+      181,
+      1211,
+      791,
+      1390
+    ],
+    "line_boxes": [
+      [
+        181,
+        1222,
+        774,
+        1294
+      ],
+      [
+        186,
+        1306,
+        764,
+        1373
+      ]
+    ],
+    "anchor": [
+      475,
+      1210
+    ]
+  },
+  {
+    "text": "These winged children\nare known as putti.",
+    "size": 76,
+    "bbox": [
+      191,
+      1210,
+      781,
+      1384
+    ],
+    "line_boxes": [
+      [
+        191,
+        1222,
+        764,
+        1289
+      ],
+      [
+        223,
+        1301,
+        728,
+        1366
+      ]
+    ],
+    "anchor": [
+      475,
+      1210
+    ]
+  },
+  {
+    "text": "But do you know the\npainting they belong to?",
+    "size": 76,
+    "bbox": [
+      151,
+      1211,
+      819,
+      1398
+    ],
+    "line_boxes": [
+      [
+        214,
+        1222,
+        742,
+        1293
+      ],
+      [
+        162,
+        1305,
+        802,
+        1381
+      ]
+    ],
+    "anchor": [
+      475,
+      1210
+    ]
+  },
+  {
+    "text": "On the left, Saint Sixtus.",
+    "size": 76,
+    "bbox": [
+      144,
+      1198,
+      818,
+      1290
+    ],
+    "line_boxes": [
+      [
+        150,
+        1210,
+        801,
+        1273
+      ]
+    ],
+    "anchor": [
+      475,
+      1210
+    ]
+  },
+  {
+    "text": "A third-century\nmartyred pope.",
+    "size": 76,
+    "bbox": [
+      261,
+      1210,
+      703,
+      1391
+    ],
+    "line_boxes": [
+      [
+        270,
+        1222,
+        686,
+        1294
+      ],
+      [
+        284,
+        1306,
+        668,
+        1373
+      ]
+    ],
+    "anchor": [
+      475,
+      1210
+    ]
+  },
+  {
+    "text": "He gestures towards\nthe faithful.",
+    "size": 76,
+    "bbox": [
+      205,
+      1211,
+      762,
+      1383
+    ],
+    "line_boxes": [
+      [
+        212,
+        1222,
+        745,
+        1293
+      ],
+      [
+        318,
+        1305,
+        633,
+        1366
+      ]
+    ],
+    "anchor": [
+      475,
+      1210
+    ]
+  },
+  {
+    "text": "Mary seems to\napproach them.",
+    "size": 76,
+    "bbox": [
+      264,
+      1211,
+      696,
+      1393
+    ],
+    "line_boxes": [
+      [
+        285,
+        1222,
+        669,
+        1295
+      ],
+      [
+        271,
+        1307,
+        679,
+        1375
+      ]
+    ],
+    "anchor": [
+      475,
+      1210
+    ]
+  },
+  {
+    "text": "This painting was made\nfor a church’s high altar.",
+    "size": 76,
+    "bbox": [
+      136,
+      1210,
+      823,
+      1388
+    ],
+    "line_boxes": [
+      [
+        170,
+        1222,
+        785,
+        1291
+      ],
+      [
+        144,
+        1303,
+        806,
+        1371
+      ]
+    ],
+    "anchor": [
+      475,
+      1210
+    ]
+  },
+  {
+    "text": "Look closely at the clouds:\nfaces begin to emerge.",
+    "size": 76,
+    "bbox": [
+      138,
+      1211,
+      828,
+      1391
+    ],
+    "line_boxes": [
+      [
+        145,
+        1222,
+        812,
+        1295
+      ],
+      [
+        189,
+        1307,
+        762,
+        1374
+      ]
+    ],
+    "anchor": [
+      475,
+      1210
+    ]
+  },
+  {
+    "text": "The curtains open onto\na heavenly vision.",
+    "size": 76,
+    "bbox": [
+      175,
+      1210,
+      798,
+      1389
+    ],
+    "line_boxes": [
+      [
+        175,
+        1222,
+        782,
+        1289
+      ],
+      [
+        251,
+        1301,
+        700,
+        1372
+      ]
+    ],
+    "anchor": [
+      475,
+      1210
+    ]
+  },
+  {
+    "text": "Mary steps through the clouds,\ncarrying the Christ Child.",
+    "size": 64,
+    "bbox": [
+      123,
+      1211,
+      832,
+      1376
+    ],
+    "line_boxes": [
+      [
+        134,
+        1222,
+        816,
+        1285
+      ],
+      [
+        192,
+        1297,
+        760,
+        1358
+      ]
+    ],
+    "anchor": [
+      475,
+      1210
+    ]
+  },
+  {
+    "text": "Their expressions\nare solemn.",
+    "size": 76,
+    "bbox": [
+      251,
+      1210,
+      724,
+      1368
+    ],
+    "line_boxes": [
+      [
+        251,
+        1222,
+        707,
+        1289
+      ],
+      [
+        329,
+        1301,
+        621,
+        1351
+      ]
+    ],
+    "anchor": [
+      475,
+      1210
+    ]
+  },
+  {
+    "text": "What a contrast with\nthe carefree putti!",
+    "size": 76,
+    "bbox": [
+      181,
+      1210,
+      787,
+      1381
+    ],
+    "line_boxes": [
+      [
+        184,
+        1222,
+        770,
+        1278
+      ],
+      [
+        238,
+        1290,
+        727,
+        1363
+      ]
+    ],
+    "anchor": [
+      475,
+      1210
+    ]
+  },
+  {
+    "text": "On the right, Saint Barbara,\nrecognisable by her tower.",
+    "size": 68,
+    "bbox": [
+      127,
+      1210,
+      832,
+      1376
+    ],
+    "line_boxes": [
+      [
+        134,
+        1222,
+        817,
+        1284
+      ],
+      [
+        170,
+        1296,
+        781,
+        1359
+      ]
+    ],
+    "anchor": [
+      475,
+      1210
+    ]
+  },
+  {
+    "text": "According to tradition, her\nfather imprisoned her in a tower.",
+    "size": 60,
+    "bbox": [
+      123,
+      1210,
+      834,
+      1361
+    ],
+    "line_boxes": [
+      [
+        198,
+        1222,
+        758,
+        1276
+      ],
+      [
+        132,
+        1288,
+        818,
+        1344
+      ]
+    ],
+    "anchor": [
+      475,
+      1210
+    ]
+  },
+  {
+    "text": "She later refuses to\nrenounce her faith.",
+    "size": 76,
+    "bbox": [
+      215,
+      1210,
+      753,
+      1375
+    ],
+    "line_boxes": [
+      [
+        218,
+        1222,
+        736,
+        1285
+      ],
+      [
+        225,
+        1297,
+        727,
+        1358
+      ]
+    ],
+    "anchor": [
+      475,
+      1210
+    ]
+  },
+  {
+    "text": "Sixtus and Barbara\nwere venerated",
+    "size": 76,
+    "bbox": [
+      212,
+      1210,
+      756,
+      1366
+    ],
+    "line_boxes": [
+      [
+        215,
+        1222,
+        740,
+        1282
+      ],
+      [
+        282,
+        1294,
+        680,
+        1348
+      ]
+    ],
+    "anchor": [
+      475,
+      1210
+    ]
+  },
+  {
+    "text": "in the church that would\nreceive this painting.",
+    "size": 76,
+    "bbox": [
+      144,
+      1210,
+      829,
+      1376
+    ],
+    "line_boxes": [
+      [
+        150,
+        1222,
+        812,
+        1278
+      ],
+      [
+        206,
+        1290,
+        745,
+        1358
+      ]
+    ],
+    "anchor": [
+      475,
+      1210
+    ]
+  },
+  {
+    "text": "Raphael invites us to\nwitness this heavenly vision.",
+    "size": 72,
+    "bbox": [
+      125,
+      1210,
+      837,
+      1383
+    ],
+    "line_boxes": [
+      [
+        220,
+        1222,
+        737,
+        1289
+      ],
+      [
+        131,
+        1301,
+        821,
+        1366
+      ]
+    ],
+    "anchor": [
+      475,
+      1210
+    ]
+  },
+  {
+    "text": "The putti were added\nat the very end.",
+    "size": 76,
+    "bbox": [
+      204,
+      1210,
+      775,
+      1383
+    ],
+    "line_boxes": [
+      [
+        204,
+        1222,
+        758,
+        1286
+      ],
+      [
+        270,
+        1298,
+        681,
+        1366
+      ]
+    ],
+    "anchor": [
+      475,
+      1210
+    ]
+  },
+  {
+    "text": "Added last… yet the\nfirst we remember.",
+    "size": 76,
+    "bbox": [
+      208,
+      1210,
+      756,
+      1381
+    ],
+    "line_boxes": [
+      [
+        217,
+        1222,
+        739,
+        1291
+      ],
+      [
+        234,
+        1303,
+        717,
+        1364
+      ]
+    ],
+    "anchor": [
+      475,
+      1210
+    ]
+  }
+]

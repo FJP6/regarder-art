@@ -1,0 +1,11 @@
+{
+  "scale_fixed_until": 65,
+  "only_zoom": "out, 65–78 s",
+  "final_hold": [
+    78,
+    89
+  ],
+  "vertical_reverse": false,
+  "putti_close_up_return": false,
+  "geographic_mention": false
+}

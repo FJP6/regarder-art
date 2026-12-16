@@ -8,7 +8,6 @@ Python 3 + Pillow ; ffmpeg/ffprobe avec libx264. Depuis ce dossier :
 ```sh
 python3 sources/render.py --frise-preview
 python3 sources/render.py --film
-python3 sources/optimiser.py
 ```
 
 Les films artistiques sont rendus en 1080 × 1920, 30 fps, H.264 yuv420p, sans audio. Les deux aperçus animés de frise sont en 540 × 960 à 30 fps, 20 secondes, sans audio. Ils ne constituent pas les deux livrables définitifs.
@@ -26,4 +25,8 @@ SCENARIO-FR-EN.md : texte et découpes. MOUVEMENTS.csv et sources/montage.json :
 
 La validation des aperçus est consignée dans VALIDATION-FRISE.txt. Les lectures, détails visibles, contrôles et limites sont précisés dans CONTROLE-QUALITE.md. Liens directs : LIENS-DIRECTS.md. Les six URL sont vérifiées lors de la livraison.
 
-Les exports de livraison utilisent un débit vidéo plafonné à 7 Mbit/s pour rester sous la limite GitHub de 100 Mo par fichier. Le script sources/optimiser.py ramène le premier encodage artistique (CRF 19) sous 95 Mo avant les contrôles finaux.
+Les exports de livraison utilisent un débit vidéo plafonné à 7 Mbit/s pour rester sous la limite GitHub de 100 Mo par fichier. Le moteur révisé encode directement à CRF 21 avec ce plafond ; aucune seconde compression nécessaire.
+
+## Révision artistique
+
+Voir REVISION.md. Rendu courant : `python3 sources/revision.py --proofs --render`. La commande `render.py --film` appelle le même moteur. Dépendances supplémentaires : NumPy et SciPy, versions dans sources/requirements.txt. La toile de travail camera-revision.png est recréée automatiquement à partir de la reproduction authentique ; elle est ignorée par Git.
