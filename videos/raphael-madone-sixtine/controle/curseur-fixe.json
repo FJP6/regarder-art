@@ -1,0 +1,22 @@
+[
+  {
+    "lang": "FR",
+    "frames": 600,
+    "cursor_original_xy": [
+      237,
+      754
+    ],
+    "centroid_drift_pixels": 0.6148277550588261,
+    "result": "passed"
+  },
+  {
+    "lang": "EN",
+    "frames": 600,
+    "cursor_original_xy": [
+      237,
+      754
+    ],
+    "centroid_drift_pixels": 0.6148277550588261,
+    "result": "passed"
+  }
+]

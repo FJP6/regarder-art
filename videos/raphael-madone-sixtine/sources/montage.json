@@ -1,0 +1,272 @@
+{
+  "fps": 30,
+  "duration": 90,
+  "keys": [
+    [
+      0,
+      0.52,
+      0.985,
+      0.74
+    ],
+    [
+      10,
+      0.53,
+      0.98,
+      0.77
+    ],
+    [
+      20,
+      0.5,
+      0.67,
+      1.31
+    ],
+    [
+      25,
+      0.51,
+      0.65,
+      1.17
+    ],
+    [
+      30,
+      0.48,
+      0.245,
+      0.52
+    ],
+    [
+      33,
+      0.3,
+      0.73,
+      1.08
+    ],
+    [
+      38,
+      0.26,
+      0.79,
+      1.12
+    ],
+    [
+      43,
+      0.8,
+      0.405,
+      0.56
+    ],
+    [
+      52,
+      0.85,
+      0.39,
+      0.56
+    ],
+    [
+      60,
+      0.5,
+      0.67,
+      1.31
+    ],
+    [
+      66,
+      0.32,
+      0.49,
+      0.9
+    ],
+    [
+      71,
+      0.19,
+      0.29,
+      0.45
+    ],
+    [
+      76,
+      0.5,
+      0.67,
+      1.31
+    ],
+    [
+      79,
+      0.5,
+      0.67,
+      1.31
+    ],
+    [
+      85,
+      0.52,
+      0.985,
+      0.74
+    ],
+    [
+      90,
+      0.52,
+      0.985,
+      0.74
+    ]
+  ],
+  "texts": [
+    [
+      0,
+      5,
+      "Vous connaissez certainement\nces deux petits anges.",
+      "You probably recognise\nthese two little angels."
+    ],
+    [
+      5,
+      10,
+      "À la Renaissance,\non les appelle des putti.",
+      "In Renaissance art,\nthey are known as putti."
+    ],
+    [
+      10,
+      12.5,
+      "Mais connaissez-vous le tableau",
+      "But do you know"
+    ],
+    [
+      12.5,
+      15,
+      "auquel ils appartiennent ?",
+      "the painting they belong to?"
+    ],
+    [
+      15,
+      21,
+      "Les rideaux s’ouvrent\nsur une apparition.",
+      "The curtains open\nonto a heavenly vision."
+    ],
+    [
+      21,
+      24.0,
+      "Marie avance dans les",
+      "Mary steps through the"
+    ],
+    [
+      24.0,
+      27,
+      "nuages, portant l’Enfant Jésus.",
+      "clouds, carrying the Christ Child."
+    ],
+    [
+      27,
+      30.0,
+      "Leurs regards sérieux contrastent",
+      "Their solemn expressions contrast"
+    ],
+    [
+      30.0,
+      33,
+      "avec l’insouciance des putti.",
+      "with the carefree putti."
+    ],
+    [
+      33,
+      36.0,
+      "À gauche, saint Sixte, un",
+      "On the left, Saint"
+    ],
+    [
+      36.0,
+      39,
+      "pape martyr du IIIe siècle.",
+      "Sixtus, a third-century martyred pope."
+    ],
+    [
+      39,
+      44,
+      "À droite, sainte Barbe,\nreconnaissable à sa tour.",
+      "On the right, Saint Barbara,\nrecognisable by her tower."
+    ],
+    [
+      44,
+      46.5,
+      "Selon la tradition, son père",
+      "According to tradition, her father"
+    ],
+    [
+      46.5,
+      49,
+      "l’aurait enfermée dans une tour.",
+      "imprisoned her in a tower."
+    ],
+    [
+      49,
+      54,
+      "Elle refuse ensuite\nde renoncer à sa foi.",
+      "She later refuses\nto renounce her faith."
+    ],
+    [
+      54,
+      56.5,
+      "Ces deux saints sont vénérés",
+      "Both saints were venerated"
+    ],
+    [
+      56.5,
+      59,
+      "dans une église de Plaisance.",
+      "in a church in Piacenza."
+    ],
+    [
+      59,
+      61.5,
+      "Raphaël peint cette toile pour",
+      "Raphael painted this work for"
+    ],
+    [
+      61.5,
+      64,
+      "son maître-autel : San Sisto.",
+      "its high altar: San Sisto."
+    ],
+    [
+      64,
+      66.5,
+      "Saint Sixte désigne les fidèles.",
+      "Saint Sixtus gestures to the"
+    ],
+    [
+      66.5,
+      69,
+      "Marie semble avancer vers eux.",
+      "faithful. Mary seems to approach them."
+    ],
+    [
+      69,
+      74,
+      "Regardez les nuages :\ndes visages apparaissent.",
+      "Look closely at the clouds:\nfaces begin to emerge."
+    ],
+    [
+      74,
+      77,
+      "Raphaël ne peint pas\nseulement une vision.",
+      "Raphael does more\nthan paint a vision."
+    ],
+    [
+      77,
+      80,
+      "Il nous invite à y assister.",
+      "He invites us to witness it."
+    ],
+    [
+      80,
+      82.5,
+      "Les deux putti ont été ajoutés",
+      "The two putti were added towards"
+    ],
+    [
+      82.5,
+      85,
+      "à la fin de la réalisation.",
+      "the end of the painting process."
+    ],
+    [
+      85,
+      87.1,
+      "Ajoutés en dernier…",
+      "Added last…"
+    ],
+    [
+      87.1,
+      90,
+      "devenus les premiers\ndans nos mémoires.",
+      "yet the first\nwe remember."
+    ]
+  ]
+}
