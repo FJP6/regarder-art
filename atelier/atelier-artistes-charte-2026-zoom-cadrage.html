@@ -2559,8 +2559,17 @@ async function includePublishedPhotos20911(result){
    const target=path206(src,page);if(target)needed.add(target);
   }
  }
+ // Les icônes communes appartiennent au site, jamais au ZIP d'une fiche.
+ const sharedIcon=path=>/^images\/icone-[^/]+$/.test(path);
+ for(const path of result.entries.keys())if(sharedIcon(path))result.entries.delete(path);
  let count=0;
  for(const target of needed){
+  if(sharedIcon(target)){
+   if(!result.sources.has(target)&&!result.alerts.some(a=>a.level==='error'&&a.text.includes(target))){
+    result.alerts.push({level:'error',text:'Icône commune introuvable dans le dossier du site : '+target+'. Rechargez le dossier complet du site.'});
+   }
+   continue;
+  }
   if(result.entries.has(target))continue;
   let file=available.get(target);
   if(!file){const matches=imageCandidates2083(target,available);if(matches.length===1)file=matches[0][1];}
