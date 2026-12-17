@@ -4,9 +4,9 @@
     "frames": 600,
     "cursor_original_xy": [
       237,
-      754
+      800
     ],
-    "centroid_drift_pixels": 0.6148277550588261,
+    "centroid_drift_pixels": 0.41395165734981276,
     "result": "passed"
   },
   {
@@ -14,9 +14,9 @@
     "frames": 600,
     "cursor_original_xy": [
       237,
-      754
+      800
     ],
-    "centroid_drift_pixels": 0.6148277550588261,
+    "centroid_drift_pixels": 0.41395165734981276,
     "result": "passed"
   }
 ]

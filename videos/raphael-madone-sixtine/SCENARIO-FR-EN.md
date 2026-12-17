@@ -1,29 +1,22 @@
-# Raphaël — scénario révisé FR/EN
+# Marie et Jésus — le circuit retenu
 
-Révision demandée par Jérôme : suppression de la mention géographique ; départ unique sur les putti ; visite continue, sans retour en gros plan sur eux. Même montage et même durée pour les deux langues.
+Le fil : Marie porte son enfant à la rencontre de ceux qui regardent le tableau. La question du début trouve sa réponse au retour sur les visages. Le parcours en boucle a été retenu explicitement par Jérôme : « oui ça ça me plaît ».
 
 | Secondes | Français | English |
 |---|---|---|
-|0–5|Vous connaissez certainement ces deux petits anges.|You probably recognise these two little angels.|
-|5–10|Ces enfants ailés sont des putti.|These winged children are known as putti.|
-|10–14|Mais connaissez-vous leur tableau d’origine ?|But do you know the painting they belong to?|
-|14–17|À gauche, saint Sixte.|On the left, Saint Sixtus.|
-|17–20|Un pape martyr du IIIe siècle.|A third-century martyred pope.|
-|20–23|Il désigne les fidèles.|He gestures towards the faithful.|
-|23–26|Marie semble avancer vers eux.|Mary seems to approach them.|
-|26–31|Cette toile était destinée au maître-autel d’une église.|This painting was made for a church’s high altar.|
-|31–37|Regardez les nuages : des visages apparaissent.|Look closely at the clouds: faces begin to emerge.|
-|37–43|Les rideaux s’ouvrent sur une apparition.|The curtains open onto a heavenly vision.|
-|43–49|Marie avance dans les nuages, portant l’Enfant Jésus.|Mary steps through the clouds, carrying the Christ Child.|
-|49–52|Leurs regards sont sérieux.|Their expressions are solemn.|
-|52–55|Quel contraste avec les putti !|What a contrast with the carefree putti!|
-|55–61|À droite, sainte Barbe, reconnaissable à sa tour.|On the right, Saint Barbara, recognisable by her tower.|
-|61–67|Selon la tradition, son père l’aurait enfermée dans une tour.|According to tradition, her father imprisoned her in a tower.|
-|67–73|Elle refuse ensuite de renoncer à sa foi.|She later refuses to renounce her faith.|
-|73–76|Sixte et Barbe étaient vénérés|Sixtus and Barbara were venerated|
-|76–79|dans l’église destinée à recevoir ce tableau.|in the church that would receive this painting.|
-|79–84|Raphaël nous invite à assister à cette apparition.|Raphael invites us to witness this heavenly vision.|
-|84–87|Les putti ont été ajoutés à la fin de la réalisation.|The putti were added at the very end.|
-|87–90|Ajoutés en dernier… les premiers dans nos mémoires.|Added last… yet the first we remember.|
+|4–10|Marie porte Jésus, son enfant.|Mary carries Jesus, her child.|
+|10–16|Leurs regards sont graves. Vers qui vient-elle ?|Their expressions are solemn. Who is she approaching?|
+|16–24|Les rideaux dévoilent un ciel peuplé de visages.|The curtains reveal a sky filled with faces.|
+|28–35|Le pape saint Sixte tend la main vers les fidèles.|Saint Sixtus, a pope, gestures towards the faithful.|
+|35–42|Devant cette peinture d’autel, ils levaient les yeux.|Before this altarpiece, they would look up.|
+|48–53|Plus bas, deux enfants ailés s’appuient sur le rebord.|Below, two winged children lean on the ledge.|
+|53–58|Les putti ont été peints à la fin de la réalisation.|The putti were painted at the very end.|
+|63–67|Sainte Barbe baisse les yeux. Une tour rappelle son histoire.|Saint Barbara lowers her eyes. A tower recalls her story.|
+|67–71|Selon la tradition, son père l’y aurait enfermée.|According to tradition, her father imprisoned her there.|
+|71–75|Elle refusa de renier sa foi.|She refused to renounce her faith.|
+|75–79|Dans cette église, on vénérait Sixte et Barbe.|In that church, both saints were venerated.|
+|79–83|Marie semble venir à votre rencontre.|Mary seems to be coming towards you.|
 
-Le texte sur l’ajout tardif des putti est conservé sur la vue d’ensemble. Il ne provoque aucun retour de caméra. Les motifs apparaissent désormais dans l’ordre du parcours visuel : putti, Sixte, nuées, Marie, Barbe, ensemble.
+Respirations sans texte : 0–4 s, 24–28 s, 42–48 s, 58–63 s et 83–90 s. Le dernier plan est immobile de 83 à 89 s, puis fondu noir de 89 à 90 s. Aucun texte explicatif supplémentaire à la fin.
+
+Départ : les visages de Marie et de Jésus ; rideaux et nuées ; descente à gauche vers Sixte ; putti sur le rebord ; remontée à droite par Barbe et sa tour ; retour aux visages. Aucun nom de ville. Pas de musique fournie.

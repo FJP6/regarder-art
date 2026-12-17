@@ -9,7 +9,7 @@ BG='#132E44'; GOLD='#FFD183'; BLUE='#C2D8ED'; WHITE='#fffdf5'
 def font(n):
  f=ImageFont.truetype(str(A/'caveat.ttf'),n);f.set_variation_by_name('Bold');return f
 paint=Image.open(A/'painting.jpg').convert('RGB');paint.thumbnail((3000,4075),Image.Resampling.LANCZOS)
-# Artistic camera and narration are maintained in revision.py.
+# Artistic camera and narration are maintained in circuit.py.
 checks=[]
 def ease(u):
  u=max(0,min(1,u));return u*u*u*(10+u*(-15+6*u))
@@ -114,12 +114,11 @@ def render(fn,paths,duration,size=(W,H)):
 
 if __name__=='__main__':
  if '--film' in sys.argv:
-  import revision
-  revision.proofs()
-  for l in range(2):revision.render(l)
+  import circuit
+  circuit.proofs()
+  for l in range(2):circuit.render(l)
  elif '--frise-preview' in sys.argv:
-  render(lambda t:[timeline(t,l) for l in range(2)],[ROOT/f'apercus/Frise-{l}.mp4' for l in ['FR','EN']],20,(540,960))
+  raise SystemExit(subprocess.call([sys.executable,str(ROOT/'sources/frise_ample.py'),'--render']))
  elif '--frise-final' in sys.argv:
-  if not (ROOT/'VALIDATION-FRISE.txt').exists():raise SystemExit('Validation explicite requise.')
-  render(lambda t:[timeline(t,l) for l in range(2)],[ROOT/f'Frise-chronologique-{l}.mp4' for l in ['FR','EN']],20)
- else:print('Use --film, --frise-preview or --frise-final. Artistic proofs: revision.py --proofs')
+  raise SystemExit(subprocess.call([sys.executable,str(ROOT/'sources/frise_ample.py'),'--final']))
+ else:print('Use --film, --frise-preview or --frise-final. Artistic proofs: circuit.py --proofs')

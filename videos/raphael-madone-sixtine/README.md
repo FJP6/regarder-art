@@ -1,32 +1,39 @@
 # Raphaël — La Madone Sixtine
 
-État : frises validées explicitement par Jérôme le 16 décembre 2026 ; quatre exports définitifs rendus et contrôlés. Aucune publication ou programmation sociale. Seul ce dossier est ajouté au dépôt. Aucune musique fournie pour cet épisode.
+## Capsule actuelle : un circuit autour de l’apparition
 
-## Reproduction
-Python 3 + Pillow ; ffmpeg/ffprobe avec libx264. Depuis ce dossier :
+Le parcours retenu par Jérôme ouvre et termine sur Marie et Jésus. Il passe par les rideaux et les nuées, Sixte, les putti sur le rebord et Barbe avec sa tour. Le film dure 90 secondes ; il commence sans texte et réserve une fin immobile sans texte, avant le fondu noir. Les versions FR et EN partagent le même montage.
 
-```sh
-python3 sources/render.py --frise-preview
-python3 sources/render.py --film
-```
+Les quatre MP4 de la racine constituent la livraison actualisée : deux capsules en circuit de 90 secondes et deux frises pleine hauteur de 20 secondes. La nouvelle frise FR/EN a été validée par Jérôme ; voir VALIDATION-FRISE-AMPLE.txt.
 
-Les films artistiques sont rendus en 1080 × 1920, 30 fps, H.264 yuv420p, sans audio. Les deux aperçus animés de frise sont en 540 × 960 à 30 fps, 20 secondes, sans audio. Ils ne constituent pas les deux livrables définitifs.
+## Reproduire
 
-Après validation explicite de Jérôme, conserver son texte dans VALIDATION-FRISE.txt puis exécuter :
+Python 3, Pillow, NumPy et SciPy (sources/requirements.txt), ffmpeg / libx264.
 
 ```sh
-python3 sources/render.py --frise-final
+python3 sources/circuit.py --proofs --render
 ```
 
-La livraison comporte exactement quatre MP4 à la racine : Capsule-artistique-FR.mp4, Capsule-artistique-EN.mp4, Frise-chronologique-FR.mp4, Frise-chronologique-EN.mp4. Aperçus dans apercus/, contrôles dans controle/. Pas de musique, pas d’introduction avec l’œil, pas d’écran personnel final.
+`python3 sources/render.py --film` appelle le même moteur. Encodage direct H.264 / yuv420p, 1080 × 1920, 30 fps, CRF 21, débit plafonné à 7 Mbit/s. Aucune piste audio : aucun morceau fourni pour cet épisode. Le fond de travail camera-revision.png est recréé à partir de la reproduction authentique et ignoré par Git. Aucune génération ni correction chromatique.
 
-## Documents
-SCENARIO-FR-EN.md : texte et découpes. MOUVEMENTS.csv et sources/montage.json : caméra indépendante. MUSIQUE.md : intentions. CREDITS.md et preuves dans sources/ : licences et histoire. TEXTES-SOCIAUX-FR.md et EN : cinq réseaux. CONSEILS-PUBLICATION.md et PUBLICATIONS-CONFIRMEES.md : recommandations et sélection vérifiée. Les guides sont uniquement dans les planches de contrôle.
+## Frise pleine hauteur validée
 
-La validation des aperçus est consignée dans VALIDATION-FRISE.txt. Les lectures, détails visibles, contrôles et limites sont précisés dans CONTROLE-QUALITE.md. Liens directs : LIENS-DIRECTS.md. Les six URL sont vérifiées lors de la livraison.
+Aperçus : apercus/frise-ample/Frise-FR.mp4 et Frise-EN.mp4, 540 × 960 à 30 fps, 20 secondes, sans audio. Axe de 0 à 1920 px, 45 px/an et curseur fixe. Les graduations parcourent toute la hauteur à la demande de Jérôme ; les informations principales restent dans les zones de sécurité.
 
-Les exports de livraison utilisent un débit vidéo plafonné à 7 Mbit/s pour rester sous la limite GitHub de 100 Mo par fichier. Le moteur révisé encode directement à CRF 21 avec ce plafond ; aucune seconde compression nécessaire.
+```sh
+python3 sources/frise_ample.py --render
+```
 
-## Révision artistique
+La validation des nouveaux aperçus est consignée dans VALIDATION-FRISE-AMPLE.txt. Pour reproduire les exports définitifs :
 
-Voir REVISION.md. Rendu courant : `python3 sources/revision.py --proofs --render`. La commande `render.py --film` appelle le même moteur. Dépendances supplémentaires : NumPy et SciPy, versions dans sources/requirements.txt. La toile de travail camera-revision.png est recréée automatiquement à partir de la reproduction authentique ; elle est ignorée par Git.
+```sh
+python3 sources/frise_ample.py --final
+```
+
+Les MP4 Frise-chronologique-FR/EN.mp4 de la racine sont les nouveaux exports pleine hauteur. Les essais restent dans apercus/ ; seules les quatre vidéos à la racine sont les livrables définitifs.
+
+## Documents et contrôles
+
+SCENARIO-FR-EN.md : texte et respirations. MOUVEMENTS.csv et sources/montage.json : caméra. REVISION.md : direction retenue. CREDITS.md : sources, licences et vérification scientifique. MUSIQUE.md : état musical. TEXTES-SOCIAUX-FR/EN.md : cinq réseaux. CONSEILS-PUBLICATION.md et PUBLICATIONS-CONFIRMEES.md : recommandations et sélection vérifiée. CONTROLE-QUALITE.md : opérations réellement effectuées. Contrôles et planches actuelles : controle/circuit/.
+
+Seul ce dossier est modifié. Aucune publication ou programmation sociale. Les versions précédentes restent dans l’historique Git.

@@ -1,0 +1,32 @@
+[
+  {
+    "lang": "FR",
+    "frames": 600,
+    "text_intersections": "passed",
+    "axis_vertical_span": [
+      0,
+      1920
+    ],
+    "pixels_per_year": 45,
+    "travel_1445_1470": 1125,
+    "cursor": [
+      237,
+      800
+    ]
+  },
+  {
+    "lang": "EN",
+    "frames": 600,
+    "text_intersections": "passed",
+    "axis_vertical_span": [
+      0,
+      1920
+    ],
+    "pixels_per_year": 45,
+    "travel_1445_1470": 1125,
+    "cursor": [
+      237,
+      800
+    ]
+  }
+]

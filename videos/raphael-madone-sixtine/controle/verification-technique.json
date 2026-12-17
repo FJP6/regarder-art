@@ -10,7 +10,7 @@
       "pixel_format": "yuv420p",
       "audio": false,
       "decode": "passed",
-      "sha256": "c041d571018143c17d2db27a6228a33d6e249ccea18d5a1a5e8af16ae6aaa62a"
+      "sha256": "8cf068cee1bb0bf58a8e9513e55e566337b17675dec1605459257471e8dfc19a"
     },
     {
       "file": "Frise-chronologique-FR.mp4",
@@ -22,7 +22,7 @@
       "pixel_format": "yuv420p",
       "audio": false,
       "decode": "passed",
-      "sha256": "6ba89b4216625d5da7033a8b5a27c215f52723a6b14ef0375ddbd3f52a4dccc3"
+      "sha256": "18df7cad53648978ce8599d9353375efc5f46ef6fe7cd766e1e92e3e3c8be920"
     },
     {
       "file": "Capsule-artistique-EN.mp4",
@@ -34,7 +34,7 @@
       "pixel_format": "yuv420p",
       "audio": false,
       "decode": "passed",
-      "sha256": "d6088cee92a330c027d92afc9f1f2eb9a360c0a0768943d63ef08019bc792e8f"
+      "sha256": "28e38ef5eebfc77a57c89bcfbbd7fabc0ef998898895e068355137e1497a67d6"
     },
     {
       "file": "Capsule-artistique-FR.mp4",
@@ -46,7 +46,7 @@
       "pixel_format": "yuv420p",
       "audio": false,
       "decode": "passed",
-      "sha256": "98dd2e140bf206f1b15cc94774f415f04fcfa7baff086631ed1df6ec1d3b53c3"
+      "sha256": "0fda8ab7f8db320eb55e3ab5e3a400c4cf3ca5c8c689fe8f69d0f0f5d8de4953"
     },
     {
       "file": "apercus/Frise-EN.mp4",
@@ -73,7 +73,7 @@
       "sha256": "641d0516622b0054f895ec6bbf6ce89a25d29f08e6adbf8762502c8d7554ca10"
     }
   ],
-  "caption_blocks": 42,
+  "caption_blocks": 24,
   "caption_minimum_gap": 8,
   "thumbnail_dimensions": "1080x1920",
   "note": "Quatre exports d\u00e9finitifs ; ce contr\u00f4le technique ne remplace pas la lecture consign\u00e9e s\u00e9par\u00e9ment."

@@ -4,182 +4,163 @@
   "keys": [
     [
       0,
-      0.52,
-      0.94,
-      0.75
+      0.48,
+      0.22,
+      0.52
     ],
     [
-      5,
-      0.52,
-      0.94,
-      0.75
+      8,
+      0.48,
+      0.22,
+      0.52
     ],
     [
-      18,
+      19,
       0.3,
-      0.6,
-      0.75
+      0.34,
+      0.72
     ],
     [
-      37,
-      0.3,
-      0.375,
-      0.75
+      31,
+      0.25,
+      0.56,
+      0.72
     ],
     [
-      49,
-      0.47,
-      0.375,
-      0.75
-    ],
-    [
-      65,
+      40,
+      0.32,
       0.78,
-      0.375,
-      0.75
+      0.72
     ],
     [
-      78,
-      0.5,
-      0.655,
-      1.31
+      51,
+      0.52,
+      0.96,
+      0.72
+    ],
+    [
+      63,
+      0.78,
+      0.68,
+      0.72
+    ],
+    [
+      73,
+      0.76,
+      0.44,
+      0.72
+    ],
+    [
+      83,
+      0.48,
+      0.22,
+      0.52
     ],
     [
       90,
-      0.5,
-      0.655,
-      1.31
+      0.48,
+      0.22,
+      0.52
     ]
   ],
   "texts": [
     [
-      0,
-      5,
-      "Vous connaissez certainement\nces deux petits anges.",
-      "You probably recognise\nthese two little angels."
-    ],
-    [
-      5,
+      4,
       10,
-      "Ces enfants ailés\nsont des putti.",
-      "These winged children\nare known as putti."
+      "Marie porte Jésus,\nson enfant.",
+      "Mary carries Jesus,\nher child."
     ],
     [
       10,
-      14,
-      "Mais connaissez-vous\nleur tableau d’origine ?",
-      "But do you know\nthe painting they belong to?"
+      16,
+      "Leurs regards sont graves.\nVers qui vient-elle ?",
+      "Their expressions are solemn.\nWho is she approaching?"
     ],
     [
-      14,
-      17,
-      "À gauche, saint Sixte.",
-      "On the left, Saint Sixtus."
+      16,
+      24,
+      "Les rideaux dévoilent\nun ciel peuplé de visages.",
+      "The curtains reveal\na sky filled with faces."
     ],
     [
-      17,
-      20,
-      "Un pape martyr\ndu IIIe siècle.",
-      "A third-century\nmartyred pope."
+      28,
+      35,
+      "Le pape saint Sixte tend la main\nvers les fidèles.",
+      "Saint Sixtus, a pope, gestures\ntowards the faithful."
     ],
     [
-      20,
-      23,
-      "Il désigne les fidèles.",
-      "He gestures towards the faithful."
+      35,
+      42,
+      "Devant cette peinture d’autel,\nils levaient les yeux.",
+      "Before this altarpiece,\nthey would look up."
     ],
     [
-      23,
-      26,
-      "Marie semble avancer vers eux.",
-      "Mary seems to approach them."
+      48,
+      53,
+      "Plus bas, deux enfants ailés\ns’appuient sur le rebord.",
+      "Below, two winged children\nlean on the ledge."
     ],
     [
-      26,
-      31,
-      "Cette toile était destinée\nau maître-autel d’une église.",
-      "This painting was made\nfor a church’s high altar."
+      53,
+      58,
+      "Les putti ont été peints\nà la fin de la réalisation.",
+      "The putti were painted\nat the very end."
     ],
     [
-      31,
-      37,
-      "Regardez les nuages :\ndes visages apparaissent.",
-      "Look closely at the clouds:\nfaces begin to emerge."
-    ],
-    [
-      37,
-      43,
-      "Les rideaux s’ouvrent\nsur une apparition.",
-      "The curtains open\nonto a heavenly vision."
-    ],
-    [
-      43,
-      49,
-      "Marie avance dans les nuages,\nportant l’Enfant Jésus.",
-      "Mary steps through the clouds,\ncarrying the Christ Child."
-    ],
-    [
-      49,
-      52,
-      "Leurs regards sont sérieux.",
-      "Their expressions are solemn."
-    ],
-    [
-      52,
-      55,
-      "Quel contraste avec les putti !",
-      "What a contrast\nwith the carefree putti!"
-    ],
-    [
-      55,
-      61,
-      "À droite, sainte Barbe,\nreconnaissable à sa tour.",
-      "On the right, Saint Barbara,\nrecognisable by her tower."
-    ],
-    [
-      61,
+      63,
       67,
-      "Selon la tradition, son père\nl’aurait enfermée dans une tour.",
-      "According to tradition, her father\nimprisoned her in a tower."
+      "Sainte Barbe baisse les yeux.\nUne tour rappelle son histoire.",
+      "Saint Barbara lowers her eyes.\nA tower recalls her story."
     ],
     [
       67,
-      73,
-      "Elle refuse ensuite\nde renoncer à sa foi.",
-      "She later refuses\nto renounce her faith."
+      71,
+      "Selon la tradition, son père\nl’y aurait enfermée.",
+      "According to tradition,\nher father imprisoned her there."
     ],
     [
-      73,
-      76,
-      "Sixte et Barbe étaient vénérés",
-      "Sixtus and Barbara were venerated"
+      71,
+      75,
+      "Elle refusa de renier sa foi.",
+      "She refused to renounce her faith."
     ],
     [
-      76,
+      75,
       79,
-      "dans l’église destinée\nà recevoir ce tableau.",
-      "in the church that would\nreceive this painting."
+      "Dans cette église,\non vénérait Sixte et Barbe.",
+      "In that church,\nboth saints were venerated."
     ],
     [
       79,
-      84,
-      "Raphaël nous invite\nà assister à cette apparition.",
-      "Raphael invites us\nto witness this heavenly vision."
-    ],
-    [
-      84,
-      87,
-      "Les putti ont été ajoutés\nà la fin de la réalisation.",
-      "The putti were added\nat the very end."
-    ],
-    [
-      87,
-      90,
-      "Ajoutés en dernier…\nles premiers dans nos mémoires.",
-      "Added last…\nyet the first we remember."
+      83,
+      "Marie semble venir\nà votre rencontre.",
+      "Mary seems to be coming\ntowards you."
     ]
   ],
   "interpolation": "PCHIP, monotone between anchors",
-  "route": "putti > Sixte > nuées > Marie > Barbe > ensemble",
-  "return_to_putti": false
+  "route": "Marie-Jésus > rideaux-nuées > Sixte > putti > Barbe-tour > Marie-Jésus",
+  "return_to_putti": false,
+  "opening_and_ending_faces": true,
+  "silent_observation": [
+    [
+      0,
+      4
+    ],
+    [
+      24,
+      28
+    ],
+    [
+      42,
+      48
+    ],
+    [
+      58,
+      63
+    ],
+    [
+      83,
+      90
+    ]
+  ]
 }

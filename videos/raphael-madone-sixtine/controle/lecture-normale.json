@@ -1,18 +1,18 @@
 {
   "FR": {
-    "revision": 2,
+    "revision": "circuit",
     "duration": 90,
     "playbackRate": 1,
-    "started": "2026-12-16T17:55:50.804Z",
-    "ended": "2026-12-16T17:57:20.823Z",
+    "started": "2026-12-16T20:41:27.700Z",
+    "ended": "2026-12-16T20:42:57.701Z",
     "method": "Lecture Chrome complète, sans saut temporel, observations visuelles ponctuelles, 324x576, sans audio."
   },
   "EN": {
-    "revision": 2,
+    "revision": "circuit",
     "duration": 90,
     "playbackRate": 1,
-    "started": "2026-12-16T17:55:50.804Z",
-    "ended": "2026-12-16T17:57:20.824Z",
+    "started": "2026-12-16T20:41:27.700Z",
+    "ended": "2026-12-16T20:42:57.702Z",
     "method": "Lecture Chrome complète, sans saut temporel, observations visuelles ponctuelles, 324x576, sans audio."
   }
 }

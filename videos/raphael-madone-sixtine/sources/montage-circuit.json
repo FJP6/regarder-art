@@ -1,0 +1,166 @@
+{
+  "duration": 90,
+  "fps": 30,
+  "keys": [
+    [
+      0,
+      0.48,
+      0.22,
+      0.52
+    ],
+    [
+      8,
+      0.48,
+      0.22,
+      0.52
+    ],
+    [
+      19,
+      0.3,
+      0.34,
+      0.72
+    ],
+    [
+      31,
+      0.25,
+      0.56,
+      0.72
+    ],
+    [
+      40,
+      0.32,
+      0.78,
+      0.72
+    ],
+    [
+      51,
+      0.52,
+      0.96,
+      0.72
+    ],
+    [
+      63,
+      0.78,
+      0.68,
+      0.72
+    ],
+    [
+      73,
+      0.76,
+      0.44,
+      0.72
+    ],
+    [
+      83,
+      0.48,
+      0.22,
+      0.52
+    ],
+    [
+      90,
+      0.48,
+      0.22,
+      0.52
+    ]
+  ],
+  "texts": [
+    [
+      4,
+      10,
+      "Marie porte Jésus,\nson enfant.",
+      "Mary carries Jesus,\nher child."
+    ],
+    [
+      10,
+      16,
+      "Leurs regards sont graves.\nVers qui vient-elle ?",
+      "Their expressions are solemn.\nWho is she approaching?"
+    ],
+    [
+      16,
+      24,
+      "Les rideaux dévoilent\nun ciel peuplé de visages.",
+      "The curtains reveal\na sky filled with faces."
+    ],
+    [
+      28,
+      35,
+      "Le pape saint Sixte tend la main\nvers les fidèles.",
+      "Saint Sixtus, a pope, gestures\ntowards the faithful."
+    ],
+    [
+      35,
+      42,
+      "Devant cette peinture d’autel,\nils levaient les yeux.",
+      "Before this altarpiece,\nthey would look up."
+    ],
+    [
+      48,
+      53,
+      "Plus bas, deux enfants ailés\ns’appuient sur le rebord.",
+      "Below, two winged children\nlean on the ledge."
+    ],
+    [
+      53,
+      58,
+      "Les putti ont été peints\nà la fin de la réalisation.",
+      "The putti were painted\nat the very end."
+    ],
+    [
+      63,
+      67,
+      "Sainte Barbe baisse les yeux.\nUne tour rappelle son histoire.",
+      "Saint Barbara lowers her eyes.\nA tower recalls her story."
+    ],
+    [
+      67,
+      71,
+      "Selon la tradition, son père\nl’y aurait enfermée.",
+      "According to tradition,\nher father imprisoned her there."
+    ],
+    [
+      71,
+      75,
+      "Elle refusa de renier sa foi.",
+      "She refused to renounce her faith."
+    ],
+    [
+      75,
+      79,
+      "Dans cette église,\non vénérait Sixte et Barbe.",
+      "In that church,\nboth saints were venerated."
+    ],
+    [
+      79,
+      83,
+      "Marie semble venir\nà votre rencontre.",
+      "Mary seems to be coming\ntowards you."
+    ]
+  ],
+  "interpolation": "PCHIP, monotone between anchors",
+  "route": "Marie-Jésus > rideaux-nuées > Sixte > putti > Barbe-tour > Marie-Jésus",
+  "return_to_putti": false,
+  "opening_and_ending_faces": true,
+  "silent_observation": [
+    [
+      0,
+      4
+    ],
+    [
+      24,
+      28
+    ],
+    [
+      42,
+      48
+    ],
+    [
+      58,
+      63
+    ],
+    [
+      83,
+      90
+    ]
+  ]
+}

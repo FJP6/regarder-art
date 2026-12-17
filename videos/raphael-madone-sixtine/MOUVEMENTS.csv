@@ -1,9 +1,11 @@
 secondes,centre_x_fraction,centre_y_fraction,hauteur_fraction,interpolation
-0,0.52,0.94,0.75,PCHIP ; coordonnées de bord supérieur bornées à zéro
-5,0.52,0.94,0.75,PCHIP ; coordonnées de bord supérieur bornées à zéro
-18,0.3,0.6,0.75,PCHIP ; coordonnées de bord supérieur bornées à zéro
-37,0.3,0.375,0.75,PCHIP ; coordonnées de bord supérieur bornées à zéro
-49,0.47,0.375,0.75,PCHIP ; coordonnées de bord supérieur bornées à zéro
-65,0.78,0.375,0.75,PCHIP ; coordonnées de bord supérieur bornées à zéro
-78,0.5,0.655,1.31,PCHIP ; coordonnées de bord supérieur bornées à zéro
-90,0.5,0.655,1.31,PCHIP ; coordonnées de bord supérieur bornées à zéro
+0,0.48,0.22,0.52,PCHIP ; coordonnées de bord supérieur bornées à zéro
+8,0.48,0.22,0.52,PCHIP ; coordonnées de bord supérieur bornées à zéro
+19,0.3,0.34,0.72,PCHIP ; coordonnées de bord supérieur bornées à zéro
+31,0.25,0.56,0.72,PCHIP ; coordonnées de bord supérieur bornées à zéro
+40,0.32,0.78,0.72,PCHIP ; coordonnées de bord supérieur bornées à zéro
+51,0.52,0.96,0.72,PCHIP ; coordonnées de bord supérieur bornées à zéro
+63,0.78,0.68,0.72,PCHIP ; coordonnées de bord supérieur bornées à zéro
+73,0.76,0.44,0.72,PCHIP ; coordonnées de bord supérieur bornées à zéro
+83,0.48,0.22,0.52,PCHIP ; coordonnées de bord supérieur bornées à zéro
+90,0.48,0.22,0.52,PCHIP ; coordonnées de bord supérieur bornées à zéro

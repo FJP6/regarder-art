@@ -1,13 +1,9 @@
-# Révision artistique — 16 décembre 2026
+# Circuit retenu par Jérôme
 
-Demande de Jérôme : ne plus parler du lieu de destination, renforcer l’immersion, réduire les mouvements et supprimer le retour final sur les putti.
+Ouverture et fin sur Marie et Jésus. Le film suit un seul circuit : visages, rideaux et nuées, Sixte, putti, Barbe et sa tour, retour aux visages. Le début et la fin présentent le même cadrage. La fin réserve sept secondes sans texte, dont six secondes immobiles avant le fondu noir.
 
-- Départ fixe sur les putti, puis une remontée vers Sixte et les nuées.
-- Un glissement de gauche à droite vers Marie et Barbe, à échelle constante. L’image reste plus présente pendant cette traversée.
-- Un seul élargissement final, de 65 à 78 secondes. Aucun zoom avant pendant la capsule. Composition fixe de 78 à 89 secondes, fondu final de 89 à 90.
-- Aucun recadrage lié aux changements de texte. Phrases complètes conservées dans chaque bloc, sauf la liaison explicitement scindée sur les deux saints.
-- Le tableau d’origine montre naturellement les putti dans la vue d’ensemble finale ; aucun second gros plan ni mouvement de rapprochement vers eux.
-- La relation des saints avec l’église et le maître-autel reste expliquée, sans nommer la ville.
-- Deux MP4 artistiques remplacés. Frises validées et vignettes conservées.
+Le récit suit cette rencontre : Marie porte son enfant vers ceux qui regardent la toile. Les identifications, le geste de Sixte et le contexte de l’autel accompagnent ce fil. Le lieu de destination n’est pas nommé. Les putti sont découverts une seule fois pendant le tour.
 
-Moteur courant : sources/revision.py. render.py conserve les outils de typographie et la frise ; son option --film délègue au moteur révisé. Plan complet : sources/montage.json. Ancienne version disponible dans l’historique Git.
+Moteur courant : sources/circuit.py ; sources/render.py --film délègue à ce moteur. Scénario actuel : SCENARIO-FR-EN.md ; caméra : MOUVEMENTS.csv et sources/montage.json ; planches : controle/circuit/.
+
+Nouvelle frise : apercus/frise-ample/ contient les deux propositions de 20 secondes, avec axe sur toute la hauteur et défilement à 45 pixels par année. Ces aperçus ont été validés par Jérôme dans la conversation (« vas y ») ; leur export définitif remplace les deux frises de la racine.

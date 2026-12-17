@@ -1,0 +1,5 @@
+Validation des nouveaux aperçus FR/EN à axe pleine hauteur.
+Réponse de Jérôme dans la conversation : « vas y ».
+Contexte : il demandait si les nouvelles versions étaient dans Git ; il a été informé que leur dépôt attendait la validation des nouvelles frises.
+Interprétation annoncée : validation des frises agrandies et autorisation de terminer les exports puis le dépôt GitHub.
+Enregistré le 2026-12-17T15:35:11.274665+00:00
