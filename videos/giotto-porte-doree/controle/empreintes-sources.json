@@ -1,0 +1,48 @@
+{
+  "rencontre-original.jpg": {
+    "sha256": "2eec03130cf47af6f8902a19ec3985671aa6c4877af7c0cbc6f16969da44579d",
+    "bytes": 7669817,
+    "width": 6888,
+    "height": 4517,
+    "exif": {
+      "34853": "28462",
+      "296": "2",
+      "34665": "346",
+      "271": "RICOH IMAGING COMPANY, LTD.",
+      "272": "PENTAX K-1",
+      "305": "PENTAX K-1 Ver. 1.42",
+      "274": "1",
+      "306": "2017:10:30 14:50:22",
+      "283": "300.0",
+      "33432": "CC-by-sa 3.0 http://creativecommons.org/licenses/by-sa/3.0/deed.de",
+      "282": "300.0",
+      "315": "Nickname joergens.mi"
+    }
+  },
+  "rencontre-depot.jpg": {
+    "sha256": "a496ccefab957141ec904827426ce002fb9696cbb2095fa3e874baa8747a35c4",
+    "bytes": 370648,
+    "width": 1280,
+    "height": 839,
+    "exif": {
+      "33432": "CC-by-sa 3.0 http://creativecommons.org/licenses/by-sa/3.0/deed.de",
+      "315": "Nickname joergens.mi",
+      "531": "1"
+    }
+  },
+  "caveat.ttf": {
+    "sha256": "0bdb6b660482d31531b3945849fba5916b3ef8695da7024a9e6b9ee3c4157988",
+    "bytes": 403648
+  },
+  "caveat-license.txt": {
+    "sha256": "1f9d81d094273d82f3898a1ee8b598a717d050ecbf5ff7bede105b704880157b",
+    "bytes": 4385
+  },
+  "interieur.jpg": {
+    "sha256": "29c2a3c36ed61080dd8bd69e72952166cbede59b1904c240408c36f30dfb75f9",
+    "bytes": 446045,
+    "width": 960,
+    "height": 1280,
+    "exif": {}
+  }
+}

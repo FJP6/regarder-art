@@ -1,0 +1,26 @@
+# Contrôle qualité — état de livraison
+
+## Contrôles effectués
+
+- Deux langues : textes validés repris sans réécriture, deux lignes au maximum, Caveat Bold du dépôt.
+- Rectangles calculés de chaque texte, ombre comprise, dans X 100–850 / Y 1190–1430. Ancrage X 475 / Y 1210. Voir `controle/texte-rectangles.json` et les deux planches `apercus/Zones-securite-*.jpg`. Les rectangles dorés ne sont présents que sur ces planches de contrôle.
+- Inspection visuelle des planches FR et EN : les textes restent sous les visages et la main d’Anne. Ces planches couvrent le parcours, la séparation, le baiser et la conclusion.
+- Recadrages sans étirement, sans correction de saturation, sans ajout de bordure. Le décor peint de la fresque n’est pas reconstitué.
+- Trajectoires calculées à 30 i/s : interpolation quintique C2, accélération et vitesse nulles aux raccords des longues trajectoires ; positions non arrondies. Aucun changement de trajectoire déclenché par un texte.
+- Fondu intérieur/fresque entre 5 et 7 s, sans passage au noir. La première phrase introduisant Joachim et Anne apparaît après la disparition complète de la vue intérieure à 7 s, à l’exception de son fondu d’apparition débutant à 6,5 s lorsque la fresque est déjà prépondérante.
+- Pause sans texte après l’annonce, à 45–50 s ; texte final effacé à 86 s ; plan parfaitement immobile à 85–90 s.
+- Licences vérifiées : EXIF du fichier du dépôt, métadonnées Commons de la prise de vue exacte et de l’intérieur ; sources et divergences consignées dans `CREDITS.md`.
+- Aucun audio : la continuité musicale ne s’applique pas à ces fichiers silencieux. Prompt fourni séparément.
+- `sources/verify.py` vérifie les paramètres MP4 et décode intégralement chaque capsule ; résultat machine dans `controle/verification-technique.json` après le rendu.
+
+- Après encodage, inspection vidéo sans texte puis FR et EN : images à 0, 10, 20, 30, 40, 50, 60, 70 et 80 s ; contrôles complémentaires à 82, 84, 86 et 88 s dans les deux langues, et à 4,5 / 5,5 / 6,5 s sur le fondu FR. Les paramètres rapportés par l’outil concordent avec FFprobe. Voir `controle/inspection-video.json`.
+
+## Limites à garder explicites
+
+Le visionnage intégral des deux capsules et du contrôle sans texte, à vitesse normale sur un lecteur, **n’a pas été effectué**. L’inspection visuelle par images échantillonnées et la vérification des courbes ne remplacent pas ce visionnage. La fluidité perçue et le rythme émotionnel restent à confirmer en lecture continue avant publication.
+
+La lisibilité a été contrôlée sur des vues réduites de type téléphone et par mesures de texte ; aucun essai sur un téléphone physique ni sur les interfaces actives d’Instagram, Facebook, TikTok, Pinterest ou YouTube Shorts n’a été réalisé. Les interfaces peuvent varier. Les zones de référence demandées sont respectées, sans garantie universelle sur chaque interface.
+
+L’importation dans Movavi n’a pas été testée directement ; le format H.264/YUV420p en MP4 est choisi pour sa compatibilité.
+
+Les quatre images de frise sont en attente de sélection. Les deux aperçus complets doivent être validés explicitement avant tout rendu définitif. Les deux MP4 de frise ne sont pas encore livrés.

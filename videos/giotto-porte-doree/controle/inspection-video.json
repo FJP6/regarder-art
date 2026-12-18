@@ -1,0 +1,79 @@
+{
+  "method": "Video Understanding, decoded video frames, not real-time full playback",
+  "control_without_text": {
+    "resolution": [
+      540,
+      960
+    ],
+    "timestamps_seconds": [
+      0,
+      10,
+      20,
+      30,
+      40,
+      50,
+      60,
+      70,
+      80
+    ]
+  },
+  "capsules": {
+    "FR": {
+      "resolution": [
+        1080,
+        1920
+      ],
+      "duration": 90,
+      "fps": 30,
+      "timestamps_seconds": [
+        0,
+        10,
+        20,
+        30,
+        40,
+        50,
+        60,
+        70,
+        80,
+        82,
+        84,
+        86,
+        88
+      ]
+    },
+    "EN": {
+      "resolution": [
+        1080,
+        1920
+      ],
+      "duration": 90,
+      "fps": 30,
+      "timestamps_seconds": [
+        0,
+        10,
+        20,
+        30,
+        40,
+        50,
+        60,
+        70,
+        80,
+        82,
+        84,
+        86,
+        88
+      ]
+    }
+  },
+  "cross_dissolve_FR": [
+    4.5,
+    5.5,
+    6.5
+  ],
+  "observations": [
+    "Text remains below faces and hands in inspected frames.",
+    "At 84 s the closing caption is visible; at 86 and 88 s it has disappeared.",
+    "Same photographic sequence in FR and EN.",
+    "Full normal-speed visual playback not performed."
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "status": "awaiting_user_selection",
+  "year": 1305,
+  "duration": 20,
+  "single_journey_to_past": true,
+  "works": [],
+  "required_work_count": 4,
+  "instructions": "Ajouter les quatre fresques choisies par Jérôme : image (chemin relatif au dossier de production), title_fr, title_en, credit, source, licence. Tous les épisodes du cycle partagent le repère historique 1305."
+}

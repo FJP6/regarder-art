@@ -1,0 +1,43 @@
+# Giotto — Le baiser qui change tout / The kiss that changes everything
+
+Production de Regarder l’Art, limitée à ce dossier. Récits français et anglais conservés mot pour mot (seuls les retours à la ligne changent).
+
+## Capsules
+
+- `Capsule artistique FR.mp4` et `Capsule artistique EN.mp4` : 90 secondes, 1080 × 1920, 30 i/s, H.264, YUV420p, MP4 avec faststart, sans audio. Importables dans Movavi.
+- `Vignette-FR.jpg`, `Vignette-EN.jpg` : 1080 × 1920.
+- Aucun œil d’introduction ni écran de fin personnel. Aucune voix off, image IA, animation de personnage, reconstitution, saturation ajoutée ou étirement.
+- Photographie intérieure, puis un fondu croisé de 5 à 7 s. Les trajectoires de caméra et les changements de texte sont indépendants. Interpolation quintique C2, coordonnées à précision flottante.
+- Respirations principales : 4,4–6,5 s ; 45–50 s ; 86–90 s. Image parfaitement immobile de 85 à 90 s.
+- Dans le format vertical, la composition est découverte par parcours successifs. Le plan le plus large reste un cadrage partiel : afficher simultanément toute cette fresque presque carrée exigerait des marges ou un autre format.
+
+## Frises : attente des quatre images
+
+La dernière consigne remplace les trois œuvres publiées et Giotto par **quatre fresques de Giotto sur Joachim et Anne**, avec **une seule remontée continue vers le passé**. Leurs titres/fichiers restent à préciser par Jérôme ; aucune sélection n’est inventée. Les quatre fresques appartiennent au même cycle vers 1303–1305 : ne pas leur attribuer quatre dates de création fictives.
+
+Proposition de structure de 20 secondes maximum : 0–3 s « Nous sommes ici » / « You are here », sans année actuelle ; 3–6 s remontée unique vers 1305 avec curseur doré fixe et axe gradué mobile ; 6–14 s quatre reproductions du cycle au même repère historique ; 14–17 s crédits photographiques ; 17–20 s regarder-art.fr et signature bilingue correspondante. Palette #132E44, #FFD183, #C2D8ED, blanc. Sans musique.
+
+Les aperçus FR et EN avec les quatre images devront être présentés pour validation explicite avant les exports définitifs. Aucun fichier de frise provisoire ne porte un nom d’export définitif.
+
+## Reproduction
+
+Depuis la racine du dépôt :
+
+```sh
+python videos/giotto-porte-doree/sources/render.py --render
+python videos/giotto-porte-doree/sources/verify.py
+```
+
+Dépendances : Python, Pillow et FFmpeg/libx264. Sans `--render`, le script régénère les vignettes, les planches de sécurité, le découpage CSV et les preuves de position des textes. Les sources iconographiques et la police du dépôt sont archivées ici.
+
+Consulter `CREDITS.md`, `MUSIQUE.md`, `PUBLICATIONS.md`, `DECOUPAGE.csv` et `CONTROLE-QUALITE.md`. Les frises restent à produire après réception des quatre images et validation des aperçus. Aucune publication sociale effectuée.
+
+## Préparer les aperçus de frise après sélection
+
+Renseigner les quatre entrées de `sources/frise.json` avec les images authentiques, les titres FR/EN (deux lignes maximum), les crédits, sources et licences vérifiés. Puis lancer :
+
+```sh
+python videos/giotto-porte-doree/sources/frise.py --preview
+```
+
+Le script produit deux aperçus de 20 secondes en 540 × 960 dans `apercus/`. Après validation explicite de ces deux aperçus par Jérôme, utiliser `--final` pour exporter les deux MP4 1080 × 1920. Ne pas traiter la présente proposition de structure comme une validation des aperçus. Les quatre images sont réunies au même repère 1305 durant huit secondes, pour préserver leur temps d’observation dans la limite totale de vingt secondes.

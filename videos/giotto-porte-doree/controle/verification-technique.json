@@ -1,0 +1,26 @@
+[
+  {
+    "file": "Capsule artistique FR.mp4",
+    "full_decode": "passed",
+    "width": 1080,
+    "height": 1920,
+    "fps": 30,
+    "duration": 90,
+    "codec": "h264",
+    "pixel_format": "yuv420p",
+    "audio": false,
+    "sha256": "a569382dc53265f01b82b0a7d414b2d5851698daeea2cfb05d232afa7a1cb224"
+  },
+  {
+    "file": "Capsule artistique EN.mp4",
+    "full_decode": "passed",
+    "width": 1080,
+    "height": 1920,
+    "fps": 30,
+    "duration": 90,
+    "codec": "h264",
+    "pixel_format": "yuv420p",
+    "audio": false,
+    "sha256": "eeba4295f404bcaaa95df236fffaa1ad7977a70800db6a8b58de9cc7dccf7d2d"
+  }
+]
