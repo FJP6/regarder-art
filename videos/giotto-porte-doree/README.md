@@ -7,8 +7,8 @@ Production de Regarder l’Art, limitée à ce dossier. Récits français et ang
 - `Capsule artistique FR.mp4` et `Capsule artistique EN.mp4` : 90 secondes, 1080 × 1920, 30 i/s, H.264, YUV420p, MP4 avec faststart, sans audio. Importables dans Movavi.
 - `Vignette-FR.jpg`, `Vignette-EN.jpg` : 1080 × 1920.
 - Aucun œil d’introduction ni écran de fin personnel. Aucune voix off, image IA, animation de personnage, reconstitution, saturation ajoutée ou étirement.
-- Photographie intérieure, puis un fondu croisé de 5 à 7 s. Les trajectoires de caméra et les changements de texte sont indépendants. Interpolation quintique C2, coordonnées à précision flottante.
-- Respirations principales : 4,4–6,5 s ; 45–50 s ; 86–90 s. Image parfaitement immobile de 85 à 90 s.
+- Photographie intérieure, puis un fondu croisé de 5 à 7 s. À la demande de Jérôme, ajout de *Joachim chez les bergers* entre 20 et 30 s, puis du *Songe de Joachim* entre 33 et 39,3 s. Entrées et sorties en fondus croisés de 2 s ; retour à la Rencontre avant la promesse de la fille. Les trajectoires de caméra et les changements de texte sont indépendants. Interpolation quintique C2, coordonnées à précision flottante.
+- Respirations principales : 4,4–6,5 s ; 46–50 s ; 86–90 s. Image parfaitement immobile de 85 à 90 s.
 - Dans le format vertical, la composition est découverte par parcours successifs. Le plan le plus large reste un cadrage partiel : afficher simultanément toute cette fresque presque carrée exigerait des marges ou un autre format.
 
 ## Frises : aperçus en attente de validation

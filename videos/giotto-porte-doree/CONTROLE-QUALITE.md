@@ -8,12 +8,12 @@
 - Recadrages sans étirement, sans correction de saturation, sans ajout de bordure. Le décor peint de la fresque n’est pas reconstitué.
 - Trajectoires calculées à 30 i/s : interpolation quintique C2, accélération et vitesse nulles aux raccords des longues trajectoires ; positions non arrondies. Aucun changement de trajectoire déclenché par un texte.
 - Fondu intérieur/fresque entre 5 et 7 s, sans passage au noir. La première phrase introduisant Joachim et Anne apparaît après la disparition complète de la vue intérieure à 7 s, à l’exception de son fondu d’apparition débutant à 6,5 s lorsque la fresque est déjà prépondérante.
-- Pause sans texte après l’annonce, à 45–50 s ; texte final effacé à 86 s ; plan parfaitement immobile à 85–90 s.
+- Pause sans texte après l’annonce, à 46–50 s ; texte final effacé à 86 s ; plan parfaitement immobile à 85–90 s.
 - Licences vérifiées : EXIF du fichier du dépôt, métadonnées Commons de la prise de vue exacte et de l’intérieur ; sources et divergences consignées dans `CREDITS.md`.
 - Aucun audio : la continuité musicale ne s’applique pas à ces fichiers silencieux. Prompt fourni séparément.
 - `sources/verify.py` vérifie les paramètres MP4 et décode intégralement chaque capsule ; résultat machine dans `controle/verification-technique.json` après le rendu.
 
-- Après encodage, inspection vidéo sans texte puis FR et EN : images à 0, 10, 20, 30, 40, 50, 60, 70 et 80 s ; contrôles complémentaires à 82, 84, 86 et 88 s dans les deux langues, et à 4,5 / 5,5 / 6,5 s sur le fondu FR. Les paramètres rapportés par l’outil concordent avec FFprobe. Voir `controle/inspection-video.json`.
+- Première version, avant ajout des fresques : inspection vidéo sans texte puis FR et EN : images à 0, 10, 20, 30, 40, 50, 60, 70 et 80 s ; contrôles complémentaires à 82, 84, 86 et 88 s dans les deux langues, et à 4,5 / 5,5 / 6,5 s sur le fondu FR. Les paramètres rapportés par l’outil concordent avec FFprobe. Voir `controle/inspection-video.json`.
 
 ## Limites à garder explicites
 
@@ -33,3 +33,16 @@ Les quatre images de frise ont été trouvées sur Commons et les aperçus FR/EN
 - Les planches FR et EN réunissent l’ouverture, les quatre fresques, les crédits et la promotion du site. Ni musique ni voix off.
 - Ces fichiers sont des aperçus 540 × 960 à 30 i/s. Les exports définitifs 1080 × 1920 attendent la validation explicite demandée dans le brief de Jérôme (§9).
 - Pas de visionnage intégral à vitesse normale sur lecteur : inspection échantillonnée et décodage intégral, avec cette limite maintenue.
+
+
+## Révision — exil et Songe de Joachim dans les capsules
+
+Les passages 20–30 s (exil) et 33–39,3 s (songe) ont été ajoutés dans les deux langues. Le contrôle sans texte encodé a été inspecté à 18, 22, 26, 30, 34, 38, 42 et 46 s, puis les capsules FR/EN à 20, 24, 28, 32, 36, 40 et 44 s. Ces vues confirment les scènes distinctes, les fondus, le retour au couple et l’annonce de la fille.
+
+Le contrôle des mains a conduit à découper « Joachim se retire / auprès des bergers » et « Joachim withdraws / to live among shepherds » en deux unités courtes successives sur une ligne, sans changer les mots. La seconde unité anglaise utilise Caveat Bold 66 px pour dégager aussi la main de Joachim à gauche. Les planches de sécurité et le découpage CSV ont été actualisés. La caméra ne change pas avec ce nouveau découpage.
+
+Le film garde 90 secondes ; pause après la promesse de 46 à 50 s. Les mots des deux récits sont comparés à leurs fichiers validés après normalisation des seuls espaces et retours à la ligne. Les mouvements des inserts utilisent des boîtes de recadrage proportionnelles à coordonnées flottantes et une interpolation quintique ; leurs entrées et sorties sont des fondus croisés de deux secondes. Aucun mouvement de personnage.
+
+Le visionnage intégral à vitesse normale sur lecteur reste non effectué. Les inspections par images, même réparties dans le passage révisé, ne le remplacent pas. Les essais sur téléphone physique et dans Movavi restent également non effectués.
+
+Après le dernier encodage, contrôle complémentaire à 26 et 28 s dans les deux langues : les unités sur une ligne dégagent les mains. Les métadonnées des deux fichiers définitifs concordent : 90 s, 1080 × 1920, 30 i/s, sans audio.

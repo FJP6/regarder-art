@@ -49,3 +49,15 @@ Pour les trois premières reproductions, Commons identifie Giotto comme artiste 
 Les quatre fresques sont des scènes distinctes du cycle peint vers 1303–1305. La frise les rassemble au repère 1305 dans l’ordre du récit ; elle ne prétend pas établir quatre dates distinctes de création. L’Annonce à Anne est ici une fresque distincte et identifiée, sans assimiler les femmes de la Rencontre à cette scène.
 
 Les adaptations de la frise sont proposées sous CC BY-SA 4.0, avec les crédits et sources joints. Aucun audio. Les trois reproductions du domaine public conservent leur statut.
+
+
+## Révision de la capsule principale — exil et songe
+
+À la demande de Jérôme, deux fresques distinctes accompagnent désormais le récit de la séparation et de l’annonce. Elles n’animent aucun personnage et ne reconstruisent aucun fragment.
+
+- *Joachim chez les bergers* : https://commons.wikimedia.org/wiki/File:Giotto_di_Bondone_034.jpg — 1576 × 1489. Reproduction The Yorck Project (2002), *10.000 Meisterwerke der Malerei*, DIRECTMEDIA Publishing GmbH. Giotto est l’artiste de l’œuvre ; le reproducteur photographique individuel n’est pas précisé. Commons : domaine public / PD-Art, attribution non obligatoire. Source API : `sources/wiki-songe-exil.json`. Fichier : `sources/assets/exil-original.jpg`.
+- *Le Songe de Joachim* : https://commons.wikimedia.org/wiki/File:Giotto_di_Bondone_-_Joachims_Dream_-_Capella_degli_Scrovegni.jpg — 1034 × 1004. Reproduction Web Gallery of Art ; artiste Giotto. Le reproducteur photographique individuel n’est pas précisé. Commons : domaine public / PD-Art, attribution non obligatoire. Source API : `sources/wiki-songe-recherche.json`. Fichier : `sources/assets/songe-original.jpg`.
+
+Ces deux scènes appartiennent au même cycle vers 1303–1305. L’ange du Songe s’adresse à Joachim ; il n’est pas présenté comme une Annonciation à Marie. Le texte « Mais une nouvelle inattendue » accompagne le songe ; le retour au couple à la Porte dorée précède « Ils auront une fille ». Les femmes de la Rencontre ne sont pas assimilées à la scène de l’Annonce à Anne.
+
+Modifications des reproductions : recadrages proportionnels verticaux, déplacements continus très modérés et fondus de deux secondes. Aucune correction des couleurs, aucune image ou extension générée par IA. Les sources sont de définition différente ; aucun détail supplémentaire n’a été inventé pour compenser cette différence.

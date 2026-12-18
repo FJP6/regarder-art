@@ -15,14 +15,20 @@
       480
     ],
     [
-      27,
-      443,
+      30,
+      585,
       543,
       480
     ],
     [
-      38,
-      600,
+      33,
+      585,
+      543,
+      480
+    ],
+    [
+      39.3,
+      500,
       543,
       480
     ],
@@ -96,31 +102,37 @@
     ],
     [
       25.2,
+      27.1,
+      "Joachim se retire",
+      "Joachim withdraws"
+    ],
+    [
+      27.3,
       29.3,
-      "Joachim se retire\nauprès des bergers.",
-      "Joachim withdraws to live\namong shepherds."
+      "auprès des bergers.",
+      "to live among shepherds."
     ],
     [
       30,
-      34,
+      33,
       "Anne pleure\nson absence d’enfant.",
       "Anne grieves over\nher childlessness."
     ],
     [
-      34.5,
-      38,
-      "Mais une nouvelle inattendue",
+      33.5,
+      37.8,
+      "Mais une nouvelle\ninattendue",
       "But unexpected news"
     ],
     [
-      38.2,
-      41.5,
+      39.3,
+      42.5,
       "les réunit à la Porte dorée :",
       "reunites them\nat the Golden Gate:"
     ],
     [
-      42,
-      45,
+      43.2,
+      46,
       "Ils auront une fille.",
       "They will have a daughter."
     ],
@@ -178,5 +190,19 @@
       "Le sacré prend un visage\nprofondément humain.",
       "The sacred takes on\na profoundly human face."
     ]
+  ],
+  "inserts": [
+    {
+      "name": "exil",
+      "start": 20,
+      "end": 30,
+      "fade": 2
+    },
+    {
+      "name": "songe",
+      "start": 33,
+      "end": 39.3,
+      "fade": 2
+    }
   ]
 }

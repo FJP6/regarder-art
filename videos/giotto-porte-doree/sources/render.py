@@ -6,7 +6,7 @@ import math,json,subprocess,sys,csv
 R=Path(__file__).resolve().parents[1]; A=R/'sources/assets'; W,H,FPS,D=1080,1920,30,90
 # Coordinates in the 1280x839 repository photograph; all transforms isotropic.
 # Long movements span multiple independent caption cues. C2 continuity at every knot.
-K=[(6,500,543,480),(18,491,543,480),(27,443,543,480),(38,600,543,480),(49,493,543,480),(67,483,565,360),(78,500,513,540),(85,488,543,480),(90,488,543,480)]
+K=[(6,500,543,480),(18,491,543,480),(30,585,543,480),(33,585,543,480),(39.3,500,543,480),(49,493,543,480),(67,483,565,360),(78,500,513,540),(85,488,543,480),(90,488,543,480)]
 C=[
 (0.5,4.4,'Padoue, 1305.','Padua, 1305.'),
 (6.5,10,'Voici Joachim et Anne,','Meet Joachim and Anne,'),
@@ -14,11 +14,12 @@ C=[
 (14,17,'Depuis longtemps,','For years,'),
 (17.2,20.8,'ils désespèrent\nd’avoir un enfant.','they have despaired\nof having a child.'),
 (21,25,'Après le rejet de son offrande\nau Temple,','After his offering at\nthe Temple is rejected,'),
-(25.2,29.3,'Joachim se retire\nauprès des bergers.','Joachim withdraws to live\namong shepherds.'),
-(30,34,'Anne pleure\nson absence d’enfant.','Anne grieves over\nher childlessness.'),
-(34.5,38,'Mais une nouvelle inattendue','But unexpected news'),
-(38.2,41.5,'les réunit à la Porte dorée :','reunites them\nat the Golden Gate:'),
-(42,45,'Ils auront une fille.','They will have a daughter.'),
+(25.2,27.1,'Joachim se retire','Joachim withdraws'),
+(27.3,29.3,'auprès des bergers.','to live among shepherds.'),
+(30,33,'Anne pleure\nson absence d’enfant.','Anne grieves over\nher childlessness.'),
+(33.5,37.8,'Mais une nouvelle\ninattendue','But unexpected news'),
+(39.3,42.5,'les réunit à la Porte dorée :','reunites them\nat the Golden Gate:'),
+(43.2,46,'Ils auront une fille.','They will have a daughter.'),
 (50,53,'Leurs visages,','Their faces,'),
 (53.3,56.8,'leurs corps qui se rapprochent…','their bodies drawing closer…'),
 (57.3,61.8,'Leurs silhouettes\nne forment plus qu’une.','Their silhouettes become one.'),
@@ -41,7 +42,24 @@ def fresco(t):
  x,y,h=camera(t); w=h*W/H; s=3*h/H
  assert 305<=x-w/2 and x+w/2<=920 and 210<=y-h/2 and y+h/2<=784
  return paint.resize((W,H),Image.Resampling.BICUBIC,box=((x-w/2)*3,(y-h/2)*3,(x+w/2)*3,(y+h/2)*3))
+INSERTS=[dict(name='exil',start=20,end=30,fade=2),dict(name='songe',start=33,end=39.3,fade=2)]
+insert_images={n:Image.open(A/f'{n}-original.jpg').convert('RGB') for n in ['exil','songe']}
+def insert_frame(name,t):
+ p=insert_images[name]
+ shot=next(q for q in INSERTS if q['name']==name)
+ u=ease((t-shot['start'])/(shot['end']-shot['start']))
+ if name=='exil':x=p.width*(.43+.035*u);h=p.height*(.995-.015*u)
+ else:x=p.width*(.58+.01*u);h=p.height*(.98-.015*u)
+ y=p.height*.5;w=h*W/H
+ box=(x-w/2,y-h/2,x+w/2,y+h/2)
+ assert 0<=box[0]<box[2]<=p.width and 0<=box[1]<box[3]<=p.height
+ return p.resize((W,H),Image.Resampling.BICUBIC,box=box)
 def frame(t):
+ for shot in INSERTS:
+  if shot['start']<=t<shot['end']:
+   alpha=min(ease((t-shot['start'])/shot['fade']),ease((shot['end']-t)/shot['fade']))
+   q=insert_frame(shot['name'],t)
+   return q if alpha==1 else Image.blend(fresco(t),q,alpha)
  p=fresco(max(6,t))
  if t<7:
   # Slow immersion into an authentic interior; 2-second cross dissolve, never black.
@@ -56,7 +74,7 @@ boxes=[]
 @lru_cache(None)
 def caption(s):
  lines=s.split('\n');assert len(lines)<=2
- for n in range(76,49,-1):
+ for n in range(66 if s=='to live among shepherds.' else 76,49,-1):
   f=font(n);d=ImageDraw.Draw(Image.new('RGBA',(1,1)))
   if max(d.textlength(l,font=f) for l in lines)<=690:break
  else:raise ValueError(s)
@@ -86,7 +104,7 @@ def encode(path,size=(W,H)):
 def proofs():
  for lang in ['FR','EN']:
   for a,b,fr,en in C:caption(fr if lang=='FR' else en)
-  samples=[2,8,22,28,33,40,47,55,60,65,72,80,84,88]
+  samples=[2,8,22,27,31,35.5,37,40,44,48,60,67,84,88]
   sheet=Image.new('RGB',(7*216,2*384),'#132E44')
   for i,t in enumerate(samples):
    im=over(frame(t),t,lang);d=ImageDraw.Draw(im);d.rectangle((100,1190,850,1430),outline='#FFD183',width=3);d.text((110,150),f'{t}s',font=font(70),fill='white');im.thumbnail((216,384));sheet.paste(im,((i%7)*216,(i//7)*384))
@@ -96,7 +114,7 @@ def proofs():
   title='Giotto\n'+('Le baiser qui change tout' if lang=='FR' else 'The kiss that changes everything')
   im=Image.alpha_composite(im,veil);im=Image.alpha_composite(im,caption(title));im.convert('RGB').save(R/f'Vignette-{lang}.jpg',quality=95)
  (R/'controle/texte-rectangles.json').write_text(json.dumps(boxes,ensure_ascii=False,indent=2))
- (R/'sources/montage.json').write_text(json.dumps(dict(duration=D,fps=FPS,camera=K,captions=C),ensure_ascii=False,indent=2))
+ (R/'sources/montage.json').write_text(json.dumps(dict(duration=D,fps=FPS,camera=K,captions=C,inserts=INSERTS),ensure_ascii=False,indent=2))
  with (R/'DECOUPAGE.csv').open('w') as f:
   w=csv.writer(f);w.writerow(['debut','fin','FR','EN']);w.writerows(C)
  # Numeric continuity: sample every frame, no crop rounding, zero velocity/acceleration at knots.

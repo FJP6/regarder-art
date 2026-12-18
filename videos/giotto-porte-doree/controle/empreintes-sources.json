@@ -1,4 +1,11 @@
 {
+  "frise-rencontre.jpg": {
+    "sha256": "b005c6f38d4c5b4b8bfedd5e53cbd499c4e5a83c698ea3d0b45297af9a2a0f29",
+    "bytes": 3485129,
+    "width": 3299,
+    "height": 3080,
+    "exif": {}
+  },
   "rencontre-original.jpg": {
     "sha256": "2eec03130cf47af6f8902a19ec3985671aa6c4877af7c0cbc6f16969da44579d",
     "bytes": 7669817,
@@ -34,15 +41,50 @@
     "sha256": "0bdb6b660482d31531b3945849fba5916b3ef8695da7024a9e6b9ee3c4157988",
     "bytes": 403648
   },
+  "frise-anne.jpg": {
+    "sha256": "c5ffce27eeddedf700eb495ebddeda5029b7a9dcb89249b5f52ae9ec04781dfa",
+    "bytes": 134958,
+    "width": 770,
+    "height": 744,
+    "exif": {}
+  },
   "caveat-license.txt": {
     "sha256": "1f9d81d094273d82f3898a1ee8b598a717d050ecbf5ff7bede105b704880157b",
     "bytes": 4385
+  },
+  "songe-original.jpg": {
+    "sha256": "2ed3adf5393cfb4bae9b0749bfbff4d6190bd1e5dc4616dfdb7819cb45956976",
+    "bytes": 192958,
+    "width": 1034,
+    "height": 1004,
+    "exif": {}
   },
   "interieur.jpg": {
     "sha256": "29c2a3c36ed61080dd8bd69e72952166cbede59b1904c240408c36f30dfb75f9",
     "bytes": 446045,
     "width": 960,
     "height": 1280,
+    "exif": {}
+  },
+  "frise-temple.jpg": {
+    "sha256": "5e7c3066c912343adcdec2cae129924bac5565646d708afd307a68b6890d798a",
+    "bytes": 132996,
+    "width": 592,
+    "height": 600,
+    "exif": {}
+  },
+  "exil-original.jpg": {
+    "sha256": "32031ce260772fa81a1c0f8b908a05cba8179680349adda56aff4ef80870e28d",
+    "bytes": 252363,
+    "width": 1576,
+    "height": 1489,
+    "exif": {}
+  },
+  "frise-bergers.jpg": {
+    "sha256": "2618e1ef023879a9f6e3ae755d07594aa39e06302f5919ff7a759bd3a1aae962",
+    "bytes": 153446,
+    "width": 850,
+    "height": 786,
     "exif": {}
   }
 }

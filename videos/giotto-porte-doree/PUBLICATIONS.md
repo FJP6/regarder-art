@@ -10,9 +10,11 @@ La fiche : https://regarder-art.fr/giotto.html#les-deux-baisers
 
 Apprendre à voir, oser regarder.
 
-Photographies : Jörgens.Mi / Wikipedia, CC BY-SA 3.0 ; Bramfab / Wikimedia Commons, CC BY-SA 4.0. Recadrages, mouvements de caméra et textes ajoutés. Vidéo adaptée : CC BY-SA 4.0. Sources et licences :
+Photographies : Jörgens.Mi / Wikipedia, CC BY-SA 3.0 ; Bramfab / Wikimedia Commons, CC BY-SA 4.0. Reproductions complémentaires : The Yorck Project (Joachim chez les bergers) et Web Gallery of Art (Le Songe de Joachim), via Commons, domaine public / PD-Art. Recadrages, mouvements de caméra et textes ajoutés. Vidéo adaptée : CC BY-SA 4.0. Sources et licences :
 https://commons.wikimedia.org/wiki/File:Capella_degli_Scrovegni_(Padova)_jm56730.jpg
 https://commons.wikimedia.org/wiki/File:Padova_-_Cappella_degli_Scrovegni_-_2023-09-27_22-56-26_003.jpg
+https://commons.wikimedia.org/wiki/File:Giotto_di_Bondone_034.jpg
+https://commons.wikimedia.org/wiki/File:Giotto_di_Bondone_-_Joachims_Dream_-_Capella_degli_Scrovegni.jpg
 https://creativecommons.org/licenses/by-sa/3.0/
 https://creativecommons.org/licenses/by-sa/4.0/
 
@@ -30,9 +32,11 @@ Explore the artwork: https://regarder-art.fr/giotto.html#les-deux-baisers
 
 Learn to see, dare to look.
 
-Photographs: Jörgens.Mi / Wikipedia, CC BY-SA 3.0; Bramfab / Wikimedia Commons, CC BY-SA 4.0. Crops, camera movements and captions added. Adapted video: CC BY-SA 4.0. Sources and licences:
+Photographs: Jörgens.Mi / Wikipedia, CC BY-SA 3.0; Bramfab / Wikimedia Commons, CC BY-SA 4.0. Additional reproductions: The Yorck Project (Joachim among the Shepherds) and Web Gallery of Art (Joachim’s Dream), via Commons, public domain / PD-Art. Crops, camera movements and captions added. Adapted video: CC BY-SA 4.0. Sources and licences:
 https://commons.wikimedia.org/wiki/File:Capella_degli_Scrovegni_(Padova)_jm56730.jpg
 https://commons.wikimedia.org/wiki/File:Padova_-_Cappella_degli_Scrovegni_-_2023-09-27_22-56-26_003.jpg
+https://commons.wikimedia.org/wiki/File:Giotto_di_Bondone_034.jpg
+https://commons.wikimedia.org/wiki/File:Giotto_di_Bondone_-_Joachims_Dream_-_Capella_degli_Scrovegni.jpg
 https://creativecommons.org/licenses/by-sa/3.0/
 https://creativecommons.org/licenses/by-sa/4.0/
 

@@ -60,13 +60,23 @@
     ]
   },
   {
-    "text": "Joachim se retire\nauprès des bergers.",
+    "text": "Joachim se retire",
+    "size": 76,
+    "bbox": [
+      239,
+      1199,
+      716,
+      1298
+    ]
+  },
+  {
+    "text": "auprès des bergers.",
     "size": 76,
     "bbox": [
       219,
       1199,
       742,
-      1380
+      1296
     ]
   },
   {
@@ -80,13 +90,13 @@
     ]
   },
   {
-    "text": "Mais une nouvelle inattendue",
-    "size": 70,
+    "text": "Mais une nouvelle\ninattendue",
+    "size": 76,
     "bbox": [
-      120,
-      1198,
-      841,
-      1281
+      240,
+      1199,
+      722,
+      1354
     ]
   },
   {
@@ -270,13 +280,23 @@
     ]
   },
   {
-    "text": "Joachim withdraws to live\namong shepherds.",
+    "text": "Joachim withdraws",
     "size": 76,
     "bbox": [
-      128,
+      212,
       1199,
-      828,
-      1381
+      744,
+      1298
+    ]
+  },
+  {
+    "text": "to live among shepherds.",
+    "size": 66,
+    "bbox": [
+      194,
+      1198,
+      767,
+      1288
     ]
   },
   {

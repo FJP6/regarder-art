@@ -1,11 +1,17 @@
 debut,fin,image
-0,5,"Intérieur authentique ; immersion de 1,6 %"
-5,7,"Fondu croisé intérieur / Rencontre, 2 s"
-7,18,"Découverte du couple, rapprochement presque immobile"
-18,27,Déplacement vers Joachim et le berger
-27,38,Parcours latéral vers Anne et les femmes
-38,49,Retour progressif au couple ; 45–49 sans texte
-49,67,Rapprochement continu vers le baiser et la main
-67,78,Élargissement progressif vers la composition
-78,85,Retour intime très modéré
-85,90,Image immobile ; texte disparu de 86 à 90
+0,5,Intérieur authentique
+5,7,Fondu intérieur / Rencontre : 2 s
+7,20,Rencontre : présentation du couple
+20,22,Fondu Rencontre / Joachim chez les bergers : 2 s
+22,28,Joachim chez les bergers : déplacement continu
+28,30,Fondu bergers / Rencontre côté Anne : 2 s
+30,33,Anne et les femmes : image de la Rencontre
+33,35,Fondu Rencontre / Songe de Joachim : 2 s
+35,37.3,Ange et Joachim : cadrage commun et continu
+37.3,39.3,Fondu Songe / Rencontre : 2 s
+39.3,46,"Retrouvailles ; promesse à 43,2 s"
+46,50,Respiration sans texte
+50,67,Rapprochement vers le baiser
+67,78,Élargissement
+78,85,Retour intime modéré
+85,90,Image fixe ; seule de 86 à 90
