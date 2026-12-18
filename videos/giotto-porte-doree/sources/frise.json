@@ -1,0 +1,45 @@
+{
+  "status": "preview_awaiting_explicit_approval",
+  "year": 1305,
+  "duration": 20,
+  "single_journey_to_past": true,
+  "works": [
+    {
+      "image": "sources/assets/frise-temple.jpg",
+      "title_fr": "Joachim chassé\ndu Temple",
+      "title_en": "Joachim expelled\nfrom the Temple",
+      "credit": "Giotto · Wikimedia Commons · PD-Art",
+      "source": "https://commons.wikimedia.org/wiki/File:Giotto_-_Scrovegni_-_-01-_-_Expulsion_of_Joachim_from_the_Temple.jpg",
+      "licence": "Public domain · PD-Art",
+      "year": 1305
+    },
+    {
+      "image": "sources/assets/frise-bergers.jpg",
+      "title_fr": "Joachim\nchez les bergers",
+      "title_en": "Joachim among\nthe Shepherds",
+      "credit": "Giotto · Wikimedia Commons · PD-Art",
+      "source": "https://commons.wikimedia.org/wiki/File:Giotto_-_Scrovegni_-_-02-_-_Joachim_among_the_Shepherds.jpg",
+      "licence": "Public domain · PD-Art",
+      "year": 1305
+    },
+    {
+      "image": "sources/assets/frise-anne.jpg",
+      "title_fr": "L’Annonce\nà Anne",
+      "title_en": "The Annunciation\nto Anne",
+      "credit": "Giotto · Wikimedia Commons · PD-Art",
+      "source": "https://commons.wikimedia.org/wiki/File:Giotto_-_Scrovegni_-_-03-_-_Annunciation_to_St_Anne.jpg",
+      "licence": "Public domain · PD-Art",
+      "year": 1305
+    },
+    {
+      "image": "sources/assets/frise-rencontre.jpg",
+      "title_fr": "La Rencontre\nà la Porte dorée",
+      "title_en": "The Meeting\nat the Golden Gate",
+      "credit": "Jörgens.Mi / Wikipedia",
+      "source": "https://commons.wikimedia.org/wiki/File:Capella_degli_Scrovegni_(Padova)_jm56730.jpg",
+      "licence": "CC BY-SA 3.0",
+      "year": 1305
+    }
+  ],
+  "selection": "Commons selection authorised by user; order follows the narrative of the cycle, without inventing separate creation dates."
+}

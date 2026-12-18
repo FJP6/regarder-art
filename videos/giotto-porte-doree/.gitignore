@@ -1,0 +1,6 @@
+sources/__pycache__/
+controle/rendu.log
+controle/rendu-frise.log
+controle/intermediaires/
+controle/rendu-segment.log
+controle/rendu-camera.log

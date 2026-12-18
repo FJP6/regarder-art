@@ -1,0 +1,30 @@
+[
+  {
+    "file": "apercus/Frise-apercu-FR.mp4",
+    "duration": 20,
+    "size": [
+      540,
+      960
+    ],
+    "fps": 30,
+    "codec": "h264",
+    "pix_fmt": "yuv420p",
+    "audio": false,
+    "full_decode": "passed",
+    "sha256": "fe702469e46122847bdd308b8c04dffb7c6b1ab3058ccf3e380049b2e1abf49f"
+  },
+  {
+    "file": "apercus/Frise-apercu-EN.mp4",
+    "duration": 20,
+    "size": [
+      540,
+      960
+    ],
+    "fps": 30,
+    "codec": "h264",
+    "pix_fmt": "yuv420p",
+    "audio": false,
+    "full_decode": "passed",
+    "sha256": "111685fef2eebd9c59801dac8ce549919ca6971abc632722b552962eb81eb891"
+  }
+]
