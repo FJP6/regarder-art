@@ -37,3 +37,9 @@ https://creativecommons.org/licenses/by-sa/3.0/
 https://creativecommons.org/licenses/by-sa/4.0/
 
 #Giotto #RegarderLArt #Padua #ArtHistory #Scrovegni
+
+# Crédits à joindre aux frises FR / EN
+
+FR : Giotto, cycle de Joachim et Anne, chapelle des Scrovegni, vers 1303–1305. Trois reproductions Wikimedia Commons dans le domaine public (PD-Art) ; Rencontre à la Porte dorée : Jörgens.Mi / Wikipedia, CC BY-SA 3.0, recadrage. Frise adaptée : CC BY-SA 4.0. Sources et liens de licences dans CREDITS.md.
+
+EN: Giotto, Joachim and Anne cycle, Scrovegni Chapel, c. 1303–1305. Three Wikimedia Commons reproductions in the public domain (PD-Art); Meeting at the Golden Gate: Jörgens.Mi / Wikipedia, CC BY-SA 3.0, cropped. Adapted timeline: CC BY-SA 4.0. Sources and licence links in CREDITS.md.

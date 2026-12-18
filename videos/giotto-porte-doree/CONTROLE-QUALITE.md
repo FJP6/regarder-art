@@ -23,4 +23,13 @@ La lisibilité a été contrôlée sur des vues réduites de type téléphone et
 
 L’importation dans Movavi n’a pas été testée directement ; le format H.264/YUV420p en MP4 est choisi pour sa compatibilité.
 
-Les quatre images de frise sont en attente de sélection. Les deux aperçus complets doivent être validés explicitement avant tout rendu définitif. Les deux MP4 de frise ne sont pas encore livrés.
+Les quatre images de frise ont été trouvées sur Commons et les aperçus FR/EN sont produits. Une remontée unique, curseur fixe (150,650 dans les coordonnées 1080 × 1920), graduations historiques proportionnelles, repère 1305 commun aux quatre scènes. Les deux aperçus complets doivent être validés explicitement avant tout rendu définitif. Les deux MP4 définitifs de frise ne sont pas encore exportés.
+
+
+## Aperçus de frise — ajout Wikimedia Commons
+
+- Sélection visuelle des quatre reproductions authentiques et vérification des mentions de licence par API Commons ; détail dans CREDITS.md.
+- Première version des deux MP4 inspectée par images à 0 / 2,5 / 5 / 7,5 / 10 / 12,5 / 15 / 17,5 s. Une correction retire les étiquettes des siècles après l’arrivée et ajoute « Giotto · un même cycle » pour ne pas associer les quatre scènes à des siècles différents. Après l’arrivée, seul le repère 1305 est nommé.
+- Les planches FR et EN réunissent l’ouverture, les quatre fresques, les crédits et la promotion du site. Ni musique ni voix off.
+- Ces fichiers sont des aperçus 540 × 960 à 30 i/s. Les exports définitifs 1080 × 1920 attendent la validation explicite demandée dans le brief de Jérôme (§9).
+- Pas de visionnage intégral à vitesse normale sur lecteur : inspection échantillonnée et décodage intégral, avec cette limite maintenue.

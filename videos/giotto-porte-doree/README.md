@@ -11,9 +11,9 @@ Production de Regarder l’Art, limitée à ce dossier. Récits français et ang
 - Respirations principales : 4,4–6,5 s ; 45–50 s ; 86–90 s. Image parfaitement immobile de 85 à 90 s.
 - Dans le format vertical, la composition est découverte par parcours successifs. Le plan le plus large reste un cadrage partiel : afficher simultanément toute cette fresque presque carrée exigerait des marges ou un autre format.
 
-## Frises : attente des quatre images
+## Frises : aperçus en attente de validation
 
-La dernière consigne remplace les trois œuvres publiées et Giotto par **quatre fresques de Giotto sur Joachim et Anne**, avec **une seule remontée continue vers le passé**. Leurs titres/fichiers restent à préciser par Jérôme ; aucune sélection n’est inventée. Les quatre fresques appartiennent au même cycle vers 1303–1305 : ne pas leur attribuer quatre dates de création fictives.
+La dernière consigne remplace les trois œuvres publiées et Giotto par **quatre fresques de Giotto sur Joachim et Anne**, avec **une seule remontée continue vers le passé**. À la demande de Jérôme, les images ont été recherchées sur Wikimedia Commons : Joachim chassé du Temple, Joachim chez les bergers, l’Annonce à Anne et la Rencontre à la Porte dorée. Les quatre fresques appartiennent au même cycle vers 1303–1305 : ne pas leur attribuer quatre dates de création fictives.
 
 Proposition de structure de 20 secondes maximum : 0–3 s « Nous sommes ici » / « You are here », sans année actuelle ; 3–6 s remontée unique vers 1305 avec curseur doré fixe et axe gradué mobile ; 6–14 s quatre reproductions du cycle au même repère historique ; 14–17 s crédits photographiques ; 17–20 s regarder-art.fr et signature bilingue correspondante. Palette #132E44, #FFD183, #C2D8ED, blanc. Sans musique.
 
@@ -30,11 +30,11 @@ python videos/giotto-porte-doree/sources/verify.py
 
 Dépendances : Python, Pillow et FFmpeg/libx264. Sans `--render`, le script régénère les vignettes, les planches de sécurité, le découpage CSV et les preuves de position des textes. Les sources iconographiques et la police du dépôt sont archivées ici.
 
-Consulter `CREDITS.md`, `MUSIQUE.md`, `PUBLICATIONS.md`, `DECOUPAGE.csv` et `CONTROLE-QUALITE.md`. Les frises restent à produire après réception des quatre images et validation des aperçus. Aucune publication sociale effectuée.
+Consulter `CREDITS.md`, `MUSIQUE.md`, `PUBLICATIONS.md`, `DECOUPAGE.csv` et `CONTROLE-QUALITE.md`. Les aperçus sont disponibles dans `apercus/Frise-apercu-FR.mp4` et `apercus/Frise-apercu-EN.mp4`. Les exports définitifs attendent la validation explicite des deux aperçus. Aucune publication sociale effectuée.
 
-## Préparer les aperçus de frise après sélection
+## Reproduire les aperçus de frise
 
-Renseigner les quatre entrées de `sources/frise.json` avec les images authentiques, les titres FR/EN (deux lignes maximum), les crédits, sources et licences vérifiés. Puis lancer :
+Les quatre images et leurs crédits sont renseignés dans `sources/frise.json`. Pour régénérer les aperçus :
 
 ```sh
 python videos/giotto-porte-doree/sources/frise.py --preview

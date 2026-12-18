@@ -37,4 +37,15 @@ Capsules et vignettes adaptées : **CC BY-SA 4.0**, en conservant les attributio
 
 Caveat, fichier exact du dépôt `assets/fonts/caveat.ttf`, axe Bold (700), sans substitution. Copie et licence SIL Open Font License : `sources/assets/caveat.ttf` et `sources/assets/caveat-license.txt`.
 
-Les crédits des quatre images de frise seront vérifiés après leur sélection. Aucune autorisation n’est déduite de leur seule présence dans le dépôt.
+## Quatre images de la frise — sélection Wikimedia Commons
+
+1. *Joachim chassé du Temple* : https://commons.wikimedia.org/wiki/File:Giotto_-_Scrovegni_-_-01-_-_Expulsion_of_Joachim_from_the_Temple.jpg — 592 × 600, domaine public / PD-Art.
+2. *Joachim chez les bergers* : https://commons.wikimedia.org/wiki/File:Giotto_-_Scrovegni_-_-02-_-_Joachim_among_the_Shepherds.jpg — 850 × 786, domaine public / PD-Art.
+3. *L’Annonce à Anne* : https://commons.wikimedia.org/wiki/File:Giotto_-_Scrovegni_-_-03-_-_Annunciation_to_St_Anne.jpg — 770 × 744, domaine public / PD-Art.
+4. *La Rencontre à la Porte dorée* : photographie Jörgens.Mi / Wikipedia, CC BY-SA 3.0, source exacte et licence précisées plus haut. Recadrage proportionnel de la même photographie pour isoler la fresque ; aucune reconstruction ni correction des couleurs.
+
+Pour les trois premières reproductions, Commons identifie Giotto comme artiste et déclare « Public domain » avec « AttributionRequired: false ». Le nom du reproducteur photographique n’y est pas précisé : aucun nom n’a été inventé. Les réponses API brutes sont archivées dans `sources/wiki-scenes.json` et `sources/wiki-bergers.json` ; les fichiers utilisés figurent dans `sources/assets/frise-*.jpg`. Les autres résultats de recherche ne sont pas utilisés.
+
+Les quatre fresques sont des scènes distinctes du cycle peint vers 1303–1305. La frise les rassemble au repère 1305 dans l’ordre du récit ; elle ne prétend pas établir quatre dates distinctes de création. L’Annonce à Anne est ici une fresque distincte et identifiée, sans assimiler les femmes de la Rencontre à cette scène.
+
+Les adaptations de la frise sont proposées sous CC BY-SA 4.0, avec les crédits et sources joints. Aucun audio. Les trois reproductions du domaine public conservent leur statut.
