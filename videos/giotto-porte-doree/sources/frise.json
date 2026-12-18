@@ -41,5 +41,61 @@
       "year": 1305
     }
   ],
-  "selection": "Commons selection authorised by user; order follows the narrative of the cycle, without inventing separate creation dates."
+  "selection": "Commons selection authorised by user; order follows the narrative of the cycle, without inventing separate creation dates.",
+  "layout_reference": "videos/reg-art-explorateurs/01-arcimboldo/V2/Frise-V2-FR.mp4",
+  "layout": "Arcimboldo V2: vertical axis on left, full-bleed reproductions, large date at lower left",
+  "palette": {
+    "background": "#132E44",
+    "gold": "#FFD183",
+    "light_blue": "#C2D8ED",
+    "text": "#FFF9E8"
+  },
+  "timing": {
+    "opening": [
+      0,
+      2.5
+    ],
+    "single_journey": [
+      2.5,
+      4.5
+    ],
+    "frescoes": [
+      3.5,
+      15
+    ],
+    "changes": [
+      7,
+      9.5,
+      12
+    ],
+    "crossfade": 1.5,
+    "credits": [
+      15,
+      17
+    ],
+    "website": [
+      17,
+      20
+    ]
+  },
+  "reference_coordinates": {
+    "canvas": [
+      720,
+      1280
+    ],
+    "axis_x": 96,
+    "axis_y": [
+      112,
+      1090
+    ],
+    "fixed_cursor": [
+      96,
+      595
+    ],
+    "year_anchor": [
+      140,
+      850
+    ]
+  },
+  "approval": "Revised FR and EN previews must be explicitly approved before final exports."
 }
