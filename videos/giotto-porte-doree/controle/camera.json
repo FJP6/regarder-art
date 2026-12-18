@@ -1,5 +1,5 @@
 {
-  "interpolation": "quintic smoothstep C2",
+  "interpolation": "quintic Hermite C2, including inherited velocity and acceleration at 28 and 44 seconds",
   "knots": [
     [
       6,
@@ -62,10 +62,64 @@
       480
     ]
   ],
+  "revisions": [
+    {
+      "start": 28,
+      "end": 33,
+      "target": [
+        640,
+        543,
+        410
+      ],
+      "subject": "women",
+      "match_base_velocity_and_acceleration": true
+    },
+    {
+      "start": 33,
+      "end": 39.3,
+      "target": [
+        500,
+        543,
+        480
+      ],
+      "subject": "return under dream dissolve"
+    },
+    {
+      "start": 44,
+      "end": 66,
+      "target": [
+        470,
+        540,
+        260
+      ],
+      "subject": "kiss faces",
+      "match_base_velocity_and_acceleration": true
+    },
+    {
+      "start": 66,
+      "end": 85,
+      "target": [
+        490,
+        513,
+        540
+      ],
+      "subject": "widening for final"
+    },
+    {
+      "start": 85,
+      "end": 90,
+      "target": [
+        490,
+        513,
+        540
+      ],
+      "subject": "perfectly still"
+    }
+  ],
   "position_continuous": true,
   "scale_continuous": true,
   "velocity_continuous": true,
-  "max_step_reference_px": 1.0227022291765024,
+  "max_step_reference_px": 1.388862968053786,
   "final_still": [
     85,
     90

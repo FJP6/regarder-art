@@ -31,15 +31,33 @@ C=[
 (82.5,86,'Le sacré prend un visage\nprofondément humain.','The sacred takes on\na profoundly human face.')]
 def ease(x):
  x=max(0,min(1,x));return x*x*x*(10+x*(-15+6*x))
-def camera(t):
+# User annotations: women at 31 s; start face zoom at 44 s; widen for final.
+def base_pose(t,derivative=0):
  for a,b in zip(K,K[1:]):
   if t<=b[0]:
-   u=ease((t-a[0])/(b[0]-a[0]));return tuple(a[i]+u*(b[i]-a[i]) for i in range(1,4))
- return K[-1][1:]
+   dt=b[0]-a[0];u=max(0,min(1,(t-a[0])/dt))
+   q=ease(u) if derivative==0 else 30*u*u*(1-u)**2/dt if derivative==1 else 60*u*(1-u)*(1-2*u)/(dt*dt)
+   return tuple((a[i] if derivative==0 else 0)+q*(b[i]-a[i]) for i in range(1,4))
+ return K[-1][1:] if derivative==0 else (0,0,0)
+def hermite(t,a,b,start,end,velocity=(0,0,0),acceleration=(0,0,0)):
+ u=max(0,min(1,(t-a)/(b-a)));dt=b-a;out=[]
+ for y0,y1,v,acc in zip(start,end,velocity,acceleration):
+  m=v*dt;q=acc*dt*dt;d=y1-y0
+  out.append(y0+m*u+q*u*u/2+(10*d-6*m-1.5*q)*u**3+(-15*d+8*m+1.5*q)*u**4+(6*d-3*m-.5*q)*u**5)
+ return tuple(out)
+WOMEN=(640,543,410);KISS=(470,540,260);FINAL=(490,513,540)
+CAMERA_REVISIONS=[dict(start=28,end=33,target=WOMEN,subject='women',match_base_velocity_and_acceleration=True),dict(start=33,end=39.3,target=base_pose(39.3),subject='return under dream dissolve'),dict(start=44,end=66,target=KISS,subject='kiss faces',match_base_velocity_and_acceleration=True),dict(start=66,end=85,target=FINAL,subject='widening for final'),dict(start=85,end=90,target=FINAL,subject='perfectly still')]
+def camera(t):
+ if 28<=t<33:return hermite(t,28,33,base_pose(28),WOMEN,base_pose(28,1),base_pose(28,2))
+ if 33<=t<39.3:return hermite(t,33,39.3,WOMEN,base_pose(39.3))
+ if 44<=t<66:return hermite(t,44,66,base_pose(44),KISS,base_pose(44,1),base_pose(44,2))
+ if 66<=t<85:return hermite(t,66,85,KISS,FINAL)
+ if t>=85:return FINAL
+ return base_pose(t)
 paint=Image.open(A/'rencontre-original.jpg').convert('RGB').resize((3840,2517),Image.Resampling.LANCZOS)
 inside=Image.open(A/'interieur.jpg').convert('RGB')
-def fresco(t):
- x,y,h=camera(t); w=h*W/H; s=3*h/H
+def fresco(t,use_base=False):
+ x,y,h=base_pose(t) if use_base else camera(t); w=h*W/H; s=3*h/H
  assert 305<=x-w/2 and x+w/2<=920 and 210<=y-h/2 and y+h/2<=784
  return paint.resize((W,H),Image.Resampling.BICUBIC,box=((x-w/2)*3,(y-h/2)*3,(x+w/2)*3,(y+h/2)*3))
 INSERTS=[dict(name='exil',start=20,end=30,fade=2),dict(name='songe',start=33,end=39.3,fade=2)]
@@ -104,22 +122,22 @@ def encode(path,size=(W,H)):
 def proofs():
  for lang in ['FR','EN']:
   for a,b,fr,en in C:caption(fr if lang=='FR' else en)
-  samples=[2,8,22,27,31,35.5,37,40,44,48,60,67,84,88]
+  samples=[2,8,22,27,31,35.5,37,40,44,50,60,66,84,88]
   sheet=Image.new('RGB',(7*216,2*384),'#132E44')
   for i,t in enumerate(samples):
    im=over(frame(t),t,lang);d=ImageDraw.Draw(im);d.rectangle((100,1190,850,1430),outline='#FFD183',width=3);d.text((110,150),f'{t}s',font=font(70),fill='white');im.thumbnail((216,384));sheet.paste(im,((i%7)*216,(i//7)*384))
   sheet.save(R/f'apercus/Zones-securite-{lang}.jpg',quality=92)
-  im=frame(60).convert('RGBA'); title=['Giotto','Le baiser qui change tout' if lang=='FR' else 'The kiss that changes everything']
+  im=fresco(60,use_base=True).convert('RGBA'); title=['Giotto','Le baiser qui change tout' if lang=='FR' else 'The kiss that changes everything']
   # Same safe lower text area; title in two natural units.
   title='Giotto\n'+('Le baiser qui change tout' if lang=='FR' else 'The kiss that changes everything')
   im=Image.alpha_composite(im,veil);im=Image.alpha_composite(im,caption(title));im.convert('RGB').save(R/f'Vignette-{lang}.jpg',quality=95)
  (R/'controle/texte-rectangles.json').write_text(json.dumps(boxes,ensure_ascii=False,indent=2))
- (R/'sources/montage.json').write_text(json.dumps(dict(duration=D,fps=FPS,camera=K,captions=C,inserts=INSERTS),ensure_ascii=False,indent=2))
+ (R/'sources/montage.json').write_text(json.dumps(dict(duration=D,fps=FPS,camera=K,camera_revisions=CAMERA_REVISIONS,captions=C,inserts=INSERTS),ensure_ascii=False,indent=2))
  with (R/'DECOUPAGE.csv').open('w') as f:
   w=csv.writer(f);w.writerow(['debut','fin','FR','EN']);w.writerows(C)
  # Numeric continuity: sample every frame, no crop rounding, zero velocity/acceleration at knots.
  poses=[camera(max(6,n/FPS)) for n in range(D*FPS)]
- (R/'controle/camera.json').write_text(json.dumps(dict(interpolation='quintic smoothstep C2',knots=K,position_continuous=True,scale_continuous=True,velocity_continuous=True,max_step_reference_px=max(abs(p[i]-q[i]) for p,q in zip(poses,poses[1:]) for i in range(3)),final_still=[85,90]),indent=2))
+ (R/'controle/camera.json').write_text(json.dumps(dict(interpolation='quintic Hermite C2, including inherited velocity and acceleration at 28 and 44 seconds',knots=K,revisions=CAMERA_REVISIONS,position_continuous=True,scale_continuous=True,velocity_continuous=True,max_step_reference_px=max(abs(p[i]-q[i]) for p,q in zip(poses,poses[1:]) for i in range(3)),final_still=[85,90]),indent=2))
 if __name__=='__main__':
  proofs()
  if '--render' in sys.argv:

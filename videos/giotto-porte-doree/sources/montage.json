@@ -63,6 +63,60 @@
       480
     ]
   ],
+  "camera_revisions": [
+    {
+      "start": 28,
+      "end": 33,
+      "target": [
+        640,
+        543,
+        410
+      ],
+      "subject": "women",
+      "match_base_velocity_and_acceleration": true
+    },
+    {
+      "start": 33,
+      "end": 39.3,
+      "target": [
+        500,
+        543,
+        480
+      ],
+      "subject": "return under dream dissolve"
+    },
+    {
+      "start": 44,
+      "end": 66,
+      "target": [
+        470,
+        540,
+        260
+      ],
+      "subject": "kiss faces",
+      "match_base_velocity_and_acceleration": true
+    },
+    {
+      "start": 66,
+      "end": 85,
+      "target": [
+        490,
+        513,
+        540
+      ],
+      "subject": "widening for final"
+    },
+    {
+      "start": 85,
+      "end": 90,
+      "target": [
+        490,
+        513,
+        540
+      ],
+      "subject": "perfectly still"
+    }
+  ],
   "captions": [
     [
       0.5,

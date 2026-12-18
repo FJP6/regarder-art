@@ -46,3 +46,13 @@ Le film garde 90 secondes ; pause après la promesse de 46 à 50 s. Les mots des
 Le visionnage intégral à vitesse normale sur lecteur reste non effectué. Les inspections par images, même réparties dans le passage révisé, ne le remplacent pas. Les essais sur téléphone physique et dans Movavi restent également non effectués.
 
 Après le dernier encodage, contrôle complémentaire à 26 et 28 s dans les deux langues : les unités sur une ligne dégagent les mains. Les métadonnées des deux fichiers définitifs concordent : 90 s, 1080 × 1920, 30 i/s, sans audio.
+
+
+## Révision 3 — annotations de caméra
+
+- Rapprochement vers les femmes autour de 31 s ; zoom vers les deux visages de 44 à 66 s ; dézoom continu de 66 à 85 s ; plan fixe de 85 à 90 s.
+- Raccords de position, vitesse et accélération par interpolation quintique Hermite. Les fenêtres des inserts, les textes et leurs horaires sont comparés à la version précédente : aucune modification. Les vignettes sont identiques.
+- Contrôle sans texte des nouveaux cadrages à 31, 66, 84 et 88 s. Contrôle avec textes FR/EN à 60, 65, 84 et 88 s. L’extraction distante FR à 31–32 s a échoué ; l’image a été extraite et inspectée localement avec FFmpeg. Après recalage vertical du zoom sur les femmes pour dégager leurs mains, les images finales FR et EN à 31 s ont été à nouveau extraites et inspectées localement.
+- Le préfixe de 25 secondes est conservé par copie du flux ; comparaison des empreintes des 750 images décodées avec la version précédente, dans les deux langues. Voir `controle/preservation-camera.json`.
+- Les deux fichiers finaux se décodent intégralement : 90 secondes, 2700 images, 1080 × 1920, H.264, YUV420p, 30 i/s, sans audio. Les séquences du baiser et du final sont conservées à l’identique lors du dernier recalage du plan des femmes.
+- Les limites déjà indiquées restent valables : aucun visionnage intégral à vitesse normale sur lecteur, aucun essai sur téléphone physique ni dans Movavi.

@@ -15,3 +15,12 @@ Les inserts ne déclenchent pas de zoom à chaque phrase. Aucun personnage n’e
 Pour reproduire la version révisée complète : `python videos/giotto-porte-doree/sources/render.py --render`. Le montage livré a été recalculé entre 18 et 49 s puis assemblé avec les portions précédentes en H.264, sans audio. Les limites du contrôle visuel restent consignées dans CONTROLE-QUALITE.md.
 
 Les aperçus des frises ne changent pas avec cette révision et attendent toujours leur validation explicite avant les exports définitifs.
+
+
+# Révision 3 — annotations de caméra
+
+Seules les trajectoires demandées sur la planche de contrôle changent : rapprochement vers les femmes autour de la cinquième image (31 s), début du zoom vers le baiser à la neuvième image (44 s), puis dézoom pour le final signalé vers 84 s. Le zoom atteint les visages à 66 s, puis le dézoom se poursuit jusqu’à 85 s. Le plan reste parfaitement fixe jusqu’à 90 s.
+
+Les raccords à 28 et 44 s conservent aussi la vitesse et l’accélération de la trajectoire précédente, grâce à une interpolation quintique Hermite. Aucun saut d’échelle ni changement de texte n’amorce un mouvement supplémentaire. Les visages et la main d’Anne restent au-dessus de la zone de texte.
+
+Les légendes, leurs horaires, les photographies, les couleurs, les quatre fondus des inserts, les vignettes et la durée sont conservés. Les caméras des bergers et du songe ne changent pas. Les annotations sont archivées dans `sources/camera-annotations.json`.

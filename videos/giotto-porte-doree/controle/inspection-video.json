@@ -121,5 +121,30 @@
       "FR",
       "EN"
     ]
+  },
+  "revision_3": {
+    "camera_annotations": "sources/camera-annotations.json",
+    "control_samples_seconds": [
+      31,
+      66,
+      84,
+      88
+    ],
+    "caption_samples_seconds": [
+      60,
+      65,
+      84,
+      88
+    ],
+    "final_women_samples": {
+      "seconds": 31,
+      "languages": [
+        "FR",
+        "EN"
+      ],
+      "method": "local FFmpeg extraction after one remote window failed"
+    },
+    "prefix_preserved_seconds": 25,
+    "normal_speed_full_playback": false
   }
 }

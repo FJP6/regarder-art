@@ -8,6 +8,7 @@ Production de Regarder l’Art, limitée à ce dossier. Récits français et ang
 - `Vignette-FR.jpg`, `Vignette-EN.jpg` : 1080 × 1920.
 - Aucun œil d’introduction ni écran de fin personnel. Aucune voix off, image IA, animation de personnage, reconstitution, saturation ajoutée ou étirement.
 - Photographie intérieure, puis un fondu croisé de 5 à 7 s. À la demande de Jérôme, ajout de *Joachim chez les bergers* entre 20 et 30 s, puis du *Songe de Joachim* entre 33 et 39,3 s. Entrées et sorties en fondus croisés de 2 s ; retour à la Rencontre avant la promesse de la fille. Les trajectoires de caméra et les changements de texte sont indépendants. Interpolation quintique C2, coordonnées à précision flottante.
+- Révision de caméra selon les annotations : rapprochement sur les femmes vers 31 s ; zoom sur les visages de 44 à 66 s ; dézoom continu de 66 à 85 s. Les vitesses et accélérations se raccordent sans rupture. Les textes, fondus et vignettes ne changent pas.
 - Respirations principales : 4,4–6,5 s ; 46–50 s ; 86–90 s. Image parfaitement immobile de 85 à 90 s.
 - Dans le format vertical, la composition est découverte par parcours successifs. Le plan le plus large reste un cadrage partiel : afficher simultanément toute cette fresque presque carrée exigerait des marges ou un autre format.
 
