@@ -24,3 +24,10 @@ Seules les trajectoires demandées sur la planche de contrôle changent : rappro
 Les raccords à 28 et 44 s conservent aussi la vitesse et l’accélération de la trajectoire précédente, grâce à une interpolation quintique Hermite. Aucun saut d’échelle ni changement de texte n’amorce un mouvement supplémentaire. Les visages et la main d’Anne restent au-dessus de la zone de texte.
 
 Les légendes, leurs horaires, les photographies, les couleurs, les quatre fondus des inserts, les vignettes et la durée sont conservés. Les caméras des bergers et du songe ne changent pas. Les annotations sont archivées dans `sources/camera-annotations.json`.
+
+
+# Révision 4 — frise Arcimboldo V2 en bleu nuit
+
+Jérôme a explicitement choisi la V2 avec l’axe vertical à gauche. Les aperçus FR et EN remplacent la grille de quatre reproductions par quatre vues plein écran successives ; la grande date 1305, l’artiste, le titre en italique et l’apport reprennent la hiérarchie du modèle Arcimboldo V2. Le fond et les voiles d’habillage deviennent bleu nuit #132E44.
+
+La frise garde une seule remontée vers le passé, quatre fresques authentiques du même cycle et vingt secondes, crédits et promotion compris. Les images se relaient en fondus de 1,5 seconde. Aucune année actuelle n’est imprimée. Aucun son. Les capsules et leurs sources ne changent pas. Les exports définitifs de frise restent bloqués tant que Jérôme n’a pas explicitement validé les nouveaux aperçus FR/EN.

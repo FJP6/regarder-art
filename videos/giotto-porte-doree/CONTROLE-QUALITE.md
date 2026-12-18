@@ -23,7 +23,7 @@ La lisibilité a été contrôlée sur des vues réduites de type téléphone et
 
 L’importation dans Movavi n’a pas été testée directement ; le format H.264/YUV420p en MP4 est choisi pour sa compatibilité.
 
-Les quatre images de frise ont été trouvées sur Commons et les aperçus FR/EN sont produits. Une remontée unique, curseur fixe (150,650 dans les coordonnées 1080 × 1920), graduations historiques proportionnelles, repère 1305 commun aux quatre scènes. Les deux aperçus complets doivent être validés explicitement avant tout rendu définitif. Les deux MP4 définitifs de frise ne sont pas encore exportés.
+Les quatre images de frise ont été trouvées sur Commons et les aperçus FR/EN sont produits. Une remontée unique, curseur fixe de la V2 (144,892,5 dans les coordonnées 1080 × 1920), graduations historiques proportionnelles, repère 1305 commun aux quatre scènes. Les deux aperçus complets doivent être validés explicitement avant tout rendu définitif. Les deux MP4 définitifs de frise ne sont pas encore exportés.
 
 
 ## Aperçus de frise — ajout Wikimedia Commons
@@ -56,3 +56,13 @@ Après le dernier encodage, contrôle complémentaire à 26 et 28 s dans les deu
 - Le préfixe de 25 secondes est conservé par copie du flux ; comparaison des empreintes des 750 images décodées avec la version précédente, dans les deux langues. Voir `controle/preservation-camera.json`.
 - Les deux fichiers finaux se décodent intégralement : 90 secondes, 2700 images, 1080 × 1920, H.264, YUV420p, 30 i/s, sans audio. Les séquences du baiser et du final sont conservées à l’identique lors du dernier recalage du plan des femmes.
 - Les limites déjà indiquées restent valables : aucun visionnage intégral à vitesse normale sur lecteur, aucun essai sur téléphone physique ni dans Movavi.
+
+
+## Révision 4 — aperçus Arcimboldo V2 bleu nuit
+
+- Modèle vérifié sur les images de la frise Arcimboldo V2 : axe à gauche, fresques plein écran, date en grand en bas à gauche, artiste et titre au-dessous. Palette de l’habillage remplacée par le bleu nuit demandé.
+- Planches FR/EN inspectées à 1 / 5,7 / 8,8 / 11,3 / 14 / 18,5 s. Les visages et les mains restent au-dessus de la grande date. Les reproductions conservent leurs proportions et leurs couleurs sources.
+- Une seule remontée de 2,5 à 4,5 s ; curseur fixe pendant ce déplacement ; repère commun 1305, sans inventer quatre dates. Fondus photographiques de 1,5 s, sans passage au noir.
+- Aperçus techniques : 540 × 960, 30 i/s, 20 s, 600 images, H.264/YUV420p, sans audio. Résultats du décodage complet : `controle/verification-frises-apercus.json`.
+- Les planches et les images extraites des vidéos ont été inspectées ; pas de visionnage intégral à vitesse normale sur lecteur. Aucun essai physique sur téléphone ou dans Movavi.
+- Validation explicite des deux nouveaux aperçus encore nécessaire avant les exports définitifs 1080 × 1920, conformément au brief §9.

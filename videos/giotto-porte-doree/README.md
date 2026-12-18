@@ -16,8 +16,9 @@ Production de Regarder l’Art, limitée à ce dossier. Récits français et ang
 
 La dernière consigne remplace les trois œuvres publiées et Giotto par **quatre fresques de Giotto sur Joachim et Anne**, avec **une seule remontée continue vers le passé**. À la demande de Jérôme, les images ont été recherchées sur Wikimedia Commons : Joachim chassé du Temple, Joachim chez les bergers, l’Annonce à Anne et la Rencontre à la Porte dorée. Les quatre fresques appartiennent au même cycle vers 1303–1305 : ne pas leur attribuer quatre dates de création fictives.
 
-Proposition de structure de 20 secondes maximum : 0–3 s « Nous sommes ici » / « You are here », sans année actuelle ; 3–6 s remontée unique vers 1305 avec curseur doré fixe et axe gradué mobile ; 6–14 s quatre reproductions du cycle au même repère historique ; 14–17 s crédits photographiques ; 17–20 s regarder-art.fr et signature bilingue correspondante. Palette #132E44, #FFD183, #C2D8ED, blanc. Sans musique.
+Modèle demandé : **Arcimboldo V2, axe vertical à gauche**, d’après `videos/reg-art-explorateurs/01-arcimboldo/V2/Frise-V2-FR.mp4`. Reprise du cadrage plein écran, de la grande date en bas à gauche, de la hiérarchie artiste/titre et de la typographie à empattements. L’habillage vert est remplacé par le bleu nuit #132E44 ; doré #FFD183, bleu clair #C2D8ED et blanc chaud. Les couleurs des reproductions ne sont pas corrigées ; des voiles diffus assurent la lecture des informations.
 
+Structure de 20 secondes : 0–2,5 s « Nous sommes ici » / « You are here », sans année actuelle ; 2,5–4,5 s remontée unique vers 1305 avec curseur doré fixe et axe gradué mobile ; quatre reproductions successives en plein écran à partir de 3,5 s, fondus de 1,5 s à 7 / 9,5 / 12 s ; 15–17 s crédits photographiques ; 17–20 s regarder-art.fr et signature. Le repère 1305 reste commun aux quatre scènes. Sans musique.
 Les aperçus FR et EN avec les quatre images devront être présentés pour validation explicite avant les exports définitifs. Aucun fichier de frise provisoire ne porte un nom d’export définitif.
 
 ## Reproduction
@@ -41,4 +42,4 @@ Les quatre images et leurs crédits sont renseignés dans `sources/frise.json`. 
 python videos/giotto-porte-doree/sources/frise.py --preview
 ```
 
-Le script produit deux aperçus de 20 secondes en 540 × 960 dans `apercus/`. Après validation explicite de ces deux aperçus par Jérôme, utiliser `--final` pour exporter les deux MP4 1080 × 1920. Ne pas traiter la présente proposition de structure comme une validation des aperçus. Les quatre images sont réunies au même repère 1305 durant huit secondes, pour préserver leur temps d’observation dans la limite totale de vingt secondes.
+Le script produit deux aperçus de 20 secondes en 540 × 960 dans `apercus/`. Après validation explicite de ces deux aperçus par Jérôme, utiliser `--final` pour exporter les deux MP4 1080 × 1920. Ne pas traiter la présente proposition de structure comme une validation des aperçus. Les quatre images apparaissent successivement au même repère 1305, sans quatre remontées historiques distinctes. Les titres changent au milieu des fondus photographiques.

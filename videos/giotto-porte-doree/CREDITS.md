@@ -61,3 +61,10 @@ Les adaptations de la frise sont proposées sous CC BY-SA 4.0, avec les crédits
 Ces deux scènes appartiennent au même cycle vers 1303–1305. L’ange du Songe s’adresse à Joachim ; il n’est pas présenté comme une Annonciation à Marie. Le texte « Mais une nouvelle inattendue » accompagne le songe ; le retour au couple à la Porte dorée précède « Ils auront une fille ». Les femmes de la Rencontre ne sont pas assimilées à la scène de l’Annonce à Anne.
 
 Modifications des reproductions : recadrages proportionnels verticaux, déplacements continus très modérés et fondus de deux secondes. Aucune correction des couleurs, aucune image ou extension générée par IA. Les sources sont de définition différente ; aucun détail supplémentaire n’a été inventé pour compenser cette différence.
+
+
+## Typographie de la frise Arcimboldo V2
+
+Pour reproduire la hiérarchie visuelle du modèle V2 demandé, la frise utilise Liberation Serif Regular et Italic, ainsi que DejaVu Sans pour les petites graduations et les crédits. Les fichiers sont archivés dans `sources/assets/`. Les notices complètes sont jointes dans `liberation-copyright.txt` (SIL Open Font License 1.1) et `dejavu-copyright.txt` (licence Bitstream Vera et modifications DejaVu). Caveat Bold reste la police des capsules.
+
+Modifications propres à la frise V2 : recadrages proportionnels plein écran, très légers rapprochements, fondus et voiles diffus bleu nuit/noir pour l’habillage et la lisibilité. Aucune recoloration du contenu photographique, reconstruction ou animation des personnages.

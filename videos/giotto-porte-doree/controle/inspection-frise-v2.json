@@ -1,0 +1,32 @@
+{
+  "layout_reference": "videos/reg-art-explorateurs/01-arcimboldo/V2/Frise-V2-FR.mp4",
+  "palette": "navy #132E44, gold #FFD183",
+  "proof_sheets_seconds": [
+    1,
+    5.7,
+    8.8,
+    11.3,
+    14,
+    18.5
+  ],
+  "encoded_inspection_seconds": {
+    "FR": [
+      0,
+      4,
+      8,
+      12,
+      16
+    ],
+    "EN": [
+      5,
+      10,
+      15
+    ]
+  },
+  "inspection": "sampled frames and contact sheets, not continuous normal-speed viewing",
+  "source_refs": {
+    "FR": "sediment://file_00000000a5f481f49d89eccd52e402bd",
+    "EN": "sediment://file_0000000094708210a2accc2bad39263b"
+  },
+  "final_exports": "not produced; explicit revised preview approval required"
+}
