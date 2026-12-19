@@ -1,0 +1,181 @@
+{
+  "version": 15,
+  "artist": {
+    "name": "Donato Bramante",
+    "slug": "bramante",
+    "portrait": "https://upload.wikimedia.org/wikipedia/commons/3/35/Donato_Bramante.jpg",
+    "dates": "Vers 1444–1514",
+    "datesEN": "c. 1444–1514",
+    "intro": "À Milan, faites trois pas de côté. Le chœur de l’église disparaît presque.",
+    "introEN": "In Milan, take three steps sideways. The church choir all but disappears.",
+    "thesis": "<p>Chez Bramante, la place du spectateur change ce que l’architecture donne à voir. À Milan, tout se joue dans l’axe de la nef. À Rome, il faut faire le tour d’un petit temple.</p>",
+    "thesisEN": "<p>Where you stand shapes what you see in Bramante’s architecture. In Milan, the key is to stand on the centre line of the nave. In Rome, walk around a tiny temple.</p>",
+    "bio": "<p>Né près d’Urbino, Donato Bramante se forme à la peinture. À Milan, dans les années 1480, il met la perspective au service de l’architecture à Santa Maria presso San Satiro. Vers 1499, il gagne Rome, où il étudie les monuments antiques. En 1506, sous Jules II, commence le chantier de la nouvelle basilique Saint-Pierre, dont Bramante a conçu le premier projet. Il meurt à Rome en 1514.</p>",
+    "bioEN": "<p>Born near Urbino, Donato Bramante trained as a painter. In Milan in the 1480s, he applied perspective to architecture at Santa Maria presso San Satiro. Around 1499 he moved to Rome, where he studied ancient monuments. In 1506, under Julius II, work began on the new St Peter’s Basilica to Bramante’s initial design. He died in Rome in 1514.</p>",
+    "takeaway": "<p>Suivez une ligne de pierre. À San Satiro, elle conduit le regard vers un fond presque plat. Au Tempietto, elle tourne autour du lieu que le monument commémore.</p>",
+    "takeawayEN": "<p>Follow a line in the stonework. At San Satiro it draws the eye towards an almost flat wall. At the Tempietto it circles the spot the monument commemorates.</p>"
+  },
+  "library": [
+    {
+      "id": "satiro-face",
+      "artist": "Donato Bramante",
+      "title": "Dans l’axe de la nef",
+      "titleEN": "Looking down the nave",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/b/b6/SanSatiroInteriors.jpg",
+      "credit": {
+        "source": "Wikimedia Commons",
+        "photographer": "Luca Volpi (Goldmund100)",
+        "license": "CC BY-SA 3.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:SanSatiroInteriors.jpg"
+      }
+    },
+    {
+      "id": "satiro-cote",
+      "artist": "Donato Bramante",
+      "title": "Un pas de côté",
+      "titleEN": "A step sideways",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/1/1c/SanSatiroInteriors3_crop.jpg",
+      "credit": {
+        "source": "Wikimedia Commons",
+        "photographer": "Luca Volpi (Goldmund100) · Cmglee",
+        "license": "CC BY-SA 3.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:SanSatiroInteriors3_crop.jpg"
+      }
+    },
+    {
+      "id": "tempietto",
+      "artist": "Donato Bramante",
+      "title": "Le Tempietto de San Pietro in Montorio",
+      "titleEN": "The Tempietto at San Pietro in Montorio",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/0/01/Tempietto_di_San_Pietro_in_Montorio.jpg",
+      "credit": {
+        "source": "Wikimedia Commons",
+        "photographer": "Labicanense",
+        "license": "CC BY 4.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tempietto_di_San_Pietro_in_Montorio.jpg"
+      }
+    }
+  ],
+  "sections": [
+    {
+      "id": "section-satiro",
+      "anchor": "oeuvres",
+      "type": "comparaison-detaillee",
+      "title": "À Milan, où finit la nef ?",
+      "titleEN": "In Milan, where does the nave end?",
+      "columns": [
+        {
+          "workId": "satiro-face",
+          "image": "https://upload.wikimedia.org/wikipedia/commons/b/b6/SanSatiroInteriors.jpg",
+          "title": "Dans l’axe de la nef",
+          "titleEN": "Looking down the nave",
+          "caption": "<p>Milan · Santa Maria presso San Satiro, années 1480</p>",
+          "captionEN": "<p>Milan · Santa Maria presso San Satiro, 1480s</p>",
+          "text": "<p>Au-dessus de l’autel, suivez les rangées de caissons. Chaque rangée paraît plus petite que la précédente. Jusqu’où pensez-vous pouvoir marcher derrière l’autel ?</p>",
+          "textEN": "<p>Above the altar, follow the rows of recessed panels. Each row looks smaller than the last. How far do you think you could walk behind the altar?</p>",
+          "credit": "Luca Volpi (Goldmund100) · CC BY-SA 3.0 · Wikimedia Commons",
+          "details": [],
+          "subtitle": "",
+          "subtitleEN": ""
+        },
+        {
+          "workId": "satiro-cote",
+          "image": "https://upload.wikimedia.org/wikipedia/commons/1/1c/SanSatiroInteriors3_crop.jpg",
+          "title": "Un pas de côté",
+          "titleEN": "A step sideways",
+          "caption": "<p>Milan · Le faux chœur vu de biais</p>",
+          "captionEN": "<p>Milan · An oblique view of the false choir</p>",
+          "text": "<p>Retrouvez les mêmes caissons à droite. La voûte semble écrasée contre le mur. La rue derrière l’église laissait peu de place à un chœur. Bramante en a suggéré la profondeur avec moins d’un mètre de relief peint.</p>",
+          "textEN": "<p>Find the same panels on the right. The vault seems pressed against the wall. A street behind the church left little room for a choir. Bramante suggested its depth in less than a metre of painted relief.</p>",
+          "credit": "Luca Volpi (Goldmund100) · Cmglee · CC BY-SA 3.0 · Wikimedia Commons",
+          "details": [],
+          "subtitle": "",
+          "subtitleEN": ""
+        }
+      ]
+    },
+    {
+      "id": "section-rome",
+      "anchor": "tempietto",
+      "type": "libre",
+      "layout": "stack",
+      "title": "À Rome, tourner autour d’un point",
+      "titleEN": "In Rome, circling a single point",
+      "blocks": [
+        {
+          "workId": "tempietto",
+          "image": "https://upload.wikimedia.org/wikipedia/commons/0/01/Tempietto_di_San_Pietro_in_Montorio.jpg",
+          "title": "Le Tempietto de San Pietro in Montorio",
+          "titleEN": "The Tempietto at San Pietro in Montorio",
+          "caption": "<p>Rome · Début du XVIᵉ siècle</p>",
+          "captionEN": "<p>Rome · Early 16th century</p>",
+          "text": "<p>Partez de la marche du bas. Son arc se répète au sommet des seize colonnes, puis dans la balustrade et à la base de la coupole. Ces cercles ont un centre commun, le lieu où la tradition situe le martyre de saint Pierre.</p>",
+          "textEN": "<p>Start at the lowest step. Its curve returns above the sixteen columns, along the balustrade and at the base of the dome. These circles share a centre, the traditional site of St Peter’s martyrdom.</p>",
+          "credit": "Labicanense · CC BY 4.0 · Wikimedia Commons",
+          "details": [],
+          "subtitle": "",
+          "subtitleEN": ""
+        }
+      ]
+    }
+  ],
+  "medallions": [],
+  "recognize": [
+    {
+      "titleFR": "La fuite des caissons",
+      "titleEN": "Receding panels",
+      "text": "<p>Les carrés de la voûte se resserrent vers le fond.</p>",
+      "textEN": "<p>The squares in the vault narrow towards the back.</p>",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/b/b6/SanSatiroInteriors.jpg"
+    },
+    {
+      "titleFR": "Le relief peint",
+      "titleEN": "Painted relief",
+      "text": "<p>De biais, on distingue le peu d’espace qui sépare l’autel du mur.</p>",
+      "textEN": "<p>From the side, you can see how little space separates the altar from the wall.</p>",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/1/1c/SanSatiroInteriors3_crop.jpg"
+    },
+    {
+      "titleFR": "Les cercles concentriques",
+      "titleEN": "Concentric circles",
+      "text": "<p>Du sol à la coupole, retrouvez la même courbe à plusieurs échelles.</p>",
+      "textEN": "<p>From the ground to the dome, look for the same curve at different scales.</p>",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/0/01/Tempietto_di_San_Pietro_in_Montorio.jpg"
+    }
+  ],
+  "quiz": {
+    "title": "À vous de jouer !",
+    "question": "",
+    "image1": "",
+    "image2": "",
+    "artist1": "",
+    "artist2": "",
+    "answer": "1",
+    "explanation": "",
+    "enabled": false
+  },
+  "artistLinks": [],
+  "resources": [],
+  "appearance": {
+    "mainColor": "#b18b55",
+    "secondaryColor": "#f4f0ea",
+    "pageBackground": "#f8f6f0",
+    "understandBackground": "#F4EAE6",
+    "understandAccent": "#AD655B",
+    "workLayout": "masaccio-two-columns",
+    "font": "Tahoma",
+    "bannerStyle": "light",
+    "showPortrait": true,
+    "headingColor": "#173c63",
+    "titleFont": "Tahoma,Arial,sans-serif",
+    "titleColor": "#173c63",
+    "titleSize": 42,
+    "introFont": "Tahoma,Arial,sans-serif",
+    "introColor": "#304148",
+    "introSize": 17,
+    "compactHero": true,
+    "portraitStyle": "classic",
+    "wallpaper": "none",
+    "readingFont": "Tahoma"
+  }
+}
