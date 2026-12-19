@@ -48,3 +48,56 @@ function rcV3EditorField(obj,where,kind){let el=document.createElement('details'
 const rcV3OldEditor=renderEditor;
 renderEditor=function(){rcV3OldEditor();data.works.forEach(w=>{const box=qa('#works > [data-work-id]').find(el=>el.dataset.workId===w.id);if(!box)return;rcV3EditorField(w,box,'work');w.medallions.forEach(m=>{const med=[...box.querySelectorAll('[data-med-id]')].find(el=>el.dataset.medId===m.id);if(med)rcV3EditorField(m,med,'med')})})};
 renderEditor();renderPreview();
+
+// Optional editorial fields for a chronological project.
+function rcSequence(root,l){
+ const rows=Array.from(root.querySelectorAll('article.art-row'));
+ if(!rows.length || !data.works.some(w=>t(w,'focus',l)))return;
+ const doc=rows[0].ownerDocument;
+ function element(tag,text){
+  const node=doc.createElement(tag);
+  node.textContent=text||'';
+  return node;
+ }
+ const nav=element('nav');
+ nav.style.cssText='display:flex;flex-wrap:wrap;gap:12px;margin:1em auto 2em';
+ rows[0].before(nav);
+ rows.forEach((row,i)=>{
+  const w=data.works[i], link=element('a'), photo=row.querySelector('img.work-image');
+  row.id='oeuvre-'+(i+1);
+  link.href='#'+row.id;
+  link.style.cssText='flex:1 1 92px;text-align:center;color:inherit;font-size:13px';
+  const thumb=element('img');
+  thumb.src=photo.getAttribute('src');
+  thumb.alt=t(w,'artist',l);
+  thumb.style.cssText='display:block;width:100%;height:90px;object-fit:contain;margin-bottom:6px';
+  link.append(thumb,w.date,element('br'),t(w,'artist',l));
+  nav.append(link);
+  const focus=element('h3',t(w,'focus',l));
+  row.before(focus);
+  if(t(w,'transition',l))row.after(element('p',t(w,'transition',l)));
+ });
+ const blocks=Array.from(root.querySelectorAll('.compare'));
+ const heading=blocks[0]?.previousElementSibling;
+ blocks.forEach((block,i)=>{
+  const id=data.comparisons[i]?.after_id;
+  if(id)rows[data.works.findIndex(w=>w.id===id)]?.after(block);
+ });
+ if(heading?.tagName==='H2' && blocks.every((b,i)=>data.comparisons[i]?.after_id && data.works.some(w=>w.id===data.comparisons[i].after_id)))heading.remove();
+ if(t(data,'further_body',l)){
+  const end=element('section');
+  end.append(element('h2',t(data,'further_title',l)));
+  t(data,'further_body',l).split('\n\n').forEach(p=>end.append(element('p',p)));
+  const last=rows.at(-1);
+  (last.nextElementSibling?.matches('.compare')?last.nextElementSibling:last).after(end);
+ }
+}
+const rcSequencePage=pageHTML,rcSequencePreview=renderPreview;
+pageHTML=function(l,...args){
+ const html=rcSequencePage(l,...args);
+ if(!data.works.some(w=>t(w,'focus',l)))return html;
+ const doc=rcParse(html);
+ rcSequence(doc,l);
+ return rcSerialize(doc);
+};
+renderPreview=function(){rcSequencePreview();rcSequence($('preview'),language)};

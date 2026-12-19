@@ -16,7 +16,7 @@ function updateRoot(){qa('[data-root]').forEach(el=>{let v=data[el.dataset.root]
 function fields(obj,props,prefix){return props.map(([key,label,kind])=>`<label>${esc(label)}</label>${kind==='textarea'?`<textarea data-${prefix}="${key}">${esc(obj[key])}</textarea>`:`<input data-${prefix}="${key}" value="${esc(obj[key])}">`}`).join('')}
 function imageField(src,kind,id){return `<label>Photographie ${kind==='med'?'du récit':'de l’œuvre'}</label><input type="file" accept="image/*" data-upload="${kind}" data-id="${id}">${src?`<img class="thumb" src="${src}" alt="Photographie chargée">`:'<p class="help">Aucune image importée</p>'}`}
 function renderEditor(){
- $('count').textContent=`(${data.works.length}/6)`;
+ $('count').textContent=`(${data.works.length}/8)`;
  $('works').innerHTML=data.works.map((w,i)=>`<div class="work" data-work-id="${w.id}"><div class="work-top"><h3>Œuvre ${i+1}</h3><button class="mini" data-remove-work="${w.id}">Supprimer</button></div>
  <div class="two"><div>${fields(w,[['artist_fr','Artiste FR'],['title_fr','Titre de l’œuvre FR']],'work')}</div><div>${fields(w,[['artist_en','Artist EN'],['title_en','Artwork title EN']],'work')}</div></div>
  <div class="two"><div>${fields(w,[['date','Date'],['place_fr','Lieu / musée FR']],'work')}</div><div>${fields(w,[['place_en','Location / museum EN']],'work')}</div></div>
@@ -34,7 +34,7 @@ $('works').addEventListener('click',e=>{let t=e.target;if(t.dataset.addMed){data
 $('comparisons').addEventListener('input',e=>{let t=e.target;if(t.dataset.comp){findComp(t)[t.dataset.comp]=t.value;renderPreview()}});
 $('comparisons').addEventListener('change',e=>{let t=e.target;if(t.dataset.compIndex!==undefined){let c=findComp(t),i=Number(t.dataset.compIndex);c.indices=t.checked?[...new Set([...c.indices,i])]:c.indices.filter(x=>x!==i);renderPreview()}});
 $('comparisons').addEventListener('click',e=>{let id=e.target.dataset.removeComp;if(id){data.comparisons=data.comparisons.filter(c=>c.id!==id);renderEditor();renderPreview()}});
-$('add-work').onclick=()=>{if(data.works.length>=6)return alert('Six œuvres maximum.');data.works.push(blankWork());renderEditor();renderPreview()};
+$('add-work').onclick=()=>{if(data.works.length>=8)return alert('Huit œuvres maximum.');data.works.push(blankWork());renderEditor();renderPreview()};
 $('add-comparison').onclick=()=>{data.comparisons.push(blankComp());renderEditor();renderPreview()};
 qa('[data-root]').forEach(el=>el.addEventListener(el.type==='checkbox'||el.tagName==='SELECT'||el.type==='color'?'change':'input',()=>{data[el.dataset.root]=el.type==='checkbox'?el.checked:el.value;renderPreview()}));
 qa('[data-lang]').forEach(b=>b.onclick=()=>{language=b.dataset.lang;qa('[data-lang]').forEach(x=>x.classList.toggle('active',x===b));renderPreview()});
@@ -49,8 +49,8 @@ $('load').onchange=async e=>{
   let project=JSON.parse(await file.text());
   if(project?.schema==='regards-croises-v1')project=migrate(project);
   if(project?.schema!=='regards-croises-v2')throw Error('Version JSON non prise en charge');
-  if(!Array.isArray(project.works)||project.works.length<4||project.works.length>6)
-   throw Error('Le projet doit contenir entre 4 et 6 œuvres.');
+  if(!Array.isArray(project.works)||project.works.length<4||project.works.length>8)
+   throw Error('Le projet doit contenir entre 4 et 8 œuvres.');
   if(project.works.some(w=>!w||typeof w!=='object'||Array.isArray(w)||
     (w.medallions!=null&&(!Array.isArray(w.medallions)||w.medallions.some(m=>!m||typeof m!=='object'||Array.isArray(m))))))
    throw Error('Le projet contient une œuvre ou un médaillon invalide.');
@@ -75,7 +75,7 @@ $('load').onchange=async e=>{
  }finally{input.value=''}
 };
 function migrate(d){let x=initial();Object.assign(x,d.fields||{});x.works=(d.works||[]).map(w=>({...blankWork(),artist_fr:w.artist_fr,artist_en:w.artist_en,title_fr:w.name_fr,title_en:w.name_en,date:w.date,place_fr:w.museum_fr,place_en:w.museum_en,look_fr:w.look_fr,look_en:w.look_en,understand_fr:w.understand_fr,understand_en:w.understand_en,credit:w.credit,licence:w.licence,source:w.url,image:w.image}));while(x.works.length<4)x.works.push(blankWork());x.slug=d.fields?.slug||'';x.schema='regards-croises-v2';return x}
-function validate(){let errors=[],warnings=[];if(data.works.length<4||data.works.length>6)errors.push('Le nombre d’œuvres doit être compris entre 4 et 6.');if(!data.title_fr||!data.title_en)errors.push('Titre du thème FR et EN obligatoire.');if(!data.slug&&!data.title_fr)errors.push('Identifiant URL obligatoire.');data.works.forEach((w,i)=>{let p='Œuvre '+(i+1);if(!w.title_fr||!w.title_en||!w.artist_fr||!w.artist_en)errors.push(p+' : titre et artiste FR/EN manquants.');if(!w.image)errors.push(p+' : photographie manquante.');if(!w.credit||!w.licence)errors.push(p+' : crédit ou licence manquants.');if(!w.look_fr||!w.look_en||!w.understand_fr||!w.understand_en)errors.push(p+' : textes À regarder / À comprendre FR/EN manquants.');w.medallions.forEach((m,j)=>{let p2=p+', médaillon '+(j+1);if(!m.title_fr||!m.title_en||!m.body_fr||!m.body_en)errors.push(p2+' : titre ou récit FR/EN manquant.');if(!m.image)errors.push(p2+' : photographie du récit manquante.');if(!m.credit||!m.licence)errors.push(p2+' : crédit ou licence manquants.')})});if(data.quiz_enabled&&(!data.quiz_question_fr||!data.quiz_question_en))errors.push('Question du jeu FR/EN manquante.');if(!data.comparisons.length)warnings.push('Aucune comparaison ajoutée.');return {errors,warnings}}
+function validate(){let errors=[],warnings=[];if(data.works.length<4||data.works.length>8)errors.push('Le nombre d’œuvres doit être compris entre 4 et 8.');if(!data.title_fr||!data.title_en)errors.push('Titre du thème FR et EN obligatoire.');if(!data.slug&&!data.title_fr)errors.push('Identifiant URL obligatoire.');data.works.forEach((w,i)=>{let p='Œuvre '+(i+1);if(!w.title_fr||!w.title_en||!w.artist_fr||!w.artist_en)errors.push(p+' : titre et artiste FR/EN manquants.');if(!w.image)errors.push(p+' : photographie manquante.');if(!w.credit||!w.licence)errors.push(p+' : crédit ou licence manquants.');if(!w.look_fr||!w.look_en||!w.understand_fr||!w.understand_en)errors.push(p+' : textes À regarder / À comprendre FR/EN manquants.');w.medallions.forEach((m,j)=>{let p2=p+', médaillon '+(j+1);if(!m.title_fr||!m.title_en||!m.body_fr||!m.body_en)errors.push(p2+' : titre ou récit FR/EN manquant.');if(!m.image)errors.push(p2+' : photographie du récit manquante.');if(!m.credit||!m.licence)errors.push(p2+' : crédit ou licence manquants.')})});if(data.quiz_enabled&&(!data.quiz_question_fr||!data.quiz_question_en))errors.push('Question du jeu FR/EN manquante.');if(!data.comparisons.length)warnings.push('Aucune comparaison ajoutée.');return {errors,warnings}}
 $('validate').onclick=()=>{let {errors,warnings}=validate();$('validation').textContent=errors.length?'À corriger :\n• '+errors.join('\n• '):'✓ Contrôles de contenu réussis.';if(warnings.length)$('validation').textContent+='\nÀ considérer : '+warnings.join('; ')};
 function t(obj,k,l){return obj[k+'_'+l]||''}
 function imageTag(src,alt,klass='work-image'){return src?`<img class="${klass}" src="${esc(src)}" alt="${esc(alt)}" data-zoom="true" tabindex="0" role="button">`:''}

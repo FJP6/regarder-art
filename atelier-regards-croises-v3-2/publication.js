@@ -94,7 +94,7 @@ async function rcRefreshSources(){
   const doc=rcParse(await sources.get('regards-croises.html').text());
   rcCardChoices=[...doc.querySelectorAll('.ra-theme-card')].map((el,index)=>({index,title:el.querySelector('h3')?.textContent||'',label:el.querySelector('.ra-theme-meta > span')?.textContent||''}));
  }
- $('rc-card-target').innerHTML='<option value="">Repérer le même lien / créer un nouveau cartouche</option>'+rcCardChoices.map(c=>`<option value="${c.index}">${esc(c.label+' · '+c.title)}</option>`).join('');
+ if($('rc-card-target')) $('rc-card-target').innerHTML='<option value="">Repérer le même lien / créer un nouveau cartouche</option>'+rcCardChoices.map(c=>`<option value="${c.index}">${esc(c.label+' · '+c.title)}</option>`).join('');
  rcSyncOptions();
  $('rc-status').textContent=alerts.errors.length?alerts.errors.join('\n'):'Fichiers chargés. Cliquez sur Vérifier avant export.';
 }
