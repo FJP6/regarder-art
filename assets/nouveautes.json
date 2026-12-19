@@ -1,5 +1,19 @@
 [
   {
+    "date": "2026-12-19",
+    "type": "new",
+    "fr": {
+      "title": "Les Chambres de Raphaël au Vatican",
+      "description": "Explorez les quatre Chambres du Vatican, de l’harmonie de la Chambre de la Signature aux grands récits historiques conçus par Raphaël et son atelier. Des détails commentés et des repères visuels vous accompagnent de fresque en fresque.",
+      "url": "chambres-raphael.html"
+    },
+    "en": {
+      "title": "Raphael’s Rooms in the Vatican",
+      "description": "Explore the four Vatican Rooms, from the harmony of the Room of the Signatura to the great historical narratives conceived by Raphael and his workshop. Guided details and visual cues accompany you from fresco to fresco.",
+      "url": "chambres-raphael.html"
+    }
+  },
+  {
     "date": "2026-12-13",
     "type": "new",
     "fr": {
