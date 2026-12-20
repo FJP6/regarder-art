@@ -1,5 +1,5 @@
 {
-  "capsule-noel-en.mp4": {
+  "capsule-noel-en-HD.mp4": {
     "programs": [],
     "stream_groups": [],
     "streams": [
@@ -15,10 +15,10 @@
     ],
     "format": {
       "duration": "120.000000",
-      "size": "19093282"
+      "size": "19545707"
     }
   },
-  "capsule-noel-fr.mp4": {
+  "capsule-noel-fr-HD.mp4": {
     "programs": [],
     "stream_groups": [],
     "streams": [
@@ -34,7 +34,7 @@
     ],
     "format": {
       "duration": "120.000000",
-      "size": "19210085"
+      "size": "19452697"
     }
   },
   "frise-noel-fr.mp4": {
@@ -75,7 +75,7 @@
       "size": "1953365"
     }
   },
-  "GitHub: capsule-noel-en.mp4": {
+  "compact/capsule-noel-en.mp4": {
     "programs": [],
     "stream_groups": [],
     "streams": [
@@ -91,10 +91,10 @@
     ],
     "format": {
       "duration": "120.000000",
-      "size": "9459921"
+      "size": "9443303"
     }
   },
-  "GitHub: capsule-noel-fr.mp4": {
+  "compact/capsule-noel-fr.mp4": {
     "programs": [],
     "stream_groups": [],
     "streams": [
@@ -110,7 +110,7 @@
     ],
     "format": {
       "duration": "120.000000",
-      "size": "9452967"
+      "size": "9438653"
     }
   }
 }

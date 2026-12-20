@@ -60,9 +60,28 @@ def frame(t):
  return BLACK
 def stamp(t):
  n=round(t*100);return f'{n//360000}:{(n//6000)%60:02}:{(n//100)%60:02}.{n%100:02}'
-FONT='/usr/share/fonts/truetype/liberation2/LiberationSerif-Regular.ttf'
-if not Path(FONT).exists():
- FONT='/usr/share/fonts/truetype/liberation/LiberationSerif-Regular.ttf'
+FONT=str(R/'sources/caveat.ttf')
+def font(n):
+ f=ImageFont.truetype(FONT,n);f.set_variation_by_name('Bold');return f
+def format_caption(text):
+ words=text.split(); existing=text.splitlines()
+ for fs in range(76,51,-1):
+  if max(font(fs).getlength(x) for x in existing)<=700:
+   return text,fs
+ for fs in range(76,53,-1):
+  f=font(fs)
+  cand=[' '.join(words[:i])+'\n'+' '.join(words[i:]) for i in range(1,len(words)) if max(f.getlength(' '.join(words[:i])),f.getlength(' '.join(words[i:])))<=700 and words[i-1] not in ('Le','El','la','le','une','un','the','a','de','du','d’un','d’une','of','to','se')]
+  if cand:
+   cand.sort(key=lambda t: abs(f.getlength(t.splitlines()[0])-f.getlength(t.splitlines()[-1])))
+   return cand[0],fs
+ for fs in range(76,51,-1):
+  f=font(fs)
+  opts=[' '.join(words[:i])+'\n'+' '.join(words[i:j])+'\n'+' '.join(words[j:]) for i in range(1,len(words)-1) for j in range(i+1,len(words))]
+  opts=[q for q in opts if max(f.getlength(l) for l in q.splitlines())<=700]
+  if opts:
+   opts.sort(key=lambda t: max(f.getlength(l) for l in t.splitlines())-min(f.getlength(l) for l in t.splitlines()))
+   return opts[0],fs
+ raise ValueError(text)
 def prepare():
  (R/'sources'/'plans.json').write_text(json.dumps({'camera':CAM,'captions':ROWS},ensure_ascii=False,indent=2))
  for lang,col in [('fr',2),('en',3)]:
@@ -74,18 +93,17 @@ PlayResY: 1920
 WrapStyle: 2
 [V4+ Styles]
 Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
-Style: Default,Liberation Serif,58,&H00F6F7FF,&H00F6F7FF,&H0012100E,&H80000000,0,0,0,0,100,100,0,0,1,2.1,1.2,2,90,170,490,1
+Style: Default,Caveat,76,&H00FFFFFF,&H00FFFFFF,&H0012100E,&H80000000,-1,0,0,0,100,100,0,0,1,1.5,2.5,2,100,230,490,1
 [Events]
 Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
 '''
   for j,r in enumerate(ROWS):
-   a,b,fr,en,y=r; st=a+(.9 if j in [5,11] else 1.6 if j==0 else .30);end=b-.2; text=r[col]; fs=58
-   while max(ImageFont.truetype(FONT,fs).getlength(x) for x in text.splitlines())>810:fs-=1
+   a,b,fr,en,y=r; st=a+(.9 if j in [5,11] else 1.6 if j==0 else .30);end=b-.2; text,fs=format_caption(r[col]); fs=round(fs*1.22); y=(1435 if j==9 else 1385) if j<20 else 1020
    txt=text.replace('\n',r'\N')
-   h+=f'Dialogue: 0,{stamp(st)},{stamp(end)},Default,,0,0,0,,{{\\an2\\pos(495,{y})\\fs{fs}\\fad(400,400)}}{txt}\n'
+   h+=f'Dialogue: 0,{stamp(st)},{stamp(end)},Default,,0,0,0,,{{\\an2\\pos(475,{y})\\fs{fs}\\fad(400,400)}}{txt}\n'
   (R/'sources'/f'{lang}.ass').write_text(h)
 def encode():
- cmd=['ffmpeg','-hide_banner','-loglevel','error','-y','-f','rawvideo','-pix_fmt','rgb24','-s',f'{W}x{H}','-r','30','-i','-','-filter_complex_threads','2','-filter_complex',f"[0:v]split=2[a][b];[a]ass={R}/sources/fr.ass[fr];[b]ass={R}/sources/en.ass[en]"]
+ cmd=['ffmpeg','-hide_banner','-loglevel','error','-y','-f','rawvideo','-pix_fmt','rgb24','-s',f'{W}x{H}','-r','30','-i','-','-filter_complex_threads','2','-filter_complex',f"[0:v]split=2[a][b];[a]ass={R}/sources/fr.ass:fontsdir={R}/sources[fr];[b]ass={R}/sources/en.ass:fontsdir={R}/sources[en]"]
  for lang in ['fr','en']:
   cmd+=['-map',f'[{lang}]','-an','-c:v','libx264','-preset','veryfast','-threads','3','-crf','21','-pix_fmt','yuv420p','-movflags','+faststart',str(R/f'capsule-noel-{lang}.mp4')]
  p=sp.Popen(cmd,stdin=sp.PIPE)

@@ -1,5 +1,8 @@
 """Christmas adaptation of the Giotto/Arcimboldo V2 timeline: golden vertical axis, dates, titles and slowly moving originals."""
 from render import *
+# Keep the timeline’s original serif typography, independently of capsule captions.
+FONT='/usr/share/fonts/truetype/liberation2/LiberationSerif-Regular.ttf'
+if not Path(FONT).exists(): FONT='/usr/share/fonts/truetype/liberation/LiberationSerif-Regular.ttf'
 from functools import lru_cache
 import numpy as np
 IVORY='#fff9e8'; GOLD='#e8bd72'; BG='#100f10'
