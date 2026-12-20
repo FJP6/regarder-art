@@ -1,0 +1,26 @@
+{
+  "frise-noel-fr.mp4": {
+    "frames": 450,
+    "seconds": 15.0,
+    "sha256": "7c820dbc7285dc8c1507734ea23fcc08e8fd6c05d1238cf85f9bcf306a01a5e2",
+    "bytes": 5375493
+  },
+  "capsule-noel-fr.mp4": {
+    "frames": 3600,
+    "seconds": 120.0,
+    "sha256": "5da0c5d1d156578905f1873d1f5433394fb093b3ceadbbf1e40a8846510cfb03",
+    "bytes": 60310942
+  },
+  "frise-noel-en.mp4": {
+    "frames": 450,
+    "seconds": 15.0,
+    "sha256": "3b08e32b8b80132b42c3a6f60a6666f3e116a0b2aa5dcf53d55b73ce0236acdf",
+    "bytes": 5504236
+  },
+  "capsule-noel-en.mp4": {
+    "frames": 3600,
+    "seconds": 120.0,
+    "sha256": "c55c28836283d71e4aa02af0eba360aa7b097d5a51c37bae2add20a177f92ad1",
+    "bytes": 60352483
+  }
+}
