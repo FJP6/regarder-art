@@ -1,0 +1,18 @@
+{
+  "codec": "h264",
+  "resolution": [
+    1080,
+    1920
+  ],
+  "fps": 30,
+  "duration": 20,
+  "audio": false,
+  "decode": "OK",
+  "sha256": "7a99a9f60dd7fbf14339c843afe2fdc3e1f7ab6e6aa34ebabebd4ff13e1728ab",
+  "layout": "original",
+  "plein_ecran": true,
+  "axe_vertical": [
+    25,
+    1895
+  ]
+}

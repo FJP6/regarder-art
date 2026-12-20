@@ -22,3 +22,6 @@ Format : 1080 × 1920, 30 i/s, H.264, yuv420p. Fichiers muets pour ajout musical
 Publication prévue le 26 décembre 2026 en français, le 27 décembre 2026 en anglais. Aucun contenu n’a été publié ou programmé sur les réseaux sociaux.
 
 Le dossier contient aussi les aperçus validés, les scénarios, les textes de publication (5 hashtags chacun), les tableaux chronométrés, les scripts, les reproductions authentiques et leurs crédits. Les contrôles sont regroupés dans `controle/`. Les nuances de datation et d’iconographie signalées avant rendu figurent dans `documents/VALIDATION.md` ; le scénario fourni est conservé.
+
+## Frises corrigées
+Échelle chronologique sur toute la verticale, tableaux en plein écran sans déformation, dates agrandies et typographie à empattements du modèle Arcimboldo V2. Fond bleu conservé. FR/EN : 20 s chacune, décodage intégral vérifié.

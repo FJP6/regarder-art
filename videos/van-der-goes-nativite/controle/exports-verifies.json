@@ -20,16 +20,20 @@
     "duree_s": 20.0,
     "format": "H.264 / yuv420p / 1080 × 1920 / 30 i/s",
     "pistes_audio": 0,
-    "sha256": "5102b4a96f90b88f0688d0df95539db6c8d2cfcff76090965ba437bc8c0565ff",
-    "octets": 1110451
+    "sha256": "dd9e9c6261c349543426c4660648cb36d5f9f3b75c95ce01585b15b42d9bf594",
+    "octets": 3660653,
+    "decodage_integral": "OK",
+    "modele": "Arcimboldo V2 – plein écran, axe vertical complet, grandes dates"
   },
   "Frise chronologique EN.mp4": {
     "images": 600,
     "duree_s": 20.0,
     "format": "H.264 / yuv420p / 1080 × 1920 / 30 i/s",
     "pistes_audio": 0,
-    "sha256": "8864a597f3fd1c981a5c6cf09cf200da47e1416bffecaafd0bb237f14130ba21",
-    "octets": 1143542
+    "sha256": "7a99a9f60dd7fbf14339c843afe2fdc3e1f7ab6e6aa34ebabebd4ff13e1728ab",
+    "octets": 3657209,
+    "decodage_integral": "OK",
+    "modele": "Arcimboldo V2 – plein écran, axe vertical complet, grandes dates"
   },
   "Vignette-FR.jpg": {
     "dimensions": [
