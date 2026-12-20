@@ -1,4 +1,6 @@
-# Contrôle des aperçus FR et EN
+# Archive — contrôle initial des aperçus FR et EN
+
+Ce contrôle précède la validation de Jérôme et le rendu définitif. Voir CONTROLE-FINAL.md et exports-verifies.json pour la livraison.
 
 - Deux WebM VP9 : 540 × 960, 30 i/s, 20,000 s, une seule piste vidéo, aucun son (ffprobe).
 - Décodage intégral des deux fichiers par ffmpeg sans erreur.
