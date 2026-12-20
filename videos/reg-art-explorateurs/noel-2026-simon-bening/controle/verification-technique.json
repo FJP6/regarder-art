@@ -1,0 +1,66 @@
+[
+  {
+    "path": "explorateurs-noel-fr.mp4",
+    "duration_seconds": 120.0,
+    "resolution": [
+      1080,
+      1920
+    ],
+    "codec": "h264",
+    "pixel_format": "yuv420p",
+    "fps": "30/1",
+    "video_frames": 3600,
+    "audio": false,
+    "decode_entire_file": "OK",
+    "bytes": 62809281,
+    "sha256": "84d19b9d1ce4d6b9526f0ed1aac733d046790d395d89af8a670fe6f759b23d90"
+  },
+  {
+    "path": "frise-noel-fr.mp4",
+    "duration_seconds": 20.0,
+    "resolution": [
+      1080,
+      1920
+    ],
+    "codec": "h264",
+    "pixel_format": "yuv420p",
+    "fps": "30/1",
+    "video_frames": 600,
+    "audio": false,
+    "decode_entire_file": "OK",
+    "bytes": 12513974,
+    "sha256": "cb1c3cd4754379205f9ce7639031eda585662c671a2d2961d5b576d3df1f68f4"
+  },
+  {
+    "path": "explorateurs-noel-en.mp4",
+    "duration_seconds": 120.0,
+    "resolution": [
+      1080,
+      1920
+    ],
+    "codec": "h264",
+    "pixel_format": "yuv420p",
+    "fps": "30/1",
+    "video_frames": 3600,
+    "audio": false,
+    "decode_entire_file": "OK",
+    "bytes": 62804724,
+    "sha256": "1c24275bc52a8206025c99306d742aa7d9c596a7c6afc3766f7d0721cf93d217"
+  },
+  {
+    "path": "frise-noel-en.mp4",
+    "duration_seconds": 20.0,
+    "resolution": [
+      1080,
+      1920
+    ],
+    "codec": "h264",
+    "pixel_format": "yuv420p",
+    "fps": "30/1",
+    "video_frames": 600,
+    "audio": false,
+    "decode_entire_file": "OK",
+    "bytes": 12545217,
+    "sha256": "756811e016c306d31922d3b578a670caa5a072921f2ff3f16dc9d84090f65e59"
+  }
+]
