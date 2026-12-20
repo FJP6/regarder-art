@@ -11,3 +11,7 @@ Le récit suit les enluminures de Simon Bening ; les anges de Raphaël guident l
 - `sources/` : Python 3, Pillow, numpy, ffmpeg avec libx264 et libass ; Caveat Bold et licence. Lancer `python sources/generation-capsule.py` puis `python sources/generation-frise.py`. Les copies sources sont dans `reproductions/`.
 
 Aucune publication sociale ni modification du site. La photographie de la séquence de comptage est sous licence CC BY-SA 4.0, crédit à conserver (voir `credits.md`).
+
+
+## Frises — présentation plein écran (V4)
+Échelle chronologique sur toute la hauteur (25 à 1895 px), dates en grands caractères à empattements, reproductions en plein écran recadrées sans déformation, bleu profond et repères dorés. Les durées et les œuvres sont inchangées. Dans la Madone Sixtine, le déplacement vers les deux anges conserve les visages dégagés.

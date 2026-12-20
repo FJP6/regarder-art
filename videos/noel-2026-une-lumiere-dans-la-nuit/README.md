@@ -15,3 +15,7 @@ Les capsules publiées dans cette branche sont les copies 1080 × 1920 compress�
 
 ## Révision typographique
 Capsules FR et EN : Caveat Bold (écriture manuscrite blanche), conformément aux capsules Giotto et Van der Goes. Le fichier original `sources/caveat.ttf` est repris de `videos/van-der-goes-nativite/sources/caveat.ttf`, sous licence OFL (voir `sources/OFL-Caveat.txt`). Les tailles ASS sont calibrées pour reproduire une taille visuelle de 52 à 76 px mesurée avec la fonte de référence. Les 42 blocs de légendes ont été contrôlés dans la zone de sécurité. Le scénario, la trajectoire, les fondus et la durée restent inchangés. Les frises ont ensuite été corrigées à la demande de Jérôme selon le modèle Arcimboldo V2, en conservant le bleu nuit et les caractères à empattements.
+
+
+## Frises — présentation plein écran (V4)
+Échelle chronologique sur toute la hauteur (25 à 1895 px), dates en grands caractères à empattements, reproductions en plein écran recadrées sans déformation, bleu profond et repères dorés. Les durées et les œuvres sont inchangées. Les trois tableaux conservent leurs commentaires sur la lumière.

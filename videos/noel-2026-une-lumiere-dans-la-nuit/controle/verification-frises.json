@@ -1,7 +1,7 @@
 [
   {
     "path": "frise-noel-fr.mp4",
-    "duration_seconds": 30.0,
+    "duration_seconds": 30,
     "resolution": [
       1080,
       1920
@@ -12,12 +12,17 @@
     "video_frames": 900,
     "audio": false,
     "decode_entire_file": "OK",
-    "bytes": 2607036,
-    "sha256": "2a767abff498c44b6a122034275dae8b52abf996acc3deef090f76a89ad96e4a"
+    "bytes": 5018042,
+    "sha256": "203e2209565c2e5d0cecb41042abcda4d3d6b96b43b857ec48773b7773a54f8b",
+    "plein_ecran": true,
+    "axe_vertical": [
+      25,
+      1895
+    ]
   },
   {
     "path": "frise-noel-en.mp4",
-    "duration_seconds": 30.0,
+    "duration_seconds": 30,
     "resolution": [
       1080,
       1920
@@ -28,7 +33,12 @@
     "video_frames": 900,
     "audio": false,
     "decode_entire_file": "OK",
-    "bytes": 2642531,
-    "sha256": "72f7510b447edb3bf094209b9b9fd503ec8324099fed66d7506591193bcc0599"
+    "bytes": 5018186,
+    "sha256": "809dd783d3ce5536b728fa48327d13a14f1ea2ac5f93f72a14c38d548f7aa923",
+    "plein_ecran": true,
+    "axe_vertical": [
+      25,
+      1895
+    ]
   }
 ]
