@@ -1,5 +1,0 @@
-FUSION DES PAGES TRANSVERSALES — V19.7
-
-
-
-Vérifier visuellement chaque page avant publication. Les pages non reconnues ne sont pas réécrites.

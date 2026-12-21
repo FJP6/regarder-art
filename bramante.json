@@ -1,0 +1,481 @@
+{
+  "version": "20.9.1",
+  "artist": {
+    "name": "Donato Bramante",
+    "slug": "bramante",
+    "dates": "1444–1514",
+    "portrait": "images/bramante/portrait.jpg",
+    "thesis": "De l’espace représenté à l’espace construit",
+    "thesisEN": "From pictorial space to built space",
+    "intro": "Bramante se forme dans le milieu artistique d’Urbino, où Piero della Francesca et d’autres artistes étudient les rapports entre peinture, mathématiques et perspective.\n\nD’abord peintre, Bramante transpose ses recherches sur l’espace dans l’architecture. À Milan, il parvient à créer l’illusion d’un chœur profond là où il manque de place. À Rome, il s’appuie sur les monuments antiques pour concevoir de nouveaux édifices chrétiens.\n\nNous retrouverons aussi ses recherches dans les peintures de Raphaël.\n\nDe l’église en trompe-l’œil au projet d’une basilique monumentale, suivons la manière dont Bramante façonne l’espace.",
+    "introEN": "Bramante trained in the artistic environment of Urbino, where Piero della Francesca and other artists explored the relationship between painting, mathematics and perspective.\n\nInitially a painter, Bramante applied his investigations of space to architecture. In Milan, he created the illusion of a deep choir where there was not enough room. In Rome, he drew on ancient monuments to design new Christian buildings.\n\nWe will also discover his ideas in Raphael’s paintings.\n\nFrom a church with a trompe-l’œil choir to the project for a monumental basilica, let us follow how Bramante shaped space.",
+    "bio": "Quelques repères\n\n- 1444 — Naissance près d’Urbino.\n- Vers 1480 — Activité de peintre et d’architecte à Milan.\n- 1499 — Départ pour Rome.\n- 1506 — Début du chantier de la nouvelle basilique Saint-Pierre.\n- 1514 — Mort à Rome.",
+    "bioEN": "Key dates\n\n- 1444 — Born near Urbino.\n- Around 1480 — Active as a painter and architect in Milan.\n- 1499 — Moves to Rome.\n- 1506 — Construction begins on the new St Peter’s Basilica.\n- 1514 — Dies in Rome.",
+    "takeaway": "Ce que Bramante change dans l’histoire de l’art\n\nChez Bramante, l’espace devient une matière à part entière. Il peut être suggéré par la peinture, inventé par la perspective ou construit par l’architecture.\n\nIl prolonge les recherches de Brunelleschi, d’Alberti et de Piero della Francesca, tout en ouvrant la voie aux grands projets architecturaux du XVIe siècle.\n\nDe Milan à Rome, Bramante nous apprend à regarder non seulement les édifices, mais aussi le vide qu’ils organisent.",
+    "takeawayEN": "What Bramante changed in the history of art\n\nFor Bramante, space becomes a medium in its own right. It can be suggested by painting, invented through perspective or constructed through architecture.\n\nHe develops the explorations of Brunelleschi, Alberti and Piero della Francesca while paving the way for the great architectural projects of the sixteenth century.\n\nFrom Milan to Rome, Bramante teaches us to look not only at buildings, but also at the space they enclose."
+  },
+  "library": [
+    {
+      "id": "portrait",
+      "artist": "Giovanni Battista Cecchi",
+      "title": "Portrait de Donato Bramante",
+      "titleEN": "Portrait of Donato Bramante",
+      "image": "images/bramante/portrait.jpg",
+      "city": "",
+      "museum": "",
+      "museumEN": "",
+      "official": "",
+      "date": "1769",
+      "credit": {
+        "artist": "Giovanni Battista Cecchi",
+        "photographer": "Gravure de Giovanni Battista Cecchi, Serie degli uomini i più illustri, vol. III",
+        "source": "Wikimedia Commons — Ritratto di Donato Bramante.jpg",
+        "license": "Domaine public",
+        "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ritratto_di_Donato_Bramante.jpg",
+        "originalReference": "Ritratto_di_Donato_Bramante.jpg"
+      },
+      "publishCredit": true,
+      "publishPlace": false,
+      "createMuseum": false
+    },
+    {
+      "id": "nef",
+      "artist": "Donato Bramante",
+      "title": "San Satiro — Dans l’axe de la nef",
+      "titleEN": "San Satiro — View along the nave",
+      "image": "images/bramante/nef.jpg",
+      "city": "Milan",
+      "museum": "Santa Maria presso San Satiro",
+      "museumEN": "Santa Maria presso San Satiro",
+      "official": "",
+      "date": "≈ 1480–1486",
+      "credit": {
+        "artist": "Donato Bramante",
+        "photographer": "Helvio ricina",
+        "source": "Wikimedia Commons — Autel de l'église Santa Maria presso San Satiro par le Bramante (1).jpg",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Autel_de_l%27%C3%A9glise_Santa_Maria_presso_San_Satiro_par_le_Bramante_%281%29.jpg",
+        "originalReference": "Autel_de_l'église_Santa_Maria_presso_San_Satiro_par_le_Bramante_(1).jpg"
+      },
+      "publishCredit": true,
+      "publishPlace": true,
+      "createMuseum": true
+    },
+    {
+      "id": "choeur",
+      "artist": "Donato Bramante",
+      "title": "De côté, le trompe-l’œil se révèle",
+      "titleEN": "Side view, the illusion revealed",
+      "image": "images/bramante/choeur.jpg",
+      "city": "Milan",
+      "museum": "Santa Maria presso San Satiro",
+      "museumEN": "Santa Maria presso San Satiro",
+      "official": "",
+      "date": "≈ 1480–1486",
+      "credit": {
+        "artist": "Donato Bramante",
+        "photographer": "Helvio ricina",
+        "source": "Wikimedia Commons — Autel de l'église Santa Maria presso San Satiro par le Bramante (3).jpg",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Autel_de_l%27%C3%A9glise_Santa_Maria_presso_San_Satiro_par_le_Bramante_%283%29.jpg",
+        "originalReference": "Autel_de_l'église_Santa_Maria_presso_San_Satiro_par_le_Bramante_(3).jpg"
+      },
+      "publishCredit": true,
+      "publishPlace": false,
+      "createMuseum": true
+    },
+    {
+      "id": "christ",
+      "artist": "Donato Bramante",
+      "title": "Le Christ à la colonne",
+      "titleEN": "Christ at the Column",
+      "image": "images/bramante/christ.jpg",
+      "city": "Milan",
+      "museum": "Pinacothèque de Brera",
+      "museumEN": "Pinacoteca di Brera",
+      "official": "https://pinacotecabrera.org/",
+      "date": "1487–1490",
+      "credit": {
+        "artist": "Donato Bramante",
+        "photographer": "Red devil 666",
+        "source": "Wikimedia Commons — Bramante-cristo-alla-colonna.jpg",
+        "license": "Domaine public",
+        "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bramante-cristo-alla-colonna.jpg",
+        "originalReference": "Bramante-cristo-alla-colonna.jpg"
+      },
+      "publishCredit": true,
+      "publishPlace": true,
+      "createMuseum": false
+    },
+    {
+      "id": "mages",
+      "artist": "Bramantino",
+      "title": "L’Adoration des Mages",
+      "titleEN": "The Adoration of the Kings",
+      "image": "images/bramante/mages.jpg",
+      "city": "Londres",
+      "museum": "National Gallery",
+      "museumEN": "National Gallery",
+      "official": "https://www.nationalgallery.org.uk/",
+      "date": "≈ 1500",
+      "credit": {
+        "artist": "Bramantino",
+        "photographer": "The National Gallery, London · NG3073",
+        "source": "Wikimedia Commons — The Adoration of the Kings by Bramantino NG3073.jpg",
+        "license": "Domaine public",
+        "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:The_Adoration_of_the_Kings_by_Bramantino_NG3073.jpg",
+        "originalReference": "The_Adoration_of_the_Kings_by_Bramantino_NG3073.jpg"
+      },
+      "publishCredit": true,
+      "publishPlace": true,
+      "createMuseum": false
+    },
+    {
+      "id": "tribune",
+      "artist": "Donato Bramante",
+      "title": "La tribune vue du cloître",
+      "titleEN": "The tribune from the cloister",
+      "image": "images/bramante/tribune.jpg",
+      "city": "Milan",
+      "museum": "Santa Maria delle Grazie",
+      "museumEN": "Santa Maria delle Grazie",
+      "official": "https://legraziemilano.it/",
+      "date": "1492–",
+      "credit": {
+        "artist": "Donato Bramante",
+        "photographer": "Pe-Jo",
+        "source": "Wikimedia Commons — Santa Maria delle Grazie -view from cloister.JPG",
+        "license": "CC BY 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Santa_Maria_delle_Grazie_-view_from_cloister.JPG",
+        "originalReference": "Santa_Maria_delle_Grazie_-view_from_cloister.JPG"
+      },
+      "publishCredit": true,
+      "publishPlace": true,
+      "createMuseum": true
+    },
+    {
+      "id": "coupole",
+      "artist": "Donato Bramante",
+      "title": "Sous la coupole",
+      "titleEN": "Beneath the dome",
+      "image": "images/bramante/coupole.jpg",
+      "city": "Milan",
+      "museum": "Santa Maria delle Grazie",
+      "museumEN": "Santa Maria delle Grazie",
+      "official": "https://legraziemilano.it/",
+      "date": "1492–",
+      "credit": {
+        "artist": "Donato Bramante",
+        "photographer": "Carlo Dell’Orto",
+        "source": "Wikimedia Commons — Tribuna Bramantesca, Santa Maria delle Grazie (Milan) 15.JPG",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tribuna_Bramantesca%2C_Santa_Maria_delle_Grazie_%28Milan%29_15.JPG",
+        "originalReference": "Tribuna_Bramantesca,_Santa_Maria_delle_Grazie_(Milan)_15.JPG"
+      },
+      "publishCredit": true,
+      "publishPlace": false,
+      "createMuseum": true
+    },
+    {
+      "id": "cene",
+      "artist": "Léonard de Vinci",
+      "title": "La Cène",
+      "titleEN": "The Last Supper",
+      "image": "images/bramante/cene.jpg",
+      "city": "Milan",
+      "museum": "Museo del Cenacolo Vinciano — réfectoire de Santa Maria delle Grazie",
+      "museumEN": "Museo del Cenacolo Vinciano — Refectory of Santa Maria delle Grazie",
+      "official": "https://cenacolovinciano.org/",
+      "date": "1495–1497",
+      "credit": {
+        "artist": "Léonard de Vinci",
+        "photographer": "Reproduction du domaine public, source photographique inconnue sur Commons",
+        "source": "Wikimedia Commons — Leonardo da Vinci (1452-1519) - The Last Supper (1495-1498).jpg",
+        "license": "Domaine public",
+        "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Leonardo_da_Vinci_%281452-1519%29_-_The_Last_Supper_%281495-1498%29.jpg",
+        "originalReference": "Leonardo_da_Vinci_(1452-1519)_-_The_Last_Supper_(1495-1498).jpg"
+      },
+      "publishCredit": true,
+      "publishPlace": false,
+      "createMuseum": false
+    },
+    {
+      "id": "tempietto",
+      "artist": "Donato Bramante",
+      "title": "Le Tempietto",
+      "titleEN": "The Tempietto",
+      "image": "images/bramante/tempietto.jpg",
+      "city": "Rome",
+      "museum": "San Pietro in Montorio",
+      "museumEN": "San Pietro in Montorio",
+      "official": "https://www.accademiaspagna.org/",
+      "date": "≈ 1502–1509",
+      "credit": {
+        "artist": "Donato Bramante",
+        "photographer": "Labicanense",
+        "source": "Wikimedia Commons — Tempietto di San Pietro in Montorio.jpg",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tempietto_di_San_Pietro_in_Montorio.jpg",
+        "originalReference": "Tempietto_di_San_Pietro_in_Montorio.jpg"
+      },
+      "publishCredit": true,
+      "publishPlace": true,
+      "createMuseum": true
+    },
+    {
+      "id": "mariage",
+      "artist": "Raphaël",
+      "title": "Le Mariage de la Vierge",
+      "titleEN": "The Marriage of the Virgin",
+      "image": "images/bramante/mariage.jpg",
+      "city": "Milan",
+      "museum": "Pinacothèque de Brera",
+      "museumEN": "Pinacoteca di Brera",
+      "official": "https://pinacotecabrera.org/",
+      "date": "1504",
+      "credit": {
+        "artist": "Raphaël",
+        "photographer": "Web Gallery of Art",
+        "source": "Wikimedia Commons — Raffaello - Spozalizio - Web Gallery of Art.jpg",
+        "license": "Domaine public",
+        "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Raffaello_-_Spozalizio_-_Web_Gallery_of_Art.jpg",
+        "originalReference": "Raffaello_-_Spozalizio_-_Web_Gallery_of_Art.jpg"
+      },
+      "publishCredit": true,
+      "publishPlace": false,
+      "createMuseum": false
+    },
+    {
+      "id": "plan",
+      "artist": "Donato Bramante",
+      "title": "Saint-Pierre — Étude de plan et coupes",
+      "titleEN": "St Peter’s — Plan and sections",
+      "image": "images/bramante/plan.jpg",
+      "city": "Florence",
+      "museum": "Galeries des Offices — Cabinet des dessins et estampes",
+      "museumEN": "Uffizi Galleries — Department of Prints and Drawings",
+      "official": "https://www.uffizi.it/",
+      "date": "1505–1506",
+      "credit": {
+        "artist": "Donato Bramante",
+        "photographer": "Annibale~commonswiki · Franco Borsi, Bramante, Milan, 1989, p. 75",
+        "source": "Wikimedia Commons — Sheet with Bramante's first plans.jpg",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sheet_with_Bramante%27s_first_plans.jpg",
+        "originalReference": "Sheet_with_Bramante's_first_plans.jpg"
+      },
+      "publishCredit": true,
+      "publishPlace": true,
+      "createMuseum": true
+    },
+    {
+      "id": "athenes",
+      "artist": "Raphaël",
+      "title": "L’École d’Athènes",
+      "titleEN": "The School of Athens",
+      "image": "images/bramante/athenes.jpg",
+      "city": "Vatican",
+      "museum": "Musées du Vatican — Chambre de la Signature",
+      "museumEN": "Vatican Museums — Room of the Segnatura",
+      "official": "https://www.museivaticani.va/",
+      "date": "1509–1511",
+      "credit": {
+        "artist": "Raphaël",
+        "photographer": "Assemblage de Paul 012 à partir de vatican.va",
+        "source": "Wikimedia Commons — \"The School of Athens\" by Raffaello Sanzio da Urbino.jpg",
+        "license": "Domaine public",
+        "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:%22The_School_of_Athens%22_by_Raffaello_Sanzio_da_Urbino.jpg",
+        "originalReference": "\"The_School_of_Athens\"_by_Raffaello_Sanzio_da_Urbino.jpg"
+      },
+      "publishCredit": true,
+      "publishPlace": false,
+      "createMuseum": true
+    }
+  ],
+  "sections": [
+    {
+      "id": "nef",
+      "type": "comparaison",
+      "title": "Santa Maria presso San Satiro",
+      "titleEN": "Santa Maria presso San Satiro",
+      "work1": "nef",
+      "work2": "choeur",
+      "look": "Milan — Vers 1480-1486\n\nCréer un espace qui n’existe pas.\n\nDepuis la nef, regardez derrière l’autel.\n\nSuivez les arcs et les caissons, ces panneaux en creux qui rythment la voûte : ils semblent se succéder au loin. Les colonnes paraissent rythmer un espace derrière l’autel.\n\nPourtant, ce faux chœur ne mesure que 97 centimètres de profondeur.\n\nDéplacez-vous sur le côté : la profondeur apparente s’efface et le décor en relief se révèle.",
+      "lookEN": "Milan — Around 1480–1486\n\nCreating a space that does not exist.\n\nFrom the nave, look behind the altar.\n\nFollow the arches and the recessed panels, or coffers, of the vault: they seem to lead into the distance. The columns appear to establish a rhythm in the space behind the altar.\n\nYet this false choir is only 97 centimetres deep.\n\nMove to one side: the apparent depth disappears and the relief decoration is revealed.",
+      "understand": "Faute de place pour prolonger l’église, Bramante réalise un décor en stuc peint. Il réduit progressivement la taille des éléments architecturaux, exactement comme un peintre qui suggère l’éloignement sur un tableau.\n\nDepuis la nef, moins d’un mètre de profondeur réelle paraît en mesurer presque dix.\n\nBramante ne construit pas seulement avec des matériaux : il construit aussi avec notre regard.",
+      "understandEN": "With no room to extend the church, Bramante creates a painted stucco setting. He gradually reduces the size of its architectural elements, just as a painter suggests distance in a picture.\n\nViewed from the nave, less than one metre of real depth appears to be almost ten metres.\n\nBramante builds not only with materials, but also with our perception.",
+      "compareGlobal": "97 cm de profondeur réelle · environ 9,7 m de profondeur apparente",
+      "compareGlobalEN": "97 cm of actual depth · about 9.7 m of apparent depth"
+    },
+    {
+      "id": "christ",
+      "type": "oeuvre",
+      "title": "Le Christ à la colonne",
+      "titleEN": "Christ at the Column",
+      "workId": "christ",
+      "look": "1487-1490 — Pinacothèque de Brera, Milan\n\nQuand le peintre pense en architecte.\n\nRegardez d’abord le visage du Christ. Des larmes coulent sur ses joues. Les liens serrent la chair de son bras et ses muscles donnent au corps le relief d’une sculpture.\n\nÀ côté de lui, la colonne se poursuit hors du cadre. Elle suggère un édifice dont nous n’apercevons qu’un fragment.\n\nPuis le regard s’échappe par la fenêtre, vers un paysage lointain. En quelques dizaines de centimètres, Bramante nous fait passer de la présence presque physique du corps à l’immensité du paysage.",
+      "lookEN": "1487–1490 — Pinacoteca di Brera, Milan\n\nWhen the painter thinks like an architect.\n\nLook first at Christ’s face. Tears run down his cheeks. The bonds press into the flesh of his arm, and his muscles give his body the relief of a sculpture.\n\nBeside him, the column extends beyond the frame. It suggests a building of which we can see only a fragment.\n\nThen our gaze escapes through the window towards a distant landscape. Within the small confines of the painting, Bramante takes us from the almost physical presence of the body to the vastness of the landscape.",
+      "understand": "Le tableau évoque la flagellation, un épisode de la Passion du Christ. Bramante ne montre pas les bourreaux : il rapproche le Christ de nous et rend sa souffrance sensible par les détails du corps.\n\nLa fenêtre et la colonne nous font imaginer un espace beaucoup plus vaste que le cadre du tableau. Comme à San Satiro, ce que nous voyons n’est qu’une partie de ce que notre regard reconstruit.",
+      "understandEN": "The painting evokes the Flagellation, an episode from Christ’s Passion. Bramante does not depict the tormentors: he brings Christ close to us and makes his suffering tangible through the details of his body.\n\nThe window and column lead us to imagine a space much greater than the frame of the painting. As at San Satiro, what we see is only part of what our eyes are led to reconstruct."
+    },
+    {
+      "id": "mages",
+      "type": "libre",
+      "title": "Regards croisés — L’héritage de Bramante",
+      "titleEN": "Crossed perspectives — Bramante’s legacy",
+      "layout": "image-left",
+      "blocks": [
+        {
+          "workId": "mages",
+          "text": "Bramantino — L’Adoration des Mages, vers 1500 — National Gallery, Londres.\n\nRegardez les trois grands coffres au premier plan, puis les ouvertures des murs et les constructions au loin. La Vierge et les personnages occupent un espace dont la profondeur se construit par étapes.\n\nL’examen du panneau a révélé un réseau de lignes de perspective gravées dans sa préparation, avant que Bramantino ne commence à peindre. L’artiste a donc d’abord mesuré et organisé l’espace, avant d’y installer ses figures.\n\nLe surnom de Bartolomeo Suardi, dit Bramantino, témoigne de son association avec Bramante, même si la nature exacte de leur relation reste mal connue. Tous deux pensent la peinture en termes d’espace construit.",
+          "textEN": "Bramantino — The Adoration of the Kings, around 1500 — National Gallery, London.\n\nLook at the three large chests in the foreground, then at the openings in the walls and the distant buildings. The Virgin and the other figures inhabit a space whose depth unfolds in stages.\n\nExamination of the panel has revealed a network of perspective lines incised into the preparatory layer before Bramantino began to paint. He first measured and organised the space before placing his figures within it.\n\nBartolomeo Suardi’s name, Bramantino, reflects his association with Bramante, although the exact nature of their relationship remains uncertain. Both thought of painting in terms of constructed space."
+        }
+      ]
+    },
+    {
+      "id": "tribune",
+      "type": "comparaison",
+      "title": "Santa Maria delle Grazie",
+      "titleEN": "Santa Maria delle Grazie",
+      "work1": "tribune",
+      "work2": "coupole",
+      "look": "Milan — À partir de 1492\n\nFaire dialoguer le carré et le cercle.\n\nDepuis l’extérieur, distinguez le grand volume central, les constructions arrondies qui se greffent sur lui et la partie supérieure qui abrite la coupole.\n\nÀ l’intérieur, placez-vous mentalement au centre de l’édifice. Quatre grandes arcades encadrent un espace carré. Levez les yeux vers la coupole : sa base forme un cercle.",
+      "lookEN": "Milan — From 1492\n\nBringing the square and the circle together.\n\nFrom outside, distinguish the large central volume, the rounded structures adjoining it and the upper part that shelters the dome.\n\nInside, imagine standing in the centre of the building. Four large arches enclose a square space. Look up towards the dome: its base forms a circle.",
+      "understand": "Comment faire reposer une coupole circulaire sur un espace carré ?\n\nRegardez les quatre surfaces courbes entre les grandes arcades. Elles ont la forme de triangles aux côtés incurvés : ce sont les pendentifs. Ils assurent la transition entre les quatre angles de l’espace et le cercle de la coupole.\n\nLes volumes arrondis qui prolongent l’espace central reprennent les courbes des arcades et de la coupole. En reliant ces formes, nous comprenons comment l’espace est organisé.\n\nCette vaste partie de l’église, appelée la tribune, est traditionnellement attribuée à Bramante.",
+      "understandEN": "How can a circular dome rest on a square space?\n\nLook at the four curved surfaces between the great arches. Shaped like triangles with curved sides, these are called pendentives. They provide the transition from the four corners of the space to the circle of the dome.\n\nThe rounded volumes extending from the central space echo the curves of the arches and dome. By connecting these shapes, we can understand how the space is organised.\n\nThis vast part of the church, known as the tribune, is traditionally attributed to Bramante."
+    },
+    {
+      "id": "cene",
+      "type": "libre",
+      "title": "Regards croisés — Bramante et Léonard, deux artistes dans un même lieu",
+      "titleEN": "Crossed perspectives — Bramante and Leonardo, two artists in one place",
+      "layout": "image-left",
+      "blocks": [
+        {
+          "workId": "cene",
+          "text": "Léonard de Vinci — La Cène, 1495-1497 — Réfectoire de Santa Maria delle Grazie.\n\nAlors que Bramante participe à la transformation de l’église, Léonard peint La Cène dans le réfectoire du couvent.\n\nSuivez les lignes des murs latéraux et les caissons du plafond peint. Elles convergent vers le centre de la scène, où se tient le Christ, tout en donnant l'impression que le réfectoire se prolonge derrière sa paroi.\n\nAlors que Bramante organise les volumes d’une église, Léonard utilise la perspective pour agrandir mentalement une salle. Deux artistes, dans un même lieu, explorent la manière dont notre regard perçoit l’espace.",
+          "textEN": "Leonardo da Vinci — The Last Supper, 1495–1497 — Refectory of Santa Maria delle Grazie.\n\nWhile Bramante was involved in transforming the church, Leonardo painted The Last Supper in the convent’s refectory.\n\nFollow the lines of the painted side walls and the ceiling coffers. They converge towards the centre of the scene, where Christ is seated, while suggesting that the refectory continues beyond its wall.\n\nWhile Bramante organises the volumes of a church, Leonardo uses perspective to extend a room in our minds. Two artists, working in the same place, explore how our eyes perceive space."
+        }
+      ]
+    },
+    {
+      "id": "tempietto",
+      "type": "oeuvre",
+      "title": "Le Tempietto de San Pietro in Montorio",
+      "titleEN": "The Tempietto of San Pietro in Montorio",
+      "workId": "tempietto",
+      "look": "Rome — Vers 1502-1509\n\nConstruire autour d’un centre.\n\nSuivez les marches circulaires à la base du monument. Seize colonnes de granite, disposées à intervalles réguliers, entourent un bâtiment lui aussi circulaire.\n\nAu-dessus des colonnes, observez la bande sculptée qui alterne motifs verticaux rainurés et panneaux décorés. Cette frise reprend le vocabulaire de l’ordre dorique antique.\n\nLa balustrade et la coupole prolongent la composition vers le haut. Les cercles se superposent autour d’un même axe vertical.",
+      "lookEN": "Rome — Around 1502–1509\n\nBuilding around a centre.\n\nFollow the circular steps at the base of the monument. Sixteen granite columns, arranged at regular intervals, surround an equally circular building.\n\nAbove the columns, observe the carved band alternating vertically grooved motifs with decorated panels. This frieze draws on the language of the ancient Doric order.\n\nThe balustrade and the dome continue the composition upwards. The circles are arranged one above another around the same vertical axis.",
+      "understand": "Le Tempietto commémore le martyre de saint Pierre, que la tradition situe à cet emplacement.\n\nBramante reprend la forme des temples circulaires antiques et réemploie d’anciennes colonnes de granite. Leur taille et leur disposition déterminent les proportions des autres parties du monument.\n\nIl transforme ainsi un langage architectural de l’Antiquité en un édifice chrétien. Malgré ses dimensions modestes, le Tempietto paraît monumental parce que ses éléments forment un ensemble cohérent, depuis les marches jusqu’à la coupole.",
+      "understandEN": "The Tempietto commemorates the martyrdom of Saint Peter, which tradition places on this spot.\n\nBramante draws upon the form of ancient circular temples and reuses ancient granite columns. Their size and arrangement establish the proportions of the other parts of the monument.\n\nHe thus transforms an architectural language of antiquity into a Christian building. Despite its modest size, the Tempietto appears monumental because its elements form a coherent whole, from steps to dome."
+    },
+    {
+      "id": "mariage",
+      "type": "comparaison-detaillee",
+      "title": "Regards croisés — Lorsque l’architecture devient peinture",
+      "titleEN": "Crossed perspectives — When architecture becomes painting",
+      "columns": [
+        {
+          "workId": "tempietto",
+          "details": []
+        },
+        {
+          "workId": "mariage",
+          "details": []
+        }
+      ],
+      "intro": "Raphaël — Le Mariage de la Vierge, 1504 — Pinacothèque de Brera, Milan.",
+      "introEN": "Raphael — The Marriage of the Virgin, 1504 — Pinacoteca di Brera, Milan.",
+      "text": "Comparez les deux édifices.\n\nTous deux présentent un édifice centré entouré de colonnes et surmonté d’une coupole. Mais le temple de Raphaël est polygonal : les colonnes y portent des arcades et non une frise continue comme au Tempietto.\n\nDans le tableau, suivez le pavement jusqu’à la porte ouverte du temple. Puis observez les pieds des personnages au premier plan : ils s’inscrivent dans une courbe qui répond à celle de l’architecture.\n\nRaphaël, qui reprend la composition du Pérugin, utilise ainsi le temple pour organiser tout l’espace peint.\n\nSans reproduire exactement le monument de Bramante, il partage avec lui l’idée qu’un édifice organisé autour d’un centre peut donner son unité à l’ensemble.",
+      "textEN": "Compare the two buildings.\n\nBoth feature a centrally planned building surrounded by columns and topped by a dome. But Raphael’s temple is polygonal: its columns support arches rather than a continuous frieze like the one on the Tempietto.\n\nIn the painting, follow the pavement to the temple’s open doorway. Then look at the feet of the figures in the foreground: they form a curve that echoes the architecture.\n\nRaphael, developing Perugino’s composition, uses the temple to organise the entire painted space.\n\nWithout reproducing Bramante’s monument exactly, he shares the idea that a building arranged around a centre can give unity to the whole."
+    },
+    {
+      "id": "plan",
+      "type": "libre",
+      "title": "Pour aller plus loin — La basilique Saint-Pierre : un projet monumental",
+      "titleEN": "Further exploration — St Peter’s Basilica: a monumental project",
+      "layout": "image-left",
+      "blocks": [
+        {
+          "workId": "plan",
+          "text": "Rome — Projet de 1505-1506\n\nÀ la demande du pape Jules II, Bramante prépare le projet de reconstruction de la basilique Saint-Pierre. Le chantier débute en 1506.\n\nObservez maintenant son projet : au cœur du plan, une immense coupole devait couvrir l’espace central. Dans l’un de ses premiers projets, quatre bras de même longueur se développent autour de ce centre. C’est le principe de la croix grecque.\n\nBramante meurt en 1514, alors que le chantier est encore loin d’être achevé.\n\nRaphaël lui succède, puis d’autres architectes, dont Michel-Ange, poursuivent et modifient ses propositions.\n\nLa basilique actuelle ne correspond donc pas exactement au projet initial de Bramante, mais celui-ci pose les bases de l’un des plus grands chantiers de la Renaissance.",
+          "textEN": "Rome — Project of 1505–1506\n\nAt the request of Pope Julius II, Bramante designs a project to rebuild St Peter’s Basilica. Construction begins in 1506.\n\nNow examine his design: at the heart of the plan, an immense dome was intended to cover the central space. In one of his early designs, four arms of equal length extend around this centre. This is the principle of the Greek cross.\n\nBramante dies in 1514, while the building is still far from complete.\n\nRaphael succeeds him, followed by other architects, including Michelangelo, who continue and modify his proposals.\n\nThe present basilica therefore differs from Bramante’s initial project, but he laid the foundations for one of the Renaissance’s greatest building campaigns."
+        },
+        {
+          "title": "Raphaël — L’École d’Athènes",
+          "titleEN": "Raphael — The School of Athens",
+          "workId": "athenes",
+          "text": "1509-1511 — Chambre de la Signature, Vatican.\n\nRegardez maintenant l’architecture qui entoure les philosophes de L’École d’Athènes.\n\nRemontez du groupe des philosophes vers les piliers massifs qui encadrent la scène, puis suivez les grandes voûtes à caissons qui se succèdent dans la profondeur.\n\nRaphaël s’inspire du projet de Bramante pour la nouvelle basilique Saint-Pierre. L’espace monumental qu’il imagine pour les savants de l’Antiquité exprime aussi les ambitions architecturales de la Renaissance.\n\nLa basilique est encore en chantier lorsque Raphaël peint cette fresque : la peinture donne déjà à voir une architecture que le spectateur ne peut pas encore parcourir.",
+          "textEN": "1509–1511 — Room of the Segnatura, Vatican.\n\nNow look at the architecture surrounding the philosophers in The School of Athens.\n\nFollow your gaze upwards from the group of philosophers to the massive piers framing the scene, then into the depth of the great coffered vaults.\n\nRaphael draws inspiration from Bramante’s project for the new St Peter’s Basilica. The monumental space he imagines for the thinkers of antiquity also expresses the architectural ambitions of the Renaissance.\n\nThe basilica was still under construction when Raphael painted this fresco: painting reveals an architecture that viewers could not yet walk through."
+        }
+      ]
+    }
+  ],
+  "medallions": [],
+  "recognize": [],
+  "quiz": {
+    "title": "À vous de jouer !",
+    "question": "",
+    "image1": "",
+    "image2": "",
+    "artist1": "",
+    "artist2": "",
+    "answer": "1",
+    "explanation": "",
+    "enabled": false
+  },
+  "artistLinks": [
+    {
+      "url": "leonard-de-vinci.html",
+      "title": "Léonard de Vinci — La Cène",
+      "titleEN": "Leonardo da Vinci — The Last Supper",
+      "action": "Découvrir",
+      "actionEN": "Explore"
+    },
+    {
+      "url": "raphael.html",
+      "title": "Raphaël",
+      "titleEN": "Raphael",
+      "action": "Découvrir",
+      "actionEN": "Explore"
+    },
+    {
+      "url": "perugin.html",
+      "title": "Le Pérugin",
+      "titleEN": "Perugino",
+      "action": "Découvrir",
+      "actionEN": "Explore"
+    },
+    {
+      "url": "chambres-raphael.html",
+      "title": "Les Chambres du Vatican — L’École d’Athènes",
+      "titleEN": "The Raphael Rooms — The School of Athens",
+      "action": "Découvrir",
+      "actionEN": "Explore"
+    }
+  ],
+  "resources": [],
+  "appearance": {
+    "mainColor": "#B87F05",
+    "secondaryColor": "#182C42",
+    "pageBackground": "#FAF8F4",
+    "understandBackground": "#F4EAE6",
+    "understandAccent": "#AD655B",
+    "workLayout": "masaccio-two-columns",
+    "font": "Tahoma",
+    "bannerStyle": "dark",
+    "showPortrait": true
+  }
+}

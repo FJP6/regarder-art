@@ -1,9 +1,0 @@
-ACCUEIL — VIGNETTES FR / EN
-
-Copier les fichiers de ce dossier à la racine du site, en conservant l’arborescence :
-index.html
-en/index.html
-assets/images/ressources-visiteurs.webp
-assets/images/carnets-livre-ouvert.jpg
-
-La vignette des ressources est recadrée par la mise en page pour réduire le noir. La photo personnelle du livre ouvert illustre les Carnets de visites. Les originaux ne sont pas retouchés. Ce paquet ne remplace pas les pages ressources.

@@ -1,0 +1,8 @@
+Donato Bramante • Regarder l’Art
+
+1. Décompresser l’archive.
+2. Dans l’Atelier artistes, ouvrir « Commencer » et importer bramante.json.
+3. Dans « Préparer la publication », utiliser « Charger le dossier des photos de cette fiche » et sélectionner images/bramante.
+4. Ouvrir « Vérifier la fiche » et choisir Français ou English.
+
+Les 12 fichiers produisent 13 affichages, car le Tempietto revient dans la comparaison avec Raphaël. Les crédits figurent dans la bibliothèque et dans Credits.md. Les vues complémentaires et le portrait sont exclus de l’index des lieux, ainsi que les trois rapprochements avec Léonard et Raphaël. La fiche de la National Gallery porte le numéro NG3073.
