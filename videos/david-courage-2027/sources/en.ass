@@ -1,0 +1,41 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 2
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Caveat,84,&H00FFFFFF,&H00FFFFFF,&H001E160C,&H80000000,-1,0,0,0,100,100,0,0,1,1.5,2.5,2,110,230,490,1
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.00,0:00:02.22,Default,,0,0,0,,{\an2\pos(480,1440)\fs84\fad(150,150)}Look at this face.
+Dialogue: 0,0:00:02.49,0:00:06.23,Default,,0,0,0,,{\an2\pos(480,1440)\fs84\fad(150,150)}His brow is furrowed, his\Neyes fixed on something in\Nthe distance.
+Dialogue: 0,0:00:06.50,0:00:08.57,Default,,0,0,0,,{\an2\pos(480,1440)\fs84\fad(150,150)}This is David.
+Dialogue: 0,0:00:08.84,0:00:11.50,Default,,0,0,0,,{\an2\pos(480,1440)\fs84\fad(150,150)}It is around 1000 BC.
+Dialogue: 0,0:00:11.77,0:00:15.67,Default,,0,0,0,,{\an2\pos(480,1440)\fs84\fad(150,150)}Two armies face each\Nother: King Saul’s army\Nand the Philistines.
+Dialogue: 0,0:00:15.94,0:00:21.80,Default,,0,0,0,,{\an2\pos(480,1440)\fs78\fad(150,150)}Every day, Goliath, a\Nwarrior of extraordinary\Nsize, challenges his\Nopponents to single combat.
+Dialogue: 0,0:00:22.07,0:00:24.14,Default,,0,0,0,,{\an2\pos(480,1440)\fs84\fad(150,150)}But no one dares to face\Nhim.
+Dialogue: 0,0:00:24.41,0:00:28.69,Default,,0,0,0,,{\an2\pos(480,1440)\fs84\fad(150,150)}One day, David, a young\Nshepherd, comes to bring\Nsupplies to his brothers.
+Dialogue: 0,0:00:28.96,0:00:32.59,Default,,0,0,0,,{\an2\pos(480,1440)\fs84\fad(150,150)}Outraged by the giant’s\Ntaunts, he decides to\Nconfront him.
+Dialogue: 0,0:00:32.86,0:00:38.93,Default,,0,0,0,,{\an2\pos(480,1440)\fs72\fad(150,150)}He refuses the armour offered\Nby the king, picks up five\Nstones, and steps forward\Narmed only with his sling.
+Dialogue: 0,0:00:39.20,0:00:41.65,Default,,0,0,0,,{\an2\pos(480,1440)\fs84\fad(150,150)}His strength lies in his\Nfaith in God.
+Dialogue: 0,0:00:41.92,0:00:48.04,Default,,0,0,0,,{\an2\pos(480,1440)\fs70\fad(150,150)}This is the very moment\NMichelangelo chooses to sculpt\Nin Florence, at the beginning\Nof the sixteenth century.
+Dialogue: 0,0:00:48.31,0:00:52.05,Default,,0,0,0,,{\an2\pos(480,1440)\fs84\fad(150,150)}Look at his gaze, the\Ntension in his hand, his\Nprominent veins…
+Dialogue: 0,0:00:52.32,0:00:57.15,Default,,0,0,0,,{\an2\pos(480,1440)\fs84\fad(150,150)}Beneath the apparent\Nstillness of the marble,\Nhis entire body is\Npreparing for battle.
+Dialogue: 0,0:00:57.42,0:01:03.11,Default,,0,0,0,,{\an2\pos(480,1440)\fs80\fad(150,150)}A few years later, in Rome,\Nin the Sistine Chapel,\NMichelangelo paints the\Nnext part of the story.
+Dialogue: 0,0:01:03.38,0:01:05.45,Default,,0,0,0,,{\an2\pos(480,1440)\fs84\fad(150,150)}David has thrown his\Nstone.
+Dialogue: 0,0:01:05.72,0:01:08.16,Default,,0,0,0,,{\an2\pos(480,1440)\fs84\fad(150,150)}Struck in the forehead,\NGoliath collapses.
+Dialogue: 0,0:01:08.43,0:01:13.04,Default,,0,0,0,,{\an2\pos(480,1440)\fs84\fad(150,150)}The young shepherd\Nrushes towards him,\Nseizes his sword and cuts\Noff his head.
+Dialogue: 0,0:01:13.31,0:01:17.97,Default,,0,0,0,,{\an2\pos(480,1440)\fs84\fad(150,150)}In the previous century,\NDonatello had chosen to\Nportray David after his\Nvictory.
+Dialogue: 0,0:01:18.24,0:01:23.28,Default,,0,0,0,,{\an2\pos(480,1440)\fs84\fad(150,150)}Look at his slender body,\Nhis almost oversized\Nsword, and the giant’s\Nhead at his feet.
+Dialogue: 0,0:01:23.55,0:01:27.67,Default,,0,0,0,,{\an2\pos(480,1440)\fs84\fad(150,150)}How could such a delicate\Nyoung man defeat such a\Nmighty warrior?
+Dialogue: 0,0:01:27.94,0:01:32.55,Default,,0,0,0,,{\an2\pos(480,1440)\fs84\fad(150,150)}This is the power of the\Nbiblical story: faith\Ntriumphs over physical\Nstrength.
+Dialogue: 0,0:01:32.82,0:01:36.19,Default,,0,0,0,,{\an2\pos(480,1440)\fs84\fad(150,150)}Verrocchio, however,\Ngives David a very\Ndifferent attitude.
+Dialogue: 0,0:01:36.46,0:01:39.39,Default,,0,0,0,,{\an2\pos(480,1440)\fs84\fad(150,150)}One hand on his hip, a\Nfaint smile on his lips…
+Dialogue: 0,0:01:39.66,0:01:42.64,Default,,0,0,0,,{\an2\pos(480,1440)\fs84\fad(150,150)}The young shepherd now\Nhas the confidence of a\Nhero.
+Dialogue: 0,0:01:42.91,0:01:44.98,Default,,0,0,0,,{\an2\pos(480,1440)\fs84\fad(150,150)}David will become king.
+Dialogue: 0,0:01:45.25,0:01:47.91,Default,,0,0,0,,{\an2\pos(480,1440)\fs84\fad(150,150)}Donatello and Verrocchio\Nsculpt the victory.
+Dialogue: 0,0:01:48.18,0:01:51.27,Default,,0,0,0,,{\an2\pos(480,1440)\fs84\fad(150,150)}In the Sistine Chapel,\NMichelangelo paints the\Nbattle.
+Dialogue: 0,0:01:51.54,0:01:56.04,Default,,0,0,0,,{\an2\pos(480,1440)\fs84\fad(150,150)}But in his marble David,\Nhe chooses the moment\Nwhen everything still lies\Nahead.
+Dialogue: 0,0:01:56.31,0:01:58.38,Default,,0,0,0,,{\an2\pos(480,1440)\fs84\fad(150,150)}The moment of courage.
+Dialogue: 0,0:00:08.69,0:00:11.62,Default,,0,0,0,,{\an8\pos(480,220)\fs42\fad(300,300)}Biblical narrative — First Book of Samuel, 17
