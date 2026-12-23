@@ -1,5 +1,19 @@
 [
   {
+    "date": "2026-12-23",
+    "type": "new",
+    "fr": {
+      "title": "Donato Bramante — De Milan à Rome",
+      "description": "Comment donner de la profondeur à un chœur presque plat ? Du trompe-l’œil de San Satiro au Tempietto, suivez le regard de Bramante.",
+      "url": "bramante.html"
+    },
+    "en": {
+      "title": "Donato Bramante — From Milan to Rome",
+      "description": "How can a nearly flat choir look deep? Explore Bramante’s use of perspective and proportion from San Satiro to the Tempietto.",
+      "url": "bramante.html"
+    }
+  },
+  {
     "date": "2026-12-19",
     "type": "new",
     "fr": {

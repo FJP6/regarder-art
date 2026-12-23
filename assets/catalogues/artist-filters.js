@@ -1,6 +1,7 @@
 /* Artist identities are independent of attribution text and artwork titles. */
 (() => {
   const artists = {
+    "bramante": "Donato Bramante",
     "donatello": "Donatello",
     "giotto": "Giotto",
     "paolo-uccello": "Paolo Uccello",

@@ -348,5 +348,19 @@ const artists=[
         "url": "raphael.html"
       }
     ]
+  },
+  {
+    "name": "Donato Bramante",
+    "discipline": "architecture",
+    "image": "../images/bramante/portrait/portrait.png",
+    "alt": "Donato Bramante",
+    "dates": "1444 – 1514",
+    "description": "Perspective gives depth to a nearly flat wall.",
+    "link": "bramante.html",
+    "order": 11.5,
+    "sortName": "Bramante",
+    "addedAt": "2026-12-23T17:01:41+01:00",
+    "recent": true,
+    "chronologyOrder": 11.5
   }
 ];
