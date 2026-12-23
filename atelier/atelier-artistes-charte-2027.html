@@ -1249,7 +1249,7 @@ function verifierExport(entries){
    const story=['recit-','decouverte-'].some(prefix=>relative.startsWith(prefix+slug+'-') && /^[a-z0-9-]+\.html$/.test(relative));
    const photo=path.startsWith(dir)&&/\.(png|jpe?g|gif|webp|avif)$/i.test(path);
    if(seen.has(path.toLowerCase())||path.split('/').some(v=>!v||v.startsWith('.')||/[\\:%?#]/.test(v))||
-      !(page||photo||(atelier!=='carnets'&&story)))throw Error('Export bloqué hors périmètre : '+path);
+      !((!options206().ficheSeule&&shared2027.includes(path))||page||photo||(atelier!=='carnets'&&story)))throw Error('Export bloqué hors périmètre : '+path);
    seen.add(path.toLowerCase());
  }
  if(!seen.size)throw Error('Aucun fichier éditorial modifié.');
@@ -1617,13 +1617,13 @@ function select206(label,key,items,def='none'){const val=options206()[key]||def;
 function medallionIcon206(m){return m.icon||'images/'+({recit:'icone-livre.png',anecdote:'icone-loupe.png',balance:'icone-balance.png',science:'icone-science.png',masque:'icone-masque.png',indiscret:'icone-oeil-serrure.png',plume:'icone-plume.png'}[m.kind]||'icone-livre.png')}
 const originalRender206=render;
 render=function(){originalRender206();if(!d)return;
- if(tab==='bibliotheque')document.querySelectorAll('#view article.item').forEach((el,i)=>{const w=d.library[i];if(!w)return;el.insertAdjacentHTML('beforeend',`<hr><h4>Publication sur le site</h4>${check206('Ajouter à Lieux & musées',`library.${i}.publishPlace`,w.publishPlace===true)}${check206('Ajouter aux crédits du site',`library.${i}.publishCredit`,w.publishCredit!==false)}${check206('Photographie personnelle de l’auteur du site',`library.${i}.personalPhoto`,w.personalPhoto===true)}<div class="cols">${field('Date de l’œuvre',w.date||'',`library.${i}.date`)}${field('Ville',w.city||'',`library.${i}.city`)}</div><div class="cols">${field('Musée / monument',w.museum||'',`library.${i}.museum`)}${field('Site officiel du musée (facultatif)',w.official||'',`library.${i}.official`)}</div>${check206('Créer ce musée s’il est inconnu',`library.${i}.createMuseum`,w.createMuseum===true)}`)});
+ if(tab==='bibliotheque')document.querySelectorAll('#view article.item').forEach((el,i)=>{const w=d.library[i];if(!w)return;el.insertAdjacentHTML('beforeend',`<hr><h4>Publication sur le site</h4>${check206('Ajouter à Lieux & musées',`library.${i}.publishPlace`,w.publishPlace===true)}${check206('Ajouter aux crédits du site',`library.${i}.publishCredit`,w.publishCredit!==false)}${check206('Photographie personnelle de l’auteur du site',`library.${i}.personalPhoto`,w.personalPhoto===true)}<div class="cols">${field('Date de l’œuvre',w.date||'',`library.${i}.date`)}${field('Ville',w.city||'',`library.${i}.city`)}</div><div class="cols">${field('Musée / monument',w.museum||'',`library.${i}.museum`)}${field('Site officiel du musée (facultatif)',w.official||'',`library.${i}.official`)}</div><div class="cols">${field('Pays',w.country||'','library.'+i+'.country')}${field('Pays en anglais',w.countryEN||'','library.'+i+'.countryEN')}${field('Ville en anglais',w.cityEN||'','library.'+i+'.cityEN')}${field('Musée en anglais',w.museumEN||'','library.'+i+'.museumEN')}${field('Date en anglais',w.dateEN||'','library.'+i+'.dateEN')}</div>${check206('Créer ce musée s’il est inconnu',`library.${i}.createMuseum`,w.createMuseum===true)}`)});
  if(tab==='artiste')document.querySelectorAll('[data-path^="resources."][data-path$=".url"]').forEach(el=>{const i=+el.dataset.path.split('.')[1],r=d.resources[i];el.insertAdjacentHTML('afterend',`${check206('Ajouter aux ressources du site',`resources.${i}.publishSite`,r.publishSite===true)}${field('Type (podcast, vidéo, article…)',r.type||'',`resources.${i}.type`)}${field('Type en anglais',r.typeEN||'',`resources.${i}.typeEN`)}`)});
  if(tab==='medaillons')document.querySelectorAll('#view article.item').forEach((el,i)=>el.insertAdjacentHTML('beforeend',field('Chemin de l’icône (sans cadre)',medallionIcon206(d.medallions[i]),`medallions.${i}.icon`)));
  if(tab==='identite')document.querySelector('#view .panel').insertAdjacentHTML('beforeend',`<h3>Identifier la fiche et l’artiste</h3><p class="hint">Le nom identifie le cartouche unique. L’identifiant de fiche permet plusieurs pages pour cet artiste.</p>${field('Identifiant de cette fiche (sans .html)',d.artist.slug,'artist.slug')}${field('Identifiant commun de l’artiste (ex. botticelli, identique pour ses deux fiches)',d.artist.artistKey||'','artist.artistKey')}${field('Titre de cette fiche · français',d.artist.pageTitle||'','artist.pageTitle')}${field('Titre de cette fiche · anglais',d.artist.pageTitleEN||'','artist.pageTitleEN')}<label>Discipline principale</label><select data-a206="discipline">${['peinture','sculpture','architecture'].map(v=>`<option ${v===(d.artist.discipline||'peinture')?'selected':''}>${v}</option>`).join('')}</select>${field('Position chronologique (0 = Cimabue, 10 = Botticelli, décimales possibles)',d.artist.chronologyOrder??'','artist.chronologyOrder')}`);
  if(tab==='site'){
  const p=options206();const actions=[['none','Ne rien modifier'],['add','Ajouter une fiche'],['update','Mettre à jour la date']];
- $('view').innerHTML=`<section class="panel"><h2>7 · Publier sur GitHub · V20.8.4</h2><p>L’Atelier fait foi. Le dossier du site sert à préserver les autres contenus et à comparer les fichiers.</p><h3>1 · Charger le site actuel</h3><input type="file" id="folder206" webkitdirectory directory multiple><p>${siteFiles.length} fichiers du dossier et ${selectedHTMLFiles.length} fichiers séparés disponibles.</p><details><summary>Voir les noms et chemins chargés</summary><pre style="white-space:pre-wrap;overflow-wrap:anywhere">${esc([...siteFiles.map(f=>siteRelative(f)),...selectedHTMLFiles.map(f=>canonical206(f.name))].join("\n")||"Aucun fichier sélectionné dans cette application.")}</pre></details><label>Ou choisir les pages, le JSON des nouveautés et le sitemap</label><input type="file" id="files206" multiple accept=".html,.json,.xml"><p class="hint">Le dossier complet est recommandé : il conserve les chemins en/ et permet de vérifier les images et les liens. Les fichiers séparés sont classés selon leur langue HTML.</p><h3>Images de l’artiste</h3><label>Charger le dossier des photos de cette fiche</label><input type="file" id="images206" webkitdirectory directory multiple><label>Ou choisir plusieurs photographies</label><input type="file" id="photos206" accept="image/*" multiple><p>${artistFiles.length} image(s) du dossier et ${imageFiles.size} fichier(s) individuel(s) disponibles. Les fichiers restent sur votre ordinateur : aucun envoi sur Internet.</p><p class="hint">Le nom d’une image dans le JSON ne charge pas sa photographie. Sélectionnez les fichiers réels ici ou le dossier complet du site ci-dessus.</p><h3>2 · Périmètre</h3><p>Fiche, récits, compléments et photos uniquement. Catalogues, crédits, nouveautés et plan du site sont gérés séparément. Vérifier le ZIP avec controle/verifier.py avant intégration.</p><h3>3 · Contrôler puis télécharger</h3><button id="audit206">Vérifier les données et les fichiers</button> <button id="export206">📦 Télécharger le ZIP GitHub FR + EN</button><pre id="alerts206" style="white-space:pre-wrap" role="status">Le contrôle est relancé à chaque export. Les erreurs bloquent le téléchargement.</pre><div id="exportStatus" class="status"></div><p class="hint">Seuls les fichiers ajoutés ou réellement modifiés entrent dans le ZIP. Sauvegardez votre JSON avec le bouton de l’onglet Commencer. Les fichiers choisis sur votre ordinateur doivent être sélectionnés de nouveau après fermeture du navigateur.</p></section>`;
+ $('view').innerHTML=`<section class="panel"><h2>7 · Publier sur GitHub · 2027</h2><p>L’Atelier fait foi. Le dossier du site sert à préserver les autres contenus et à comparer les fichiers.</p><h3>1 · Charger le site actuel</h3><input type="file" id="folder206" webkitdirectory directory multiple><p>${siteFiles.length} fichiers du dossier et ${selectedHTMLFiles.length} fichiers séparés disponibles.</p><details><summary>Voir les noms et chemins chargés</summary><pre style="white-space:pre-wrap;overflow-wrap:anywhere">${esc([...siteFiles.map(f=>siteRelative(f)),...selectedHTMLFiles.map(f=>canonical206(f.name))].join("\n")||"Aucun fichier sélectionné dans cette application.")}</pre></details><label>Ou choisir les fichiers JS de assets/catalogues, assets/nouveautes.json et sitemap.xml</label><input type="file" id="files206" multiple accept=".html,.js,.json,.xml"><p class="hint">Le dossier complet est recommandé : il conserve les chemins en/ et permet de vérifier les images et les liens. Les fichiers séparés sont classés selon leur langue HTML.</p><h3>Images de l’artiste</h3><label>Charger le dossier des photos de cette fiche</label><input type="file" id="images206" webkitdirectory directory multiple><label>Ou choisir plusieurs photographies</label><input type="file" id="photos206" accept="image/*" multiple><p>${artistFiles.length} image(s) du dossier et ${imageFiles.size} fichier(s) individuel(s) disponibles. Les fichiers restent sur votre ordinateur : aucun envoi sur Internet.</p><p class="hint">Le nom d’une image dans le JSON ne charge pas sa photographie. Sélectionnez les fichiers réels ici ou le dossier complet du site ci-dessus.</p><h3>2 · Périmètre</h3><p>Le ZIP complet inclut les fiches, récits, compléments et photos, ainsi que les changements dans Artistes, Nouveautés, Lieux & musées et le sitemap. Chargez la dernière version du site. Dans la bibliothèque, cochez les œuvres à ajouter à Lieux. Les œuvres déjà publiées restent en ligne. Les pages de crédits restent à gérer séparément.</p>${check206('Fiche seule — exclure les fichiers partagés pour une branche atelier/ ou le contrôle par verifier.py','publication.ficheSeule',options206().ficheSeule===true)}<p class="hint">Pour une pull request avec fichiers partagés, utiliser une branche de maintenance hors atelier/ avec le libellé maintenance-site.</p><h3>3 · Contrôler puis télécharger</h3><button id="audit206">Vérifier les données et les fichiers</button> <button id="export206">📦 Télécharger le ZIP GitHub FR + EN</button><pre id="alerts206" style="white-space:pre-wrap" role="status">Le contrôle est relancé à chaque export. Les erreurs bloquent le téléchargement.</pre><div id="exportStatus" class="status"></div><p class="hint">Seuls les fichiers ajoutés ou réellement modifiés entrent dans le ZIP. Sauvegardez votre JSON avec le bouton de l’onglet Commencer. Les fichiers choisis sur votre ordinateur doivent être sélectionnés de nouveau après fermeture du navigateur.</p></section>`;
  $('folder206').onchange=e=>{siteFiles=Array.from(e.target.files);rebuildPreviewImages();render()};
  $('images206').onchange=e=>{artistFiles=Array.from(e.target.files).filter(f=>/\.(png|jpe?g|webp|gif|svg)$/i.test(f.name));rebuildPreviewImages();render()};
  $('photos206').onchange=e=>{try{for(const f of e.target.files){const dest=imageDestination206(f,'images/'+d.artist.slug+'/'+f.name);imageFiles.set(dest,f)}rebuildPreviewImages();render()}catch(err){alert(err.message)}};
@@ -1680,6 +1680,7 @@ async function sources206(alerts){
    const lang=parse206(await f.text()).documentElement.lang.toLowerCase();
    if(lang.startsWith('en'))p='en/'+p;
   }
+  if(!folder&&shared2027.includes('assets/catalogues/'+p))p='assets/catalogues/'+p;
   if(!folder&&p==='nouveautes.json')p='assets/'+p;
   const exact=folder||canonical206(raw)===raw;
   if(!groups.has(p))groups.set(p,[]);
@@ -1718,6 +1719,113 @@ async function sources206(alerts){
  return map;
 }
 function generated206(){const m=new Map();for(const lang of ['fr','en']){const pre=lang==='en'?'en/':'';m.set(pre+githubSlug()+'.html',encoder.encode(exportedPage(lang).replace(/(src|href)="assets\//g,(_,a)=>a+'="'+(lang==='en'?'../':'')+'assets/')));for(const med of d.medallions)m.set(pre+storyFilename(med,false),encoder.encode(storyPage(med,lang)));for(const s of d.sections.filter(s=>s.type==='complement'))m.set(pre+complementFilename(s),encoder.encode(complementPage(s,lang)))}return m}
+const shared2027 = ['sitemap.xml','assets/nouveautes.json','assets/catalogues/artist-filters.js',
+ ...['fr','en'].flatMap(lang=>['artistes','lieux'].map(k=>'assets/catalogues/'+k+'-'+lang+'.js'))];
+
+async function index2027(merge,entries,sources,warning){
+ const a=d.artist, slug=githubSlug(), link=slug+'.html', key=a.artistKey||slug;
+ const pages=[...entries.keys()].filter(p=>p.endsWith('.html'));
+ const chosen=d.library.filter(w=>w.publishPlace===true);
+ if(!chosen.length)warning('Aucune œuvre cochée pour Lieux & musées dans la bibliothèque. Les fiches existantes seront conservées.');
+ const plain=v=>parse206(String(v||'')).body.textContent.trim();
+ const format=v=>JSON.stringify(v,null,2);
+ const news={date:date206(),type:'new'};
+ const catalog=(kind,lang,name,edit)=>merge('assets/catalogues/'+kind+'-'+lang+'.js',source=>{
+   const match=source.match(/^(\s*const\s+(artists|works)\s*=\s*)(\[[\s\S]*\])(\s*;?\s*)$/);
+   if(!match||match[2]!==name)throw Error('Format du catalogue non reconnu.');
+   const rows=JSON.parse(match[3]),before=JSON.stringify(rows);
+   edit(rows);
+   return before===JSON.stringify(rows)?source:match[1]+format(rows)+match[4];
+ });
+ let labels={},frPlaces=[];
+ if(chosen.length)await merge('assets/catalogues/artist-filters.js',source=>{
+   const m=source.match(/const artists\s*=\s*(\{[\s\S]*?\})\s*;/);
+   if(!m)throw Error('Dictionnaire des artistes introuvable.');
+   labels=JSON.parse(m[1]);
+   const before=JSON.stringify(labels);
+   for(const w of chosen){
+     const owner=(w.artist||a.name).trim();
+     const found=Object.keys(labels).find(id=>norm206(labels[id])===norm206(owner));
+     const id=found||(norm206(owner)===norm206(a.name)?key:norm206(owner));
+     if(!/^[a-z0-9-]+$/.test(id)||Object.hasOwn(labels,id)&&norm206(labels[id])!==norm206(owner))throw Error('Identifiant artiste ambigu pour '+owner);
+     labels[id]=owner;
+   }
+   return before===JSON.stringify(labels)?source:source.replace(m[0],()=> 'const artists = '+format(labels)+';');
+ });
+ for(const lang of ['fr','en']){
+   const en=lang==='en',pre=en?'../':'';
+   const title=(en?a.pageTitleEN:a.pageTitle)||a.name, description=plain(en?a.introEN:a.intro);
+   news[lang]={title,description:description||a.dates||'',url:link};
+   await catalog('artistes',lang,'artists',rows=>{
+     let row=rows.find(r=>r.link===link||r.links?.some(l=>l.url===link))||
+       rows.find(r=>r.artistKey===key||r.link===key+'.html'||norm206(r.name)===norm206(a.name));
+     if(!row){
+       row={artistKey:key,link,order:rows.length,sortName:a.name,addedAt:date206()+'T12:00:00Z',recent:true,
+         chronologyOrder:Math.max(0,...rows.map(r=>Number(r.chronologyOrder)||0))+1};
+       rows.push(row);
+     }
+     if(row.link===link){
+       const photo=a.portrait||(!row.image&&d.library.find(w=>w.image)?.image);
+       if(!photo&&!row.image)throw Error('Portrait ou photo de la bibliothèque nécessaire.');
+       if(photo)row.image=pre+photo;
+       Object.assign(row,{name:a.name,alt:a.name,dates:a.dates||row.dates||'',discipline:a.discipline||row.discipline||'peinture',description:description||row.description||''});
+       if(a.pageTitle)row.pageTitle=title;
+       if(String(a.chronologyOrder??'').trim()&&Number.isFinite(Number(a.chronologyOrder)))row.chronologyOrder=Number(a.chronologyOrder);
+     }
+     if(row.link!==link||row.links?.length){
+       if(!row.links?.length)row.links=[{title:row.pageTitle||row.name,url:row.link}];
+       const old=row.links.find(l=>l.url===link);
+       if(!old)row.links.push({title,url:link});else if(a.pageTitle)old.title=title;
+     }
+   });
+   if(chosen.length)await catalog('lieux',lang,'works',rows=>{
+     if(!en)frPlaces=rows.slice();
+     const doc=parse206(new TextDecoder().decode(entries.get((en?'en/':'')+link)));
+     for(const w of chosen){
+       const owner=(w.artist||a.name).trim(),displayTitle=en?w.titleEN:w.title;
+       const id=Object.keys(labels).find(k=>norm206(labels[k])===norm206(owner));
+       if(!id||!displayTitle)throw Error('Artiste ou titre manquant pour '+w.title);
+       const own=norm206(owner)===norm206(a.name);
+       const existing=rows.filter(r=>r.artistIds?.includes(id)||norm206(r.artist)===norm206(owner));
+       const stable='atelier-'+slug+'-'+(w.id||norm206(w.image));
+       const old=existing.find(r=>r.id===stable)||existing.find(r=>r.image===pre+w.image)||
+         existing.find(r=>norm206(r.displayTitle||r.title)===norm206(displayTitle)&&norm206(r.museum)===norm206(w.museum));
+       if(old&&!own)continue;
+       if(old&&old.link?.split('#')[0]!==link&&old.image!==pre+w.image)continue;
+       const museum=frPlaces.find(r=>norm206(r.city)===norm206(w.city)&&norm206(r.museum)===norm206(w.museum));
+       if(!museum&&!w.createMuseum)throw Error('Musée inconnu pour '+w.title+' — cocher « Créer ce musée » dans la bibliothèque.');
+       const place=(en&&museum&&rows.find(r=>r.id===museum.id))||museum;
+       const sameCity=frPlaces.find(r=>norm206(r.city)===norm206(w.city)&&r.country);
+       const region=(en&&sameCity&&rows.find(r=>r.id===sameCity.id))||sameCity;
+       if(!w.country&&!place?.country&&!old?.country&&!region?.country)throw Error('Indiquer le pays pour '+w.city+' dans la bibliothèque.');
+       if(w.credit?.sourceUrl&&!url206(w.credit.sourceUrl))throw Error('URL source incorrecte pour '+w.title);
+       const city=(en&&w.cityEN)||place?.city||region?.city||w.city, venue=(en&&w.museumEN)||place?.museum||w.museum;
+       const anchor=[...doc.images].find(img=>img.getAttribute('src')===pre+w.image)?.closest('section[id]')?.id;
+       if(!old&&rows.some(r=>r.id===stable))throw Error('Identifiant de vue déjà utilisé pour '+w.title);
+       const row=old||{id:stable,description:'',moreLinks:[]};
+       Object.assign(row,{artist:owner,artistIds:row.artistIds?.length?row.artistIds:[id],city,museum:venue,
+         country:(en?w.countryEN:w.country)||place?.country||row.country||region?.country||w.country||'',
+         official:w.official||place?.official||row.official||'',location:venue+' — '+city,
+         title:owner+' — '+displayTitle,displayTitle,alt:displayTitle,date:(en&&w.dateEN)||w.date||row.date||'',
+         image:pre+w.image,credit:photoCredit206(w,en)||row.credit||'',license:w.credit?.license||row.license||'',
+         source:w.credit?.source||row.source||'',sourceUrl:w.credit?.sourceUrl||row.sourceUrl||'',
+         link:row.link&&row.link.split('#')[0]!==link?row.link:link+(anchor?'#'+anchor:'')});
+       if(!old)rows.push(row);
+     }
+   });
+ }
+ await merge('assets/nouveautes.json',source=>{
+   const list=JSON.parse(source);
+   const item=list.find(x=>x.fr?.url===link||x.en?.url===link);
+   if(item){
+     if(!item.atelier2027)return source;
+     Object.assign(item,{fr:news.fr,en:news.en});
+   }else list.unshift({...news,atelier2027:true});
+   return format(list)+'\n';
+ });
+ await merge('sitemap.xml',source=>updateSitemap206(source,pages,sources,entries));
+}
+
 async function build206(){const alerts=[],p=options206(),sources=await sources206(alerts),entries=new Map(),modified=new Set();const error=text=>alerts.push({level:'error',text}),warning=text=>alerts.push({level:'warning',text});
  if(!d.artist.name||!d.artist.slug||d.artist.slug!==githubSlug())error('Nom ou identifiant de fiche invalide (minuscules, chiffres et tirets).');
  if(!/^\d{4}-\d{2}-\d{2}$/.test(date206())||Number.isNaN(Date.parse(date206()+'T12:00:00Z')))error('Date de publication invalide.');
@@ -1734,7 +1842,7 @@ async function build206(){const alerts=[],p=options206(),sources=await sources20
  async function read(path){const f=sources.get(path);if(!f){error('Fichier actuel indispensable absent : '+path);return null}return f.text()}
  async function merge(path,fn){const source=await read(path);if(source===null)return;try{const next=fn(source);if(next!==source){entries.set(path,encoder.encode(next));modified.add(path)}}catch(e){error(path+' : '+e.message)}}
  if(!alerts.some(a=>a.level==='error')){try{for(const [path,b]of generated206())entries.set(path,b)}catch(e){error('Génération : '+e.message)}}
- warning('Export limité à la fiche, aux récits et aux photos. Catalogues, crédits et nouveautés à traiter séparément.');
+ if(!p.ficheSeule&&!alerts.some(a=>a.level==='error'))await index2027(merge,entries,sources,warning);
  const assets=selectedImages206();
  for(const expected of imagePaths206()){if(assets.has(expected)||sources.has(expected))continue;const matches=[...sources].filter(([p])=>/\.(png|jpe?g|webp|gif|svg)$/i.test(p)&&imageKey206(p)===imageKey206(expected));if(matches.length===1){assets.set(expected,matches[0][1]);warning('Image retrouvée par son nom : '+matches[0][0]+' → '+expected+' (copiée au chemin attendu dans le ZIP).')}else if(matches.length>1){if(!alerts.some(a=>a.level==='error'&&a.text.includes(expected)))error('Plusieurs fichiers possibles pour '+expected+' : indiquez son chemin complet dans la rubrique concernée.');}else{const fallback=bundledImage206(expected);if(fallback){assets.set(expected,fallback);warning('Portrait fourni intégré à l’Atelier utilisé : '+expected)}}}
 
@@ -1762,7 +1870,7 @@ async function run206(downloadZip){
   if(result.entries.size)verifierExport(result.entries);
   const errors=result.alerts.filter(a=>a.level==='error');
   show('alerts206',result.alerts.map(a=>(a.level==='error'?'⛔ ERREUR : ':'⚠ AVERTISSEMENT : ')+a.text).join('\n')||'Aucune erreur détectée dans les fichiers disponibles.');
-  show('exportStatus',(errors.length?errors.length+' erreur(s) bloquante(s).':result.entries.size+' fichier(s) ajouté(s) ou modifié(s).')+'\n'+[...result.entries.keys()].join('\n')+'\n\nFICHIERS SOURCES RECONNUS :\n'+([...result.sources.keys()].filter(p=>/\.(html|json|xml)$/.test(p)).join('\n')||'aucun'));
+  show('exportStatus',(errors.length?errors.length+' erreur(s) bloquante(s).':result.entries.size+' fichier(s) ajouté(s) ou modifié(s).')+'\n'+[...result.entries.keys()].join('\n')+'\n\nFICHIERS SOURCES RECONNUS :\n'+([...result.sources.keys()].filter(p=>/\.(html|js|json|xml)$/.test(p)).join('\n')||'aucun'));
   if(!errors.length&&downloadZip){if(!result.entries.size)throw Error('Aucun fichier modifié.');const blob=await zip(result.entries);const failures=await validateExportZip(blob,result.entries);if(failures.length)throw Error(failures.join('; '));download(blob,'github-'+githubSlug()+'-v20-6.zip');const status=$('exportStatus');if(status)status.textContent+='\nZIP téléchargé, structure et CRC vérifiés.'}
   return result;
  }catch(e){
