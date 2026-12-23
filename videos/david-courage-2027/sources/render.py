@@ -73,27 +73,31 @@ def scene(t):
   if u<.48:
    im=view(0,*cam([(0,.49,.43,1.48),(1,.31,.70,2.1)],u/.48))
   elif u<.82:
-   im=view(2,*cam([(0,.29,.45,1.2),(1,.27,.54,1.35)],(u-.48)/.34))
+   im=view(2,*cam([(0,.17,.50,1.95),(1,.17,.54,2.1)],(u-.48)/.34))
    if u<.54:im=Image.blend(view(0,.31,.70,2.1),im,smooth((u-.48)/.06))
   else:
-   im=view(1,.50,.5,1.0)
-   if u<.9:im=Image.blend(view(2,.27,.54,1.35),im,smooth((u-.82)/.08))
+   im=view(1,.50,.5,1.2)
+   if u<.9:im=Image.blend(view(2,.17,.54,2.1),im,smooth((u-.82)/.08))
  elif k==2:
-  im=view(3,*cam([(0,.5,.5,1),(1,.53,.34,1.76)],u))
+  im=view(3,*cam([(0,.5,.5,1),(.08,.5,.5,1),(.38,.52,.5,1.8),(1,.52,.46,1.92)],u))
  elif k==3:
-  im=view(4,*cam([(0,.5,.5,1),(.26,.51,.73,1.5),(.57,.44,.49,1.65),(1,.52,.24,2.25)],u))
+  im=view(4,*cam([(0,.5,.43,1.28),(.26,.51,.73,1.65),(.57,.44,.49,1.95),(1,.52,.20,2.6)],u))
  elif k==4:
-  im=view(5,*cam([(0,.5,.5,1),(.38,.60,.48,1.55),(1,.55,.24,2.8)],u))
+  im=view(5,*cam([(0,.52,.46,1.34),(.5,.58,.30,2.1),(1,.55,.20,3.3)],u))
  else:
   i=max(26,min(29,bisect.bisect_right(B,t)-1));v=(t-B[i])/D[i]
   if i==26:
-   im=view(4 if v<.5 else 5,.5,.5,1.03)
-   if .5<=v<.65:im=Image.blend(view(4,.5,.5,1.03),im,smooth((v-.5)/.15))
-  elif i==27:im=view(3,.53,.36,1.65)
-  else:im=view(0,.46,.30,3.7+.1*smooth((t-B[28])/(120-B[28])))
+   im=view(4,.5,.43,1.28) if v<.5 else view(5,.52,.46,1.34)
+   if .5<=v<.65:im=Image.blend(view(4,.5,.43,1.28),im,smooth((v-.5)/.15))
+  elif i==27:
+   im=view(3,.52,.46,1.8)
+   if t-B[27]<.65:im=Image.blend(view(5,.52,.46,1.34),im,smooth((t-B[27])/.65))
+  else:
+   im=view(0,.46,.30,3.7+.1*smooth((t-B[28])/(120-B[28])))
+   if t-B[28]<.65:im=Image.blend(view(3,.52,.46,1.8),im,smooth((t-B[28])/.65))
  # Fondu entre œuvres, 0,7 s ; maintien du regard final et respiration de 1,5 s.
  if k in [2,3,4,5] and t-a<.7:
-  prev={2:(1,.5,.5,1),3:(3,.53,.34,1.76),4:(4,.52,.24,2.25),5:(5,.55,.24,2.8)}[k]
+  prev={2:(1,.5,.5,1.2),3:(3,.52,.46,1.92),4:(4,.52,.20,2.6),5:(5,.55,.20,3.3)}[k]
   im=Image.blend(view(*prev),im,smooth((t-a)/.7))
  return im
 
@@ -106,7 +110,8 @@ def prepare():
   for i,s in enumerate(SCRIPT[l]):
    lines,n=layout(s);text=r'\N'.join(lines)
    a=B[i]+(.15 if i else 0);b=B[i+1]-.12
-   h+=f'Dialogue: 0,{ass_time(a)},{ass_time(b)},Default,,0,0,0,,{{\\an2\\pos(480,1440)\\fs{n}\\fad(150,150)}}{text}\n'
+   y=600 if i==19 else 1440
+   h+=f'Dialogue: 0,{ass_time(a)},{ass_time(b)},Default,,0,0,0,,{{\\an2\\pos(480,{y})\\fs{n}\\fad(150,150)}}{text}\n'
   ref=('Récit biblique — Premier livre de Samuel, 17','Biblical narrative — First Book of Samuel, 17')[l=='en']
   # Référence sur deux lignes, loin des légendes et des zones d'interface.
   rr=r'\N'.join(wrap(ref,42,720))
@@ -124,12 +129,45 @@ def shaded(im):return Image.alpha_composite(im.convert('RGBA'),veil()).convert('
 
 def capsule_encode():
  cmd=['ffmpeg','-hide_banner','-loglevel','error','-y','-f','rawvideo','-pix_fmt','rgb24','-s','1080x1920','-r',str(FPS),'-i','-','-filter_complex_threads','2','-filter_complex',f'[0:v]split=2[a][b];[a]ass={S}/fr.ass:fontsdir={S}[fr];[b]ass={S}/en.ass:fontsdir={S}[en]']
- for l in SCRIPT:cmd+=['-map',f'[{l}]','-an','-c:v','libx264','-preset','veryfast','-threads','3','-crf','20','-pix_fmt','yuv420p','-movflags','+faststart',str(R/f'david-capsule-{l}.mp4')]
+ for l in SCRIPT:cmd+=['-map',f'[{l}]','-an','-c:v','libx264','-preset','superfast','-threads','3','-crf','20','-pix_fmt','yuv420p','-movflags','+faststart',str(R/f'david-capsule-{l}.mp4')]
  p=sp.Popen(cmd,stdin=sp.PIPE)
  for n in range(120*FPS):
   p.stdin.write(shaded(scene(n/FPS)).tobytes())
   if n%(FPS*10)==0:print('capsules',n/FPS,'/120',flush=True)
  p.stdin.close();assert p.wait()==0
+
+def compact_capsules():
+ # Limite les fichiers de diffusion volumineux, sans réduire la définition.
+ for lang in SCRIPT:
+  path=R/f'david-capsule-{lang}.mp4'
+  if not path.exists() or path.stat().st_size<=75*1024**2:continue
+  out=S/'.cache'/f'david-capsule-{lang}-compact.mp4'
+  sp.run(['ffmpeg','-hide_banner','-loglevel','error','-y','-i',str(path),'-map','0:v:0','-an','-c:v','libx264','-preset','veryfast','-threads','2','-crf','20','-maxrate','5000k','-bufsize','10000k','-pix_fmt','yuv420p','-movflags','+faststart',str(out)],check=True)
+  assert out.stat().st_size<80*1024**2
+  out.replace(path)
+  print('compact',lang,'OK',flush=True)
+
+def upgrade_donatello_caption():
+ start=math.ceil(B[19]*FPS);end=math.ceil(B[20]*FPS)
+ vf=f'[0:v]setpts=PTS+{start},split=2[a][b];[a]ass={S}/fr.ass:fontsdir={S},setpts=N[fr];[b]ass={S}/en.ass:fontsdir={S},setpts=N[en]'
+ cmd=['ffmpeg','-hide_banner','-loglevel','error','-y','-f','rawvideo','-pix_fmt','rgb24','-s','1080x1920','-r',str(FPS),'-i','-','-filter_complex_threads','2','-filter_complex',vf]
+ for lang in SCRIPT:cmd+=['-map',f'[{lang}]','-an','-c:v','libx264','-preset','superfast','-threads','2','-crf','18','-pix_fmt','yuv420p',str(S/'.cache'/f'caption-patch-{lang}.mp4')]
+ p=sp.Popen(cmd,stdin=sp.PIPE)
+ for n in range(start,end):p.stdin.write(shaded(scene(n/FPS)).tobytes())
+ p.stdin.close();assert p.wait()==0
+ for lang in SCRIPT:
+  path=R/f'david-capsule-{lang}.mp4';patch=S/'.cache'/f'caption-patch-{lang}.mp4';out=S/'.cache'/f'caption-fixed-{lang}.mp4'
+  vf=f'[0:v]split=2[a][c];[a]trim=end_frame={start},setpts=PTS-STARTPTS[a1];[1:v]setpts=N/(30*TB)[b1];[c]trim=start_frame={end},setpts=PTS-STARTPTS[c1];[a1][b1][c1]concat=n=3:v=1:a=0,setpts=N/(30*TB)[v]'
+  sp.run(['ffmpeg','-hide_banner','-loglevel','error','-y','-i',str(path),'-i',str(patch),'-filter_complex_threads','2','-filter_complex',vf,'-map','[v]','-an','-c:v','libx264','-preset','veryfast','-threads','2','-crf','20','-maxrate','5000k','-bufsize','10000k','-pix_fmt','yuv420p','-movflags','+faststart',str(out)],check=True)
+  out.replace(path);print('caption et diffusion',lang,'OK',flush=True)
+
+def normalize_capsule_clocks():
+ for lang in SCRIPT:
+  path=R/f'david-capsule-{lang}.mp4';out=S/'.cache'/f'clock-{lang}.mp4'
+  info=json.loads(sp.check_output(['ffprobe','-v','error','-show_streams','-of','json',str(path)]));n=int(info['streams'][0]['nb_frames']);assert 3598<=n<=3600
+  vf=f'setpts=N/(30*TB),tpad=stop_mode=clone:stop={3600-n}'
+  sp.run(['ffmpeg','-hide_banner','-loglevel','error','-y','-i',str(path),'-vf',vf,'-frames:v','3600','-r','30','-fps_mode','cfr','-an','-c:v','libx264','-preset','veryfast','-threads','2','-crf','20','-maxrate','5000k','-bufsize','10000k','-pix_fmt','yuv420p','-movflags','+faststart',str(out)],check=True)
+  out.replace(path);print('cadence',lang,'OK',flush=True)
 
 DATES=[1440,1470,1502.5,1510];LABELS=['1440','1470','1501–1504','1508–1512'];ART=[4,5,1,3]
 
@@ -145,7 +183,11 @@ def axis(im,year,scale=12):
 
 @lru_cache(None)
 def frise_art(i):
- return shaded(view(ART[i],.5,.5,1.08 if i==0 else 1.19 if i in [1,2] else 1))
+ return frise_picture(i,1)
+
+def frise_picture(i,u):
+ cx,cy,z=[(.5,.43,1.28),(.52,.46,1.34),(.5,.5,1.24),(.52,.5,1.8)][i]
+ return shaded(view(ART[i],cx,cy+.025*u,z))
 
 def frise(t,l):
  im=Image.new('RGB',(W,H),BLUE)
@@ -155,13 +197,12 @@ def frise(t,l):
   txt(im,('Remonter le temps','Back in time')[l],480,1100,84,width=700,anchor='mm')
  elif t<16:
   i=min(3,int((t-2)/3.5));u=(t-2-i*3.5)/3.5
-  # Reproduction entière, dominante ; mouvement vertical de 50 px, aucune déformation.
-  im=frise_art(i).copy()
+  # Vue immersive ; panoramique vertical dans la photographie, sans bande ajoutée.
+  im=frise_picture(i,u)
   if i and u<.15:
    prev=frise_art(i-1)
    im=Image.blend(prev,im,smooth(u/.15))
   offset=round(80*u)
-  im=im.transform((W,H),Image.Transform.AFFINE,(1,0,0,0,1,offset),Image.Resampling.BILINEAR,fillcolor=BLUE)
   year=DATES[i] if i==0 else DATES[i-1]+(DATES[i]-DATES[i-1])*smooth(u/.30)
   axis(im,year)
   txt(im,LABELS[i],220,1130-offset,144,width=740)
@@ -173,7 +214,9 @@ def frise(t,l):
   txt(im,'regarder-art.fr',480,360,104,width=740,anchor='mm')
   rows=['PHOTOGRAPHIES · COMMONS' if not l else 'PHOTOGRAPHS · COMMONS','Jörg Bittner Unna · CC BY 3.0 / BY-SA 4.0','Rufus46 · CC BY-SA 3.0','Miguel Hermoso Cuesta · CC BY-SA 4.0','The Yorck Project · Domaine public' if not l else 'The Yorck Project · Public domain','creativecommons.org/licenses/by-sa/4.0/','Recadrages et mouvements de caméra' if not l else 'Crops and camera movements']
   for j,s in enumerate(rows):txt(im,s,480,650+j*90,46,width=740,anchor='mm')
-  txt(im,'https://regarder-art.fr',480,1400,62,width=740,anchor='mm')
+  txt(im,'https://regarder-art.fr',480,1320,62,width=740,anchor='mm')
+  signature=(('Comprendre la Renaissance,','une œuvre à la fois.'),('Understanding the Renaissance,','one artwork at a time.'))[l]
+  for j,line in enumerate(signature):txt(im,line,480,1400+j*50,40,width=740,anchor='mm')
  else:
   # Rupture claire après les crédits ; écran de vœux indépendant.
   rows=(['Que cette nouvelle année','soit celle de l’audace','et de la découverte.','Belle année 2027.'],['May the new year','bring courage and discovery.','Happy New Year 2027.'])[l]
@@ -201,7 +244,7 @@ def proofs():
   board=Image.new('RGB',(270*6,480),BLUE)
   for j,t in enumerate([1,B[12]+1,B[14]+3,B[18]+5,B[22]+5,117]):
    im=shaded(scene(t));idx=min(29,bisect.bisect_right(B,t)-1);lines,n=layout(SCRIPT[lang][idx]);d=ImageDraw.Draw(im)
-   for q,s in enumerate(reversed(lines)):d.text((480,1440-q*n),s,font=font(n),anchor='ms',fill='white',stroke_width=2,stroke_fill=(12,22,30))
+   for q,s in enumerate(reversed(lines)):d.text((480,(600 if idx==19 else 1440)-q*n),s,font=font(n),anchor='ms',fill='white',stroke_width=2,stroke_fill=(12,22,30))
    board.paste(im.resize((270,480)),(j*270,0))
   board.save(R/'controle'/f'capsule-{lang}-planche.jpg',quality=92)
   board=Image.new('RGB',(270*7,480),BLUE)
@@ -214,5 +257,9 @@ def proofs():
 if __name__=='__main__':
  prepare()
  if '--proofs' in sys.argv:proofs()
- if '--capsules' in sys.argv:capsule_encode()
+ if '--capsules' in sys.argv:
+  capsule_encode();compact_capsules()
+ if '--compact' in sys.argv:compact_capsules()
+ if '--normalize-clocks' in sys.argv:normalize_capsule_clocks()
+ if '--upgrade-donatello-caption' in sys.argv:upgrade_donatello_caption()
  if '--frises-apercus' in sys.argv:frise_encode()

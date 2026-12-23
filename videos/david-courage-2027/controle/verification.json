@@ -6,10 +6,11 @@
       "width": 1080,
       "height": 1920,
       "fps": 30,
+      "video_frames": 3600,
       "audio_tracks": 0,
       "full_decode": "OK",
-      "bytes": 26306936,
-      "sha256": "33dc2907160f01381d9c84fbf25a534465364f1fbafdd26f57764e5fa1a74fed"
+      "bytes": 31202420,
+      "sha256": "9f4b66ddd706fbad00d5c97363b664c1d345b65a2ade2e7efcdc5e8a8699a7e7"
     },
     {
       "file": "david-capsule-en.mp4",
@@ -17,10 +18,11 @@
       "width": 1080,
       "height": 1920,
       "fps": 30,
+      "video_frames": 3600,
       "audio_tracks": 0,
       "full_decode": "OK",
-      "bytes": 26284174,
-      "sha256": "b7706c8870142ef5657711950ad098e473c04b7fa74f4b0bee1bd8e9e2e263a2"
+      "bytes": 31062908,
+      "sha256": "51f7812198da4ba59c98aee0a95504eaded592bc1c1c4cd10ef6055143e77882"
     },
     {
       "file": "apercus/david-frise-voeux-fr-apercu.mp4",
@@ -28,10 +30,11 @@
       "width": 1080,
       "height": 1920,
       "fps": 30,
+      "video_frames": 750,
       "audio_tracks": 0,
       "full_decode": "OK",
-      "bytes": 4019348,
-      "sha256": "50172156eec7caedb6ab75200ffa1f561c3c01741fe842053fb17112c68cd631"
+      "bytes": 6618087,
+      "sha256": "0165e4e113b3e6e15b28bf00fae17e95dd383e314aad1eefa2d9f060ce681544"
     },
     {
       "file": "apercus/david-frise-voeux-en-apercu.mp4",
@@ -39,10 +42,11 @@
       "width": 1080,
       "height": 1920,
       "fps": 30,
+      "video_frames": 750,
       "audio_tracks": 0,
       "full_decode": "OK",
-      "bytes": 4003723,
-      "sha256": "1f7a3054fa32a821f002e6c4d9781c82e1565badc5ef5afedef96af0535ff11e"
+      "bytes": 6598924,
+      "sha256": "7749809bab49962ff464a3f09e825fa4ec3d3de35d26b4bef3344dfe60aa751b"
     }
   ],
   "sources": [
