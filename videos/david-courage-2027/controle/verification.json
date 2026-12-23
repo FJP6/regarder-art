@@ -1,0 +1,110 @@
+{
+  "videos": [
+    {
+      "file": "david-capsule-fr.mp4",
+      "duration_seconds": 120.0,
+      "width": 1080,
+      "height": 1920,
+      "fps": 30,
+      "video_frames": 3600,
+      "audio_tracks": 0,
+      "full_decode": "OK",
+      "bytes": 31202420,
+      "sha256": "9f4b66ddd706fbad00d5c97363b664c1d345b65a2ade2e7efcdc5e8a8699a7e7"
+    },
+    {
+      "file": "david-capsule-en.mp4",
+      "duration_seconds": 120.0,
+      "width": 1080,
+      "height": 1920,
+      "fps": 30,
+      "video_frames": 3600,
+      "audio_tracks": 0,
+      "full_decode": "OK",
+      "bytes": 31062908,
+      "sha256": "51f7812198da4ba59c98aee0a95504eaded592bc1c1c4cd10ef6055143e77882"
+    },
+    {
+      "file": "apercus/david-frise-voeux-fr-apercu.mp4",
+      "duration_seconds": 25.0,
+      "width": 1080,
+      "height": 1920,
+      "fps": 30,
+      "video_frames": 750,
+      "audio_tracks": 0,
+      "full_decode": "OK",
+      "bytes": 6618087,
+      "sha256": "0165e4e113b3e6e15b28bf00fae17e95dd383e314aad1eefa2d9f060ce681544"
+    },
+    {
+      "file": "apercus/david-frise-voeux-en-apercu.mp4",
+      "duration_seconds": 25.0,
+      "width": 1080,
+      "height": 1920,
+      "fps": 30,
+      "video_frames": 750,
+      "audio_tracks": 0,
+      "full_decode": "OK",
+      "bytes": 6598924,
+      "sha256": "7749809bab49962ff464a3f09e825fa4ec3d3de35d26b4bef3344dfe60aa751b"
+    }
+  ],
+  "sources": [
+    {
+      "file": "donatello.jpg",
+      "size": [
+        3269,
+        5355
+      ],
+      "bytes": 1762158,
+      "sha256": "ea52a468f69be9bc17a451d1c96bacc0e181c25cfcc83d55437f5d6dd23b3c7c"
+    },
+    {
+      "file": "michelange-detail.jpg",
+      "size": [
+        2592,
+        3456
+      ],
+      "bytes": 3822585,
+      "sha256": "e76cb92061060ed022df4b96e3f82cb0c918f9aab623cbc53e52f74e1f596f2e"
+    },
+    {
+      "file": "verrocchio.jpg",
+      "size": [
+        5184,
+        3456
+      ],
+      "bytes": 6868336,
+      "sha256": "e3caa86bb6a2edf87aa6b8f794ab08dc648ef7d319a0f500af20b9818bc7d400"
+    },
+    {
+      "file": "michelange-entier.jpg",
+      "size": [
+        3411,
+        5117
+      ],
+      "bytes": 12381086,
+      "sha256": "aa50a27008711760e9f3da21f6b6a8f328b53da9c39c3b2d60005627f485127b"
+    },
+    {
+      "file": "sixtine.jpg",
+      "size": [
+        2536,
+        2540
+      ],
+      "bytes": 564695,
+      "sha256": "b713ebf6148791eca596cbf0dbd8e1a2a95656a83580f1186dd2515a6fd22011"
+    },
+    {
+      "file": "michelange-visage.jpg",
+      "size": [
+        3888,
+        5184
+      ],
+      "bytes": 5784738,
+      "sha256": "8bbe0a02a363aa95f33a2b0e20d53be21cce1eea76ad713b3d961cc5a26cad92"
+    }
+  ],
+  "frises_status": "APERÇUS — validation explicite requise",
+  "no_final_timeline_exports": true
+}

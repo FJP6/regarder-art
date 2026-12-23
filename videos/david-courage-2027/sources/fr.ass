@@ -1,0 +1,41 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 2
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Caveat,84,&H00FFFFFF,&H00FFFFFF,&H001E160C,&H80000000,-1,0,0,0,100,100,0,0,1,1.5,2.5,2,110,230,490,1
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.00,0:00:02.22,Default,,0,0,0,,{\an2\pos(480,1440)\fs84\fad(150,150)}Regardez ce visage.
+Dialogue: 0,0:00:02.49,0:00:06.23,Default,,0,0,0,,{\an2\pos(480,1440)\fs84\fad(150,150)}Les sourcils froncés, le\Nregard fixé au loin.
+Dialogue: 0,0:00:06.50,0:00:08.57,Default,,0,0,0,,{\an2\pos(480,1440)\fs84\fad(150,150)}Voici David.
+Dialogue: 0,0:00:08.84,0:00:11.50,Default,,0,0,0,,{\an2\pos(480,1440)\fs84\fad(150,150)}Nous sommes vers l’an\N1000 avant Jésus-Christ.
+Dialogue: 0,0:00:11.77,0:00:15.67,Default,,0,0,0,,{\an2\pos(480,1440)\fs84\fad(150,150)}Deux armées se font face\N: celle du roi Saül et celle\Ndes Philistins.
+Dialogue: 0,0:00:15.94,0:00:21.80,Default,,0,0,0,,{\an2\pos(480,1440)\fs66\fad(150,150)}Chaque jour, Goliath, un guerrier\Nà la taille impressionnante, défie\Nses adversaires en combat\Nsingulier.
+Dialogue: 0,0:00:22.07,0:00:24.14,Default,,0,0,0,,{\an2\pos(480,1440)\fs84\fad(150,150)}Mais personne n’ose\Nl’affronter.
+Dialogue: 0,0:00:24.41,0:00:28.69,Default,,0,0,0,,{\an2\pos(480,1440)\fs84\fad(150,150)}Un jour, David, un jeune\Nberger, vient apporter des\Nprovisions à ses frères.
+Dialogue: 0,0:00:28.96,0:00:32.59,Default,,0,0,0,,{\an2\pos(480,1440)\fs84\fad(150,150)}Indigné par les\Nprovocations du géant, il\Ndécide de l’affronter.
+Dialogue: 0,0:00:32.86,0:00:38.93,Default,,0,0,0,,{\an2\pos(480,1440)\fs84\fad(150,150)}Il refuse l’armure que lui\Npropose le roi, ramasse\Ncinq pierres et s’avance,\Narmé de sa seule fronde.
+Dialogue: 0,0:00:39.20,0:00:41.65,Default,,0,0,0,,{\an2\pos(480,1440)\fs84\fad(150,150)}Sa force réside dans sa\Nconfiance en Dieu.
+Dialogue: 0,0:00:41.92,0:00:48.04,Default,,0,0,0,,{\an2\pos(480,1440)\fs84\fad(150,150)}C’est cet instant précis\Nque Michel-Ange choisit\Nde sculpter à Florence, au\Ndébut du XVIe siècle.
+Dialogue: 0,0:00:48.31,0:00:52.05,Default,,0,0,0,,{\an2\pos(480,1440)\fs84\fad(150,150)}Observez son regard, la\Ntension de sa main, ses\Nveines saillantes…
+Dialogue: 0,0:00:52.32,0:00:57.15,Default,,0,0,0,,{\an2\pos(480,1440)\fs84\fad(150,150)}Sous l’apparente\Nimmobilité du marbre,\Ntout un corps se prépare\Nau combat.
+Dialogue: 0,0:00:57.42,0:01:03.11,Default,,0,0,0,,{\an2\pos(480,1440)\fs82\fad(150,150)}Quelques années plus tard,\Nà Rome, dans la chapelle\NSixtine, Michel-Ange peint\Nla suite de l’histoire.
+Dialogue: 0,0:01:03.38,0:01:05.45,Default,,0,0,0,,{\an2\pos(480,1440)\fs84\fad(150,150)}David a lancé sa pierre.
+Dialogue: 0,0:01:05.72,0:01:08.16,Default,,0,0,0,,{\an2\pos(480,1440)\fs84\fad(150,150)}Frappé au front, Goliath\Ns’effondre.
+Dialogue: 0,0:01:08.43,0:01:13.04,Default,,0,0,0,,{\an2\pos(480,1440)\fs84\fad(150,150)}Le jeune berger se\Nprécipite sur lui, s’empare\Nde son épée et lui tranche\Nla tête.
+Dialogue: 0,0:01:13.31,0:01:17.97,Default,,0,0,0,,{\an2\pos(480,1440)\fs84\fad(150,150)}Au siècle précédent,\NDonatello avait choisi de\Nreprésenter David après\Nsa victoire.
+Dialogue: 0,0:01:18.24,0:01:23.28,Default,,0,0,0,,{\an2\pos(480,600)\fs84\fad(150,150)}Observez ce corps gracile,\Ncette épée presque\Ndémesurée et, à ses pieds,\Nla tête du géant.
+Dialogue: 0,0:01:23.55,0:01:27.67,Default,,0,0,0,,{\an2\pos(480,1440)\fs84\fad(150,150)}Comment un adolescent\Naussi fragile a-t-il pu\Nterrasser un tel guerrier\N?
+Dialogue: 0,0:01:27.94,0:01:32.55,Default,,0,0,0,,{\an2\pos(480,1440)\fs84\fad(150,150)}C’est toute la force du\Nrécit biblique : la foi\Ntriomphe de la puissance\Nphysique.
+Dialogue: 0,0:01:32.82,0:01:36.19,Default,,0,0,0,,{\an2\pos(480,1440)\fs84\fad(150,150)}Verrocchio, lui, donne à\NDavid une tout autre\Nattitude.
+Dialogue: 0,0:01:36.46,0:01:39.39,Default,,0,0,0,,{\an2\pos(480,1440)\fs84\fad(150,150)}La main sur la hanche,\Nun léger sourire aux\Nlèvres…
+Dialogue: 0,0:01:39.66,0:01:42.64,Default,,0,0,0,,{\an2\pos(480,1440)\fs84\fad(150,150)}Le jeune berger a\Ndésormais l’assurance\Nd’un héros.
+Dialogue: 0,0:01:42.91,0:01:44.98,Default,,0,0,0,,{\an2\pos(480,1440)\fs84\fad(150,150)}David deviendra roi.
+Dialogue: 0,0:01:45.25,0:01:47.91,Default,,0,0,0,,{\an2\pos(480,1440)\fs84\fad(150,150)}Donatello et Verrocchio\Nsculptent la victoire.
+Dialogue: 0,0:01:48.18,0:01:51.27,Default,,0,0,0,,{\an2\pos(480,1440)\fs84\fad(150,150)}Dans la chapelle Sixtine,\NMichel-Ange peint le\Ncombat.
+Dialogue: 0,0:01:51.54,0:01:56.04,Default,,0,0,0,,{\an2\pos(480,1440)\fs84\fad(150,150)}Mais dans son David de\Nmarbre, il choisit\Nl’instant où tout reste à\Naccomplir.
+Dialogue: 0,0:01:56.31,0:01:58.38,Default,,0,0,0,,{\an2\pos(480,1440)\fs84\fad(150,150)}Celui du courage.
+Dialogue: 0,0:00:08.69,0:00:11.62,Default,,0,0,0,,{\an8\pos(480,220)\fs42\fad(300,300)}Récit biblique — Premier livre de Samuel, 17

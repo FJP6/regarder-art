@@ -1,0 +1,4 @@
+sources/.cache/
+sources/__pycache__/
+sources/fonts.conf
+controle/*rendu.log
