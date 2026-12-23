@@ -30,8 +30,8 @@
       "fps": 30,
       "audio_tracks": 0,
       "full_decode": "OK",
-      "bytes": 4073942,
-      "sha256": "4325cb65334fc657b4ec3d9a9abeb1a8bac477a9ca5fc42eac44671f2b536040"
+      "bytes": 4019348,
+      "sha256": "50172156eec7caedb6ab75200ffa1f561c3c01741fe842053fb17112c68cd631"
     },
     {
       "file": "apercus/david-frise-voeux-en-apercu.mp4",
@@ -41,8 +41,8 @@
       "fps": 30,
       "audio_tracks": 0,
       "full_decode": "OK",
-      "bytes": 4026907,
-      "sha256": "042f9e712814abb00a2cf96e6e6a189e30f7fe9839ca451f058ff03019c27874"
+      "bytes": 4003723,
+      "sha256": "1f7a3054fa32a821f002e6c4d9781c82e1565badc5ef5afedef96af0535ff11e"
     }
   ],
   "sources": [

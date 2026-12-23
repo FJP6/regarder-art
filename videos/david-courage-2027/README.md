@@ -11,7 +11,7 @@ Production verticale 1080 × 1920, 30 images/s, H.264, yuv420p. Récit intégral
 - `scenario-fr.txt` et `scenario-en.txt` : scripts fournis, inchangés.
 - `CREDITS.md` : photographes, licences et vérification des dates, avec les incertitudes signalées.
 
-Les frises finales seront nommées `david-frise-voeux-fr.mp4` et `david-frise-voeux-en.mp4` uniquement après validation explicite des aperçus. Vérifier notamment le choix 1468–1470 pour Verrocchio et l’approximation vers 1440 pour Donatello dans CREDITS.md.
+Les frises finales seront nommées `david-frise-voeux-fr.mp4` et `david-frise-voeux-en.mp4` uniquement après validation explicite des aperçus. Verrocchio est affiché « vers 1470 » / « c. 1470 », conformément à la correction demandée par l’utilisateur. Les sources et l’approximation vers 1440 pour Donatello sont documentées dans CREDITS.md.
 
 ## Minutage des deux langues
 

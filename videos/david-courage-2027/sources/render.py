@@ -131,7 +131,7 @@ def capsule_encode():
   if n%(FPS*10)==0:print('capsules',n/FPS,'/120',flush=True)
  p.stdin.close();assert p.wait()==0
 
-DATES=[1440,1469,1502.5,1510];LABELS=['1440','1468–1470','1501–1504','1508–1512'];ART=[4,5,1,3]
+DATES=[1440,1470,1502.5,1510];LABELS=['1440','1470','1501–1504','1508–1512'];ART=[4,5,1,3]
 
 def axis(im,year,scale=12):
  d=ImageDraw.Draw(im);x=110;y0=815
@@ -165,7 +165,7 @@ def frise(t,l):
   year=DATES[i] if i==0 else DATES[i-1]+(DATES[i]-DATES[i-1])*smooth(u/.30)
   axis(im,year)
   txt(im,LABELS[i],220,1130-offset,144,width=740)
-  if i==0:txt(im,('VERS','C.')[l],220,1080-offset,42,col=GOLD)
+  if i in [0,1]:txt(im,('VERS','C.')[l],220,1080-offset,42,col=GOLD)
   artist=['Donatello','Andrea del Verrocchio',('Michel-Ange','Michelangelo')[l],('Michel-Ange','Michelangelo')[l]][i]
   txt(im,artist,220,1320-offset,70,width=630)
   txt(im,('David et Goliath','David and Goliath')[l] if i==3 else 'David',220,1400-offset,58,width=630)
