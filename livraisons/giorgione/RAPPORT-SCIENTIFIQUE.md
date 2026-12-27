@@ -1,0 +1,44 @@
+# Giorgione — rapport scientifique et éditorial
+
+Livraison de relecture, responsabilité éditoriale de Regarder l’Art. Les textes français du cahier des charges constituent la base, conservée dans les œuvres et traduite en anglais. Les ajouts explicatifs concernent les techniques d’examen, le Fondaco, la comparaison avec Botticelli et les précautions documentaires. Aucun ouvrage non consulté n’est présenté comme consulté.
+
+## Vérifications et limites des sources
+
+| Sujet | Source consultée ou repérée | Résultat et traitement |
+|---|---|---|
+| Retable, famille Costanzo | [Musée Casa Giorgione, La Pala](https://www.museocasagiorgione.it/index.php?area=61&lingua=4&menu=49) | La notice situe la mort de Matteo au début de 1499 et associe la chapelle à Tuzio. Elle propose saint Nicaise. Le texte garde « début du XVIe siècle », la commande traditionnellement funéraire et l’identité discutée du saint ; il ne transforme pas la date de décès en date de commande. Aucune pièce de commande datée n’a été examinée. |
+| Laura, 1506 | [Notice du KHM publiée sur Google Arts & Culture](https://artsandculture.google.com/asset/young-woman-%E2%80%9Claura%E2%80%9D-giorgione/2AHcYc7WLAap-g?hl=en) | L’inscription au revers constitue un jalon documenté. La notice ouvre plusieurs lectures du laurier. Aucune identité ni interprétation unique n’est retenue. |
+| Tempête, provenance et Michiel | [Gallerie dell’Accademia](https://www.gallerieaccademia.it/opera/la-tempesta/) | La description de 1530 et Vendramin sont confirmés. La lecture dynastique privilégiée par cette notice reste une proposition ; elle n’est pas transformée en consensus. Dimensions de la notice : 82 × 73 cm. |
+| Tempête, repentir | [Giorgio Castelfranco, « Note su Giorgione », Bollettino d’Arte, 1955, IV, p. 298–310](https://bollettinodarte.cultura.gov.it/wp-content/uploads/Importer/1481044910161_05_-_Castelfranco_298.pdf), particulièrement p. 303 | Le texte mentionne la seconde baigneuse révélée en radiographie et remplacée par l’homme. Cela étaye le changement de composition, sans permettre de conclure à l’absence de sujet. Le discours interprétatif de l’article n’est pas repris comme fait établi. |
+| Date de radiographie | [National Gallery Technical Bulletin, fichier Dunkerton 2010](https://www.nationalgallery.org.uk/media/15400/dunkerton_2010.pdf), note 27, repérée dans l’index de recherche | La référence mentionne la radiographie de 1939 et Pelliccioli. Le PDF n’a pas pu être ouvert intégralement avec l’outil de consultation ; contrôle de la référence complète encore souhaitable. |
+| Illustration radiographique | [Catalogue photographique, fonds Morassi](https://catalogo.cultura.gov.it/detail/Veneto/PhotographicHeritage/CRV-F_0031668) | Document authentique repéré. Pas d’intégration de l’image : autorisation/licence de reproduction à établir séparément. Aucune radiographie ni reconstitution inventée. |
+| Trois Philosophes | [KHM, exposition numérique](https://zeitendernatur.khm.at/en/chapter-i-a-new-way-of-looking-at-the-world/) | Instruments, intérêt pour l’observation et diversité des identifications documentés. La participation de Sebastiano est conservée au conditionnel selon le témoignage ancien fourni dans le cahier des charges ; une édition précise du passage de Michiel reste à joindre. |
+| Vieille Femme | [Gallerie dell’Accademia](https://www.gallerieaccademia.it/opera/la-vecchia/) | Provenance Vendramin, attribution et dimensions 68 × 59 cm confirmées. La notice ne permet pas de fixer une date précise ; intervalle prudent du cahier des charges conservé. Ne pas identifier la femme à la mère de Giorgione comme fait établi. |
+| Vénus, attribution et dimensions | [Notice des SKD sur Google Arts & Culture](https://artsandculture.google.com/asset/sleeping-venus/xgFm1GCECrnfQA?hl=en) | Datation 1508–1510, dimensions 108,5 × 175 cm, Titien indiqué comme artiste supplémentaire. L’étendue exacte des interventions n’est pas assignée détail par détail. |
+| Cupidon | [Web Gallery of Art](https://www.wga.hu/html/g/giorgion/various/venus.html) | Source secondaire indiquant un repeint en 1843. Une autre source journalistique repérée évoque vers 1837 : la date et la succession des restaurations restent à vérifier auprès des SKD. Le complément signale expressément que la date n’est pas validée. Pas de reconstitution ni radiographie intégrée. |
+| Concert champêtre | [Louvre, INV 71](https://collections.louvre.fr/ark:/53355/cl010062281) | Attribution actuelle à Titien confirmée, huile sur toile, 105 × 137 cm. La notice donne 1500–1525 ; « vers 1509 » reste une datation conventionnelle du cahier des charges, plus resserrée que cette notice. Filtre proposé : `titien` uniquement. |
+| Fondaco | [La Nuda, Gallerie dell’Accademia](https://www.gallerieaccademia.it/opera/la-nuda/) et [catalogue national](https://catalogo.beniculturali.it/detail/HistoricOrArtisticProperty/0500401953) | Incendie de 1505, façades distinctes, chantier de 1508, fragment de Giorgione et détachement en 1937. WGA indique 1938 : priorité donnée au musée, divergence documentée. Pas de restitution visuelle. |
+| Vie, formation, grandes commandes | [Treccani](https://www.treccani.it/enciclopedia/giorgione/) et [National Gallery](https://www.nationalgallery.org.uk/artists/giorgione) | Bellini demeure une formation traditionnelle, non un apprentissage documenté. Palais des Doges 1507–1508 et Fondaco 1508. La National Gallery relie les lettres d’Isabelle d’Este de fin 1510 à la mort de la peste. |
+| Naissance | Notices institutionnelles divergentes | 1477–1478 conservé comme repère approximatif fourni. L’Accademia indique 1476/1477, la National Gallery 1473/4 avec point d’interrogation : pas d’année certaine. |
+| Portrait | [Herzog Anton Ulrich-Museum](https://3landesmuseen-braunschweig.de/herzog-anton-ulrich-museum/veranstaltung/giorgione) | Autoportrait en David, vers 1508–1510. Identification traditionnelle explicitée dans le bref repère ; masque manuel à partir de la reproduction de Commons, sans génération ni reconstitution. |
+
+## Corrections et interventions éditoriales
+
+- Pas de correction autoritaire des datations débattues. Les différences des notices sont signalées ci-dessus.
+- Les consignes de travail (« ne pas affirmer une rencontre », « préciser le rapprochement pédagogique ») deviennent des précautions lisibles par le visiteur. Les paragraphes argumentatifs des six œuvres sont conservés.
+- Les titres de rubriques et les textes d’observation restent FR/EN ; les titres officiels des sources et les mentions de crédit d’origine restent dans leur langue documentaire. Une harmonisation éditoriale finale de l’appareil de sources est recommandée.
+- Les six œuvres utilisent une introduction séparée, puis « À regarder » et « À comprendre ». La conclusion de La Tempête reste à la fin de son texte de compréhension.
+- La comparaison Laura / Vieille Femme est explicitement pédagogique, sans relation de pendants affirmée. Aucun contact direct Léonard–Giorgione n’est allégué.
+- La fiche ne soutient pas que Giorgione aurait inventé le paysage, le portrait ou la peinture à l’huile.
+
+## Reproductions et droits
+
+Les métadonnées API sont conservées dans `sources/selected-*.json` et `images-manifest.json`. `credits-images.json` distingue œuvre et reproduction, et contient les URLs originales, notices, dimensions, technique, institution et statut déclaré. Les originaux téléchargés sont conservés dans le workspace, hors archive légère.
+
+Les peintures anciennes sont du domaine public. La plupart des reproductions choisies sont déclarées « Public domain » sur Commons, selon leurs notices PD-Art ; ce constat n’attribue pas la même licence à toutes les photographies d’un musée. Pour La Vieille Femme, photographie de Sailko, la licence est **CC BY-SA 3.0**, conservée après redimensionnement. Cette photographie inclut le cadre : la reproduction de la peinture est entière, les coordonnées tiennent compte de ce fichier.
+
+Les descriptions d’attribution de Commons pour la Vénus et le Concert ne remplacent pas les notices des musées : Titien reste l’auteur du Concert dans les données proposées. Aucun crédit individuel inconnu n’a été inventé. Pour la vue de Venise, le crédit source nomme Godromil ; pour les reproductions Google/C2RMF, la provenance est conservée telle que fournie, sans supposer de photographe individuel.
+
+Les dimensions des trois illustrations complémentaires (portrait, vue de Venise et Botticelli) restent à confirmer et sont nulles plutôt qu’inventées. Les mesures des autres œuvres de comparaison restent à rapprocher directement de chaque notice avant intégration publique définitive.
+
+Enrico Maria dal Pozzolo, *Giorgione*, Actes Sud : mentionné à la bibliographie comme ouvrage de la bibliothèque personnelle du responsable éditorial, **non consulté**. Pages, édition et interprétations précises à compléter.

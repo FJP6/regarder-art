@@ -1,0 +1,299 @@
+{
+  "version": "20.9.12",
+  "artist": "Giorgione",
+  "sections": 17,
+  "medallions": 3,
+  "translationsMissing": 0,
+  "richValidation": [],
+  "headings": [
+    "En quelques mots",
+    "Trois chemins pour approfondir",
+    "Le Retable de Castelfranco — La nature entre dans le tableau",
+    "Laura — La beauté du non-dit",
+    "La Tempête — Quand le paysage prend la parole",
+    "Les Trois Philosophes — Regarder, observer, méditer",
+    "La Vieille Femme — Ce que le temps fait à la beauté",
+    "La Vénus endormie — Le corps devient paysage",
+    "Regards croisés — Bellini et Giorgione : la nature comme présence",
+    "Regards croisés — Léonard et Giorgione : la disparition des contours",
+    "Regards croisés — Giorgione face à Giorgione : la jeunesse et le temps",
+    "Regards croisés — Giorgione et Titien : du sommeil au regard",
+    "Héritage de Giorgione",
+    "Lieux et musées",
+    "Bibliographie, sources et crédits",
+    "À retenir"
+  ],
+  "images": [
+    {
+      "src": "http://127.0.0.1:3000/images/giorgione/portrait-detoure.png",
+      "alt": "Giorgione"
+    },
+    {
+      "src": "images/giorgione/icone-livre.png",
+      "alt": ""
+    },
+    {
+      "src": "images/giorgione/icone-livre.png",
+      "alt": ""
+    },
+    {
+      "src": "images/giorgione/icone-livre.png",
+      "alt": ""
+    },
+    {
+      "src": "http://127.0.0.1:3000/images/giorgione/castelfranco.jpg",
+      "alt": "Le Retable de Castelfranco"
+    },
+    {
+      "src": "http://127.0.0.1:3000/images/giorgione/laura.jpg",
+      "alt": "Laura"
+    },
+    {
+      "src": "http://127.0.0.1:3000/images/giorgione/tempete.jpg",
+      "alt": "La Tempête"
+    },
+    {
+      "src": "http://127.0.0.1:3000/images/giorgione/philosophes.jpg",
+      "alt": "Les Trois Philosophes"
+    },
+    {
+      "src": "http://127.0.0.1:3000/images/giorgione/vieille.jpg",
+      "alt": "La Vieille Femme"
+    },
+    {
+      "src": "http://127.0.0.1:3000/images/giorgione/venus.jpg",
+      "alt": "La Vénus endormie"
+    },
+    {
+      "src": "http://127.0.0.1:3000/images/giorgione/bellini.jpg",
+      "alt": "Saint François au désert"
+    },
+    {
+      "src": "http://127.0.0.1:3000/images/giorgione/tempete.jpg",
+      "alt": "La Tempête"
+    },
+    {
+      "src": "http://127.0.0.1:3000/images/giorgione/joconde.jpg",
+      "alt": "La Joconde"
+    },
+    {
+      "src": "http://127.0.0.1:3000/images/giorgione/laura.jpg",
+      "alt": "Laura"
+    },
+    {
+      "src": "http://127.0.0.1:3000/images/giorgione/laura.jpg",
+      "alt": "Laura"
+    },
+    {
+      "src": "http://127.0.0.1:3000/images/giorgione/vieille.jpg",
+      "alt": "La Vieille Femme"
+    },
+    {
+      "src": "http://127.0.0.1:3000/images/giorgione/venus.jpg",
+      "alt": "La Vénus endormie"
+    },
+    {
+      "src": "http://127.0.0.1:3000/images/giorgione/urbino.jpg",
+      "alt": "La Vénus d’Urbin"
+    },
+    {
+      "src": "http://127.0.0.1:3000/images/giorgione/concert.jpg",
+      "alt": "Le Concert champêtre"
+    }
+  ],
+  "export": [
+    {
+      "lang": "fr",
+      "width": 1440,
+      "overflow": false,
+      "broken": [],
+      "steps": 31,
+      "medallions": 3,
+      "crop": 1,
+      "pressed": "true",
+      "geometry": [
+        {
+          "tag": "SPAN",
+          "cls": "ra-step-frame",
+          "w": 988,
+          "h": 649.828125,
+          "display": "block"
+        },
+        {
+          "tag": "FIGURE",
+          "cls": "rich209-photo rich209-has-traces",
+          "w": 998,
+          "h": 903.328125,
+          "display": "block"
+        },
+        {
+          "tag": "ARTICLE",
+          "cls": "rich209-block",
+          "w": 1036,
+          "h": 1211.671875,
+          "display": "block"
+        }
+      ],
+      "sixCrops": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "annotatedZoom": 1,
+      "resetToFull": true,
+      "medallionPages": [
+        200,
+        200,
+        200
+      ]
+    },
+    {
+      "lang": "fr",
+      "width": 390,
+      "overflow": false,
+      "broken": [],
+      "steps": 31,
+      "medallions": 3,
+      "crop": 1,
+      "pressed": "true",
+      "geometry": [
+        {
+          "tag": "SPAN",
+          "cls": "ra-step-frame",
+          "w": 320,
+          "h": 210.46875,
+          "display": "block"
+        },
+        {
+          "tag": "FIGURE",
+          "cls": "rich209-photo rich209-has-traces",
+          "w": 320,
+          "h": 610.46875,
+          "display": "block"
+        },
+        {
+          "tag": "ARTICLE",
+          "cls": "rich209-block",
+          "w": 350,
+          "h": 1042.765625,
+          "display": "block"
+        }
+      ],
+      "sixCrops": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "annotatedZoom": 1,
+      "resetToFull": true,
+      "medallionPages": [
+        200,
+        200,
+        200
+      ]
+    },
+    {
+      "lang": "en",
+      "width": 1440,
+      "overflow": false,
+      "broken": [],
+      "steps": 31,
+      "medallions": 3,
+      "crop": 1,
+      "pressed": "true",
+      "geometry": [
+        {
+          "tag": "SPAN",
+          "cls": "ra-step-frame",
+          "w": 988,
+          "h": 649.828125,
+          "display": "block"
+        },
+        {
+          "tag": "FIGURE",
+          "cls": "rich209-photo rich209-has-traces",
+          "w": 998,
+          "h": 903.328125,
+          "display": "block"
+        },
+        {
+          "tag": "ARTICLE",
+          "cls": "rich209-block",
+          "w": 1036,
+          "h": 1211.671875,
+          "display": "block"
+        }
+      ],
+      "sixCrops": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "annotatedZoom": 1,
+      "resetToFull": true,
+      "medallionPages": [
+        200,
+        200,
+        200
+      ]
+    },
+    {
+      "lang": "en",
+      "width": 390,
+      "overflow": false,
+      "broken": [],
+      "steps": 31,
+      "medallions": 3,
+      "crop": 1,
+      "pressed": "true",
+      "geometry": [
+        {
+          "tag": "SPAN",
+          "cls": "ra-step-frame",
+          "w": 320,
+          "h": 210.46875,
+          "display": "block"
+        },
+        {
+          "tag": "FIGURE",
+          "cls": "rich209-photo rich209-has-traces",
+          "w": 320,
+          "h": 610.46875,
+          "display": "block"
+        },
+        {
+          "tag": "ARTICLE",
+          "cls": "rich209-block",
+          "w": 350,
+          "h": 1042.765625,
+          "display": "block"
+        }
+      ],
+      "sixCrops": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "annotatedZoom": 1,
+      "resetToFull": true,
+      "medallionPages": [
+        200,
+        200,
+        200
+      ]
+    }
+  ],
+  "javascriptErrors": []
+}

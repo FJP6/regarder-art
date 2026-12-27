@@ -1,0 +1,149 @@
+[
+  {
+    "operation": "add-after-approval",
+    "existingId": null,
+    "work": {
+      "id": "giorgione-castelfranco",
+      "city": "Castelfranco Veneto",
+      "museum": "Cathédrale de Castelfranco Veneto",
+      "country": "Italie",
+      "artist": "Giorgione",
+      "artistIds": [
+        "giorgione"
+      ],
+      "title": "Le Retable de Castelfranco",
+      "displayTitle": "Le Retable de Castelfranco",
+      "date": "Début du XVIe siècle",
+      "image": "images/giorgione/castelfranco.jpg",
+      "sourceUrl": "https://www.museocasagiorgione.it/index.php?area=61&lingua=4&menu=49",
+      "license": "Public domain",
+      "link": "giorgione.html#section-1"
+    }
+  },
+  {
+    "operation": "enrich-existing",
+    "existingId": "work-160",
+    "work": {
+      "id": "work-160",
+      "city": "Vienne",
+      "museum": "Kunsthistorisches Museum",
+      "country": "Autriche",
+      "artist": "Giorgione",
+      "artistIds": [
+        "giorgione"
+      ],
+      "title": "Laura",
+      "displayTitle": "Laura",
+      "date": "1506",
+      "image": "images/giorgione/laura.jpg",
+      "sourceUrl": "https://artsandculture.google.com/asset/young-woman-%E2%80%9Claura%E2%80%9D-giorgione/2AHcYc7WLAap-g?hl=en",
+      "license": "Public domain",
+      "link": "giorgione.html#section-2"
+    }
+  },
+  {
+    "operation": "add-after-approval",
+    "existingId": null,
+    "work": {
+      "id": "giorgione-tempete",
+      "city": "Venise",
+      "museum": "Gallerie dell’Accademia",
+      "country": "Italie",
+      "artist": "Giorgione",
+      "artistIds": [
+        "giorgione"
+      ],
+      "title": "La Tempête",
+      "displayTitle": "La Tempête",
+      "date": "Vers 1506–1508",
+      "image": "images/giorgione/tempete.jpg",
+      "sourceUrl": "https://www.gallerieaccademia.it/opera/la-tempesta/",
+      "license": "Public domain",
+      "link": "giorgione.html#section-3"
+    }
+  },
+  {
+    "operation": "add-after-approval",
+    "existingId": null,
+    "work": {
+      "id": "giorgione-philosophes",
+      "city": "Vienne",
+      "museum": "Kunsthistorisches Museum",
+      "country": "Autriche",
+      "artist": "Giorgione",
+      "artistIds": [
+        "giorgione"
+      ],
+      "title": "Les Trois Philosophes",
+      "displayTitle": "Les Trois Philosophes",
+      "date": "Vers 1504–1509",
+      "image": "images/giorgione/philosophes.jpg",
+      "sourceUrl": "https://zeitendernatur.khm.at/en/chapter-i-a-new-way-of-looking-at-the-world/",
+      "license": "Public domain",
+      "link": "giorgione.html#section-4"
+    }
+  },
+  {
+    "operation": "add-after-approval",
+    "existingId": null,
+    "work": {
+      "id": "giorgione-vieille",
+      "city": "Venise",
+      "museum": "Gallerie dell’Accademia",
+      "country": "Italie",
+      "artist": "Giorgione",
+      "artistIds": [
+        "giorgione"
+      ],
+      "title": "La Vieille Femme",
+      "displayTitle": "La Vieille Femme",
+      "date": "Vers 1506–1510",
+      "image": "images/giorgione/vieille.jpg",
+      "sourceUrl": "https://www.gallerieaccademia.it/opera/la-vecchia/",
+      "license": "CC BY-SA 3.0",
+      "link": "giorgione.html#section-5"
+    }
+  },
+  {
+    "operation": "enrich-existing",
+    "existingId": "work-169",
+    "work": {
+      "id": "work-169",
+      "city": "Dresde",
+      "museum": "Gemäldegalerie Alte Meister",
+      "country": "Allemagne",
+      "artist": "Giorgione",
+      "artistIds": [
+        "giorgione"
+      ],
+      "title": "La Vénus endormie",
+      "displayTitle": "La Vénus endormie",
+      "date": "Vers 1508–1510",
+      "image": "images/giorgione/venus.jpg",
+      "sourceUrl": "https://artsandculture.google.com/asset/sleeping-venus/xgFm1GCECrnfQA?hl=en",
+      "license": "Public domain",
+      "link": "giorgione.html#section-6"
+    }
+  },
+  {
+    "operation": "add-after-approval",
+    "existingId": null,
+    "work": {
+      "id": "giorgione-concert",
+      "city": "Paris",
+      "museum": "Musée du Louvre",
+      "country": "France",
+      "artist": "Titien",
+      "artistIds": [
+        "titien"
+      ],
+      "title": "Le Concert champêtre",
+      "displayTitle": "Le Concert champêtre",
+      "date": "Vers 1509",
+      "image": "images/giorgione/concert.jpg",
+      "sourceUrl": "https://collections.louvre.fr/ark:/53355/cl010062281",
+      "license": "Public domain",
+      "link": "giorgione.html#section-13"
+    }
+  }
+]
