@@ -1,5 +1,9 @@
 # Compatibilité technique — fiche Giorgione
 
+> **Correction de structure après relecture :** les six œuvres principales sont désormais des sections natives `oeuvre` (« Présentation d’œuvre »), avec les champs FR/EN et les annotations directement sur chaque section. Les textes et les images sont inchangés. Sur demande explicite, aucun correctif de l’atelier partagé n’est appliqué ; le défaut d’affichage des cadrages à l’export reste connu. Les mentions de blocs libres et de cadrages fonctionnels décrivent la première livraison et sont remplacées par cette note.
+>
+> **Téléchargement :** récupérer le fichier `artiste-giorgione-FR-EN.json` à la racine de ce dossier GitHub. Le ZIP et les exports HTML du premier envoi restent des archives de la version précédente ; remplacer le JSON du dossier extrait par le fichier corrigé. Les mêmes images peuvent être réutilisées.
+
 ## Référence et périmètre
 
 Dépôt `FJP6/regarder-art`, branche `main`, commit de travail `eb7f2c90c77fb6791ea625ac98c8d5b5eb2a8c5a`. L’index `atelier/index.html` pointe vers `atelier/atelier-artistes-charte-2027.html`, dont la chaîne de migration aboutit à **20.9.12**. Le nom 2027 ne doit pas être confondu avec la version interne du JSON.

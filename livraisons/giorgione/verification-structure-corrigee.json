@@ -1,0 +1,50 @@
+{
+  "scope": "Correction du JSON uniquement, sans changement de l’atelier",
+  "presentations": [
+    {
+      "id": "oeuvre-castelfranco",
+      "workId": "castelfranco",
+      "type": "oeuvre",
+      "steps": 4
+    },
+    {
+      "id": "oeuvre-laura",
+      "workId": "laura",
+      "type": "oeuvre",
+      "steps": 4
+    },
+    {
+      "id": "oeuvre-tempete",
+      "workId": "tempete",
+      "type": "oeuvre",
+      "steps": 6
+    },
+    {
+      "id": "oeuvre-philosophes",
+      "workId": "philosophes",
+      "type": "oeuvre",
+      "steps": 4
+    },
+    {
+      "id": "oeuvre-vieille",
+      "workId": "vieille",
+      "type": "oeuvre",
+      "steps": 4
+    },
+    {
+      "id": "oeuvre-venus",
+      "workId": "venus",
+      "type": "oeuvre",
+      "steps": 3
+    }
+  ],
+  "checks": {
+    "sixNativePresentations": true,
+    "orderPreserved": true,
+    "frenchAndEnglishTextPreserved": true,
+    "annotationsPreserved": true,
+    "libraryUnchanged": true
+  },
+  "knownLimitation": "Le défaut de cadrage 0 × 0 px de l’atelier inchangé subsiste à l’export ; contrôle visuel natif reproduit avant la déconnexion. Le dernier contrôle supplémentaire des formulaires a été interrompu par la déconnexion.",
+  "archive": "Le ZIP et les exports HTML initiaux ne sont pas régénérés dans ce commit ; importer le JSON corrigé autonome."
+}

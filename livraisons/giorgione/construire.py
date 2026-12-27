@@ -889,18 +889,9 @@ for s in works:
   s['guidedSteps'][1].update(title='Organisation triangulaire',titleEN='Triangular arrangement')
   s['guidedSteps'][1]['shapes'][0].update(type='triangle',x1=12,y1=5,x2=91,y2=91)
 
-# Les blocs libres natifs évitent le conteneur inline-block du composant œuvre,
-# dont la largeur s'annule à l'export lors d'un cadrage par étape (test reproduit).
-# Ils distinguent aussi l'introduction de « À regarder » sans changer les textes.
-for s in works:
- frintro,frlook=s['look'].split('### ',1)
- enintro,enlook=s['lookEN'].split('### ',1)
- # La Tempête utilise les mêmes intertitres que les autres œuvres.
- s['type']='libre';s['layout']='stacked'
- s['blocks']=[dict(workId=s['workId'],text=frintro.strip(),textEN=enintro.strip(),guidedSteps=s.pop('guidedSteps'),traceImagePath='images/giorgione/'+s['workId']+'.jpg'),
-  dict(title='À regarder',titleEN='Look closely',text='### '+frlook,textEN='### '+enlook),
-  dict(title='À comprendre',titleEN='Understanding',text=s['understand'],textEN=s['understandEN'])]
- for key in ['look','lookEN','understand','understandEN']:s.pop(key,None)
+# Les six œuvres restent des présentations natives (type 'oeuvre').
+# Les introductions restent au début de look, seul champ natif disponible.
+# Aucun contournement de mise en page ne transforme les œuvres en blocs libres.
 
 d['sections'].append(libre('sources','Bibliographie, sources et crédits','Bibliography, sources and credits',biblioFR+'\n\n### Images et crédits\n\n'+'\n\n'.join(credits),biblioEN+'\n\n### Images and credits\n\n'+'\n\n'.join(credits)))
 next(w for w in d['library'] if w['id']=='vieille')['noticeUrl']='https://www.gallerieaccademia.it/opera/la-vecchia/'

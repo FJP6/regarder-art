@@ -1,5 +1,9 @@
 # Giorgione — rapport scientifique et éditorial
 
+> **Correction de structure après relecture :** les six œuvres principales sont désormais des sections natives `oeuvre` (« Présentation d’œuvre »), avec les champs FR/EN et les annotations directement sur chaque section. Les textes et les images sont inchangés. Sur demande explicite, aucun correctif de l’atelier partagé n’est appliqué ; le défaut d’affichage des cadrages à l’export reste connu. Les mentions de blocs libres et de cadrages fonctionnels décrivent la première livraison et sont remplacées par cette note.
+>
+> **Téléchargement :** récupérer le fichier `artiste-giorgione-FR-EN.json` à la racine de ce dossier GitHub. Le ZIP et les exports HTML du premier envoi restent des archives de la version précédente ; remplacer le JSON du dossier extrait par le fichier corrigé. Les mêmes images peuvent être réutilisées.
+
 Livraison de relecture, responsabilité éditoriale de Regarder l’Art. Les textes français du cahier des charges constituent la base, conservée dans les œuvres et traduite en anglais. Les ajouts explicatifs concernent les techniques d’examen, le Fondaco, la comparaison avec Botticelli et les précautions documentaires. Aucun ouvrage non consulté n’est présenté comme consulté.
 
 ## Vérifications et limites des sources

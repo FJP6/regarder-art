@@ -459,679 +459,583 @@
     },
     {
       "id": "oeuvre-castelfranco",
-      "type": "libre",
+      "type": "oeuvre",
       "workId": "castelfranco",
       "title": "Le Retable de Castelfranco — La nature entre dans le tableau",
       "titleEN": "The Castelfranco Altarpiece — Nature enters the painting",
-      "layout": "stacked",
-      "blocks": [
+      "layout": "masaccio-two-columns",
+      "look": "Une Vierge à l’Enfant domine deux saints placés de part et d’autre d’un imposant piédestal.\n\nLa composition paraît traditionnelle. Pourtant, quelque chose surprend : le trône s’élève très haut et, derrière les figures sacrées, un paysage s’étend jusqu’à l’horizon.\n\n### Un trône inhabituel\nSuivez l’axe vertical qui relie le piédestal, la Vierge et l’Enfant.\n\nLa hauteur du trône éloigne Marie des deux saints. Elle semble appartenir à un espace différent, entre la terre et le ciel.\n\n### Les deux saints\nÀ gauche, un saint en armure. À droite, saint François.\n\nLeurs regards et leurs gestes établissent un lien avec le spectateur. Ils nous invitent à entrer dans cette composition silencieuse.\n\nL’identité précise du saint guerrier reste discutée.\n\n### Le blason\nObservez les armoiries placées sur le piédestal.\n\nElles appartiennent à la famille Costanzo et rappellent que cette peinture religieuse possède également une dimension personnelle et familiale.\n\n### Le paysage\nLaissez votre regard dépasser les figures.\n\nLes collines, les arbres et les constructions deviennent progressivement moins contrastés à mesure qu’ils s’éloignent.\n\nLa profondeur ne repose pas seulement sur la perspective géométrique : elle naît aussi des variations de couleur et de lumière.",
+      "lookEN": "A Virgin and Child towers above two saints standing on either side of an imposing pedestal.\n\nThe composition seems traditional. Yet something is surprising: the throne rises very high, and behind the sacred figures a landscape extends to the horizon.\n\n### An unusual throne\nFollow the vertical axis linking the pedestal, the Virgin and the Child.\n\nThe height of the throne distances Mary from the two saints. She seems to inhabit a different space, between earth and heaven.\n\n### The two saints\nOn the left, a saint in armour. On the right, Saint Francis.\n\nTheir gazes and gestures create a link with the viewer. They invite us into this silent composition.\n\nThe precise identity of the warrior saint remains debated.\n\n### The coat of arms\nObserve the coat of arms on the pedestal.\n\nIt belongs to the Costanzo family and reminds us that this religious painting also has a personal, family dimension.\n\n### The landscape\nLet your gaze move beyond the figures.\n\nThe hills, trees and buildings gradually lose contrast as they recede.\n\nDepth depends not only on geometrical perspective: it also emerges from variations in colour and light.",
+      "understand": "Le retable est associé à la chapelle funéraire de la famille Costanzo. Sa commande est traditionnellement rapprochée de la mémoire de Matteo, fils de Tuzio Costanzo.\n\nLe regard abaissé de Marie et le sommeil de l’Enfant peuvent être rapprochés de cette dimension funéraire et de l’annonce de la Passion.\n\nGiorgione renouvelle ici la tradition de la Sainte Conversation. Au lieu d’enfermer les personnages dans un espace architectural monumental, il les ouvre sur la nature.\n\nLe paysage participe ainsi au recueillement de la scène.",
+      "understandEN": "The altarpiece is associated with the Costanzo family’s funerary chapel. Its commission is traditionally linked to the memory of Matteo, son of Tuzio Costanzo.\n\nMary’s lowered gaze and the sleeping Child may relate to this funerary dimension and to the foreshadowing of the Passion.\n\nHere Giorgione renews the tradition of the Sacred Conversation. Instead of enclosing the figures within a monumental architectural space, he opens them onto nature.\n\nThe landscape thus contributes to the scene’s quiet contemplation.",
+      "guidedSteps": [
         {
-          "workId": "castelfranco",
-          "text": "Une Vierge à l’Enfant domine deux saints placés de part et d’autre d’un imposant piédestal.\n\nLa composition paraît traditionnelle. Pourtant, quelque chose surprend : le trône s’élève très haut et, derrière les figures sacrées, un paysage s’étend jusqu’à l’horizon.",
-          "textEN": "A Virgin and Child towers above two saints standing on either side of an imposing pedestal.\n\nThe composition seems traditional. Yet something is surprising: the throne rises very high, and behind the sacred figures a landscape extends to the horizon.",
-          "guidedSteps": [
+          "title": "Axe vertical",
+          "titleEN": "Vertical axis",
+          "text": "Observez ce repère dans la reproduction complète.",
+          "textEN": "Observe this feature in the complete reproduction.",
+          "shapes": [
             {
-              "title": "Axe vertical",
-              "titleEN": "Vertical axis",
-              "text": "Observez ce repère dans la reproduction complète.",
-              "textEN": "Observe this feature in the complete reproduction.",
-              "shapes": [
-                {
-                  "type": "line",
-                  "x1": 50,
-                  "y1": 5,
-                  "x2": 50,
-                  "y2": 82,
-                  "color": "#B3A07B",
-                  "width": 1,
-                  "opacity": 1
-                }
-              ]
-            },
-            {
-              "title": "Organisation triangulaire",
-              "titleEN": "Triangular arrangement",
-              "text": "Observez ce repère dans la reproduction complète.",
-              "textEN": "Observe this feature in the complete reproduction.",
-              "shapes": [
-                {
-                  "type": "triangle",
-                  "x1": 12,
-                  "y1": 5,
-                  "x2": 91,
-                  "y2": 91,
-                  "color": "#B3A07B",
-                  "width": 1,
-                  "opacity": 1
-                }
-              ]
-            },
-            {
-              "title": "Blason Costanzo",
-              "titleEN": "Costanzo coat of arms",
-              "text": "Observez ce repère dans la reproduction complète.",
-              "textEN": "Observe this feature in the complete reproduction.",
-              "shapes": [
-                {
-                  "type": "rect",
-                  "x1": 39,
-                  "y1": 64,
-                  "x2": 61,
-                  "y2": 79,
-                  "color": "#B3A07B",
-                  "width": 1,
-                  "opacity": 1
-                }
-              ]
-            },
-            {
-              "title": "Plans du paysage",
-              "titleEN": "Layers of landscape",
-              "text": "Observez ce repère dans la reproduction complète.",
-              "textEN": "Observe this feature in the complete reproduction.",
-              "shapes": [
-                {
-                  "type": "rect",
-                  "x1": 62,
-                  "y1": 22,
-                  "x2": 99,
-                  "y2": 42,
-                  "color": "#B3A07B",
-                  "width": 1,
-                  "opacity": 1
-                }
-              ]
+              "type": "line",
+              "x1": 50,
+              "y1": 5,
+              "x2": 50,
+              "y2": 82,
+              "color": "#B3A07B",
+              "width": 1,
+              "opacity": 1
             }
-          ],
-          "traceImagePath": "images/giorgione/castelfranco.jpg"
+          ]
         },
         {
-          "title": "À regarder",
-          "titleEN": "Look closely",
-          "text": "### Un trône inhabituel\nSuivez l’axe vertical qui relie le piédestal, la Vierge et l’Enfant.\n\nLa hauteur du trône éloigne Marie des deux saints. Elle semble appartenir à un espace différent, entre la terre et le ciel.\n\n### Les deux saints\nÀ gauche, un saint en armure. À droite, saint François.\n\nLeurs regards et leurs gestes établissent un lien avec le spectateur. Ils nous invitent à entrer dans cette composition silencieuse.\n\nL’identité précise du saint guerrier reste discutée.\n\n### Le blason\nObservez les armoiries placées sur le piédestal.\n\nElles appartiennent à la famille Costanzo et rappellent que cette peinture religieuse possède également une dimension personnelle et familiale.\n\n### Le paysage\nLaissez votre regard dépasser les figures.\n\nLes collines, les arbres et les constructions deviennent progressivement moins contrastés à mesure qu’ils s’éloignent.\n\nLa profondeur ne repose pas seulement sur la perspective géométrique : elle naît aussi des variations de couleur et de lumière.",
-          "textEN": "### An unusual throne\nFollow the vertical axis linking the pedestal, the Virgin and the Child.\n\nThe height of the throne distances Mary from the two saints. She seems to inhabit a different space, between earth and heaven.\n\n### The two saints\nOn the left, a saint in armour. On the right, Saint Francis.\n\nTheir gazes and gestures create a link with the viewer. They invite us into this silent composition.\n\nThe precise identity of the warrior saint remains debated.\n\n### The coat of arms\nObserve the coat of arms on the pedestal.\n\nIt belongs to the Costanzo family and reminds us that this religious painting also has a personal, family dimension.\n\n### The landscape\nLet your gaze move beyond the figures.\n\nThe hills, trees and buildings gradually lose contrast as they recede.\n\nDepth depends not only on geometrical perspective: it also emerges from variations in colour and light."
+          "title": "Organisation triangulaire",
+          "titleEN": "Triangular arrangement",
+          "text": "Observez ce repère dans la reproduction complète.",
+          "textEN": "Observe this feature in the complete reproduction.",
+          "shapes": [
+            {
+              "type": "triangle",
+              "x1": 12,
+              "y1": 5,
+              "x2": 91,
+              "y2": 91,
+              "color": "#B3A07B",
+              "width": 1,
+              "opacity": 1
+            }
+          ]
         },
         {
-          "title": "À comprendre",
-          "titleEN": "Understanding",
-          "text": "Le retable est associé à la chapelle funéraire de la famille Costanzo. Sa commande est traditionnellement rapprochée de la mémoire de Matteo, fils de Tuzio Costanzo.\n\nLe regard abaissé de Marie et le sommeil de l’Enfant peuvent être rapprochés de cette dimension funéraire et de l’annonce de la Passion.\n\nGiorgione renouvelle ici la tradition de la Sainte Conversation. Au lieu d’enfermer les personnages dans un espace architectural monumental, il les ouvre sur la nature.\n\nLe paysage participe ainsi au recueillement de la scène.",
-          "textEN": "The altarpiece is associated with the Costanzo family’s funerary chapel. Its commission is traditionally linked to the memory of Matteo, son of Tuzio Costanzo.\n\nMary’s lowered gaze and the sleeping Child may relate to this funerary dimension and to the foreshadowing of the Passion.\n\nHere Giorgione renews the tradition of the Sacred Conversation. Instead of enclosing the figures within a monumental architectural space, he opens them onto nature.\n\nThe landscape thus contributes to the scene’s quiet contemplation."
+          "title": "Blason Costanzo",
+          "titleEN": "Costanzo coat of arms",
+          "text": "Observez ce repère dans la reproduction complète.",
+          "textEN": "Observe this feature in the complete reproduction.",
+          "shapes": [
+            {
+              "type": "rect",
+              "x1": 39,
+              "y1": 64,
+              "x2": 61,
+              "y2": 79,
+              "color": "#B3A07B",
+              "width": 1,
+              "opacity": 1
+            }
+          ]
+        },
+        {
+          "title": "Plans du paysage",
+          "titleEN": "Layers of landscape",
+          "text": "Observez ce repère dans la reproduction complète.",
+          "textEN": "Observe this feature in the complete reproduction.",
+          "shapes": [
+            {
+              "type": "rect",
+              "x1": 62,
+              "y1": 22,
+              "x2": 99,
+              "y2": 42,
+              "color": "#B3A07B",
+              "width": 1,
+              "opacity": 1
+            }
+          ]
         }
       ]
     },
     {
       "id": "oeuvre-laura",
-      "type": "libre",
+      "type": "oeuvre",
       "workId": "laura",
       "title": "Laura — La beauté du non-dit",
       "titleEN": "Laura — The beauty of the unspoken",
-      "layout": "stacked",
-      "blocks": [
+      "layout": "masaccio-two-columns",
+      "look": "Une jeune femme apparaît devant un fond sombre.\n\nSon visage, son manteau bordé de fourrure, sa peau et les feuilles de laurier composent une image à la fois intime et énigmatique.\n\nGiorgione nous rapproche du modèle sans nous livrer son identité.\n\n### Le visage\nObservez les transitions entre la joue éclairée, le menton et les ombres.\n\nLe volume apparaît progressivement. Les contours ne sont pas partout délimités par une ligne nette.\n\n### Les matières\nComparez la douceur de la peau, l’épaisseur de la fourrure et la surface des feuilles.\n\nLa peinture distingue ces matières par les variations de couleur, de lumière et de texture.\n\n### Le geste\nLa jeune femme tient son vêtement entrouvert. Ce geste attire le regard tout en laissant sa signification incertaine.\n\n### Le laurier\nLes feuilles qui entourent le visage expliquent notamment le titre traditionnel de Laura.\n\nElles peuvent évoquer la poésie, l’amour ou la vertu, mais leur présence ne suffit pas à identifier le modèle.",
+      "lookEN": "A young woman appears against a dark background.\n\nHer face, her fur-trimmed cloak, her skin and the laurel leaves form an image that is both intimate and enigmatic.\n\nGiorgione brings us close to the sitter without revealing her identity.\n\n### The face\nObserve the transitions between the illuminated cheek, the chin and the shadows.\n\nVolume emerges gradually. Not every contour is defined by a sharp line.\n\n### Materials\nCompare the softness of the skin, the thickness of the fur and the surface of the leaves.\n\nThe painting distinguishes these materials through variations in colour, light and texture.\n\n### The gesture\nThe young woman holds her garment partly open. This gesture draws our gaze while leaving its meaning uncertain.\n\n### The laurel\nThe leaves surrounding her face help explain the traditional title Laura.\n\nThey may evoke poetry, love or virtue, but their presence is not enough to identify the sitter.",
+      "understand": "Giorgione ne construit pas seulement une ressemblance physique. Il crée une présence.\n\nLes transitions lumineuses, le fond sombre et l’attitude de la jeune femme donnent au portrait une dimension intime.\n\nPlusieurs interprétations ont été proposées, notamment autour de l’amour, du mariage et de la poésie.\n\nAucune ne doit être présentée comme définitive.\n\nUne inscription au revers mentionne Giorgione et l’année 1506. Cette œuvre constitue donc un repère précieux pour comprendre sa carrière.",
+      "understandEN": "Giorgione does more than construct a physical likeness. He creates a presence.\n\nThe transitions of light, the dark background and the young woman’s attitude give the portrait an intimate dimension.\n\nSeveral interpretations have been proposed, particularly concerning love, marriage and poetry.\n\nNone should be presented as definitive.\n\nAn inscription on the reverse mentions Giorgione and the year 1506. This work therefore provides a valuable reference point for understanding his career.",
+      "guidedSteps": [
         {
-          "workId": "laura",
-          "text": "Une jeune femme apparaît devant un fond sombre.\n\nSon visage, son manteau bordé de fourrure, sa peau et les feuilles de laurier composent une image à la fois intime et énigmatique.\n\nGiorgione nous rapproche du modèle sans nous livrer son identité.",
-          "textEN": "A young woman appears against a dark background.\n\nHer face, her fur-trimmed cloak, her skin and the laurel leaves form an image that is both intimate and enigmatic.\n\nGiorgione brings us close to the sitter without revealing her identity.",
-          "guidedSteps": [
+          "title": "Modelé du visage",
+          "titleEN": "Modelling of the face",
+          "text": "Observez ce repère dans la reproduction complète.",
+          "textEN": "Observe this feature in the complete reproduction.",
+          "shapes": [
             {
-              "title": "Modelé du visage",
-              "titleEN": "Modelling of the face",
-              "text": "Observez ce repère dans la reproduction complète.",
-              "textEN": "Observe this feature in the complete reproduction.",
-              "shapes": [
-                {
-                  "type": "rect",
-                  "x1": 27,
-                  "y1": 28,
-                  "x2": 58,
-                  "y2": 56,
-                  "color": "#B3A07B",
-                  "width": 1,
-                  "opacity": 1
-                }
-              ]
-            },
-            {
-              "title": "Lumière et ombre",
-              "titleEN": "Light and shadow",
-              "text": "Observez ce repère dans la reproduction complète.",
-              "textEN": "Observe this feature in the complete reproduction.",
-              "shapes": [
-                {
-                  "type": "rect",
-                  "x1": 28,
-                  "y1": 32,
-                  "x2": 49,
-                  "y2": 49,
-                  "color": "#B3A07B",
-                  "width": 1,
-                  "opacity": 1
-                }
-              ]
-            },
-            {
-              "title": "Fourrure et carnation",
-              "titleEN": "Fur and flesh",
-              "text": "Observez ce repère dans la reproduction complète.",
-              "textEN": "Observe this feature in the complete reproduction.",
-              "shapes": [
-                {
-                  "type": "rect",
-                  "x1": 39,
-                  "y1": 54,
-                  "x2": 78,
-                  "y2": 92,
-                  "color": "#B3A07B",
-                  "width": 1,
-                  "opacity": 1
-                }
-              ]
-            },
-            {
-              "title": "Laurier",
-              "titleEN": "Laurel",
-              "text": "Observez ce repère dans la reproduction complète.",
-              "textEN": "Observe this feature in the complete reproduction.",
-              "shapes": [
-                {
-                  "type": "rect",
-                  "x1": 53,
-                  "y1": 5,
-                  "x2": 96,
-                  "y2": 41,
-                  "color": "#B3A07B",
-                  "width": 1,
-                  "opacity": 1
-                }
-              ]
+              "type": "rect",
+              "x1": 27,
+              "y1": 28,
+              "x2": 58,
+              "y2": 56,
+              "color": "#B3A07B",
+              "width": 1,
+              "opacity": 1
             }
-          ],
-          "traceImagePath": "images/giorgione/laura.jpg"
+          ]
         },
         {
-          "title": "À regarder",
-          "titleEN": "Look closely",
-          "text": "### Le visage\nObservez les transitions entre la joue éclairée, le menton et les ombres.\n\nLe volume apparaît progressivement. Les contours ne sont pas partout délimités par une ligne nette.\n\n### Les matières\nComparez la douceur de la peau, l’épaisseur de la fourrure et la surface des feuilles.\n\nLa peinture distingue ces matières par les variations de couleur, de lumière et de texture.\n\n### Le geste\nLa jeune femme tient son vêtement entrouvert. Ce geste attire le regard tout en laissant sa signification incertaine.\n\n### Le laurier\nLes feuilles qui entourent le visage expliquent notamment le titre traditionnel de Laura.\n\nElles peuvent évoquer la poésie, l’amour ou la vertu, mais leur présence ne suffit pas à identifier le modèle.",
-          "textEN": "### The face\nObserve the transitions between the illuminated cheek, the chin and the shadows.\n\nVolume emerges gradually. Not every contour is defined by a sharp line.\n\n### Materials\nCompare the softness of the skin, the thickness of the fur and the surface of the leaves.\n\nThe painting distinguishes these materials through variations in colour, light and texture.\n\n### The gesture\nThe young woman holds her garment partly open. This gesture draws our gaze while leaving its meaning uncertain.\n\n### The laurel\nThe leaves surrounding her face help explain the traditional title Laura.\n\nThey may evoke poetry, love or virtue, but their presence is not enough to identify the sitter."
+          "title": "Lumière et ombre",
+          "titleEN": "Light and shadow",
+          "text": "Observez ce repère dans la reproduction complète.",
+          "textEN": "Observe this feature in the complete reproduction.",
+          "shapes": [
+            {
+              "type": "rect",
+              "x1": 28,
+              "y1": 32,
+              "x2": 49,
+              "y2": 49,
+              "color": "#B3A07B",
+              "width": 1,
+              "opacity": 1
+            }
+          ]
         },
         {
-          "title": "À comprendre",
-          "titleEN": "Understanding",
-          "text": "Giorgione ne construit pas seulement une ressemblance physique. Il crée une présence.\n\nLes transitions lumineuses, le fond sombre et l’attitude de la jeune femme donnent au portrait une dimension intime.\n\nPlusieurs interprétations ont été proposées, notamment autour de l’amour, du mariage et de la poésie.\n\nAucune ne doit être présentée comme définitive.\n\nUne inscription au revers mentionne Giorgione et l’année 1506. Cette œuvre constitue donc un repère précieux pour comprendre sa carrière.",
-          "textEN": "Giorgione does more than construct a physical likeness. He creates a presence.\n\nThe transitions of light, the dark background and the young woman’s attitude give the portrait an intimate dimension.\n\nSeveral interpretations have been proposed, particularly concerning love, marriage and poetry.\n\nNone should be presented as definitive.\n\nAn inscription on the reverse mentions Giorgione and the year 1506. This work therefore provides a valuable reference point for understanding his career."
+          "title": "Fourrure et carnation",
+          "titleEN": "Fur and flesh",
+          "text": "Observez ce repère dans la reproduction complète.",
+          "textEN": "Observe this feature in the complete reproduction.",
+          "shapes": [
+            {
+              "type": "rect",
+              "x1": 39,
+              "y1": 54,
+              "x2": 78,
+              "y2": 92,
+              "color": "#B3A07B",
+              "width": 1,
+              "opacity": 1
+            }
+          ]
+        },
+        {
+          "title": "Laurier",
+          "titleEN": "Laurel",
+          "text": "Observez ce repère dans la reproduction complète.",
+          "textEN": "Observe this feature in the complete reproduction.",
+          "shapes": [
+            {
+              "type": "rect",
+              "x1": 53,
+              "y1": 5,
+              "x2": 96,
+              "y2": 41,
+              "color": "#B3A07B",
+              "width": 1,
+              "opacity": 1
+            }
+          ]
         }
       ]
     },
     {
       "id": "oeuvre-tempete",
-      "type": "libre",
+      "type": "oeuvre",
       "workId": "tempete",
       "title": "La Tempête — Quand le paysage prend la parole",
       "titleEN": "The Tempest — When the landscape speaks",
       "layout": "stacked",
-      "blocks": [
+      "look": "Un éclair traverse le ciel.\n\nUne femme allaite son enfant. Un homme se tient à quelques pas d’elle.\n\nEntre eux, une rivière, des arbres, des ruines et une ville.\n\nQue se passe-t-il exactement ?\n\nDepuis des siècles, plusieurs interprétations sont proposées, sans qu’aucune ne fasse l’unanimité.\n\nPourtant, le tableau nous touche avant même que nous ayons compris son histoire.\n\n### Le ciel\nUn éclair traverse les nuages.\n\nCette lumière soudaine donne à la scène une tension qui contraste avec l’immobilité des personnages.\n\nL’orage n’est pas seulement représenté : il transforme l’atmosphère du tableau.\n\n### L’homme\nÀ gauche, un homme se tient debout, appuyé sur un bâton.\n\nSon attitude paraît calme. Il ne semble pas engagé dans une action précise.\n\nSon identité demeure incertaine.\n\n### Les colonnes brisées\nDerrière lui apparaissent des fragments de colonnes.\n\nCes éléments introduisent la présence de ruines dans un paysage vivant.\n\nIls ont suscité plusieurs interprétations symboliques. Il convient de les observer avant de leur attribuer une signification.\n\n### La femme et l’enfant\nÀ droite, une femme allaite son enfant.\n\nSon regard se tourne vers nous.\n\nCe geste intime contraste avec la menace du ciel. La femme semble établir avec le spectateur une relation que l’homme ne partage pas.\n\n### La rivière et le pont\nLe cours d’eau organise l’espace entre les deux figures.\n\nLe pont conduit ensuite notre regard vers la ville.\n\nGiorgione construit une continuité entre les premiers plans et l’horizon sans placer une action humaine au centre de la composition.\n\n### La ville et la lumière\nLes bâtiments lointains se détachent sous le ciel d’orage.\n\nLes verts, les bruns et les nuances lumineuses relient la végétation, l’eau, les constructions et les personnages.\n\nLe paysage devient une présence qui donne son unité au tableau.",
+      "lookEN": "Lightning cuts across the sky.\n\nA woman nurses her child. A man stands a few steps away from her.\n\nBetween them are a river, trees, ruins and a town.\n\nWhat exactly is happening?\n\nFor centuries, different interpretations have been proposed, with none commanding universal agreement.\n\nYet the painting moves us even before we have understood its story.\n\n### The sky\nLightning cuts through the clouds.\n\nThis sudden light gives the scene a tension that contrasts with the stillness of the figures.\n\nThe storm is not simply depicted: it transforms the painting’s atmosphere.\n\n### The man\nOn the left, a man stands leaning on a staff.\n\nHis attitude seems calm. He does not appear to be engaged in any specific action.\n\nHis identity remains uncertain.\n\n### The broken columns\nFragments of columns appear behind him.\n\nThese elements introduce ruins into a living landscape.\n\nThey have prompted several symbolic interpretations. We should observe them before assigning them a meaning.\n\n### The woman and child\nOn the right, a woman nurses her child.\n\nShe turns her gaze towards us.\n\nThis intimate gesture contrasts with the threatening sky. The woman seems to establish a relationship with the viewer that the man does not share.\n\n### The river and bridge\nThe watercourse organises the space between the two figures.\n\nThe bridge then leads our gaze towards the town.\n\nGiorgione creates continuity between the foreground and the horizon without placing a human action at the centre of the composition.\n\n### The town and the light\nThe distant buildings stand out beneath the stormy sky.\n\nGreens, browns and luminous nuances link the vegetation, water, buildings and figures.\n\nThe landscape becomes a presence that gives the painting its unity.",
+      "understand": "En 1530, Marcantonio Michiel décrit cette peinture dans la collection de Gabriele Vendramin.\n\nSon témoignage identifie les principaux éléments visibles, mais ne fournit pas de récit permettant d’expliquer définitivement la scène.\n\nLes historiens ont proposé des lectures bibliques, mythologiques, allégoriques et historiques.\n\nL’incertitude ne doit pas empêcher l’observation.\n\nL’une des grandes originalités de Giorgione réside dans sa capacité à donner une cohérence à l’image par les relations entre les couleurs, la lumière et la nature.\n\nLe paysage n’est plus seulement le lieu dans lequel se déroule une histoire. Il devient l’un des sujets de la peinture.\n\nUne histoire dont le sens nous échappe en partie, mais une atmosphère que nous pouvons immédiatement éprouver.\n\nAvec La Tempête, Giorgione nous invite à regarder autrement.",
+      "understandEN": "In 1530, Marcantonio Michiel describes this painting in Gabriele Vendramin’s collection.\n\nHis account identifies the principal visible elements, but does not supply a narrative that definitively explains the scene.\n\nHistorians have proposed biblical, mythological, allegorical and historical readings.\n\nUncertainty should not prevent observation.\n\nOne of Giorgione’s great innovations lies in his ability to give the image coherence through the relationships between colours, light and nature.\n\nThe landscape is no longer simply the place where a story unfolds. It becomes one of painting’s subjects.\n\nA story whose meaning partly eludes us, but an atmosphere we can immediately experience.\n\nWith The Tempest, Giorgione invites us to look differently.",
+      "guidedSteps": [
         {
-          "workId": "tempete",
-          "text": "Un éclair traverse le ciel.\n\nUne femme allaite son enfant. Un homme se tient à quelques pas d’elle.\n\nEntre eux, une rivière, des arbres, des ruines et une ville.\n\nQue se passe-t-il exactement ?\n\nDepuis des siècles, plusieurs interprétations sont proposées, sans qu’aucune ne fasse l’unanimité.\n\nPourtant, le tableau nous touche avant même que nous ayons compris son histoire.",
-          "textEN": "Lightning cuts across the sky.\n\nA woman nurses her child. A man stands a few steps away from her.\n\nBetween them are a river, trees, ruins and a town.\n\nWhat exactly is happening?\n\nFor centuries, different interpretations have been proposed, with none commanding universal agreement.\n\nYet the painting moves us even before we have understood its story.",
-          "guidedSteps": [
+          "title": "Le ciel",
+          "titleEN": "The sky",
+          "text": "Un éclair traverse les nuages.\n\nCette lumière soudaine donne à la scène une tension qui contraste avec l’immobilité des personnages.\n\nL’orage n’est pas seulement représenté : il transforme l’atmosphère du tableau.",
+          "textEN": "Lightning cuts through the clouds.\n\nThis sudden light gives the scene a tension that contrasts with the stillness of the figures.\n\nThe storm is not simply depicted: it transforms the painting’s atmosphere.",
+          "shapes": [
             {
-              "title": "Le ciel",
-              "titleEN": "The sky",
-              "text": "Un éclair traverse les nuages.\n\nCette lumière soudaine donne à la scène une tension qui contraste avec l’immobilité des personnages.\n\nL’orage n’est pas seulement représenté : il transforme l’atmosphère du tableau.",
-              "textEN": "Lightning cuts through the clouds.\n\nThis sudden light gives the scene a tension that contrasts with the stillness of the figures.\n\nThe storm is not simply depicted: it transforms the painting’s atmosphere.",
-              "shapes": [
-                {
-                  "type": "rect",
-                  "x1": 38,
-                  "y1": 10,
-                  "x2": 73,
-                  "y2": 30,
-                  "color": "#B3A07B",
-                  "width": 1,
-                  "opacity": 1
-                }
-              ],
-              "stepCrop": {
-                "x": 0.18,
-                "y": 0,
-                "w": 0.68,
-                "h": 0.4,
-                "ratio": 0.8943333333333333,
-                "image": "images/giorgione/tempete.jpg"
-              }
-            },
-            {
-              "title": "L’homme",
-              "titleEN": "The man",
-              "text": "À gauche, un homme se tient debout, appuyé sur un bâton.\n\nSon attitude paraît calme. Il ne semble pas engagé dans une action précise.\n\nSon identité demeure incertaine.",
-              "textEN": "On the left, a man stands leaning on a staff.\n\nHis attitude seems calm. He does not appear to be engaged in any specific action.\n\nHis identity remains uncertain.",
-              "shapes": [
-                {
-                  "type": "rect",
-                  "x1": 1,
-                  "y1": 55,
-                  "x2": 22,
-                  "y2": 97,
-                  "color": "#B3A07B",
-                  "width": 1,
-                  "opacity": 1
-                }
-              ],
-              "stepCrop": {
-                "x": 0.0,
-                "y": 0.48,
-                "w": 0.28,
-                "h": 0.52,
-                "ratio": 0.8943333333333333,
-                "image": "images/giorgione/tempete.jpg"
-              }
-            },
-            {
-              "title": "Les colonnes brisées",
-              "titleEN": "The broken columns",
-              "text": "Derrière lui apparaissent des fragments de colonnes.\n\nCes éléments introduisent la présence de ruines dans un paysage vivant.\n\nIls ont suscité plusieurs interprétations symboliques. Il convient de les observer avant de leur attribuer une signification.",
-              "textEN": "Fragments of columns appear behind him.\n\nThese elements introduce ruins into a living landscape.\n\nThey have prompted several symbolic interpretations. We should observe them before assigning them a meaning.",
-              "shapes": [
-                {
-                  "type": "rect",
-                  "x1": 22,
-                  "y1": 41,
-                  "x2": 38,
-                  "y2": 61,
-                  "color": "#B3A07B",
-                  "width": 1,
-                  "opacity": 1
-                }
-              ],
-              "stepCrop": {
-                "x": 0.18,
-                "y": 0.37,
-                "w": 0.28,
-                "h": 0.26,
-                "ratio": 0.8943333333333333,
-                "image": "images/giorgione/tempete.jpg"
-              }
-            },
-            {
-              "title": "La femme et l’enfant",
-              "titleEN": "The woman and child",
-              "text": "À droite, une femme allaite son enfant.\n\nSon regard se tourne vers nous.\n\nCe geste intime contraste avec la menace du ciel. La femme semble établir avec le spectateur une relation que l’homme ne partage pas.",
-              "textEN": "On the right, a woman nurses her child.\n\nShe turns her gaze towards us.\n\nThis intimate gesture contrasts with the threatening sky. The woman seems to establish a relationship with the viewer that the man does not share.",
-              "shapes": [
-                {
-                  "type": "rect",
-                  "x1": 59,
-                  "y1": 52,
-                  "x2": 96,
-                  "y2": 81,
-                  "color": "#B3A07B",
-                  "width": 1,
-                  "opacity": 1
-                }
-              ],
-              "stepCrop": {
-                "x": 0.58,
-                "y": 0.5,
-                "w": 0.4,
-                "h": 0.34,
-                "ratio": 0.8943333333333333,
-                "image": "images/giorgione/tempete.jpg"
-              }
-            },
-            {
-              "title": "La rivière et le pont",
-              "titleEN": "The river and bridge",
-              "text": "Le cours d’eau organise l’espace entre les deux figures.\n\nLe pont conduit ensuite notre regard vers la ville.\n\nGiorgione construit une continuité entre les premiers plans et l’horizon sans placer une action humaine au centre de la composition.",
-              "textEN": "The watercourse organises the space between the two figures.\n\nThe bridge then leads our gaze towards the town.\n\nGiorgione creates continuity between the foreground and the horizon without placing a human action at the centre of the composition.",
-              "shapes": [
-                {
-                  "type": "rect",
-                  "x1": 31,
-                  "y1": 42,
-                  "x2": 70,
-                  "y2": 78,
-                  "color": "#B3A07B",
-                  "width": 1,
-                  "opacity": 1
-                }
-              ],
-              "stepCrop": {
-                "x": 0.28,
-                "y": 0.39,
-                "w": 0.45,
-                "h": 0.43,
-                "ratio": 0.8943333333333333,
-                "image": "images/giorgione/tempete.jpg"
-              }
-            },
-            {
-              "title": "La ville et la lumière",
-              "titleEN": "The town and the light",
-              "text": "Les bâtiments lointains se détachent sous le ciel d’orage.\n\nLes verts, les bruns et les nuances lumineuses relient la végétation, l’eau, les constructions et les personnages.\n\nLe paysage devient une présence qui donne son unité au tableau.",
-              "textEN": "The distant buildings stand out beneath the stormy sky.\n\nGreens, browns and luminous nuances link the vegetation, water, buildings and figures.\n\nThe landscape becomes a presence that gives the painting its unity.",
-              "shapes": [
-                {
-                  "type": "rect",
-                  "x1": 30,
-                  "y1": 24,
-                  "x2": 80,
-                  "y2": 48,
-                  "color": "#B3A07B",
-                  "width": 1,
-                  "opacity": 1
-                }
-              ],
-              "stepCrop": {
-                "x": 0.23,
-                "y": 0.18,
-                "w": 0.6,
-                "h": 0.4,
-                "ratio": 0.8943333333333333,
-                "image": "images/giorgione/tempete.jpg"
-              }
+              "type": "rect",
+              "x1": 38,
+              "y1": 10,
+              "x2": 73,
+              "y2": 30,
+              "color": "#B3A07B",
+              "width": 1,
+              "opacity": 1
             }
           ],
-          "traceImagePath": "images/giorgione/tempete.jpg"
+          "stepCrop": {
+            "x": 0.18,
+            "y": 0,
+            "w": 0.68,
+            "h": 0.4,
+            "ratio": 0.8943333333333333,
+            "image": "images/giorgione/tempete.jpg"
+          }
         },
         {
-          "title": "À regarder",
-          "titleEN": "Look closely",
-          "text": "### Le ciel\nUn éclair traverse les nuages.\n\nCette lumière soudaine donne à la scène une tension qui contraste avec l’immobilité des personnages.\n\nL’orage n’est pas seulement représenté : il transforme l’atmosphère du tableau.\n\n### L’homme\nÀ gauche, un homme se tient debout, appuyé sur un bâton.\n\nSon attitude paraît calme. Il ne semble pas engagé dans une action précise.\n\nSon identité demeure incertaine.\n\n### Les colonnes brisées\nDerrière lui apparaissent des fragments de colonnes.\n\nCes éléments introduisent la présence de ruines dans un paysage vivant.\n\nIls ont suscité plusieurs interprétations symboliques. Il convient de les observer avant de leur attribuer une signification.\n\n### La femme et l’enfant\nÀ droite, une femme allaite son enfant.\n\nSon regard se tourne vers nous.\n\nCe geste intime contraste avec la menace du ciel. La femme semble établir avec le spectateur une relation que l’homme ne partage pas.\n\n### La rivière et le pont\nLe cours d’eau organise l’espace entre les deux figures.\n\nLe pont conduit ensuite notre regard vers la ville.\n\nGiorgione construit une continuité entre les premiers plans et l’horizon sans placer une action humaine au centre de la composition.\n\n### La ville et la lumière\nLes bâtiments lointains se détachent sous le ciel d’orage.\n\nLes verts, les bruns et les nuances lumineuses relient la végétation, l’eau, les constructions et les personnages.\n\nLe paysage devient une présence qui donne son unité au tableau.",
-          "textEN": "### The sky\nLightning cuts through the clouds.\n\nThis sudden light gives the scene a tension that contrasts with the stillness of the figures.\n\nThe storm is not simply depicted: it transforms the painting’s atmosphere.\n\n### The man\nOn the left, a man stands leaning on a staff.\n\nHis attitude seems calm. He does not appear to be engaged in any specific action.\n\nHis identity remains uncertain.\n\n### The broken columns\nFragments of columns appear behind him.\n\nThese elements introduce ruins into a living landscape.\n\nThey have prompted several symbolic interpretations. We should observe them before assigning them a meaning.\n\n### The woman and child\nOn the right, a woman nurses her child.\n\nShe turns her gaze towards us.\n\nThis intimate gesture contrasts with the threatening sky. The woman seems to establish a relationship with the viewer that the man does not share.\n\n### The river and bridge\nThe watercourse organises the space between the two figures.\n\nThe bridge then leads our gaze towards the town.\n\nGiorgione creates continuity between the foreground and the horizon without placing a human action at the centre of the composition.\n\n### The town and the light\nThe distant buildings stand out beneath the stormy sky.\n\nGreens, browns and luminous nuances link the vegetation, water, buildings and figures.\n\nThe landscape becomes a presence that gives the painting its unity."
+          "title": "L’homme",
+          "titleEN": "The man",
+          "text": "À gauche, un homme se tient debout, appuyé sur un bâton.\n\nSon attitude paraît calme. Il ne semble pas engagé dans une action précise.\n\nSon identité demeure incertaine.",
+          "textEN": "On the left, a man stands leaning on a staff.\n\nHis attitude seems calm. He does not appear to be engaged in any specific action.\n\nHis identity remains uncertain.",
+          "shapes": [
+            {
+              "type": "rect",
+              "x1": 1,
+              "y1": 55,
+              "x2": 22,
+              "y2": 97,
+              "color": "#B3A07B",
+              "width": 1,
+              "opacity": 1
+            }
+          ],
+          "stepCrop": {
+            "x": 0,
+            "y": 0.48,
+            "w": 0.28,
+            "h": 0.52,
+            "ratio": 0.8943333333333333,
+            "image": "images/giorgione/tempete.jpg"
+          }
         },
         {
-          "title": "À comprendre",
-          "titleEN": "Understanding",
-          "text": "En 1530, Marcantonio Michiel décrit cette peinture dans la collection de Gabriele Vendramin.\n\nSon témoignage identifie les principaux éléments visibles, mais ne fournit pas de récit permettant d’expliquer définitivement la scène.\n\nLes historiens ont proposé des lectures bibliques, mythologiques, allégoriques et historiques.\n\nL’incertitude ne doit pas empêcher l’observation.\n\nL’une des grandes originalités de Giorgione réside dans sa capacité à donner une cohérence à l’image par les relations entre les couleurs, la lumière et la nature.\n\nLe paysage n’est plus seulement le lieu dans lequel se déroule une histoire. Il devient l’un des sujets de la peinture.\n\nUne histoire dont le sens nous échappe en partie, mais une atmosphère que nous pouvons immédiatement éprouver.\n\nAvec La Tempête, Giorgione nous invite à regarder autrement.",
-          "textEN": "In 1530, Marcantonio Michiel describes this painting in Gabriele Vendramin’s collection.\n\nHis account identifies the principal visible elements, but does not supply a narrative that definitively explains the scene.\n\nHistorians have proposed biblical, mythological, allegorical and historical readings.\n\nUncertainty should not prevent observation.\n\nOne of Giorgione’s great innovations lies in his ability to give the image coherence through the relationships between colours, light and nature.\n\nThe landscape is no longer simply the place where a story unfolds. It becomes one of painting’s subjects.\n\nA story whose meaning partly eludes us, but an atmosphere we can immediately experience.\n\nWith The Tempest, Giorgione invites us to look differently."
+          "title": "Les colonnes brisées",
+          "titleEN": "The broken columns",
+          "text": "Derrière lui apparaissent des fragments de colonnes.\n\nCes éléments introduisent la présence de ruines dans un paysage vivant.\n\nIls ont suscité plusieurs interprétations symboliques. Il convient de les observer avant de leur attribuer une signification.",
+          "textEN": "Fragments of columns appear behind him.\n\nThese elements introduce ruins into a living landscape.\n\nThey have prompted several symbolic interpretations. We should observe them before assigning them a meaning.",
+          "shapes": [
+            {
+              "type": "rect",
+              "x1": 22,
+              "y1": 41,
+              "x2": 38,
+              "y2": 61,
+              "color": "#B3A07B",
+              "width": 1,
+              "opacity": 1
+            }
+          ],
+          "stepCrop": {
+            "x": 0.18,
+            "y": 0.37,
+            "w": 0.28,
+            "h": 0.26,
+            "ratio": 0.8943333333333333,
+            "image": "images/giorgione/tempete.jpg"
+          }
+        },
+        {
+          "title": "La femme et l’enfant",
+          "titleEN": "The woman and child",
+          "text": "À droite, une femme allaite son enfant.\n\nSon regard se tourne vers nous.\n\nCe geste intime contraste avec la menace du ciel. La femme semble établir avec le spectateur une relation que l’homme ne partage pas.",
+          "textEN": "On the right, a woman nurses her child.\n\nShe turns her gaze towards us.\n\nThis intimate gesture contrasts with the threatening sky. The woman seems to establish a relationship with the viewer that the man does not share.",
+          "shapes": [
+            {
+              "type": "rect",
+              "x1": 59,
+              "y1": 52,
+              "x2": 96,
+              "y2": 81,
+              "color": "#B3A07B",
+              "width": 1,
+              "opacity": 1
+            }
+          ],
+          "stepCrop": {
+            "x": 0.58,
+            "y": 0.5,
+            "w": 0.4,
+            "h": 0.34,
+            "ratio": 0.8943333333333333,
+            "image": "images/giorgione/tempete.jpg"
+          }
+        },
+        {
+          "title": "La rivière et le pont",
+          "titleEN": "The river and bridge",
+          "text": "Le cours d’eau organise l’espace entre les deux figures.\n\nLe pont conduit ensuite notre regard vers la ville.\n\nGiorgione construit une continuité entre les premiers plans et l’horizon sans placer une action humaine au centre de la composition.",
+          "textEN": "The watercourse organises the space between the two figures.\n\nThe bridge then leads our gaze towards the town.\n\nGiorgione creates continuity between the foreground and the horizon without placing a human action at the centre of the composition.",
+          "shapes": [
+            {
+              "type": "rect",
+              "x1": 31,
+              "y1": 42,
+              "x2": 70,
+              "y2": 78,
+              "color": "#B3A07B",
+              "width": 1,
+              "opacity": 1
+            }
+          ],
+          "stepCrop": {
+            "x": 0.28,
+            "y": 0.39,
+            "w": 0.45,
+            "h": 0.43,
+            "ratio": 0.8943333333333333,
+            "image": "images/giorgione/tempete.jpg"
+          }
+        },
+        {
+          "title": "La ville et la lumière",
+          "titleEN": "The town and the light",
+          "text": "Les bâtiments lointains se détachent sous le ciel d’orage.\n\nLes verts, les bruns et les nuances lumineuses relient la végétation, l’eau, les constructions et les personnages.\n\nLe paysage devient une présence qui donne son unité au tableau.",
+          "textEN": "The distant buildings stand out beneath the stormy sky.\n\nGreens, browns and luminous nuances link the vegetation, water, buildings and figures.\n\nThe landscape becomes a presence that gives the painting its unity.",
+          "shapes": [
+            {
+              "type": "rect",
+              "x1": 30,
+              "y1": 24,
+              "x2": 80,
+              "y2": 48,
+              "color": "#B3A07B",
+              "width": 1,
+              "opacity": 1
+            }
+          ],
+          "stepCrop": {
+            "x": 0.23,
+            "y": 0.18,
+            "w": 0.6,
+            "h": 0.4,
+            "ratio": 0.8943333333333333,
+            "image": "images/giorgione/tempete.jpg"
+          }
         }
       ]
     },
     {
       "id": "oeuvre-philosophes",
-      "type": "libre",
+      "type": "oeuvre",
       "workId": "philosophes",
       "title": "Les Trois Philosophes — Regarder, observer, méditer",
       "titleEN": "The Three Philosophers — Look, observe, meditate",
-      "layout": "stacked",
-      "blocks": [
+      "layout": "masaccio-two-columns",
+      "look": "Trois hommes se tiennent devant une paroi rocheuse.\n\nLe plus jeune est assis. Les deux autres sont debout.\n\nLeurs attitudes et leurs instruments évoquent différentes manières d’interroger le monde.\n\n### Le jeune homme\nIl tient des instruments de mesure et regarde vers la paroi rocheuse.\n\nSon attitude suggère une observation attentive de la nature.\n\n### L’homme au turban\nIl se tient entre les deux autres personnages.\n\nSa position intermédiaire contribue à relier les figures, sans permettre de déterminer avec certitude son identité.\n\n### Le personnage âgé\nIl tient un document couvert de signes et un instrument.\n\nCes éléments évoquent les savoirs mathématiques et astronomiques.\n\n### La roche et l’horizon\nÀ gauche, la roche forme une masse sombre.\n\nPlus loin, la lumière ouvre le paysage.\n\nCe contraste conduit notre regard de l’espace proche vers le monde extérieur.",
+      "lookEN": "Three men are gathered before a rock face.\n\nThe youngest is seated. The other two stand.\n\nTheir attitudes and instruments evoke different ways of questioning the world.\n\n### The young man\nHe holds measuring instruments and looks towards the rock face.\n\nHis attitude suggests close observation of nature.\n\n### The man in a turban\nHe stands between the other two figures.\n\nHis intermediate position helps connect the figures, without allowing us to establish his identity with certainty.\n\n### The older figure\nHe holds a document covered in signs and an instrument.\n\nThese elements evoke mathematical and astronomical knowledge.\n\n### The rock and the horizon\nOn the left, the rock forms a dark mass.\n\nFurther away, light opens up the landscape.\n\nThis contrast leads our gaze from the immediate foreground towards the outside world.",
+      "understand": "Qui sont ces trois hommes ?\n\nDes philosophes antiques, des astronomes, les représentants de différentes traditions intellectuelles ou les trois Mages ?\n\nLes interprétations restent multiples.\n\nAu-delà de leur identification, Giorgione représente des figures engagées dans une relation intellectuelle avec la nature.\n\nObserver, mesurer, réfléchir : autant de gestes qui témoignent de la curiosité de la Renaissance pour le monde.\n\nLa peinture devient elle-même une invitation à penser.\n\nSelon le témoignage de Marcantonio Michiel, Sebastiano del Piombo aurait participé à l’achèvement de l’œuvre.",
+      "understandEN": "Who are these three men?\n\nAncient philosophers, astronomers, representatives of different intellectual traditions, or the Three Magi?\n\nInterpretations remain numerous.\n\nBeyond their identification, Giorgione depicts figures engaged in an intellectual relationship with nature.\n\nObserving, measuring, reflecting: these gestures testify to the Renaissance’s curiosity about the world.\n\nPainting itself becomes an invitation to think.\n\nAccording to Marcantonio Michiel’s account, Sebastiano del Piombo may have helped complete the work.",
+      "guidedSteps": [
         {
-          "workId": "philosophes",
-          "text": "Trois hommes se tiennent devant une paroi rocheuse.\n\nLe plus jeune est assis. Les deux autres sont debout.\n\nLeurs attitudes et leurs instruments évoquent différentes manières d’interroger le monde.",
-          "textEN": "Three men are gathered before a rock face.\n\nThe youngest is seated. The other two stand.\n\nTheir attitudes and instruments evoke different ways of questioning the world.",
-          "guidedSteps": [
+          "title": "Instruments du jeune homme",
+          "titleEN": "The young man’s instruments",
+          "text": "Observez ce repère dans la reproduction complète.",
+          "textEN": "Observe this feature in the complete reproduction.",
+          "shapes": [
             {
-              "title": "Instruments du jeune homme",
-              "titleEN": "The young man’s instruments",
-              "text": "Observez ce repère dans la reproduction complète.",
-              "textEN": "Observe this feature in the complete reproduction.",
-              "shapes": [
-                {
-                  "type": "rect",
-                  "x1": 45,
-                  "y1": 60,
-                  "x2": 58,
-                  "y2": 73,
-                  "color": "#B3A07B",
-                  "width": 1,
-                  "opacity": 1
-                }
-              ]
-            },
-            {
-              "title": "Document du personnage âgé",
-              "titleEN": "The older man’s document",
-              "text": "Observez ce repère dans la reproduction complète.",
-              "textEN": "Observe this feature in the complete reproduction.",
-              "shapes": [
-                {
-                  "type": "rect",
-                  "x1": 83,
-                  "y1": 39,
-                  "x2": 99,
-                  "y2": 60,
-                  "color": "#B3A07B",
-                  "width": 1,
-                  "opacity": 1
-                }
-              ]
-            },
-            {
-              "title": "Trois figures",
-              "titleEN": "Three figures",
-              "text": "Observez ce repère dans la reproduction complète.",
-              "textEN": "Observe this feature in the complete reproduction.",
-              "shapes": [
-                {
-                  "type": "rect",
-                  "x1": 42,
-                  "y1": 22,
-                  "x2": 99,
-                  "y2": 96,
-                  "color": "#B3A07B",
-                  "width": 1,
-                  "opacity": 1
-                }
-              ]
-            },
-            {
-              "title": "Roche et horizon",
-              "titleEN": "Rock and horizon",
-              "text": "Observez ce repère dans la reproduction complète.",
-              "textEN": "Observe this feature in the complete reproduction.",
-              "shapes": [
-                {
-                  "type": "rect",
-                  "x1": 2,
-                  "y1": 1,
-                  "x2": 65,
-                  "y2": 58,
-                  "color": "#B3A07B",
-                  "width": 1,
-                  "opacity": 1
-                }
-              ]
+              "type": "rect",
+              "x1": 45,
+              "y1": 60,
+              "x2": 58,
+              "y2": 73,
+              "color": "#B3A07B",
+              "width": 1,
+              "opacity": 1
             }
-          ],
-          "traceImagePath": "images/giorgione/philosophes.jpg"
+          ]
         },
         {
-          "title": "À regarder",
-          "titleEN": "Look closely",
-          "text": "### Le jeune homme\nIl tient des instruments de mesure et regarde vers la paroi rocheuse.\n\nSon attitude suggère une observation attentive de la nature.\n\n### L’homme au turban\nIl se tient entre les deux autres personnages.\n\nSa position intermédiaire contribue à relier les figures, sans permettre de déterminer avec certitude son identité.\n\n### Le personnage âgé\nIl tient un document couvert de signes et un instrument.\n\nCes éléments évoquent les savoirs mathématiques et astronomiques.\n\n### La roche et l’horizon\nÀ gauche, la roche forme une masse sombre.\n\nPlus loin, la lumière ouvre le paysage.\n\nCe contraste conduit notre regard de l’espace proche vers le monde extérieur.",
-          "textEN": "### The young man\nHe holds measuring instruments and looks towards the rock face.\n\nHis attitude suggests close observation of nature.\n\n### The man in a turban\nHe stands between the other two figures.\n\nHis intermediate position helps connect the figures, without allowing us to establish his identity with certainty.\n\n### The older figure\nHe holds a document covered in signs and an instrument.\n\nThese elements evoke mathematical and astronomical knowledge.\n\n### The rock and the horizon\nOn the left, the rock forms a dark mass.\n\nFurther away, light opens up the landscape.\n\nThis contrast leads our gaze from the immediate foreground towards the outside world."
+          "title": "Document du personnage âgé",
+          "titleEN": "The older man’s document",
+          "text": "Observez ce repère dans la reproduction complète.",
+          "textEN": "Observe this feature in the complete reproduction.",
+          "shapes": [
+            {
+              "type": "rect",
+              "x1": 83,
+              "y1": 39,
+              "x2": 99,
+              "y2": 60,
+              "color": "#B3A07B",
+              "width": 1,
+              "opacity": 1
+            }
+          ]
         },
         {
-          "title": "À comprendre",
-          "titleEN": "Understanding",
-          "text": "Qui sont ces trois hommes ?\n\nDes philosophes antiques, des astronomes, les représentants de différentes traditions intellectuelles ou les trois Mages ?\n\nLes interprétations restent multiples.\n\nAu-delà de leur identification, Giorgione représente des figures engagées dans une relation intellectuelle avec la nature.\n\nObserver, mesurer, réfléchir : autant de gestes qui témoignent de la curiosité de la Renaissance pour le monde.\n\nLa peinture devient elle-même une invitation à penser.\n\nSelon le témoignage de Marcantonio Michiel, Sebastiano del Piombo aurait participé à l’achèvement de l’œuvre.",
-          "textEN": "Who are these three men?\n\nAncient philosophers, astronomers, representatives of different intellectual traditions, or the Three Magi?\n\nInterpretations remain numerous.\n\nBeyond their identification, Giorgione depicts figures engaged in an intellectual relationship with nature.\n\nObserving, measuring, reflecting: these gestures testify to the Renaissance’s curiosity about the world.\n\nPainting itself becomes an invitation to think.\n\nAccording to Marcantonio Michiel’s account, Sebastiano del Piombo may have helped complete the work."
+          "title": "Trois figures",
+          "titleEN": "Three figures",
+          "text": "Observez ce repère dans la reproduction complète.",
+          "textEN": "Observe this feature in the complete reproduction.",
+          "shapes": [
+            {
+              "type": "rect",
+              "x1": 42,
+              "y1": 22,
+              "x2": 99,
+              "y2": 96,
+              "color": "#B3A07B",
+              "width": 1,
+              "opacity": 1
+            }
+          ]
+        },
+        {
+          "title": "Roche et horizon",
+          "titleEN": "Rock and horizon",
+          "text": "Observez ce repère dans la reproduction complète.",
+          "textEN": "Observe this feature in the complete reproduction.",
+          "shapes": [
+            {
+              "type": "rect",
+              "x1": 2,
+              "y1": 1,
+              "x2": 65,
+              "y2": 58,
+              "color": "#B3A07B",
+              "width": 1,
+              "opacity": 1
+            }
+          ]
         }
       ]
     },
     {
       "id": "oeuvre-vieille",
-      "type": "libre",
+      "type": "oeuvre",
       "workId": "vieille",
       "title": "La Vieille Femme — Ce que le temps fait à la beauté",
       "titleEN": "The Old Woman — What time does to beauty",
-      "layout": "stacked",
-      "blocks": [
+      "layout": "masaccio-two-columns",
+      "look": "Une femme âgée apparaît devant un fond sombre.\n\nSon visage porte les marques du temps. Sa bouche est entrouverte.\n\nElle nous regarde et semble sur le point de nous parler.\n\n### Le visage\nLes rides, les cheveux clairsemés et les irrégularités de la peau ne sont pas dissimulés.\n\nGiorgione représente le vieillissement sans chercher à idéaliser son modèle.\n\n### Le regard\nLa femme ne détourne pas les yeux.\n\nElle établit une relation directe avec nous.\n\n### La main\nSon geste ramène notre attention vers sa poitrine et vers le petit papier qu’elle tient.\n\n### Le message\nDeux mots apparaissent : « Col tempo ».\n\nAvec le temps.",
+      "lookEN": "An elderly woman appears against a dark background.\n\nHer face bears the marks of time. Her mouth is slightly open.\n\nShe looks at us and seems about to speak.\n\n### The face\nWrinkles, thinning hair and irregularities in the skin are not concealed.\n\nGiorgione represents ageing without seeking to idealise his sitter.\n\n### The gaze\nThe woman does not avert her eyes.\n\nShe establishes a direct relationship with us.\n\n### The hand\nHer gesture draws our attention back to her chest and the small piece of paper she holds.\n\n### The message\nTwo words appear: “Col tempo”.\n\nWith time.",
+      "understand": "La Renaissance est souvent associée à la recherche de la beauté idéale.\n\nGiorgione nous confronte ici à une autre réalité : celle d’un corps transformé par les années.\n\nL’inscription donne à cette représentation une dimension universelle.\n\nLe tableau peut être lu comme une méditation sur le vieillissement et la fragilité de la beauté physique.\n\nLa force de cette peinture tient également à la présence humaine du modèle.\n\nCette femme n’est pas seulement une image du temps qui passe. Elle nous regarde et nous invite à reconnaître notre propre condition.",
+      "understandEN": "The Renaissance is often associated with the pursuit of ideal beauty.\n\nHere Giorgione confronts us with another reality: a body transformed by the years.\n\nThe inscription gives this representation a universal dimension.\n\nThe painting can be read as a meditation on ageing and the fragility of physical beauty.\n\nIts power also lies in the sitter’s human presence.\n\nThis woman is more than an image of passing time. She looks at us and invites us to recognise our own condition.",
+      "guidedSteps": [
         {
-          "workId": "vieille",
-          "text": "Une femme âgée apparaît devant un fond sombre.\n\nSon visage porte les marques du temps. Sa bouche est entrouverte.\n\nElle nous regarde et semble sur le point de nous parler.",
-          "textEN": "An elderly woman appears against a dark background.\n\nHer face bears the marks of time. Her mouth is slightly open.\n\nShe looks at us and seems about to speak.",
-          "guidedSteps": [
+          "title": "Regard",
+          "titleEN": "Gaze",
+          "text": "Observez ce repère dans la reproduction complète.",
+          "textEN": "Observe this feature in the complete reproduction.",
+          "shapes": [
             {
-              "title": "Regard",
-              "titleEN": "Gaze",
-              "text": "Observez ce repère dans la reproduction complète.",
-              "textEN": "Observe this feature in the complete reproduction.",
-              "shapes": [
-                {
-                  "type": "rect",
-                  "x1": 43,
-                  "y1": 39,
-                  "x2": 52,
-                  "y2": 44,
-                  "color": "#B3A07B",
-                  "width": 1,
-                  "opacity": 1
-                }
-              ]
-            },
-            {
-              "title": "Marques du vieillissement",
-              "titleEN": "Signs of ageing",
-              "text": "Observez ce repère dans la reproduction complète.",
-              "textEN": "Observe this feature in the complete reproduction.",
-              "shapes": [
-                {
-                  "type": "rect",
-                  "x1": 41,
-                  "y1": 35,
-                  "x2": 57,
-                  "y2": 51,
-                  "color": "#B3A07B",
-                  "width": 1,
-                  "opacity": 1
-                }
-              ]
-            },
-            {
-              "title": "Geste de la main",
-              "titleEN": "Hand gesture",
-              "text": "Observez ce repère dans la reproduction complète.",
-              "textEN": "Observe this feature in the complete reproduction.",
-              "shapes": [
-                {
-                  "type": "rect",
-                  "x1": 39,
-                  "y1": 59,
-                  "x2": 61,
-                  "y2": 75,
-                  "color": "#B3A07B",
-                  "width": 1,
-                  "opacity": 1
-                }
-              ]
-            },
-            {
-              "title": "Col tempo",
-              "titleEN": "Col tempo",
-              "text": "Observez ce repère dans la reproduction complète.",
-              "textEN": "Observe this feature in the complete reproduction.",
-              "shapes": [
-                {
-                  "type": "rect",
-                  "x1": 31,
-                  "y1": 62,
-                  "x2": 43,
-                  "y2": 69,
-                  "color": "#B3A07B",
-                  "width": 1,
-                  "opacity": 1
-                }
-              ]
+              "type": "rect",
+              "x1": 43,
+              "y1": 39,
+              "x2": 52,
+              "y2": 44,
+              "color": "#B3A07B",
+              "width": 1,
+              "opacity": 1
             }
-          ],
-          "traceImagePath": "images/giorgione/vieille.jpg"
+          ]
         },
         {
-          "title": "À regarder",
-          "titleEN": "Look closely",
-          "text": "### Le visage\nLes rides, les cheveux clairsemés et les irrégularités de la peau ne sont pas dissimulés.\n\nGiorgione représente le vieillissement sans chercher à idéaliser son modèle.\n\n### Le regard\nLa femme ne détourne pas les yeux.\n\nElle établit une relation directe avec nous.\n\n### La main\nSon geste ramène notre attention vers sa poitrine et vers le petit papier qu’elle tient.\n\n### Le message\nDeux mots apparaissent : « Col tempo ».\n\nAvec le temps.",
-          "textEN": "### The face\nWrinkles, thinning hair and irregularities in the skin are not concealed.\n\nGiorgione represents ageing without seeking to idealise his sitter.\n\n### The gaze\nThe woman does not avert her eyes.\n\nShe establishes a direct relationship with us.\n\n### The hand\nHer gesture draws our attention back to her chest and the small piece of paper she holds.\n\n### The message\nTwo words appear: “Col tempo”.\n\nWith time."
+          "title": "Marques du vieillissement",
+          "titleEN": "Signs of ageing",
+          "text": "Observez ce repère dans la reproduction complète.",
+          "textEN": "Observe this feature in the complete reproduction.",
+          "shapes": [
+            {
+              "type": "rect",
+              "x1": 41,
+              "y1": 35,
+              "x2": 57,
+              "y2": 51,
+              "color": "#B3A07B",
+              "width": 1,
+              "opacity": 1
+            }
+          ]
         },
         {
-          "title": "À comprendre",
-          "titleEN": "Understanding",
-          "text": "La Renaissance est souvent associée à la recherche de la beauté idéale.\n\nGiorgione nous confronte ici à une autre réalité : celle d’un corps transformé par les années.\n\nL’inscription donne à cette représentation une dimension universelle.\n\nLe tableau peut être lu comme une méditation sur le vieillissement et la fragilité de la beauté physique.\n\nLa force de cette peinture tient également à la présence humaine du modèle.\n\nCette femme n’est pas seulement une image du temps qui passe. Elle nous regarde et nous invite à reconnaître notre propre condition.",
-          "textEN": "The Renaissance is often associated with the pursuit of ideal beauty.\n\nHere Giorgione confronts us with another reality: a body transformed by the years.\n\nThe inscription gives this representation a universal dimension.\n\nThe painting can be read as a meditation on ageing and the fragility of physical beauty.\n\nIts power also lies in the sitter’s human presence.\n\nThis woman is more than an image of passing time. She looks at us and invites us to recognise our own condition."
+          "title": "Geste de la main",
+          "titleEN": "Hand gesture",
+          "text": "Observez ce repère dans la reproduction complète.",
+          "textEN": "Observe this feature in the complete reproduction.",
+          "shapes": [
+            {
+              "type": "rect",
+              "x1": 39,
+              "y1": 59,
+              "x2": 61,
+              "y2": 75,
+              "color": "#B3A07B",
+              "width": 1,
+              "opacity": 1
+            }
+          ]
+        },
+        {
+          "title": "Col tempo",
+          "titleEN": "Col tempo",
+          "text": "Observez ce repère dans la reproduction complète.",
+          "textEN": "Observe this feature in the complete reproduction.",
+          "shapes": [
+            {
+              "type": "rect",
+              "x1": 31,
+              "y1": 62,
+              "x2": 43,
+              "y2": 69,
+              "color": "#B3A07B",
+              "width": 1,
+              "opacity": 1
+            }
+          ]
         }
       ]
     },
     {
       "id": "oeuvre-venus",
-      "type": "libre",
+      "type": "oeuvre",
       "workId": "venus",
       "title": "La Vénus endormie — Le corps devient paysage",
       "titleEN": "Sleeping Venus — The body becomes landscape",
-      "layout": "stacked",
-      "blocks": [
+      "layout": "masaccio-two-columns",
+      "look": "Une femme nue repose au milieu de la nature.\n\nSes yeux sont fermés. Son corps s’étend horizontalement devant un paysage de collines.\n\nRien ne semble troubler son sommeil.\n\n### La posture\nSuivez les lignes du corps, depuis la tête jusqu’aux jambes.\n\nLa figure occupe presque toute la largeur du premier plan.\n\n### Les collines\nObservez maintenant les ondulations du paysage.\n\nCertaines courbes semblent répondre à celles du corps féminin.\n\n### Les matières\nLes étoffes, la peau, la végétation et la terre se distinguent par leurs couleurs et leurs textures.\n\nCes différences participent à l’harmonie de l’ensemble.\n\n### Les yeux fermés\nVénus ne nous regarde pas.\n\nElle semble étrangère à notre présence.",
+      "lookEN": "A nude woman rests in nature.\n\nHer eyes are closed. Her body stretches horizontally before a landscape of hills.\n\nNothing seems to disturb her sleep.\n\n### The pose\nFollow the lines of the body, from the head to the legs.\n\nThe figure occupies almost the entire width of the foreground.\n\n### The hills\nNow observe the undulations of the landscape.\n\nSome curves seem to echo those of the female body.\n\n### Materials\nFabrics, skin, vegetation and earth are distinguished by their colours and textures.\n\nThese differences contribute to the harmony of the whole.\n\n### Closed eyes\nVenus does not look at us.\n\nShe seems unaware of our presence.",
+      "understand": "Giorgione associe le nu féminin à un paysage dans lequel les formes humaines et naturelles se répondent.\n\nLa figure ne paraît pas simplement placée devant la nature. Elle participe à son rythme.\n\nCette composition constitue un jalon majeur de l’histoire du nu vénitien.\n\nElle ouvre notamment la voie à des représentations que Titien développera par la suite.\n\nSelon un témoignage ancien, Titien est intervenu dans l’achèvement de l’œuvre.",
+      "understandEN": "Giorgione brings the female nude together with a landscape in which human and natural forms echo one another.\n\nThe figure does not seem merely placed before nature. She shares its rhythm.\n\nThis composition marks a major milestone in the history of the Venetian nude.\n\nIt notably paves the way for representations that Titian will later develop.\n\nAccording to an early account, Titian helped complete the work.",
+      "guidedSteps": [
         {
-          "workId": "venus",
-          "text": "Une femme nue repose au milieu de la nature.\n\nSes yeux sont fermés. Son corps s’étend horizontalement devant un paysage de collines.\n\nRien ne semble troubler son sommeil.",
-          "textEN": "A nude woman rests in nature.\n\nHer eyes are closed. Her body stretches horizontally before a landscape of hills.\n\nNothing seems to disturb her sleep.",
-          "guidedSteps": [
+          "title": "Horizontalité du corps",
+          "titleEN": "The body’s horizontal axis",
+          "text": "Observez ce repère dans la reproduction complète.",
+          "textEN": "Observe this feature in the complete reproduction.",
+          "shapes": [
             {
-              "title": "Horizontalité du corps",
-              "titleEN": "The body’s horizontal axis",
-              "text": "Observez ce repère dans la reproduction complète.",
-              "textEN": "Observe this feature in the complete reproduction.",
-              "shapes": [
-                {
-                  "type": "rect",
-                  "x1": 7,
-                  "y1": 32,
-                  "x2": 99,
-                  "y2": 89,
-                  "color": "#B3A07B",
-                  "width": 1,
-                  "opacity": 1
-                }
-              ]
-            },
-            {
-              "title": "Collines",
-              "titleEN": "Hills",
-              "text": "Observez ce repère dans la reproduction complète.",
-              "textEN": "Observe this feature in the complete reproduction.",
-              "shapes": [
-                {
-                  "type": "rect",
-                  "x1": 25,
-                  "y1": 3,
-                  "x2": 95,
-                  "y2": 36,
-                  "color": "#B3A07B",
-                  "width": 1,
-                  "opacity": 1
-                }
-              ]
-            },
-            {
-              "title": "Figure et paysage",
-              "titleEN": "Figure and landscape",
-              "text": "Observez ce repère dans la reproduction complète.",
-              "textEN": "Observe this feature in the complete reproduction.",
-              "shapes": [
-                {
-                  "type": "rect",
-                  "x1": 4,
-                  "y1": 17,
-                  "x2": 99,
-                  "y2": 91,
-                  "color": "#B3A07B",
-                  "width": 1,
-                  "opacity": 1
-                }
-              ]
+              "type": "rect",
+              "x1": 7,
+              "y1": 32,
+              "x2": 99,
+              "y2": 89,
+              "color": "#B3A07B",
+              "width": 1,
+              "opacity": 1
             }
-          ],
-          "traceImagePath": "images/giorgione/venus.jpg"
+          ]
         },
         {
-          "title": "À regarder",
-          "titleEN": "Look closely",
-          "text": "### La posture\nSuivez les lignes du corps, depuis la tête jusqu’aux jambes.\n\nLa figure occupe presque toute la largeur du premier plan.\n\n### Les collines\nObservez maintenant les ondulations du paysage.\n\nCertaines courbes semblent répondre à celles du corps féminin.\n\n### Les matières\nLes étoffes, la peau, la végétation et la terre se distinguent par leurs couleurs et leurs textures.\n\nCes différences participent à l’harmonie de l’ensemble.\n\n### Les yeux fermés\nVénus ne nous regarde pas.\n\nElle semble étrangère à notre présence.",
-          "textEN": "### The pose\nFollow the lines of the body, from the head to the legs.\n\nThe figure occupies almost the entire width of the foreground.\n\n### The hills\nNow observe the undulations of the landscape.\n\nSome curves seem to echo those of the female body.\n\n### Materials\nFabrics, skin, vegetation and earth are distinguished by their colours and textures.\n\nThese differences contribute to the harmony of the whole.\n\n### Closed eyes\nVenus does not look at us.\n\nShe seems unaware of our presence."
+          "title": "Collines",
+          "titleEN": "Hills",
+          "text": "Observez ce repère dans la reproduction complète.",
+          "textEN": "Observe this feature in the complete reproduction.",
+          "shapes": [
+            {
+              "type": "rect",
+              "x1": 25,
+              "y1": 3,
+              "x2": 95,
+              "y2": 36,
+              "color": "#B3A07B",
+              "width": 1,
+              "opacity": 1
+            }
+          ]
         },
         {
-          "title": "À comprendre",
-          "titleEN": "Understanding",
-          "text": "Giorgione associe le nu féminin à un paysage dans lequel les formes humaines et naturelles se répondent.\n\nLa figure ne paraît pas simplement placée devant la nature. Elle participe à son rythme.\n\nCette composition constitue un jalon majeur de l’histoire du nu vénitien.\n\nElle ouvre notamment la voie à des représentations que Titien développera par la suite.\n\nSelon un témoignage ancien, Titien est intervenu dans l’achèvement de l’œuvre.",
-          "textEN": "Giorgione brings the female nude together with a landscape in which human and natural forms echo one another.\n\nThe figure does not seem merely placed before nature. She shares its rhythm.\n\nThis composition marks a major milestone in the history of the Venetian nude.\n\nIt notably paves the way for representations that Titian will later develop.\n\nAccording to an early account, Titian helped complete the work."
+          "title": "Figure et paysage",
+          "titleEN": "Figure and landscape",
+          "text": "Observez ce repère dans la reproduction complète.",
+          "textEN": "Observe this feature in the complete reproduction.",
+          "shapes": [
+            {
+              "type": "rect",
+              "x1": 4,
+              "y1": 17,
+              "x2": 99,
+              "y2": 91,
+              "color": "#B3A07B",
+              "width": 1,
+              "opacity": 1
+            }
+          ]
         }
       ]
     },

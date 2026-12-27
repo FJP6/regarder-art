@@ -1,5 +1,9 @@
 # Giorgione — livraison de relecture FR/EN
 
+> **Correction de structure après relecture :** les six œuvres principales sont désormais des sections natives `oeuvre` (« Présentation d’œuvre »), avec les champs FR/EN et les annotations directement sur chaque section. Les textes et les images sont inchangés. Sur demande explicite, aucun correctif de l’atelier partagé n’est appliqué ; le défaut d’affichage des cadrages à l’export reste connu. Les mentions de blocs libres et de cadrages fonctionnels décrivent la première livraison et sont remplacées par cette note.
+>
+> **Téléchargement :** récupérer le fichier `artiste-giorgione-FR-EN.json` à la racine de ce dossier GitHub. Le ZIP et les exports HTML du premier envoi restent des archives de la version précédente ; remplacer le JSON du dossier extrait par le fichier corrigé. Les mêmes images peuvent être réutilisées.
+
 1. Extraire entièrement `giorgione-relecture-atelier.zip` dans un dossier.
 2. Ouvrir `atelier-artistes-charte-2027.html`, copie inchangée de l’atelier du dépôt. Importer `artiste-giorgione-FR-EN.json` depuis « Choisir un JSON ». Sauvegarder au préalable une éventuelle fiche en cours dans le navigateur.
 3. Garder `images/giorgione/` dans ce même dossier. Si le navigateur ne les affiche pas automatiquement, utiliser le sélecteur de dossier/images de l’atelier pour associer le dossier extrait. Les noms et les chemins doivent être conservés.

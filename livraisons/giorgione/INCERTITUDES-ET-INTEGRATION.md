@@ -1,5 +1,9 @@
 # Points à relire et intégration future
 
+> **Correction de structure après relecture :** les six œuvres principales sont désormais des sections natives `oeuvre` (« Présentation d’œuvre »), avec les champs FR/EN et les annotations directement sur chaque section. Les textes et les images sont inchangés. Sur demande explicite, aucun correctif de l’atelier partagé n’est appliqué ; le défaut d’affichage des cadrages à l’export reste connu. Les mentions de blocs libres et de cadrages fonctionnels décrivent la première livraison et sont remplacées par cette note.
+>
+> **Téléchargement :** récupérer le fichier `artiste-giorgione-FR-EN.json` à la racine de ce dossier GitHub. Le ZIP et les exports HTML du premier envoi restent des archives de la version précédente ; remplacer le JSON du dossier extrait par le fichier corrigé. Les mêmes images peuvent être réutilisées.
+
 Cette livraison est importable et modifiable ; elle ne vaut pas bon à publier.
 
 1. Confirmer le dossier scientifique du Cupidon auprès des SKD (états, dates des interventions, provenance des examens). La date de 1843 reste expressément non validée.
