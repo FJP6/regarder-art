@@ -36,4 +36,18 @@ Giovanni Bellini, *Saint François dans le désert / St. Francis in the Desert*,
 
 Choisir la vignette du jeu dans la langue du film. Pour laisser à chaque famille le plaisir de la découverte, éviter d’indiquer la cachette dans la légende ou dans le premier commentaire. Proposer aux familles de s’arrêter à 8 s pour explorer le tableau, à 45 s pour suivre l’eau et à 55 s pour dessiner. Le dernier gros plan donne la solution.
 
-Pour le mercredi des vacances, 9 h en français et 19 h en anglais sont deux horaires possibles, en heure de Paris. Ces horaires sont indicatifs. Vérifier l’aperçu de chaque plateforme avec la légende repliée. Publier la frise séparément après sa validation. Aucune publication programmée.
+Pour le mercredi des vacances, 9 h en français et 19 h en anglais sont deux horaires possibles, en heure de Paris. Ces horaires sont indicatifs. Vérifier l’aperçu de chaque plateforme avec la légende repliée. La frise validée peut être proposée séparément, dans la langue du film. Aucune publication programmée.
+
+## Frise française
+
+Qui est arrivé en premier dans l’histoire de l’art, François ou les angelots de Raphaël ? Suis le point doré. Entre le tableau de Bellini et le visage du Jardinier, combien de temps s’est écoulé ?
+
+## English timeline
+
+Who came first in art history, Francis or Raphael’s angels? Follow the golden dot. How much time passed between Bellini’s painting and the face of the Gardener?
+
+## Repère pour les familles
+
+Environ 110 ans séparent le tableau de Bellini du Jardinier. / About 110 years separate Bellini’s painting and The Gardener.
+
+Pour les frises, joindre les crédits de Bellini (Wikimedia Commons, Regarder l’Art) et de Raphaël, puis ceux de Simon Bening, *L’Adoration des mages / The Adoration of the Magi*, vers / c. 1525, National Gallery of Art, Washington, Woodner Collection, CC0, et de Giuseppe Arcimboldo, *Le Jardinier / The Gardener*, vers / c. 1590, Museo Civico Ala Ponzone, Crémone / Cremona, Wikimedia Commons, domaine public / public domain.
