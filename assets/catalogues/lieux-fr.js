@@ -1038,7 +1038,9 @@ const works=[
     "museum": "Palais apostolique — Chambre de la Signature",
     "official": "",
     "artist": "Raphaël",
-    "artistIds": ["raphael"],
+    "artistIds": [
+      "raphael"
+    ],
     "title": "Raphaël — L’École d’Athènes",
     "date": "",
     "location": "Palais apostolique — Chambre de la Signature — Vatican",
@@ -1053,7 +1055,12 @@ const works=[
     "id": "work-146",
     "country": "Cité du Vatican",
     "displayTitle": "L’École d’Athènes",
-    "moreLinks": []
+    "moreLinks": [
+      {
+        "href": "chambres-raphael.html#section-2",
+        "label": "Chambres de Raphaël"
+      }
+    ]
   },
   {
     "city": "Mantoue",
@@ -1236,7 +1243,9 @@ const works=[
     "museum": "Palais apostolique — Chambre d’Héliodore",
     "official": "",
     "artist": "Raphaël",
-    "artistIds": ["raphael"],
+    "artistIds": [
+      "raphael"
+    ],
     "title": "Raphaël — L’Expulsion d’Héliodore du Temple",
     "date": "",
     "location": "Palais apostolique — Chambre d’Héliodore — Vatican",
@@ -1251,7 +1260,12 @@ const works=[
     "id": "work-155",
     "country": "Cité du Vatican",
     "displayTitle": "L’Expulsion d’Héliodore du Temple",
-    "moreLinks": []
+    "moreLinks": [
+      {
+        "href": "chambres-raphael.html#section-11",
+        "label": "Chambres de Raphaël"
+      }
+    ]
   },
   {
     "city": "Madrid",
@@ -3697,5 +3711,341 @@ const works=[
     "source": "Wikimedia Commons",
     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Fra_Filippo_Lippi_007.jpg",
     "link": "fra-filippo-lippi.html#section-2"
+  },
+  {
+    "id": "chambres-raphael-dispute",
+    "description": "",
+    "moreLinks": [],
+    "artist": "Raphaël",
+    "artistIds": [
+      "raphael"
+    ],
+    "city": "Vatican",
+    "museum": "Palais apostolique — Chambre de la Signature",
+    "country": "Cité du Vatican",
+    "official": "https://www.museivaticani.va/content/museivaticani/fr/collezioni/musei/stanze-di-raffaello/stanza-della-segnatura.html",
+    "location": "Palais apostolique — Chambre de la Signature — Vatican",
+    "title": "Raphaël — La Dispute du Saint-Sacrement",
+    "displayTitle": "La Dispute du Saint-Sacrement",
+    "alt": "La Dispute du Saint-Sacrement",
+    "date": "1508–1511 (décor de la salle)",
+    "image": "images/chambres-raphael/dispute.jpg",
+    "credit": "Musei Vaticani (selon le dossier)",
+    "license": "Fresque du domaine public · Licence photo non confirmée",
+    "source": "Musei Vaticani",
+    "sourceUrl": "",
+    "link": "chambres-raphael.html#section-4"
+  },
+  {
+    "id": "chambres-raphael-parnasse",
+    "description": "",
+    "moreLinks": [],
+    "artist": "Raphaël",
+    "artistIds": [
+      "raphael"
+    ],
+    "city": "Vatican",
+    "museum": "Palais apostolique — Chambre de la Signature",
+    "country": "Cité du Vatican",
+    "official": "https://www.museivaticani.va/content/museivaticani/fr/collezioni/musei/stanze-di-raffaello/stanza-della-segnatura.html",
+    "location": "Palais apostolique — Chambre de la Signature — Vatican",
+    "title": "Raphaël — Le Parnasse",
+    "displayTitle": "Le Parnasse",
+    "alt": "Le Parnasse",
+    "date": "1508–1511 (décor de la salle)",
+    "image": "images/chambres-raphael/parnasse.jpg",
+    "credit": "Musei Vaticani (selon le dossier)",
+    "license": "Fresque du domaine public · Licence photo non confirmée",
+    "source": "Musei Vaticani",
+    "sourceUrl": "",
+    "link": "chambres-raphael.html#section-6"
+  },
+  {
+    "id": "chambres-raphael-vertus",
+    "description": "Lorenzo Lotto a peint la remise des Pandectes à Justinien.",
+    "moreLinks": [],
+    "artist": "Raphaël et Lorenzo Lotto",
+    "artistIds": [
+      "raphael"
+    ],
+    "city": "Vatican",
+    "museum": "Palais apostolique — Chambre de la Signature",
+    "country": "Cité du Vatican",
+    "official": "https://www.museivaticani.va/content/museivaticani/fr/collezioni/musei/stanze-di-raffaello/stanza-della-segnatura.html",
+    "location": "Palais apostolique — Chambre de la Signature — Vatican",
+    "title": "Raphaël et Lorenzo Lotto — Les Vertus et la Loi",
+    "displayTitle": "Les Vertus et la Loi",
+    "alt": "Les Vertus et la Loi",
+    "date": "1508–1511 (décor de la salle)",
+    "image": "images/chambres-raphael/vertus.jpg",
+    "credit": "Musei Vaticani (selon le dossier)",
+    "license": "Fresque du domaine public · Licence photo non confirmée",
+    "source": "Musei Vaticani",
+    "sourceUrl": "",
+    "link": "chambres-raphael.html#section-8"
+  },
+  {
+    "id": "chambres-raphael-bolsena",
+    "description": "",
+    "moreLinks": [],
+    "artist": "Raphaël et son atelier",
+    "artistIds": [
+      "raphael"
+    ],
+    "city": "Vatican",
+    "museum": "Palais apostolique — Chambre d’Héliodore",
+    "country": "Cité du Vatican",
+    "official": "https://www.museivaticani.va/content/museivaticani/fr/collezioni/musei/stanze-di-raffaello/stanza-di-eliodoro.html",
+    "location": "Palais apostolique — Chambre d’Héliodore — Vatican",
+    "title": "Raphaël et son atelier — La Messe de Bolsena",
+    "displayTitle": "La Messe de Bolsena",
+    "alt": "La Messe de Bolsena",
+    "date": "1511–1514 (décor de la salle)",
+    "image": "images/chambres-raphael/bolsena.jpg",
+    "credit": "Musei Vaticani (selon le dossier)",
+    "license": "Fresque du domaine public · Licence photo non confirmée",
+    "source": "Musei Vaticani",
+    "sourceUrl": "",
+    "link": "chambres-raphael.html#section-13"
+  },
+  {
+    "id": "chambres-raphael-pierre",
+    "description": "",
+    "moreLinks": [],
+    "artist": "Raphaël et son atelier",
+    "artistIds": [
+      "raphael"
+    ],
+    "city": "Vatican",
+    "museum": "Palais apostolique — Chambre d’Héliodore",
+    "country": "Cité du Vatican",
+    "official": "https://www.museivaticani.va/content/museivaticani/fr/collezioni/musei/stanze-di-raffaello/stanza-di-eliodoro.html",
+    "location": "Palais apostolique — Chambre d’Héliodore — Vatican",
+    "title": "Raphaël et son atelier — La Délivrance de saint Pierre",
+    "displayTitle": "La Délivrance de saint Pierre",
+    "alt": "La Délivrance de saint Pierre",
+    "date": "1511–1514 (décor de la salle)",
+    "image": "images/chambres-raphael/pierre.jpg",
+    "credit": "Musei Vaticani (selon le dossier)",
+    "license": "Fresque du domaine public · Licence photo non confirmée",
+    "source": "Musei Vaticani",
+    "sourceUrl": "",
+    "link": "chambres-raphael.html#section-15"
+  },
+  {
+    "id": "chambres-raphael-attila",
+    "description": "",
+    "moreLinks": [],
+    "artist": "Raphaël et son atelier",
+    "artistIds": [
+      "raphael"
+    ],
+    "city": "Vatican",
+    "museum": "Palais apostolique — Chambre d’Héliodore",
+    "country": "Cité du Vatican",
+    "official": "https://www.museivaticani.va/content/museivaticani/fr/collezioni/musei/stanze-di-raffaello/stanza-di-eliodoro.html",
+    "location": "Palais apostolique — Chambre d’Héliodore — Vatican",
+    "title": "Raphaël et son atelier — La Rencontre de Léon le Grand et d’Attila",
+    "displayTitle": "La Rencontre de Léon le Grand et d’Attila",
+    "alt": "La Rencontre de Léon le Grand et d’Attila",
+    "date": "1511–1514 (décor de la salle)",
+    "image": "images/chambres-raphael/attila.jpg",
+    "credit": "Musei Vaticani (selon le dossier)",
+    "license": "Fresque du domaine public · Licence photo non confirmée",
+    "source": "Musei Vaticani",
+    "sourceUrl": "",
+    "link": "chambres-raphael.html#section-17"
+  },
+  {
+    "id": "chambres-raphael-incendie",
+    "description": "",
+    "moreLinks": [],
+    "artist": "Raphaël et son atelier",
+    "artistIds": [
+      "raphael"
+    ],
+    "city": "Vatican",
+    "museum": "Palais apostolique — Chambre de l’Incendie du Borgo",
+    "country": "Cité du Vatican",
+    "official": "https://www.museivaticani.va/content/museivaticani/fr/collezioni/musei/stanze-di-raffaello/stanza-dell-incendio-di-borgo.html",
+    "location": "Palais apostolique — Chambre de l’Incendie du Borgo — Vatican",
+    "title": "Raphaël et son atelier — L’Incendie du Borgo",
+    "displayTitle": "L’Incendie du Borgo",
+    "alt": "L’Incendie du Borgo",
+    "date": "1514–1517 (décor de la salle)",
+    "image": "images/chambres-raphael/incendie.jpg",
+    "credit": "Musei Vaticani (selon le dossier)",
+    "license": "Fresque du domaine public · Licence photo non confirmée",
+    "source": "Musei Vaticani",
+    "sourceUrl": "",
+    "link": "chambres-raphael.html#section-20"
+  },
+  {
+    "id": "chambres-raphael-ostie",
+    "description": "",
+    "moreLinks": [],
+    "artist": "Raphaël et son atelier",
+    "artistIds": [
+      "raphael"
+    ],
+    "city": "Vatican",
+    "museum": "Palais apostolique — Chambre de l’Incendie du Borgo",
+    "country": "Cité du Vatican",
+    "official": "https://www.museivaticani.va/content/museivaticani/fr/collezioni/musei/stanze-di-raffaello/stanza-dell-incendio-di-borgo.html",
+    "location": "Palais apostolique — Chambre de l’Incendie du Borgo — Vatican",
+    "title": "Raphaël et son atelier — La Bataille d’Ostie",
+    "displayTitle": "La Bataille d’Ostie",
+    "alt": "La Bataille d’Ostie",
+    "date": "1514–1517 (décor de la salle)",
+    "image": "images/chambres-raphael/ostie.jpg",
+    "credit": "Musei Vaticani (selon le dossier)",
+    "license": "Fresque du domaine public · Licence photo non confirmée",
+    "source": "Musei Vaticani",
+    "sourceUrl": "",
+    "link": "chambres-raphael.html#section-22"
+  },
+  {
+    "id": "chambres-raphael-charlemagne",
+    "description": "",
+    "moreLinks": [],
+    "artist": "Raphaël et son atelier",
+    "artistIds": [
+      "raphael"
+    ],
+    "city": "Vatican",
+    "museum": "Palais apostolique — Chambre de l’Incendie du Borgo",
+    "country": "Cité du Vatican",
+    "official": "https://www.museivaticani.va/content/museivaticani/fr/collezioni/musei/stanze-di-raffaello/stanza-dell-incendio-di-borgo.html",
+    "location": "Palais apostolique — Chambre de l’Incendie du Borgo — Vatican",
+    "title": "Raphaël et son atelier — Le Couronnement de Charlemagne",
+    "displayTitle": "Le Couronnement de Charlemagne",
+    "alt": "Le Couronnement de Charlemagne",
+    "date": "1514–1517 (décor de la salle)",
+    "image": "images/chambres-raphael/charlemagne.jpg",
+    "credit": "Musei Vaticani (selon le dossier)",
+    "license": "Fresque du domaine public · Licence photo non confirmée",
+    "source": "Musei Vaticani",
+    "sourceUrl": "",
+    "link": "chambres-raphael.html#section-24"
+  },
+  {
+    "id": "chambres-raphael-serment",
+    "description": "",
+    "moreLinks": [],
+    "artist": "Raphaël et son atelier",
+    "artistIds": [
+      "raphael"
+    ],
+    "city": "Vatican",
+    "museum": "Palais apostolique — Chambre de l’Incendie du Borgo",
+    "country": "Cité du Vatican",
+    "official": "https://www.museivaticani.va/content/museivaticani/fr/collezioni/musei/stanze-di-raffaello/stanza-dell-incendio-di-borgo.html",
+    "location": "Palais apostolique — Chambre de l’Incendie du Borgo — Vatican",
+    "title": "Raphaël et son atelier — Le Serment de Léon III",
+    "displayTitle": "Le Serment de Léon III",
+    "alt": "Le Serment de Léon III",
+    "date": "1514–1517 (décor de la salle)",
+    "image": "images/chambres-raphael/serment.jpg",
+    "credit": "Musei Vaticani (selon le dossier)",
+    "license": "Fresque du domaine public · Licence photo non confirmée",
+    "source": "Musei Vaticani",
+    "sourceUrl": "",
+    "link": "chambres-raphael.html#section-26"
+  },
+  {
+    "id": "chambres-raphael-vision",
+    "description": "Fresque réalisée par les élèves de Raphaël après sa mort en 1520, à partir de ses dessins.",
+    "moreLinks": [],
+    "artist": "Atelier de Raphaël",
+    "artistIds": [
+      "raphael"
+    ],
+    "city": "Vatican",
+    "museum": "Palais apostolique — Salle de Constantin",
+    "country": "Cité du Vatican",
+    "official": "https://www.museivaticani.va/content/museivaticani/fr/collezioni/musei/stanze-di-raffaello/sala-di-costantino.html",
+    "location": "Palais apostolique — Salle de Constantin — Vatican",
+    "title": "Atelier de Raphaël — La Vision de la Croix",
+    "displayTitle": "La Vision de la Croix",
+    "alt": "La Vision de la Croix",
+    "date": "Vers 1517–1524 (décor de la salle)",
+    "image": "images/chambres-raphael/vision.jpg",
+    "credit": "Musei Vaticani (selon le dossier)",
+    "license": "Fresque du domaine public · Licence photo non confirmée",
+    "source": "Musei Vaticani",
+    "sourceUrl": "",
+    "link": "chambres-raphael.html#section-29"
+  },
+  {
+    "id": "chambres-raphael-milvius",
+    "description": "Fresque réalisée par les élèves de Raphaël après sa mort en 1520, à partir de ses dessins.",
+    "moreLinks": [],
+    "artist": "Giulio Romano, d’après Raphaël",
+    "artistIds": [
+      "raphael"
+    ],
+    "city": "Vatican",
+    "museum": "Palais apostolique — Salle de Constantin",
+    "country": "Cité du Vatican",
+    "official": "https://www.museivaticani.va/content/museivaticani/fr/collezioni/musei/stanze-di-raffaello/sala-di-costantino.html",
+    "location": "Palais apostolique — Salle de Constantin — Vatican",
+    "title": "Giulio Romano, d’après Raphaël — La Bataille du pont Milvius",
+    "displayTitle": "La Bataille du pont Milvius",
+    "alt": "La Bataille du pont Milvius",
+    "date": "Vers 1517–1524 (décor de la salle)",
+    "image": "images/chambres-raphael/milvius.jpg",
+    "credit": "Musei Vaticani (selon le dossier)",
+    "license": "Fresque du domaine public · Licence photo non confirmée",
+    "source": "Musei Vaticani",
+    "sourceUrl": "",
+    "link": "chambres-raphael.html#section-31"
+  },
+  {
+    "id": "chambres-raphael-bapteme",
+    "description": "Fresque réalisée par les élèves de Raphaël après sa mort en 1520, à partir de ses dessins.",
+    "moreLinks": [],
+    "artist": "Attribué à Giovan Francesco Penni et Giulio Romano",
+    "artistIds": [
+      "raphael"
+    ],
+    "city": "Vatican",
+    "museum": "Palais apostolique — Salle de Constantin",
+    "country": "Cité du Vatican",
+    "official": "https://www.museivaticani.va/content/museivaticani/fr/collezioni/musei/stanze-di-raffaello/sala-di-costantino.html",
+    "location": "Palais apostolique — Salle de Constantin — Vatican",
+    "title": "Attribué à Giovan Francesco Penni et Giulio Romano — Le Baptême de Constantin",
+    "displayTitle": "Le Baptême de Constantin",
+    "alt": "Le Baptême de Constantin",
+    "date": "1523–1524 (fin du cycle)",
+    "image": "images/chambres-raphael/bapteme.jpg",
+    "credit": "Musei Vaticani (selon le dossier)",
+    "license": "Fresque du domaine public · Licence photo non confirmée",
+    "source": "Musei Vaticani",
+    "sourceUrl": "",
+    "link": "chambres-raphael.html#section-33"
+  },
+  {
+    "id": "chambres-raphael-donation",
+    "description": "Fresque réalisée par les élèves de Raphaël après sa mort en 1520, à partir de ses dessins.",
+    "moreLinks": [],
+    "artist": "Atelier de Raphaël",
+    "artistIds": [
+      "raphael"
+    ],
+    "city": "Vatican",
+    "museum": "Palais apostolique — Salle de Constantin",
+    "country": "Cité du Vatican",
+    "official": "https://www.museivaticani.va/content/museivaticani/fr/collezioni/musei/stanze-di-raffaello/sala-di-costantino.html",
+    "location": "Palais apostolique — Salle de Constantin — Vatican",
+    "title": "Atelier de Raphaël — La Donation de Constantin",
+    "displayTitle": "La Donation de Constantin",
+    "alt": "La Donation de Constantin",
+    "date": "1523–1524 (fin du cycle)",
+    "image": "images/chambres-raphael/donation.jpg",
+    "credit": "Musei Vaticani (selon le dossier)",
+    "license": "Fresque du domaine public · Licence photo non confirmée",
+    "source": "Musei Vaticani",
+    "sourceUrl": "",
+    "link": "chambres-raphael.html#section-35"
   }
 ];

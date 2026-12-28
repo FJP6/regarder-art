@@ -1850,6 +1850,22 @@ async function index2027(merge,entries,sources,warning){
        if(!id||!displayTitle)throw Error('Artiste ou titre manquant pour '+w.title);
        const own=norm206(owner)===norm206(a.name);
        const existing=rows.filter(r=>r.artistIds?.includes(id)||norm206(r.artist)===norm206(owner));
+       // Une vue du dossier peut compléter un repère de parcours existant.
+       if(w.placeSection){
+         const section=doc.getElementById(w.placeSection);
+         if(!section||![...section.querySelectorAll('img')].some(img=>img.getAttribute('src')===pre+w.image))
+           throw Error('Image ou ancre du dossier introuvable : '+w.title);
+         if(w.additionalLink){
+           const target=existing.find(r=>r.id===w.placeId);
+           if(!target)throw Error('Repère à enrichir introuvable : '+w.placeId);
+           const href=link+'#'+w.placeSection;
+           target.moreLinks??=[];
+           const previous=target.moreLinks.find(x=>x.href.split('#')[0]===link);
+           const extra={href,label:en?w.additionalLinkEN:w.additionalLink};
+           if(previous)Object.assign(previous,extra);else target.moreLinks.push(extra);
+           continue;
+         }
+       }
        const stable=w.placeId||'atelier-'+slug+'-'+(w.id||norm206(w.image));
        const old=existing.find(r=>r.id===stable)||existing.find(r=>r.image===pre+w.image)||
          !w.placeId&&existing.find(r=>norm206(r.displayTitle||r.title)===norm206(displayTitle)&&norm206(r.museum)===norm206(w.museum));
@@ -1863,14 +1879,15 @@ async function index2027(merge,entries,sources,warning){
        if(!w.country&&!place?.country&&!old?.country&&!region?.country)throw Error('Indiquer le pays pour '+w.city+' dans la bibliothèque.');
        if(w.credit?.sourceUrl&&!url206(w.credit.sourceUrl))throw Error('URL source incorrecte pour '+w.title);
        const city=(en&&w.cityEN)||place?.city||region?.city||w.city, venue=(en&&w.museumEN)||place?.museum||w.museum;
-       const anchor=[...doc.images].find(img=>img.getAttribute('src')===pre+w.image)?.closest('section[id]')?.id;
+       const anchor=w.placeSection||[...doc.images].find(img=>img.getAttribute('src')===pre+w.image)?.closest('section[id]')?.id;
        if(!old&&rows.some(r=>r.id===stable))throw Error('Identifiant de vue déjà utilisé pour '+w.title);
        const row=old||{id:stable,description:'',moreLinks:[]};
-       Object.assign(row,{artist:owner,artistIds:row.artistIds?.length?row.artistIds:[id],city,museum:venue,
+       const attribution=(en&&w.attributionEN)||w.attribution||owner;
+       Object.assign(row,{artist:attribution,artistIds:row.artistIds?.length?row.artistIds:[id],city,museum:venue,
          country:region?.country||place?.country||(en?w.countryEN:w.country)||row.country||w.country||'',
          official:(en&&w.officialEN)||w.official||place?.official||row.official||'',location:venue+' — '+city,
-         title:owner+' — '+displayTitle,displayTitle,alt:displayTitle,date:(en&&w.dateEN)||w.date||row.date||'',
-         image:pre+w.image,credit:photoCredit206(w,en)||row.credit||'',license:(en&&w.credit?.licenseEN)||w.credit?.license||row.license||'',
+         title:attribution+' — '+displayTitle,displayTitle,alt:displayTitle,date:(en&&w.dateEN)||w.date||row.date||'',
+         image:pre+w.image,credit:(en&&w.credit?.photographerEN)||photoCredit206(w,en)||row.credit||'',license:(en&&w.credit?.licenseEN)||w.credit?.license||row.license||'',
          source:w.credit?.source||row.source||'',sourceUrl:w.credit?.sourceUrl||row.sourceUrl||'',
          link:row.link&&row.link.split('#')[0]!==link?row.link:link+(anchor?'#'+anchor:'')});
        if(w.description)row.description=(en&&w.descriptionEN)||w.description;

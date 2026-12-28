@@ -46,6 +46,37 @@ def check_link(root, lang, href, pages):
         raise ValueError('Ancre absente')
 
 
+def check_rooms(rows, lang):
+    fragment = json.loads(Path('_atelier/lieux-chambres-raphael.json').read_text())
+    sections = {2, 4, 6, 8, 11, 13, 15, 17, 20, 22, 24, 26, 29, 31, 33, 35}
+    expected = {f'chambres-raphael.html#section-{n}' for n in sections}
+    by_id = {w['id']: w for w in rows}
+    rooms = {}
+    links = []
+    for row in rows:
+        hrefs = [row['link']] + [x['href'] for x in row['moreLinks']]
+        links.extend(h for h in hrefs if h.startswith('chambres-raphael.html#'))
+    assert len(links) == 16 and set(links) == expected
+    assert len(fragment['library']) == 16
+    for item in fragment['library']:
+        row = by_id[item['placeId']]
+        assert 'raphael' in row['artistIds']
+        rooms.setdefault(row['museum'], set()).add(row['id'])
+        href = 'chambres-raphael.html#' + item['placeSection']
+        if item.get('additionalLink'):
+            assert row['id'] in {'work-146', 'work-155'}
+            assert row['link'].startswith('parcours-')
+            assert href in [link['href'] for link in row['moreLinks']]
+        else:
+            assert row['link'] == href
+            assert row['image'] == ('../' if lang == 'en' else '') + item['image']
+            assert row['displayTitle'] == item['titleEN' if lang == 'en' else 'title']
+            assert row['artist'] == item['attributionEN' if lang == 'en' else 'attribution']
+            assert row['official'].startswith('https://www.museivaticani.va/')
+            assert row['date'] and row['credit'] and row['license']
+    assert sorted(map(len, rooms.values())) == [4, 4, 4, 4]
+
+
 def test_catalogues():
     pages = {}
     errors = []
@@ -57,6 +88,7 @@ def test_catalogues():
     for lang, prefix in [('fr', ''), ('en', 'en/')]:
         data = Path(f'assets/catalogues/lieux-{lang}.js').read_text()
         rows = json.loads(data.split('=', 1)[1].strip().rstrip(';'))
+        check_rooms(rows, lang)
         ids = {w['id'] for w in rows}
         assert len(rows) == len(ids) and ids
         assert reference is None or reference == ids

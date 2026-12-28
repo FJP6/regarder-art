@@ -142,7 +142,16 @@ def export(project):
             key = item['placeId']
             credit = item.get('creditId', key)
             w, = [r for r in rows if r['id'] == key]
-            if credits.count(f'data-ra-work="{credit}"') != 1 or '#' not in w['link']:
+            if item.get('placeSection'):
+                href = slug + '.html#' + item['placeSection']
+                if item.get('additionalLink'):
+                    if sum(x['href'] == href for x in w['moreLinks']) != 1:
+                        raise ValueError(key)
+                elif w['link'] != href or not w['credit'] or not w['license']:
+                    raise ValueError(key)
+                if not Path(item['image']).is_file():
+                    raise FileNotFoundError(item['image'])
+            elif credits.count(f'data-ra-work="{credit}"') != 1 or '#' not in w['link']:
                 raise ValueError(key)
             if not (Path(prefix) / w['image']).is_file():
                 raise FileNotFoundError(w['image'])
