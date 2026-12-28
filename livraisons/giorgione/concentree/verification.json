@@ -1,0 +1,50 @@
+{
+  "checks": [
+    "Option par œuvre, choix conservés pour les autres œuvres, textes FR/EN et repères intacts, clavier et une seule rubrique ouverte, À comprendre visible.",
+    "Texte sans intertitre conservé intégralement visible.",
+    "Sauvegarde/rechargement et retour à la disposition habituelle vérifiés."
+  ],
+  "export": [
+    {
+      "lang": "fr",
+      "width": 1440,
+      "rubrics": 4,
+      "understandingVisible": true,
+      "nativeArtwork": true,
+      "focusedCropVisible": true,
+      "overflow": false,
+      "broken": []
+    },
+    {
+      "lang": "fr",
+      "width": 390,
+      "rubrics": 4,
+      "understandingVisible": true,
+      "nativeArtwork": true,
+      "focusedCropVisible": true,
+      "overflow": false,
+      "broken": []
+    },
+    {
+      "lang": "en",
+      "width": 1440,
+      "rubrics": 4,
+      "understandingVisible": true,
+      "nativeArtwork": true,
+      "focusedCropVisible": true,
+      "overflow": false,
+      "broken": []
+    },
+    {
+      "lang": "en",
+      "width": 390,
+      "rubrics": 4,
+      "understandingVisible": true,
+      "nativeArtwork": true,
+      "focusedCropVisible": true,
+      "overflow": false,
+      "broken": []
+    }
+  ],
+  "javascriptErrors": []
+}

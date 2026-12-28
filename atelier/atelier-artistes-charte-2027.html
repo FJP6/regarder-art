@@ -957,7 +957,7 @@ function render(){
  }
  else if(s.type==='complement')h+=`<p class="hint">Cette section affiche un lien titré. Le clic ouvre une page HTML FR/EN créée automatiquement, sans médaillon.</p>${field('Titre du lien · français',s.linkTitle||'',`sections.${i}.linkTitle`)}${field('Titre du lien · English',s.linkTitleEN||'',`sections.${i}.linkTitleEN`)}<label>Photographie issue de la bibliothèque</label><select data-path="sections.${i}.workId">${optionList(s.workId)}</select>${field('Autre photographie · chemin (facultatif)',s.pageImage||'',`sections.${i}.pageImage`)}${field('Crédit si photographie distincte',s.pageCredit||'',`sections.${i}.pageCredit`)}${field('Texte de la page · français',s.pageText||'',`sections.${i}.pageText`,'textarea',9)}${field('Texte de la page · English',s.pageTextEN||'',`sections.${i}.pageTextEN`,'textarea',9)}`;
  else if(s.type==='technique')h+=`<label>Œuvre illustrant la technique</label><select data-path="sections.${i}.workId">${optionList(s.workId)}</select>${field('Nom de la technique',s.technique||'',`sections.${i}.technique`)}${field('Explication de la technique',s.techniqueText||'',`sections.${i}.techniqueText`,'textarea',7)}${field('Technique · texte anglais',s.techniqueTextEN||'',`sections.${i}.techniqueTextEN`,'textarea',7)}${field('Image supplémentaire · chemin',s.techniqueImage||'',`sections.${i}.techniqueImage`)}${field('Crédit de cette image',s.techniqueCredit||'',`sections.${i}.techniqueCredit`)}`;
- else if(s.type==='oeuvre')h+=`<label>Œuvre présentée</label><select data-path="sections.${i}.workId">${optionList(s.workId)}</select><label>Disposition de cette œuvre</label><select data-path="sections.${i}.layout"><option value="" ${!s.layout?'selected':''}>Disposition générale (par défaut)</option><option value="masaccio-two-columns" ${s.layout==='masaccio-two-columns'?'selected':''}>Image à gauche · texte à droite</option><option value="image-right" ${s.layout==='image-right'?'selected':''}>Texte à gauche · image à droite</option><option value="stacked" ${s.layout==='stacked'?'selected':''}>Image en haut · textes en dessous</option><option value="text-top" ${s.layout==='text-top'?'selected':''}>Textes en haut · image en dessous</option></select><p class="muted">Chaque œuvre peut avoir sa propre disposition. Sur téléphone, les éléments passent sur une seule colonne.</p>`;
+ else if(s.type==='oeuvre')h+=`<label>Œuvre présentée</label><select data-path="sections.${i}.workId">${optionList(s.workId)}</select><label>Disposition de cette œuvre</label><select data-path="sections.${i}.layout"><option value="" ${!s.layout?'selected':''}>Disposition générale (par défaut)</option><option value="masaccio-two-columns" ${s.layout==='masaccio-two-columns'?'selected':''}>Image à gauche · texte à droite</option><option value="image-right" ${s.layout==='image-right'?'selected':''}>Texte à gauche · image à droite</option><option value="concentrated" ${s.layout==='concentrated'?'selected':''}>Disposition concentrée · rubriques à déplier</option><option value="stacked" ${s.layout==='stacked'?'selected':''}>Image en haut · textes en dessous</option><option value="text-top" ${s.layout==='text-top'?'selected':''}>Textes en haut · image en dessous</option></select><p class="muted">Chaque œuvre peut avoir sa propre disposition. Sur téléphone, les éléments passent sur une seule colonne.</p>`;
  else h+=`<div class="cols"><div><label>Œuvre de gauche</label><select data-path="sections.${i}.work1">${optionList(s.work1)}</select></div><div><label>Œuvre de droite</label><select data-path="sections.${i}.work2">${optionList(s.work2)}</select></div></div>`;
  if(s.type==='comparaison')h+=`${field('Texte sous œuvre 1',s.caption1||'',`sections.${i}.caption1`,'textarea')}${field('Texte sous œuvre 1 · anglais',s.caption1EN||'',`sections.${i}.caption1EN`,'textarea')}${field('Texte sous œuvre 2',s.caption2||'',`sections.${i}.caption2`,'textarea')}${field('Texte sous œuvre 2 · anglais',s.caption2EN||'',`sections.${i}.caption2EN`,'textarea')}${field('Texte global aux deux œuvres',s.compareGlobal||'',`sections.${i}.compareGlobal`,'textarea',6)}${field('Texte global · anglais',s.compareGlobalEN||'',`sections.${i}.compareGlobalEN`,'textarea',6)}`;
  if(!['quiz','complement'].includes(s.type))h+=`<div class="cols"><div>${field('À regarder · français',s.look,`sections.${i}.look`,'textarea',7)}${field('À regarder · English',s.lookEN||'',`sections.${i}.lookEN`,'textarea',7)}</div><div>${field('À comprendre · français',s.understand,`sections.${i}.understand`,'textarea',7)}${field('À comprendre · English',s.understandEN||'',`sections.${i}.understandEN`,'textarea',7)}</div></div><p class="hint">Les médaillons se rattachent à cette section depuis l’étape 4 · Enrichir la découverte.</p></article>`});
@@ -2836,6 +2836,77 @@ storyPage=function(m,lang){
 };
 const validateBeforeMedalV6=validateRich209;
 validateRich209=function(error){validateBeforeMedalV6(error);for(const m of d.medallions||[]){if(m.photoWorkId&&!work(m.photoWorkId))error('Photographie de bibliothèque introuvable : '+m.title);if(m.detailCrop&&!detailCropValid2026(m.detailCrop))error('Cadrage du médaillon invalide : '+m.title);}};
+
+/* Disposition concentrée — option native des présentations d’œuvre.
+   Les textes sources restent intacts ; seuls leurs intertitres structurent
+   les rubriques d’observation. À comprendre reste toujours visible. */
+const concentratedStyle=document.createElement('style');
+concentratedStyle.id='atelier-concentrated-layout';
+concentratedStyle.textContent=`
+.site-preview:has(.site-art[data-work-layout="concentrated"]){overflow:visible;overflow:clip}
+.site-preview .site-art[data-work-layout="concentrated"]{grid-template-columns:minmax(0,1fr) minmax(0,1fr);align-items:start;gap:28px}
+.site-preview .site-art[data-work-layout="concentrated"]>figure{position:sticky;top:20px;align-self:start;width:100%;min-width:0;margin:0;text-align:center}
+.site-preview .site-art[data-work-layout="concentrated"]>figure>.artwork-image{display:inline-block;max-width:100%}
+.site-preview .site-art[data-work-layout="concentrated"]>figure>.artwork-image:has(.ra-step-frame){display:block;width:100%}
+.site-preview .site-art[data-work-layout="concentrated"]>figure img.zoomable{max-height:min(65vh,680px)!important;margin-inline:auto!important}
+.site-preview .site-art[data-work-layout="concentrated"]>figure .ra-trace-controls{justify-content:center}
+.site-preview .site-art[data-work-layout="concentrated"]>.site-notes{min-width:0}
+.site-preview .ra-concentrated-observation{border-block-start:1px solid #c9c1b6;margin:0;padding:0}
+.site-preview .ra-concentrated-observation:last-of-type{border-block-end:1px solid #c9c1b6;margin-bottom:20px}
+.site-preview .ra-concentrated-observation>summary{display:flex;align-items:center;justify-content:space-between;gap:16px;list-style:none;padding:14px 0;cursor:pointer;color:var(--secondary,#26382e);text-align:start;font-weight:600;line-height:1.45}
+.site-preview .ra-concentrated-observation>summary::-webkit-details-marker{display:none}
+.site-preview .ra-concentrated-observation>summary::after{content:'+';flex:none;font:24px/1 Arial,sans-serif;font-weight:400}
+.site-preview .ra-concentrated-observation[open]>summary::after{content:'−'}
+.site-preview .ra-concentrated-observation>summary:focus-visible{outline:2px solid currentColor;outline-offset:3px;border-radius:2px}
+.site-preview .ra-concentrated-observation>summary h4{margin:0;font:inherit;color:inherit}
+.site-preview .ra-concentrated-body{padding:0 0 12px}
+@media(max-width:760px){
+ .site-preview .site-art[data-work-layout="concentrated"]{grid-template-columns:minmax(0,1fr);gap:20px}
+ .site-preview .site-art[data-work-layout="concentrated"]>figure{position:static}
+ .site-preview .site-art[data-work-layout="concentrated"]>figure img.zoomable{max-height:min(45vh,380px)!important}
+}
+.preview-viewport[data-preview-device="mobile"] .site-preview .site-art[data-work-layout="concentrated"]{grid-template-columns:minmax(0,1fr)}
+.preview-viewport[data-preview-device="mobile"] .site-preview .site-art[data-work-layout="concentrated"]>figure{position:static}
+.preview-viewport[data-preview-device="mobile"] .site-preview .site-art[data-work-layout="concentrated"]>figure img.zoomable{max-height:min(45vh,380px)!important}
+`;
+document.head.append(concentratedStyle);
+
+function concentratedRuntime(){
+ if(document.__raConcentratedRuntime)return;
+ document.__raConcentratedRuntime=true;
+ // Capture is required: toggle does not bubble in all supported browsers.
+ document.addEventListener('toggle',event=>{
+  const opened=event.target;
+  if(!opened.matches?.('details.ra-concentrated-observation')||!opened.open)return;
+  for(const other of opened.parentElement.children)
+   if(other!==opened&&other.matches('details.ra-concentrated-observation')&&other.open)other.open=false;
+ },true);
+}
+function applyConcentratedLayout(root=document){
+ for(const notes of root.querySelectorAll('.site-art[data-work-layout="concentrated"]>.site-notes')){
+  if(notes.dataset.concentratedReady)continue;
+  notes.dataset.concentratedReady='true';
+  let body=null;
+  for(const node of [...notes.childNodes]){
+   if(node.nodeType===1&&node.matches('.understand,.site-medals'))break;
+   if(node.nodeType===1&&node.matches('h4.ra-intertitle')&&node.textContent.trim()){
+    const details=notes.ownerDocument.createElement('details');
+    details.className='ra-concentrated-observation';
+    const summary=notes.ownerDocument.createElement('summary');
+    body=notes.ownerDocument.createElement('div');body.className='ra-concentrated-body';
+    node.before(details);summary.append(node);details.append(summary,body);
+   }else if(body)body.append(node);
+  }
+ }
+}
+const renderBeforeConcentrated=render;
+render=function(){renderBeforeConcentrated();if(d&&tab==='apercu'){applyConcentratedLayout();concentratedRuntime();}};
+const exportBeforeConcentrated=exportedPage;
+exportedPage=function(lang){
+ const html=exportBeforeConcentrated(lang);
+ if(!d.sections.some(s=>s.type==='oeuvre'&&(s.layout||d.appearance?.workLayout)==='concentrated'))return html;
+ return html.replace('</body>','<script>('+concentratedRuntime.toString()+')();<\/script></body>');
+};
 
 render();
 </script></body></html>
