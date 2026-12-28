@@ -1858,6 +1858,13 @@ async function index2027(merge,entries,sources,warning){
          if(w.additionalLink){
            const target=existing.find(r=>r.id===w.placeId);
            if(!target)throw Error('Repère à enrichir introuvable : '+w.placeId);
+           // Un dossier peut réunir des repères sous un même lieu.
+           // Sans lieu explicite, une comparaison conserve sa localisation.
+           if(w.museum){
+             target.museum=(en&&w.museumEN)||w.museum;
+             target.location=target.museum+' — '+target.city;
+             target.official=(en&&w.officialEN)||w.official||target.official;
+           }
            const href=link+'#'+w.placeSection;
            target.moreLinks??=[];
            const previous=target.moreLinks.find(x=>x.href.split('#')[0]===link);
@@ -1869,16 +1876,18 @@ async function index2027(merge,entries,sources,warning){
        const stable=w.placeId||'atelier-'+slug+'-'+(w.id||norm206(w.image));
        const old=existing.find(r=>r.id===stable)||existing.find(r=>r.image===pre+w.image)||
          !w.placeId&&existing.find(r=>norm206(r.displayTitle||r.title)===norm206(displayTitle)&&norm206(r.museum)===norm206(w.museum));
-       if(old&&!own)continue;
+       if(old&&!own&&!(w.placeSection&&old.id===stable&&old.link.split('#')[0]===link))continue;
        if(old&&old.link?.split('#')[0]!==link&&old.image!==pre+w.image)continue;
-       const museum=frPlaces.find(r=>norm206(r.city)===norm206(w.city)&&norm206(r.museum)===norm206(w.museum));
+       // Conserver le lieu unifié lors du réexport des anciennes fiches.
+       const chapel=old?.moreLinks?.some(x=>x.href.startsWith('chapelle-sixtine.html#section-'));
+       const museum=chapel?frPlaces.find(r=>r.id===old.id):frPlaces.find(r=>norm206(r.city)===norm206(w.city)&&norm206(r.museum)===norm206(w.museum));
        if(!museum&&!w.createMuseum)throw Error('Musée inconnu pour '+w.title+' — cocher « Créer ce musée » dans la bibliothèque.');
        const place=(en&&museum&&rows.find(r=>r.id===museum.id))||museum;
        const sameCity=frPlaces.find(r=>norm206(r.city)===norm206(w.city)&&r.country);
        const region=(en&&sameCity&&rows.find(r=>r.id===sameCity.id))||sameCity;
        if(!w.country&&!place?.country&&!old?.country&&!region?.country)throw Error('Indiquer le pays pour '+w.city+' dans la bibliothèque.');
        if(w.credit?.sourceUrl&&!url206(w.credit.sourceUrl))throw Error('URL source incorrecte pour '+w.title);
-       const city=(en&&w.cityEN)||place?.city||region?.city||w.city, venue=(en&&w.museumEN)||place?.museum||w.museum;
+       const city=(en&&w.cityEN)||place?.city||region?.city||w.city, venue=chapel?old.museum:(en&&w.museumEN)||place?.museum||w.museum;
        const anchor=w.placeSection||[...doc.images].find(img=>img.getAttribute('src')===pre+w.image)?.closest('section[id]')?.id;
        if(!old&&rows.some(r=>r.id===stable))throw Error('Identifiant de vue déjà utilisé pour '+w.title);
        const row=old||{id:stable,description:'',moreLinks:[]};

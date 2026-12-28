@@ -48,7 +48,9 @@ const works=[
     "museum": "Chapelle des Scrovegni",
     "official": "https://padovamusei.it/it",
     "artist": "Giotto",
-    "artistIds": ["giotto"],
+    "artistIds": [
+      "giotto"
+    ],
     "title": "Giotto — Le Jugement dernier",
     "date": "",
     "location": "Chapelle des Scrovegni — Padoue",
@@ -63,7 +65,12 @@ const works=[
     "id": "work-2",
     "country": "Italie",
     "displayTitle": "Le Jugement dernier",
-    "moreLinks": []
+    "moreLinks": [
+      {
+        "href": "chapelle-sixtine.html#comparaison-jugements",
+        "label": "Comparer dans le dossier de la chapelle Sixtine"
+      }
+    ]
   },
   {
     "city": "Padoue",
@@ -158,7 +165,9 @@ const works=[
     "museum": "Museo di San Marco",
     "official": "https://museitoscana.cultura.gov.it/luoghi_della_cultura/museo_di_san_marco/",
     "artist": "Fra Angelico",
-    "artistIds": ["fra-angelico"],
+    "artistIds": [
+      "fra-angelico"
+    ],
     "title": "Le Jugement dernier",
     "date": "v. 1431",
     "location": "Museo di San Marco — Florence",
@@ -173,7 +182,12 @@ const works=[
     "id": "work-7",
     "country": "Italie",
     "displayTitle": "Le Jugement dernier",
-    "moreLinks": []
+    "moreLinks": [
+      {
+        "href": "chapelle-sixtine.html#comparaison-jugements",
+        "label": "Comparer dans le dossier de la chapelle Sixtine"
+      }
+    ]
   },
   {
     "city": "Florence",
@@ -383,7 +397,9 @@ const works=[
     "museum": "Chapelle Brancacci — Santa Maria del Carmine",
     "official": "https://cultura.comune.fi.it/pagina/musei-civici-fiorentini/cappella-brancacci",
     "artist": "Masaccio",
-    "artistIds": ["masaccio"],
+    "artistIds": [
+      "masaccio"
+    ],
     "title": "Masaccio — L’Expulsion d’Adam et Ève",
     "date": "vers 1426–1427",
     "location": "Chapelle Brancacci — Santa Maria del Carmine — Florence",
@@ -398,7 +414,12 @@ const works=[
     "id": "work-17",
     "country": "Italie",
     "displayTitle": "L’Expulsion d’Adam et Ève",
-    "moreLinks": []
+    "moreLinks": [
+      {
+        "href": "chapelle-sixtine.html#comparaison-masaccio",
+        "label": "Comparer dans le dossier de la chapelle Sixtine"
+      }
+    ]
   },
   {
     "city": "Florence",
@@ -2398,15 +2419,17 @@ const works=[
   {
     "id": "atelier-imagesleperuginentregadelasllavesasanpedroperuginojpg",
     "city": "Vatican",
-    "museum": "Chapelle Sixtine — Musées du Vatican",
-    "official": "https://www.museivaticani.va/",
+    "museum": "Chapelle Sixtine",
+    "official": "https://www.museivaticani.va/content/museivaticani/fr/collezioni/musei/cappella-sistina/storia-cappella-sistina.html",
     "country": "Cité du Vatican",
     "artist": "Pietro Vannucci, dit Le Pérugin",
-    "artistIds": ["pietro-vannucci-dit-le-perugin"],
+    "artistIds": [
+      "pietro-vannucci-dit-le-perugin"
+    ],
     "title": "La Remise des clés à saint Pierre",
     "displayTitle": "La Remise des clés à saint Pierre",
     "date": "1481–1482",
-    "location": "Chapelle Sixtine — Musées du Vatican — Vatican",
+    "location": "Chapelle Sixtine — Vatican",
     "credit": "Erzalibillas — recadrage : Alonso de Mendoza",
     "license": "Domaine public — reproduction d’une œuvre du domaine public",
     "source": "Wikimedia Commons — Musées du Vatican",
@@ -2415,7 +2438,12 @@ const works=[
     "alt": "La Remise des clés à saint Pierre",
     "link": "perugin.html",
     "description": "",
-    "moreLinks": []
+    "moreLinks": [
+      {
+        "href": "chapelle-sixtine.html#section-2",
+        "label": "Chapelle Sixtine"
+      }
+    ]
   },
   {
     "id": "atelier-imagesleperuginpietroperuginopietawga17278jpg",
@@ -3080,10 +3108,12 @@ const works=[
     "id": "atelier-imagesmichelangecreationadamjpg",
     "city": "Vatican",
     "museum": "Chapelle Sixtine",
-    "official": "https://www.museivaticani.va/content/museivaticani/en/collezioni/musei/cappella-sistina/volta/storie-centrali.html",
+    "official": "https://www.museivaticani.va/content/museivaticani/fr/collezioni/musei/cappella-sistina/storia-cappella-sistina.html",
     "country": "Cité du Vatican",
     "artist": "Michel-Ange",
-    "artistIds": ["michel-ange"],
+    "artistIds": [
+      "michel-ange"
+    ],
     "title": "La Création d’Adam",
     "displayTitle": "La Création d’Adam",
     "date": "vers 1511",
@@ -3096,7 +3126,12 @@ const works=[
     "alt": "La Création d’Adam",
     "link": "michel-ange.html",
     "description": "",
-    "moreLinks": []
+    "moreLinks": [
+      {
+        "href": "chapelle-sixtine.html#section-15",
+        "label": "Chapelle Sixtine"
+      }
+    ]
   },
   {
     "id": "atelier-imagesmichelangemoisejpg",
@@ -4047,5 +4082,365 @@ const works=[
     "source": "Musei Vaticani",
     "sourceUrl": "",
     "link": "chambres-raphael.html#section-35"
+  },
+  {
+    "id": "sixtine-botticelli-moise",
+    "description": "",
+    "moreLinks": [],
+    "artist": "Sandro Botticelli et atelier",
+    "artistIds": [
+      "sandro-botticelli"
+    ],
+    "city": "Vatican",
+    "museum": "Chapelle Sixtine",
+    "country": "Cité du Vatican",
+    "official": "https://www.museivaticani.va/content/museivaticani/fr/collezioni/musei/cappella-sistina/storia-cappella-sistina.html",
+    "location": "Chapelle Sixtine — Vatican",
+    "title": "Sandro Botticelli et atelier — Les Épreuves de Moïse",
+    "displayTitle": "Les Épreuves de Moïse",
+    "alt": "Les Épreuves de Moïse",
+    "date": "1481–1482",
+    "image": "images/chapelle-sixtine/botticelli-moise.jpg",
+    "credit": "Web Gallery of Art — reproduction, photographe non précisé",
+    "license": "Domaine public — PD-Art",
+    "source": "Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sandro_Botticelli_-_The_Trials_and_Calling_of_Moses_-_WGA2739.jpg",
+    "link": "chapelle-sixtine.html#section-4"
+  },
+  {
+    "id": "sixtine-ghirlandaio-apotres",
+    "description": "",
+    "moreLinks": [],
+    "artist": "Domenico Ghirlandaio",
+    "artistIds": [
+      "domenico-ghirlandaio"
+    ],
+    "city": "Vatican",
+    "museum": "Chapelle Sixtine",
+    "country": "Cité du Vatican",
+    "official": "https://www.museivaticani.va/content/museivaticani/fr/collezioni/musei/cappella-sistina/storia-cappella-sistina.html",
+    "location": "Chapelle Sixtine — Vatican",
+    "title": "Domenico Ghirlandaio — La Vocation des premiers apôtres",
+    "displayTitle": "La Vocation des premiers apôtres",
+    "alt": "La Vocation des premiers apôtres",
+    "date": "1481–1482",
+    "image": "images/chapelle-sixtine/ghirlandaio-apotres.jpg",
+    "credit": "Reproduction — auteur photographique non précisé",
+    "license": "Domaine public — PD-Art / Public Domain Mark 1.0",
+    "source": "Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Domenico_Ghirlandaio_-_Llamada_a_los_primeros_ap%C3%B3stoles_%28Capilla_Sixtina%2C_Roma%2C_1481-82%29.jpg",
+    "link": "chapelle-sixtine.html#section-6"
+  },
+  {
+    "id": "sixtine-voute",
+    "description": "",
+    "moreLinks": [],
+    "artist": "Michel-Ange",
+    "artistIds": [
+      "michel-ange"
+    ],
+    "city": "Vatican",
+    "museum": "Chapelle Sixtine",
+    "country": "Cité du Vatican",
+    "official": "https://www.museivaticani.va/content/museivaticani/fr/collezioni/musei/cappella-sistina/storia-cappella-sistina.html",
+    "location": "Chapelle Sixtine — Vatican",
+    "title": "Michel-Ange — La Voûte de la chapelle Sixtine",
+    "displayTitle": "La Voûte de la chapelle Sixtine",
+    "alt": "La Voûte de la chapelle Sixtine",
+    "date": "1508–1512",
+    "image": "images/chapelle-sixtine/Voute.jpg",
+    "credit": "Web Gallery of Art — reproduction, photographe non précisé",
+    "license": "Domaine public — PD-Art",
+    "source": "Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sistine_ceiling.jpg",
+    "link": "chapelle-sixtine.html#voute"
+  },
+  {
+    "id": "sixtine-lumiere",
+    "description": "",
+    "moreLinks": [],
+    "artist": "Michel-Ange",
+    "artistIds": [
+      "michel-ange"
+    ],
+    "city": "Vatican",
+    "museum": "Chapelle Sixtine",
+    "country": "Cité du Vatican",
+    "official": "https://www.museivaticani.va/content/museivaticani/fr/collezioni/musei/cappella-sistina/storia-cappella-sistina.html",
+    "location": "Chapelle Sixtine — Vatican",
+    "title": "Michel-Ange — La Séparation de la lumière et des ténèbres",
+    "displayTitle": "La Séparation de la lumière et des ténèbres",
+    "alt": "La Séparation de la lumière et des ténèbres",
+    "date": "1508–1512 (voûte)",
+    "image": "images/chapelle-sixtine/lumiere.jpg",
+    "credit": "Web Gallery of Art — reproduction, photographe non précisé",
+    "license": "Domaine public — PD-Art / Public Domain Mark 1.0",
+    "source": "Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Michelangelo%2C_Separation_of_Light_from_Darkness_00.jpg",
+    "link": "chapelle-sixtine.html#section-11"
+  },
+  {
+    "id": "sixtine-astres",
+    "description": "",
+    "moreLinks": [],
+    "artist": "Michel-Ange",
+    "artistIds": [
+      "michel-ange"
+    ],
+    "city": "Vatican",
+    "museum": "Chapelle Sixtine",
+    "country": "Cité du Vatican",
+    "official": "https://www.museivaticani.va/content/museivaticani/fr/collezioni/musei/cappella-sistina/storia-cappella-sistina.html",
+    "location": "Chapelle Sixtine — Vatican",
+    "title": "Michel-Ange — La Création des astres et des plantes",
+    "displayTitle": "La Création des astres et des plantes",
+    "alt": "La Création des astres et des plantes",
+    "date": "1508–1512 (voûte)",
+    "image": "images/chapelle-sixtine/astres.jpg",
+    "credit": "Web Gallery of Art — reproduction, photographe non précisé",
+    "license": "Domaine public — PD-Art / Public Domain Mark 1.0",
+    "source": "Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Michelangelo%2C_Creation_of_the_Sun%2C_Moon%2C_and_Plants_01.jpg",
+    "link": "chapelle-sixtine.html#section-12"
+  },
+  {
+    "id": "sixtine-eaux",
+    "description": "",
+    "moreLinks": [],
+    "artist": "Michel-Ange",
+    "artistIds": [
+      "michel-ange"
+    ],
+    "city": "Vatican",
+    "museum": "Chapelle Sixtine",
+    "country": "Cité du Vatican",
+    "official": "https://www.museivaticani.va/content/museivaticani/fr/collezioni/musei/cappella-sistina/storia-cappella-sistina.html",
+    "location": "Chapelle Sixtine — Vatican",
+    "title": "Michel-Ange — La Séparation de la terre et des eaux",
+    "displayTitle": "La Séparation de la terre et des eaux",
+    "alt": "La Séparation de la terre et des eaux",
+    "date": "1508–1512 (voûte)",
+    "image": "images/chapelle-sixtine/eaux.jpg",
+    "credit": "Web Gallery of Art — reproduction, photographe non précisé",
+    "license": "Domaine public — PD-Art / Public Domain Mark 1.0",
+    "source": "Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Michelangelo%2C_Separation_of_the_Earth_from_the_Waters_00.jpg",
+    "link": "chapelle-sixtine.html#section-13"
+  },
+  {
+    "id": "sixtine-eve",
+    "description": "",
+    "moreLinks": [],
+    "artist": "Michel-Ange",
+    "artistIds": [
+      "michel-ange"
+    ],
+    "city": "Vatican",
+    "museum": "Chapelle Sixtine",
+    "country": "Cité du Vatican",
+    "official": "https://www.museivaticani.va/content/museivaticani/fr/collezioni/musei/cappella-sistina/storia-cappella-sistina.html",
+    "location": "Chapelle Sixtine — Vatican",
+    "title": "Michel-Ange — La Création d’Ève",
+    "displayTitle": "La Création d’Ève",
+    "alt": "La Création d’Ève",
+    "date": "1508–1512 (voûte)",
+    "image": "images/chapelle-sixtine/eve.png",
+    "credit": "Reproduction — auteur photographique non précisé",
+    "license": "Domaine public — PD-Art",
+    "source": "Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:The_Creation_of_Eve_%281%29.png",
+    "link": "chapelle-sixtine.html#section-16"
+  },
+  {
+    "id": "sixtine-chute",
+    "description": "",
+    "moreLinks": [],
+    "artist": "Michel-Ange",
+    "artistIds": [
+      "michel-ange"
+    ],
+    "city": "Vatican",
+    "museum": "Chapelle Sixtine",
+    "country": "Cité du Vatican",
+    "official": "https://www.museivaticani.va/content/museivaticani/fr/collezioni/musei/cappella-sistina/storia-cappella-sistina.html",
+    "location": "Chapelle Sixtine — Vatican",
+    "title": "Michel-Ange — Le Péché originel et l’Expulsion du Paradis",
+    "displayTitle": "Le Péché originel et l’Expulsion du Paradis",
+    "alt": "Le Péché originel et l’Expulsion du Paradis",
+    "date": "1508–1512 (voûte)",
+    "image": "images/chapelle-sixtine/chute.jpg",
+    "credit": "Reproduction — auteur photographique non précisé",
+    "license": "Domaine public — PD-Art / Public Domain Mark 1.0",
+    "source": "Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Michelangelo_S%C3%BCndenfall.jpg",
+    "link": "chapelle-sixtine.html#section-18"
+  },
+  {
+    "id": "sixtine-sacrifice",
+    "description": "",
+    "moreLinks": [],
+    "artist": "Michel-Ange",
+    "artistIds": [
+      "michel-ange"
+    ],
+    "city": "Vatican",
+    "museum": "Chapelle Sixtine",
+    "country": "Cité du Vatican",
+    "official": "https://www.museivaticani.va/content/museivaticani/fr/collezioni/musei/cappella-sistina/storia-cappella-sistina.html",
+    "location": "Chapelle Sixtine — Vatican",
+    "title": "Michel-Ange — Le Sacrifice de Noé",
+    "displayTitle": "Le Sacrifice de Noé",
+    "alt": "Le Sacrifice de Noé",
+    "date": "1508–1512 (voûte)",
+    "image": "images/chapelle-sixtine/sacrifice.jpg",
+    "credit": "Web Gallery of Art — reproduction, photographe non précisé",
+    "license": "Domaine public — PD-Art / Public Domain Mark 1.0",
+    "source": "Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Michelangelo%2C_Sacrifice_of_Noah_00.jpg",
+    "link": "chapelle-sixtine.html#section-20"
+  },
+  {
+    "id": "sixtine-deluge",
+    "description": "",
+    "moreLinks": [],
+    "artist": "Michel-Ange",
+    "artistIds": [
+      "michel-ange"
+    ],
+    "city": "Vatican",
+    "museum": "Chapelle Sixtine",
+    "country": "Cité du Vatican",
+    "official": "https://www.museivaticani.va/content/museivaticani/fr/collezioni/musei/cappella-sistina/storia-cappella-sistina.html",
+    "location": "Chapelle Sixtine — Vatican",
+    "title": "Michel-Ange — Le Déluge",
+    "displayTitle": "Le Déluge",
+    "alt": "Le Déluge",
+    "date": "1508–1512 (voûte)",
+    "image": "images/chapelle-sixtine/deluge.png",
+    "credit": "Reproduction — auteur photographique non précisé",
+    "license": "Domaine public — PD-Art / Public Domain Mark 1.0",
+    "source": "Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Deluge%2C_Michelangelo.png",
+    "link": "chapelle-sixtine.html#section-21"
+  },
+  {
+    "id": "sixtine-ivresse",
+    "description": "",
+    "moreLinks": [],
+    "artist": "Michel-Ange",
+    "artistIds": [
+      "michel-ange"
+    ],
+    "city": "Vatican",
+    "museum": "Chapelle Sixtine",
+    "country": "Cité du Vatican",
+    "official": "https://www.museivaticani.va/content/museivaticani/fr/collezioni/musei/cappella-sistina/storia-cappella-sistina.html",
+    "location": "Chapelle Sixtine — Vatican",
+    "title": "Michel-Ange — L’Ivresse de Noé",
+    "displayTitle": "L’Ivresse de Noé",
+    "alt": "L’Ivresse de Noé",
+    "date": "1508–1512 (voûte)",
+    "image": "images/chapelle-sixtine/ivresse.jpg",
+    "credit": "Web Gallery of Art — reproduction, photographe non précisé",
+    "license": "Domaine public — PD-Art / Public Domain Mark 1.0",
+    "source": "Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Michelangelo%2C_Drunkenness_of_Noah_00.jpg",
+    "link": "chapelle-sixtine.html#section-22"
+  },
+  {
+    "id": "sixtine-jonas",
+    "description": "",
+    "moreLinks": [],
+    "artist": "Michel-Ange",
+    "artistIds": [
+      "michel-ange"
+    ],
+    "city": "Vatican",
+    "museum": "Chapelle Sixtine",
+    "country": "Cité du Vatican",
+    "official": "https://www.museivaticani.va/content/museivaticani/fr/collezioni/musei/cappella-sistina/storia-cappella-sistina.html",
+    "location": "Chapelle Sixtine — Vatican",
+    "title": "Michel-Ange — Le Prophète Jonas",
+    "displayTitle": "Le Prophète Jonas",
+    "alt": "Le Prophète Jonas",
+    "date": "1508–1512 (voûte)",
+    "image": "images/chapelle-sixtine/jonas.jpg",
+    "credit": "Web Gallery of Art — reproduction, photographe non précisé",
+    "license": "Domaine public — PD-Art / Public Domain Mark 1.0",
+    "source": "Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Michelangelo_jonah.jpg",
+    "link": "chapelle-sixtine.html#section-25"
+  },
+  {
+    "id": "sixtine-sibylle-libyque",
+    "description": "",
+    "moreLinks": [],
+    "artist": "Michel-Ange",
+    "artistIds": [
+      "michel-ange"
+    ],
+    "city": "Vatican",
+    "museum": "Chapelle Sixtine",
+    "country": "Cité du Vatican",
+    "official": "https://www.museivaticani.va/content/museivaticani/fr/collezioni/musei/cappella-sistina/storia-cappella-sistina.html",
+    "location": "Chapelle Sixtine — Vatican",
+    "title": "Michel-Ange — La Sibylle libyque",
+    "displayTitle": "La Sibylle libyque",
+    "alt": "La Sibylle libyque",
+    "date": "1508–1512 (voûte)",
+    "image": "images/chapelle-sixtine/sibylle-libyque.jpg",
+    "credit": "Reproduction — auteur photographique non précisé",
+    "license": "Domaine public — PD-Art / Public Domain Mark 1.0",
+    "source": "Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:LibyanSibyl_SistineChapel.jpg",
+    "link": "chapelle-sixtine.html#section-27"
+  },
+  {
+    "id": "sixtine-david-goliath",
+    "description": "",
+    "moreLinks": [],
+    "artist": "Michel-Ange",
+    "artistIds": [
+      "michel-ange"
+    ],
+    "city": "Vatican",
+    "museum": "Chapelle Sixtine",
+    "country": "Cité du Vatican",
+    "official": "https://www.museivaticani.va/content/museivaticani/fr/collezioni/musei/cappella-sistina/storia-cappella-sistina.html",
+    "location": "Chapelle Sixtine — Vatican",
+    "title": "Michel-Ange — David et Goliath",
+    "displayTitle": "David et Goliath",
+    "alt": "David et Goliath",
+    "date": "1508–1512 (voûte)",
+    "image": "images/chapelle-sixtine/david-goliath.png",
+    "credit": "Reproduction — auteur photographique non précisé",
+    "license": "Domaine public — PD-Art",
+    "source": "Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:David_and_Goliath_%281%29.png",
+    "link": "chapelle-sixtine.html#ignudi"
+  },
+  {
+    "id": "sixtine-jugement",
+    "description": "",
+    "moreLinks": [],
+    "artist": "Michel-Ange",
+    "artistIds": [
+      "michel-ange"
+    ],
+    "city": "Vatican",
+    "museum": "Chapelle Sixtine",
+    "country": "Cité du Vatican",
+    "official": "https://www.museivaticani.va/content/museivaticani/fr/collezioni/musei/cappella-sistina/storia-cappella-sistina.html",
+    "location": "Chapelle Sixtine — Vatican",
+    "title": "Michel-Ange — Le Jugement dernier",
+    "displayTitle": "Le Jugement dernier",
+    "alt": "Le Jugement dernier",
+    "date": "1536–1541",
+    "image": "images/chapelle-sixtine/jugement.jpg",
+    "credit": "Reproduction — auteur photographique non précisé ; fichier recadré et couleurs ajustées par Alonso de Mendoza",
+    "license": "Domaine public — PD-Art / Public Domain Mark 1.0",
+    "source": "Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Last_Judgement_%28Michelangelo%29.jpg",
+    "link": "chapelle-sixtine.html#jugement-dernier"
   }
 ];

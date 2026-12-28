@@ -77,6 +77,37 @@ def check_rooms(rows, lang):
     assert sorted(map(len, rooms.values())) == [4, 4, 4, 4]
 
 
+def check_sistine_chapel(rows, lang):
+    venue = 'Chapelle Sixtine' if lang == 'fr' else 'Sistine Chapel'
+    chapel = [w for w in rows if w['museum'] == venue]
+    assert len(chapel) == 17
+    assert {w['city'] for w in chapel} == {'Vatican' if lang == 'fr' else 'Vatican City'}
+    assert len({w['image'] for w in chapel}) == 17
+    base = 'chapelle-sixtine.html#'
+    expected = {'section-' + s for s in '4 6 11 12 13 16 18 20 21 22 25 27'.split()}
+    expected.update(['voute', 'ignudi', 'jugement-dernier'])
+    additions = [w for w in rows if w['link'].startswith(base)]
+    assert len(additions) == 15 and all(w in chapel for w in additions)
+    assert {w['link'] for w in additions} == {base + s for s in expected}
+    by_id = {w['id']: w for w in rows}
+    for key, anchor in [
+        ('atelier-imagesleperuginentregadelasllavesasanpedroperuginojpg', 'section-2'),
+        ('atelier-imagesmichelangecreationadamjpg', 'section-15'),
+        ('work-17', 'comparaison-masaccio'),
+        ('work-2', 'comparaison-jugements'),
+        ('work-7', 'comparaison-jugements'),
+    ]:
+        row = by_id[key]
+        assert (row in chapel) == anchor.startswith('section-')
+        assert not row['link'].startswith(base)
+        assert sum(x['href'] == base + anchor for x in row['moreLinks']) == 1
+    assert by_id['work-78']['city'] == 'New York'
+    assert by_id['sixtine-sibylle-libyque']['image'] != by_id['work-78']['image']
+    for w in additions:
+        assert w['credit'] and w['license'] and w['sourceUrl']
+        assert w['image'].endswith('/david-goliath.png') == (w['link'] == base + 'ignudi')
+
+
 def test_catalogues():
     pages = {}
     errors = []
@@ -89,6 +120,7 @@ def test_catalogues():
         data = Path(f'assets/catalogues/lieux-{lang}.js').read_text()
         rows = json.loads(data.split('=', 1)[1].strip().rstrip(';'))
         check_rooms(rows, lang)
+        check_sistine_chapel(rows, lang)
         ids = {w['id'] for w in rows}
         assert len(rows) == len(ids) and ids
         assert reference is None or reference == ids

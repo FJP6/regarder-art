@@ -48,7 +48,9 @@ const works=[
     "museum": "Scrovegni Chapel",
     "official": "https://padovamusei.it/it",
     "artist": "Giotto",
-    "artistIds": ["giotto"],
+    "artistIds": [
+      "giotto"
+    ],
     "title": "Giotto — The Last Judgment",
     "date": "",
     "location": "Scrovegni Chapel — Padua",
@@ -63,7 +65,12 @@ const works=[
     "id": "work-2",
     "country": "Italy",
     "displayTitle": "The Last Judgment",
-    "moreLinks": []
+    "moreLinks": [
+      {
+        "href": "chapelle-sixtine.html#comparaison-jugements",
+        "label": "Compare in the Sistine Chapel dossier"
+      }
+    ]
   },
   {
     "city": "Padua",
@@ -158,7 +165,9 @@ const works=[
     "museum": "San Marco Museum",
     "official": "https://museitoscana.cultura.gov.it/luoghi_della_cultura/museo_di_san_marco/",
     "artist": "Fra Angelico",
-    "artistIds": ["fra-angelico"],
+    "artistIds": [
+      "fra-angelico"
+    ],
     "title": "The Last Judgment",
     "date": "c.1431",
     "location": "San Marco Museum — Florence",
@@ -173,7 +182,12 @@ const works=[
     "id": "work-7",
     "country": "Italy",
     "displayTitle": "The Last Judgment",
-    "moreLinks": []
+    "moreLinks": [
+      {
+        "href": "chapelle-sixtine.html#comparaison-jugements",
+        "label": "Compare in the Sistine Chapel dossier"
+      }
+    ]
   },
   {
     "city": "Florence",
@@ -383,7 +397,9 @@ const works=[
     "museum": "Brancacci Chapel — Santa Maria del Carmine",
     "official": "https://cultura.comune.fi.it/pagina/musei-civici-fiorentini/cappella-brancacci",
     "artist": "Masaccio",
-    "artistIds": ["masaccio"],
+    "artistIds": [
+      "masaccio"
+    ],
     "title": "Masaccio — The Expulsion of Adam and Eve",
     "date": "c.1426–1427",
     "location": "Brancacci Chapel — Santa Maria del Carmine — Florence",
@@ -398,7 +414,12 @@ const works=[
     "id": "work-17",
     "country": "Italy",
     "displayTitle": "The Expulsion of Adam and Eve",
-    "moreLinks": []
+    "moreLinks": [
+      {
+        "href": "chapelle-sixtine.html#comparaison-masaccio",
+        "label": "Compare in the Sistine Chapel dossier"
+      }
+    ]
   },
   {
     "city": "Florence",
@@ -2398,15 +2419,17 @@ const works=[
   {
     "id": "atelier-imagesleperuginentregadelasllavesasanpedroperuginojpg",
     "city": "Vatican City",
-    "museum": "Chapelle Sixtine — Musées du Vatican",
-    "official": "https://www.museivaticani.va/",
+    "museum": "Sistine Chapel",
+    "official": "https://www.museivaticani.va/content/museivaticani/en/collezioni/musei/cappella-sistina/storia-cappella-sistina.html",
     "country": "Vatican City",
     "artist": "Pietro Vannucci, dit Le Pérugin",
-    "artistIds": ["pietro-vannucci-dit-le-perugin"],
+    "artistIds": [
+      "pietro-vannucci-dit-le-perugin"
+    ],
     "title": "Christ Giving the Keys to Saint Peter",
     "displayTitle": "Christ Giving the Keys to Saint Peter",
     "date": "1481–1482",
-    "location": "Chapelle Sixtine — Musées du Vatican — Vatican City",
+    "location": "Sistine Chapel — Vatican City",
     "credit": "Erzalibillas — cropped by: Alonso de Mendoza",
     "license": "Public domain — reproduction of a public-domain work",
     "source": "Wikimedia Commons — Musées du Vatican",
@@ -2415,7 +2438,12 @@ const works=[
     "alt": "Christ Giving the Keys to Saint Peter",
     "link": "perugin.html",
     "description": "",
-    "moreLinks": []
+    "moreLinks": [
+      {
+        "href": "chapelle-sixtine.html#section-2",
+        "label": "Sistine Chapel"
+      }
+    ]
   },
   {
     "id": "atelier-imagesleperuginpietroperuginopietawga17278jpg",
@@ -3050,15 +3078,17 @@ const works=[
   {
     "id": "atelier-imagesmichelangecreationadamjpg",
     "city": "Vatican City",
-    "museum": "Chapelle Sixtine",
-    "official": "https://www.museivaticani.va/content/museivaticani/en/collezioni/musei/cappella-sistina/volta/storie-centrali.html",
+    "museum": "Sistine Chapel",
+    "official": "https://www.museivaticani.va/content/museivaticani/en/collezioni/musei/cappella-sistina/storia-cappella-sistina.html",
     "country": "Vatican City",
     "artist": "Michel-Ange",
-    "artistIds": ["michel-ange"],
+    "artistIds": [
+      "michel-ange"
+    ],
     "title": "The Creation of Adam",
     "displayTitle": "The Creation of Adam",
     "date": "vers 1511",
-    "location": "Chapelle Sixtine — Vatican City",
+    "location": "Sistine Chapel — Vatican City",
     "credit": "Reproduction — photographer not specified",
     "license": "Public domain — PD-Art / Public Domain Mark 1.0",
     "source": "Wikimedia Commons",
@@ -3067,7 +3097,12 @@ const works=[
     "alt": "The Creation of Adam",
     "link": "michel-ange.html",
     "description": "",
-    "moreLinks": []
+    "moreLinks": [
+      {
+        "href": "chapelle-sixtine.html#section-15",
+        "label": "Sistine Chapel"
+      }
+    ]
   },
   {
     "id": "atelier-imagesmichelangemoisejpg",
@@ -4042,5 +4077,365 @@ const works=[
     "source": "Musei Vaticani",
     "sourceUrl": "",
     "link": "chambres-raphael.html#section-35"
+  },
+  {
+    "id": "sixtine-botticelli-moise",
+    "description": "",
+    "moreLinks": [],
+    "artist": "Sandro Botticelli and workshop",
+    "artistIds": [
+      "sandro-botticelli"
+    ],
+    "city": "Vatican City",
+    "museum": "Sistine Chapel",
+    "country": "Vatican City",
+    "official": "https://www.museivaticani.va/content/museivaticani/en/collezioni/musei/cappella-sistina/storia-cappella-sistina.html",
+    "location": "Sistine Chapel — Vatican City",
+    "title": "Sandro Botticelli and workshop — The Trials of Moses",
+    "displayTitle": "The Trials of Moses",
+    "alt": "The Trials of Moses",
+    "date": "1481–1482",
+    "image": "../images/chapelle-sixtine/botticelli-moise.jpg",
+    "credit": "Web Gallery of Art — reproduction, photographer not specified",
+    "license": "Public domain — PD-Art",
+    "source": "Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sandro_Botticelli_-_The_Trials_and_Calling_of_Moses_-_WGA2739.jpg",
+    "link": "chapelle-sixtine.html#section-4"
+  },
+  {
+    "id": "sixtine-ghirlandaio-apotres",
+    "description": "",
+    "moreLinks": [],
+    "artist": "Domenico Ghirlandaio",
+    "artistIds": [
+      "domenico-ghirlandaio"
+    ],
+    "city": "Vatican City",
+    "museum": "Sistine Chapel",
+    "country": "Vatican City",
+    "official": "https://www.museivaticani.va/content/museivaticani/en/collezioni/musei/cappella-sistina/storia-cappella-sistina.html",
+    "location": "Sistine Chapel — Vatican City",
+    "title": "Domenico Ghirlandaio — The Calling of the First Apostles",
+    "displayTitle": "The Calling of the First Apostles",
+    "alt": "The Calling of the First Apostles",
+    "date": "1481–1482",
+    "image": "../images/chapelle-sixtine/ghirlandaio-apotres.jpg",
+    "credit": "Reproduction — photographer not specified",
+    "license": "Public domain — PD-Art / Public Domain Mark 1.0",
+    "source": "Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Domenico_Ghirlandaio_-_Llamada_a_los_primeros_ap%C3%B3stoles_%28Capilla_Sixtina%2C_Roma%2C_1481-82%29.jpg",
+    "link": "chapelle-sixtine.html#section-6"
+  },
+  {
+    "id": "sixtine-voute",
+    "description": "",
+    "moreLinks": [],
+    "artist": "Michelangelo",
+    "artistIds": [
+      "michel-ange"
+    ],
+    "city": "Vatican City",
+    "museum": "Sistine Chapel",
+    "country": "Vatican City",
+    "official": "https://www.museivaticani.va/content/museivaticani/en/collezioni/musei/cappella-sistina/storia-cappella-sistina.html",
+    "location": "Sistine Chapel — Vatican City",
+    "title": "Michelangelo — The Sistine Chapel ceiling",
+    "displayTitle": "The Sistine Chapel ceiling",
+    "alt": "The Sistine Chapel ceiling",
+    "date": "1508–1512",
+    "image": "../images/chapelle-sixtine/Voute.jpg",
+    "credit": "Web Gallery of Art — reproduction, photographer not specified",
+    "license": "Public domain — PD-Art",
+    "source": "Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sistine_ceiling.jpg",
+    "link": "chapelle-sixtine.html#voute"
+  },
+  {
+    "id": "sixtine-lumiere",
+    "description": "",
+    "moreLinks": [],
+    "artist": "Michelangelo",
+    "artistIds": [
+      "michel-ange"
+    ],
+    "city": "Vatican City",
+    "museum": "Sistine Chapel",
+    "country": "Vatican City",
+    "official": "https://www.museivaticani.va/content/museivaticani/en/collezioni/musei/cappella-sistina/storia-cappella-sistina.html",
+    "location": "Sistine Chapel — Vatican City",
+    "title": "Michelangelo — The Separation of Light from Darkness",
+    "displayTitle": "The Separation of Light from Darkness",
+    "alt": "The Separation of Light from Darkness",
+    "date": "1508–1512 (ceiling)",
+    "image": "../images/chapelle-sixtine/lumiere.jpg",
+    "credit": "Web Gallery of Art — reproduction, photographer not specified",
+    "license": "Public domain — PD-Art / Public Domain Mark 1.0",
+    "source": "Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Michelangelo%2C_Separation_of_Light_from_Darkness_00.jpg",
+    "link": "chapelle-sixtine.html#section-11"
+  },
+  {
+    "id": "sixtine-astres",
+    "description": "",
+    "moreLinks": [],
+    "artist": "Michelangelo",
+    "artistIds": [
+      "michel-ange"
+    ],
+    "city": "Vatican City",
+    "museum": "Sistine Chapel",
+    "country": "Vatican City",
+    "official": "https://www.museivaticani.va/content/museivaticani/en/collezioni/musei/cappella-sistina/storia-cappella-sistina.html",
+    "location": "Sistine Chapel — Vatican City",
+    "title": "Michelangelo — The Creation of the Sun, Moon and Plants",
+    "displayTitle": "The Creation of the Sun, Moon and Plants",
+    "alt": "The Creation of the Sun, Moon and Plants",
+    "date": "1508–1512 (ceiling)",
+    "image": "../images/chapelle-sixtine/astres.jpg",
+    "credit": "Web Gallery of Art — reproduction, photographer not specified",
+    "license": "Public domain — PD-Art / Public Domain Mark 1.0",
+    "source": "Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Michelangelo%2C_Creation_of_the_Sun%2C_Moon%2C_and_Plants_01.jpg",
+    "link": "chapelle-sixtine.html#section-12"
+  },
+  {
+    "id": "sixtine-eaux",
+    "description": "",
+    "moreLinks": [],
+    "artist": "Michelangelo",
+    "artistIds": [
+      "michel-ange"
+    ],
+    "city": "Vatican City",
+    "museum": "Sistine Chapel",
+    "country": "Vatican City",
+    "official": "https://www.museivaticani.va/content/museivaticani/en/collezioni/musei/cappella-sistina/storia-cappella-sistina.html",
+    "location": "Sistine Chapel — Vatican City",
+    "title": "Michelangelo — The Separation of Land and Water",
+    "displayTitle": "The Separation of Land and Water",
+    "alt": "The Separation of Land and Water",
+    "date": "1508–1512 (ceiling)",
+    "image": "../images/chapelle-sixtine/eaux.jpg",
+    "credit": "Web Gallery of Art — reproduction, photographer not specified",
+    "license": "Public domain — PD-Art / Public Domain Mark 1.0",
+    "source": "Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Michelangelo%2C_Separation_of_the_Earth_from_the_Waters_00.jpg",
+    "link": "chapelle-sixtine.html#section-13"
+  },
+  {
+    "id": "sixtine-eve",
+    "description": "",
+    "moreLinks": [],
+    "artist": "Michelangelo",
+    "artistIds": [
+      "michel-ange"
+    ],
+    "city": "Vatican City",
+    "museum": "Sistine Chapel",
+    "country": "Vatican City",
+    "official": "https://www.museivaticani.va/content/museivaticani/en/collezioni/musei/cappella-sistina/storia-cappella-sistina.html",
+    "location": "Sistine Chapel — Vatican City",
+    "title": "Michelangelo — The Creation of Eve",
+    "displayTitle": "The Creation of Eve",
+    "alt": "The Creation of Eve",
+    "date": "1508–1512 (ceiling)",
+    "image": "../images/chapelle-sixtine/eve.png",
+    "credit": "Reproduction — photographer not specified",
+    "license": "Public domain — PD-Art",
+    "source": "Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:The_Creation_of_Eve_%281%29.png",
+    "link": "chapelle-sixtine.html#section-16"
+  },
+  {
+    "id": "sixtine-chute",
+    "description": "",
+    "moreLinks": [],
+    "artist": "Michelangelo",
+    "artistIds": [
+      "michel-ange"
+    ],
+    "city": "Vatican City",
+    "museum": "Sistine Chapel",
+    "country": "Vatican City",
+    "official": "https://www.museivaticani.va/content/museivaticani/en/collezioni/musei/cappella-sistina/storia-cappella-sistina.html",
+    "location": "Sistine Chapel — Vatican City",
+    "title": "Michelangelo — The Fall and Expulsion from Paradise",
+    "displayTitle": "The Fall and Expulsion from Paradise",
+    "alt": "The Fall and Expulsion from Paradise",
+    "date": "1508–1512 (ceiling)",
+    "image": "../images/chapelle-sixtine/chute.jpg",
+    "credit": "Reproduction — photographer not specified",
+    "license": "Public domain — PD-Art / Public Domain Mark 1.0",
+    "source": "Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Michelangelo_S%C3%BCndenfall.jpg",
+    "link": "chapelle-sixtine.html#section-18"
+  },
+  {
+    "id": "sixtine-sacrifice",
+    "description": "",
+    "moreLinks": [],
+    "artist": "Michelangelo",
+    "artistIds": [
+      "michel-ange"
+    ],
+    "city": "Vatican City",
+    "museum": "Sistine Chapel",
+    "country": "Vatican City",
+    "official": "https://www.museivaticani.va/content/museivaticani/en/collezioni/musei/cappella-sistina/storia-cappella-sistina.html",
+    "location": "Sistine Chapel — Vatican City",
+    "title": "Michelangelo — The Sacrifice of Noah",
+    "displayTitle": "The Sacrifice of Noah",
+    "alt": "The Sacrifice of Noah",
+    "date": "1508–1512 (ceiling)",
+    "image": "../images/chapelle-sixtine/sacrifice.jpg",
+    "credit": "Web Gallery of Art — reproduction, photographer not specified",
+    "license": "Public domain — PD-Art / Public Domain Mark 1.0",
+    "source": "Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Michelangelo%2C_Sacrifice_of_Noah_00.jpg",
+    "link": "chapelle-sixtine.html#section-20"
+  },
+  {
+    "id": "sixtine-deluge",
+    "description": "",
+    "moreLinks": [],
+    "artist": "Michelangelo",
+    "artistIds": [
+      "michel-ange"
+    ],
+    "city": "Vatican City",
+    "museum": "Sistine Chapel",
+    "country": "Vatican City",
+    "official": "https://www.museivaticani.va/content/museivaticani/en/collezioni/musei/cappella-sistina/storia-cappella-sistina.html",
+    "location": "Sistine Chapel — Vatican City",
+    "title": "Michelangelo — The Flood",
+    "displayTitle": "The Flood",
+    "alt": "The Flood",
+    "date": "1508–1512 (ceiling)",
+    "image": "../images/chapelle-sixtine/deluge.png",
+    "credit": "Reproduction — photographer not specified",
+    "license": "Public domain — PD-Art / Public Domain Mark 1.0",
+    "source": "Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Deluge%2C_Michelangelo.png",
+    "link": "chapelle-sixtine.html#section-21"
+  },
+  {
+    "id": "sixtine-ivresse",
+    "description": "",
+    "moreLinks": [],
+    "artist": "Michelangelo",
+    "artistIds": [
+      "michel-ange"
+    ],
+    "city": "Vatican City",
+    "museum": "Sistine Chapel",
+    "country": "Vatican City",
+    "official": "https://www.museivaticani.va/content/museivaticani/en/collezioni/musei/cappella-sistina/storia-cappella-sistina.html",
+    "location": "Sistine Chapel — Vatican City",
+    "title": "Michelangelo — The Drunkenness of Noah",
+    "displayTitle": "The Drunkenness of Noah",
+    "alt": "The Drunkenness of Noah",
+    "date": "1508–1512 (ceiling)",
+    "image": "../images/chapelle-sixtine/ivresse.jpg",
+    "credit": "Web Gallery of Art — reproduction, photographer not specified",
+    "license": "Public domain — PD-Art / Public Domain Mark 1.0",
+    "source": "Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Michelangelo%2C_Drunkenness_of_Noah_00.jpg",
+    "link": "chapelle-sixtine.html#section-22"
+  },
+  {
+    "id": "sixtine-jonas",
+    "description": "",
+    "moreLinks": [],
+    "artist": "Michelangelo",
+    "artistIds": [
+      "michel-ange"
+    ],
+    "city": "Vatican City",
+    "museum": "Sistine Chapel",
+    "country": "Vatican City",
+    "official": "https://www.museivaticani.va/content/museivaticani/en/collezioni/musei/cappella-sistina/storia-cappella-sistina.html",
+    "location": "Sistine Chapel — Vatican City",
+    "title": "Michelangelo — The Prophet Jonah",
+    "displayTitle": "The Prophet Jonah",
+    "alt": "The Prophet Jonah",
+    "date": "1508–1512 (ceiling)",
+    "image": "../images/chapelle-sixtine/jonas.jpg",
+    "credit": "Web Gallery of Art — reproduction, photographer not specified",
+    "license": "Public domain — PD-Art / Public Domain Mark 1.0",
+    "source": "Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Michelangelo_jonah.jpg",
+    "link": "chapelle-sixtine.html#section-25"
+  },
+  {
+    "id": "sixtine-sibylle-libyque",
+    "description": "",
+    "moreLinks": [],
+    "artist": "Michelangelo",
+    "artistIds": [
+      "michel-ange"
+    ],
+    "city": "Vatican City",
+    "museum": "Sistine Chapel",
+    "country": "Vatican City",
+    "official": "https://www.museivaticani.va/content/museivaticani/en/collezioni/musei/cappella-sistina/storia-cappella-sistina.html",
+    "location": "Sistine Chapel — Vatican City",
+    "title": "Michelangelo — The Libyan Sibyl",
+    "displayTitle": "The Libyan Sibyl",
+    "alt": "The Libyan Sibyl",
+    "date": "1508–1512 (ceiling)",
+    "image": "../images/chapelle-sixtine/sibylle-libyque.jpg",
+    "credit": "Reproduction — photographer not specified",
+    "license": "Public domain — PD-Art / Public Domain Mark 1.0",
+    "source": "Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:LibyanSibyl_SistineChapel.jpg",
+    "link": "chapelle-sixtine.html#section-27"
+  },
+  {
+    "id": "sixtine-david-goliath",
+    "description": "",
+    "moreLinks": [],
+    "artist": "Michelangelo",
+    "artistIds": [
+      "michel-ange"
+    ],
+    "city": "Vatican City",
+    "museum": "Sistine Chapel",
+    "country": "Vatican City",
+    "official": "https://www.museivaticani.va/content/museivaticani/en/collezioni/musei/cappella-sistina/storia-cappella-sistina.html",
+    "location": "Sistine Chapel — Vatican City",
+    "title": "Michelangelo — David and Goliath",
+    "displayTitle": "David and Goliath",
+    "alt": "David and Goliath",
+    "date": "1508–1512 (ceiling)",
+    "image": "../images/chapelle-sixtine/david-goliath.png",
+    "credit": "Reproduction — photographer not specified",
+    "license": "Public domain — PD-Art",
+    "source": "Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:David_and_Goliath_%281%29.png",
+    "link": "chapelle-sixtine.html#ignudi"
+  },
+  {
+    "id": "sixtine-jugement",
+    "description": "",
+    "moreLinks": [],
+    "artist": "Michelangelo",
+    "artistIds": [
+      "michel-ange"
+    ],
+    "city": "Vatican City",
+    "museum": "Sistine Chapel",
+    "country": "Vatican City",
+    "official": "https://www.museivaticani.va/content/museivaticani/en/collezioni/musei/cappella-sistina/storia-cappella-sistina.html",
+    "location": "Sistine Chapel — Vatican City",
+    "title": "Michelangelo — The Last Judgment",
+    "displayTitle": "The Last Judgment",
+    "alt": "The Last Judgment",
+    "date": "1536–1541",
+    "image": "../images/chapelle-sixtine/jugement.jpg",
+    "credit": "Reproduction — photographer not specified ; file cropped and colours adjusted by Alonso de Mendoza",
+    "license": "Public domain — PD-Art / Public Domain Mark 1.0",
+    "source": "Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Last_Judgement_%28Michelangelo%29.jpg",
+    "link": "chapelle-sixtine.html#jugement-dernier"
   }
 ];
