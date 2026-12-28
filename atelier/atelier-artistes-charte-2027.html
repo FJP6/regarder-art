@@ -1789,7 +1789,7 @@ async function index2027(merge,entries,sources,warning){
        const existing=rows.filter(r=>r.artistIds?.includes(id)||norm206(r.artist)===norm206(owner));
        const stable=w.placeId||'atelier-'+slug+'-'+(w.id||norm206(w.image));
        const old=existing.find(r=>r.id===stable)||existing.find(r=>r.image===pre+w.image)||
-         existing.find(r=>norm206(r.displayTitle||r.title)===norm206(displayTitle)&&norm206(r.museum)===norm206(w.museum));
+         !w.placeId&&existing.find(r=>norm206(r.displayTitle||r.title)===norm206(displayTitle)&&norm206(r.museum)===norm206(w.museum));
        if(old&&!own)continue;
        if(old&&old.link?.split('#')[0]!==link&&old.image!==pre+w.image)continue;
        const museum=frPlaces.find(r=>norm206(r.city)===norm206(w.city)&&norm206(r.museum)===norm206(w.museum));

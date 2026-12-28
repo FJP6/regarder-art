@@ -1,0 +1,29 @@
+{
+  "artist": {
+    "name": "Michel-Ange",
+    "slug": "michel-ange"
+  },
+  "library": [
+    {
+      "image": "images/michel-ange/David.jpg",
+      "city": "Florence",
+      "museum": "Galleria dell’Accademia",
+      "official": "https://www.galleriaaccademiafirenze.it/fr/opere/david-michelangelo/",
+      "date": "1501–1504",
+      "country": "Italie",
+      "id": "david",
+      "creditId": "david",
+      "placeId": "atelier-imagesmichelangedavidjpg",
+      "publishPlace": true,
+      "title": "Le David",
+      "titleEN": "David",
+      "countryEN": "Italy",
+      "credit": {
+        "photographer": "Jörg Bittner Unna",
+        "license": "CC BY-SA 3.0",
+        "source": "Wikimedia Commons",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:%27David%27_by_Michelangelo_Fir_JBU005.jpg"
+      }
+    }
+  ]
+}
