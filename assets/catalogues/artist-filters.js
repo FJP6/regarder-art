@@ -47,8 +47,9 @@
     "le-greco": "Le Greco",
     "francisco-de-zurbaran": "Francisco de Zurbarán",
     "georges-de-la-tour": "Georges de La Tour",
-    "paul-gauguin": "Paul Gauguin"
-};
+    "paul-gauguin": "Paul Gauguin",
+    "fra-filippo-lippi": "Fra Filippo Lippi"
+  };
   const labels = { en: { "le-greco": "El Greco", "pietro-vannucci-dit-le-perugin": "Pietro Vannucci (Perugino)" } };
   window.RAArtistFilters = {
     options(works, locale) {

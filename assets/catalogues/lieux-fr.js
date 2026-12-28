@@ -3623,5 +3623,77 @@ const works=[
     "country": "Italie",
     "displayTitle": "Saint-Pierre — Étude de plan et coupes",
     "moreLinks": []
+  },
+  {
+    "id": "lippi-madonna",
+    "description": "Le cadrage rapproché, les gestes de Marie et de l’Enfant et le sourire de l’ange rapprochent le sacré du spectateur.",
+    "moreLinks": [],
+    "artist": "Fra Filippo Lippi",
+    "artistIds": [
+      "fra-filippo-lippi"
+    ],
+    "city": "Florence",
+    "museum": "Galerie des Offices",
+    "country": "Italie",
+    "official": "https://www.uffizi.it/",
+    "location": "Galerie des Offices — Florence",
+    "title": "Fra Filippo Lippi — La Vierge à l’Enfant avec deux anges",
+    "displayTitle": "La Vierge à l’Enfant avec deux anges",
+    "alt": "La Vierge à l’Enfant avec deux anges",
+    "date": "Vers 1460–1465",
+    "image": "images/fra-filippo-lippi/Madonna_and_Child_and_Two_Angels_(Lippi).jpg",
+    "credit": "Commonists",
+    "license": "CC BY-SA 4.0",
+    "source": "Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Madonna_and_Child_and_Two_Angels_(Lippi).jpg",
+    "link": "fra-filippo-lippi.html#section-0"
+  },
+  {
+    "id": "lippi-herod",
+    "description": "Salomé apparaît à plusieurs moments du récit, réunis dans un même espace architectural.",
+    "moreLinks": [],
+    "artist": "Fra Filippo Lippi",
+    "artistIds": [
+      "fra-filippo-lippi"
+    ],
+    "city": "Prato",
+    "museum": "Cathédrale de Prato",
+    "country": "Italie",
+    "official": "https://www.museidiocesanidiprato.it/it/filippo-lippi/",
+    "location": "Cathédrale de Prato — Prato",
+    "title": "Fra Filippo Lippi — Le Festin d’Hérode",
+    "displayTitle": "Le Festin d’Hérode",
+    "alt": "Le Festin d’Hérode",
+    "date": "1452–1465",
+    "image": "images/fra-filippo-lippi/Fra_Filippo_Lippi_-_Herod's_Banquet_-_WGA13286.jpg",
+    "credit": "Web Gallery of Art",
+    "license": "Domaine public — PD-Art / Public Domain Mark 1.0",
+    "source": "Wikimedia Commons / Web Gallery of Art",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Fra_Filippo_Lippi_-_Herod%27s_Banquet_-_WGA13286.jpg",
+    "link": "fra-filippo-lippi.html#section-1"
+  },
+  {
+    "id": "lippi-crown",
+    "description": "Les attitudes et les visages individualisent les figures au sein d’une assemblée céleste.",
+    "moreLinks": [],
+    "artist": "Fra Filippo Lippi",
+    "artistIds": [
+      "fra-filippo-lippi"
+    ],
+    "city": "Florence",
+    "museum": "Galerie des Offices",
+    "country": "Italie",
+    "official": "https://www.uffizi.it/",
+    "location": "Galerie des Offices — Florence",
+    "title": "Fra Filippo Lippi — Le Couronnement de la Vierge",
+    "displayTitle": "Le Couronnement de la Vierge",
+    "alt": "Le Couronnement de la Vierge",
+    "date": "Vers 1439–1447",
+    "image": "images/fra-filippo-lippi/Fra_Filippo_Lippi_007.jpg",
+    "credit": "The Yorck Project (2002) / DIRECTMEDIA",
+    "license": "Domaine public — PD-Art / Public Domain Mark 1.0",
+    "source": "Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Fra_Filippo_Lippi_007.jpg",
+    "link": "fra-filippo-lippi.html#section-2"
   }
 ];

@@ -3596,5 +3596,77 @@ const works=[
     "country": "Italy",
     "displayTitle": "St Peter’s — Plan and sections",
     "moreLinks": []
+  },
+  {
+    "id": "lippi-madonna",
+    "description": "The close framing, the gestures of Mary and the Child, and the angel’s smile bring the sacred closer to the viewer.",
+    "moreLinks": [],
+    "artist": "Fra Filippo Lippi",
+    "artistIds": [
+      "fra-filippo-lippi"
+    ],
+    "city": "Florence",
+    "museum": "Uffizi Gallery",
+    "country": "Italy",
+    "official": "https://www.uffizi.it/",
+    "location": "Uffizi Gallery — Florence",
+    "title": "Fra Filippo Lippi — Madonna and Child with Two Angels",
+    "displayTitle": "Madonna and Child with Two Angels",
+    "alt": "Madonna and Child with Two Angels",
+    "date": "c. 1460–1465",
+    "image": "../images/fra-filippo-lippi/Madonna_and_Child_and_Two_Angels_(Lippi).jpg",
+    "credit": "Commonists",
+    "license": "CC BY-SA 4.0",
+    "source": "Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Madonna_and_Child_and_Two_Angels_(Lippi).jpg",
+    "link": "fra-filippo-lippi.html#section-0"
+  },
+  {
+    "id": "lippi-herod",
+    "description": "Salome appears at different moments in the story, brought together within a single architectural space.",
+    "moreLinks": [],
+    "artist": "Fra Filippo Lippi",
+    "artistIds": [
+      "fra-filippo-lippi"
+    ],
+    "city": "Prato",
+    "museum": "Prato Cathedral",
+    "country": "Italy",
+    "official": "https://www.museidiocesanidiprato.it/it/english/filippolippi/",
+    "location": "Prato Cathedral — Prato",
+    "title": "Fra Filippo Lippi — The Feast of Herod",
+    "displayTitle": "The Feast of Herod",
+    "alt": "The Feast of Herod",
+    "date": "1452–1465",
+    "image": "../images/fra-filippo-lippi/Fra_Filippo_Lippi_-_Herod's_Banquet_-_WGA13286.jpg",
+    "credit": "Web Gallery of Art",
+    "license": "Public domain — PD-Art / Public Domain Mark 1.0",
+    "source": "Wikimedia Commons / Web Gallery of Art",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Fra_Filippo_Lippi_-_Herod%27s_Banquet_-_WGA13286.jpg",
+    "link": "fra-filippo-lippi.html#section-1"
+  },
+  {
+    "id": "lippi-crown",
+    "description": "Distinct gestures and faces give each figure an individual presence within the heavenly gathering.",
+    "moreLinks": [],
+    "artist": "Fra Filippo Lippi",
+    "artistIds": [
+      "fra-filippo-lippi"
+    ],
+    "city": "Florence",
+    "museum": "Uffizi Gallery",
+    "country": "Italy",
+    "official": "https://www.uffizi.it/",
+    "location": "Uffizi Gallery — Florence",
+    "title": "Fra Filippo Lippi — Coronation of the Virgin",
+    "displayTitle": "Coronation of the Virgin",
+    "alt": "Coronation of the Virgin",
+    "date": "c. 1439–1447",
+    "image": "../images/fra-filippo-lippi/Fra_Filippo_Lippi_007.jpg",
+    "credit": "The Yorck Project (2002) / DIRECTMEDIA",
+    "license": "Public domain — PD-Art / Public Domain Mark 1.0",
+    "source": "Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Fra_Filippo_Lippi_007.jpg",
+    "link": "fra-filippo-lippi.html#section-2"
   }
 ];

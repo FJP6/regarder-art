@@ -1,0 +1,86 @@
+{
+  "artist": {
+    "slug": "fra-filippo-lippi",
+    "name": "Fra Filippo Lippi"
+  },
+  "library": [
+    {
+      "id": "lippi-madonna",
+      "placeId": "lippi-madonna",
+      "publishPlace": true,
+      "createMuseum": false,
+      "image": "images/fra-filippo-lippi/Madonna_and_Child_and_Two_Angels_(Lippi).jpg",
+      "title": "La Vierge à l’Enfant avec deux anges",
+      "titleEN": "Madonna and Child with Two Angels",
+      "credit": {
+        "photographer": "Commonists",
+        "source": "Wikimedia Commons",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Madonna_and_Child_and_Two_Angels_(Lippi).jpg",
+        "license": "CC BY-SA 4.0",
+        "licenseEN": "CC BY-SA 4.0"
+      },
+      "city": "Florence",
+      "museum": "Galerie des Offices",
+      "museumEN": "Uffizi Gallery",
+      "country": "Italie",
+      "countryEN": "Italy",
+      "official": "https://www.uffizi.it/",
+      "description": "Le cadrage rapproché, les gestes de Marie et de l’Enfant et le sourire de l’ange rapprochent le sacré du spectateur.",
+      "descriptionEN": "The close framing, the gestures of Mary and the Child, and the angel’s smile bring the sacred closer to the viewer.",
+      "date": "Vers 1460–1465",
+      "dateEN": "c. 1460–1465"
+    },
+    {
+      "id": "lippi-herod",
+      "placeId": "lippi-herod",
+      "publishPlace": true,
+      "createMuseum": true,
+      "image": "images/fra-filippo-lippi/Fra_Filippo_Lippi_-_Herod's_Banquet_-_WGA13286.jpg",
+      "title": "Le Festin d’Hérode",
+      "titleEN": "The Feast of Herod",
+      "credit": {
+        "photographer": "Web Gallery of Art",
+        "source": "Wikimedia Commons / Web Gallery of Art",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Fra_Filippo_Lippi_-_Herod%27s_Banquet_-_WGA13286.jpg",
+        "license": "Domaine public — PD-Art / Public Domain Mark 1.0",
+        "licenseEN": "Public domain — PD-Art / Public Domain Mark 1.0"
+      },
+      "city": "Prato",
+      "museum": "Cathédrale de Prato",
+      "museumEN": "Prato Cathedral",
+      "country": "Italie",
+      "countryEN": "Italy",
+      "official": "https://www.museidiocesanidiprato.it/it/filippo-lippi/",
+      "officialEN": "https://www.museidiocesanidiprato.it/it/english/filippolippi/",
+      "description": "Salomé apparaît à plusieurs moments du récit, réunis dans un même espace architectural.",
+      "descriptionEN": "Salome appears at different moments in the story, brought together within a single architectural space.",
+      "date": "1452–1465"
+    },
+    {
+      "id": "lippi-crown",
+      "placeId": "lippi-crown",
+      "publishPlace": true,
+      "createMuseum": false,
+      "image": "images/fra-filippo-lippi/Fra_Filippo_Lippi_007.jpg",
+      "title": "Le Couronnement de la Vierge",
+      "titleEN": "Coronation of the Virgin",
+      "credit": {
+        "photographer": "The Yorck Project (2002) / DIRECTMEDIA",
+        "source": "Wikimedia Commons",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Fra_Filippo_Lippi_007.jpg",
+        "license": "Domaine public — PD-Art / Public Domain Mark 1.0",
+        "licenseEN": "Public domain — PD-Art / Public Domain Mark 1.0"
+      },
+      "city": "Florence",
+      "museum": "Galerie des Offices",
+      "museumEN": "Uffizi Gallery",
+      "country": "Italie",
+      "countryEN": "Italy",
+      "official": "https://www.uffizi.it/",
+      "description": "Les attitudes et les visages individualisent les figures au sein d’une assemblée céleste.",
+      "descriptionEN": "Distinct gestures and faces give each figure an individual presence within the heavenly gathering.",
+      "date": "Vers 1439–1447",
+      "dateEN": "c. 1439–1447"
+    }
+  ]
+}
