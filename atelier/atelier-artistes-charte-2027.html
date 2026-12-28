@@ -957,9 +957,10 @@ function render(){
  }
  else if(s.type==='complement')h+=`<p class="hint">Cette section affiche un lien titré. Le clic ouvre une page HTML FR/EN créée automatiquement, sans médaillon.</p>${field('Titre du lien · français',s.linkTitle||'',`sections.${i}.linkTitle`)}${field('Titre du lien · English',s.linkTitleEN||'',`sections.${i}.linkTitleEN`)}<label>Photographie issue de la bibliothèque</label><select data-path="sections.${i}.workId">${optionList(s.workId)}</select>${field('Autre photographie · chemin (facultatif)',s.pageImage||'',`sections.${i}.pageImage`)}${field('Crédit si photographie distincte',s.pageCredit||'',`sections.${i}.pageCredit`)}${field('Texte de la page · français',s.pageText||'',`sections.${i}.pageText`,'textarea',9)}${field('Texte de la page · English',s.pageTextEN||'',`sections.${i}.pageTextEN`,'textarea',9)}`;
  else if(s.type==='technique')h+=`<label>Œuvre illustrant la technique</label><select data-path="sections.${i}.workId">${optionList(s.workId)}</select>${field('Nom de la technique',s.technique||'',`sections.${i}.technique`)}${field('Explication de la technique',s.techniqueText||'',`sections.${i}.techniqueText`,'textarea',7)}${field('Technique · texte anglais',s.techniqueTextEN||'',`sections.${i}.techniqueTextEN`,'textarea',7)}${field('Image supplémentaire · chemin',s.techniqueImage||'',`sections.${i}.techniqueImage`)}${field('Crédit de cette image',s.techniqueCredit||'',`sections.${i}.techniqueCredit`)}`;
- else if(s.type==='oeuvre')h+=`<label>Œuvre présentée</label><select data-path="sections.${i}.workId">${optionList(s.workId)}</select><label>Disposition de cette œuvre</label><select data-path="sections.${i}.layout"><option value="" ${!s.layout?'selected':''}>Disposition générale (par défaut)</option><option value="masaccio-two-columns" ${s.layout==='masaccio-two-columns'?'selected':''}>Image à gauche · texte à droite</option><option value="image-right" ${s.layout==='image-right'?'selected':''}>Texte à gauche · image à droite</option><option value="stacked" ${s.layout==='stacked'?'selected':''}>Image en haut · textes en dessous</option><option value="text-top" ${s.layout==='text-top'?'selected':''}>Textes en haut · image en dessous</option></select><p class="muted">Chaque œuvre peut avoir sa propre disposition. Sur téléphone, les éléments passent sur une seule colonne.</p>`;
+ else if(s.type==='oeuvre')h+=`<label>Œuvre présentée</label><select data-path="sections.${i}.workId">${optionList(s.workId)}</select><label>Disposition de cette œuvre</label><select data-path="sections.${i}.layout"><option value="" ${!s.layout?'selected':''}>Disposition générale (par défaut)</option><option value="masaccio-two-columns" ${s.layout==='masaccio-two-columns'?'selected':''}>Image à gauche · texte à droite</option><option value="image-right" ${s.layout==='image-right'?'selected':''}>Texte à gauche · image à droite</option><option value="concentrated" ${s.layout==='concentrated'?'selected':''}>Disposition concentrée · rubriques à déplier</option><option value="stacked" ${s.layout==='stacked'?'selected':''}>Image en haut · textes en dessous</option><option value="text-top" ${s.layout==='text-top'?'selected':''}>Textes en haut · image en dessous</option></select><p class="muted">Chaque œuvre peut avoir sa propre disposition. Sur téléphone, les éléments passent sur une seule colonne.</p>`;
  else h+=`<div class="cols"><div><label>Œuvre de gauche</label><select data-path="sections.${i}.work1">${optionList(s.work1)}</select></div><div><label>Œuvre de droite</label><select data-path="sections.${i}.work2">${optionList(s.work2)}</select></div></div>`;
  if(s.type==='comparaison')h+=`${field('Texte sous œuvre 1',s.caption1||'',`sections.${i}.caption1`,'textarea')}${field('Texte sous œuvre 1 · anglais',s.caption1EN||'',`sections.${i}.caption1EN`,'textarea')}${field('Texte sous œuvre 2',s.caption2||'',`sections.${i}.caption2`,'textarea')}${field('Texte sous œuvre 2 · anglais',s.caption2EN||'',`sections.${i}.caption2EN`,'textarea')}${field('Texte global aux deux œuvres',s.compareGlobal||'',`sections.${i}.compareGlobal`,'textarea',6)}${field('Texte global · anglais',s.compareGlobalEN||'',`sections.${i}.compareGlobalEN`,'textarea',6)}`;
+ if(s.type==='oeuvre')h+=readingControls(s,i);
  if(!['quiz','complement'].includes(s.type))h+=`<div class="cols"><div>${field('À regarder · français',s.look,`sections.${i}.look`,'textarea',7)}${field('À regarder · English',s.lookEN||'',`sections.${i}.lookEN`,'textarea',7)}</div><div>${field('À comprendre · français',s.understand,`sections.${i}.understand`,'textarea',7)}${field('À comprendre · English',s.understandEN||'',`sections.${i}.understandEN`,'textarea',7)}</div></div><p class="hint">Les médaillons se rattachent à cette section depuis l’étape 4 · Enrichir la découverte.</p></article>`});
  h+='</section>';
   h+=`<details class="panel"><summary>Ancien jeu d’attribution (compatibilité JSON V19)</summary><h2>Ancien jeu d’attribution</h2><p class="hint">Les noms restent masqués jusqu’à la réponse du visiteur. Active le jeu lorsque les deux images sont choisies.</p><label><input type="checkbox" id="quizEnabled" ${d.quiz?.enabled?'checked':''}> Activer le jeu</label>${field('Titre français',d.quiz?.title,'quiz.title')}${field('Titre anglais',d.quiz?.titleEN||'','quiz.titleEN')}${field('Question française',d.quiz?.question,'quiz.question')}${field('Question anglaise',d.quiz?.questionEN||'','quiz.questionEN')}${field('Image A · chemin',d.quiz?.image1,'quiz.image1')}${field('Image B · chemin',d.quiz?.image2,'quiz.image2')}${field('Artiste A (réponse)',d.quiz?.artist1,'quiz.artist1')}${field('Artiste B (réponse)',d.quiz?.artist2,'quiz.artist2')}<label>Bonne réponse</label><select data-path="quiz.answer"><option value="1" ${d.quiz?.answer==='1'?'selected':''}>Tableau A</option><option value="2" ${d.quiz?.answer==='2'?'selected':''}>Tableau B</option></select>${field('Explication après réponse · français',d.quiz?.explanation,'quiz.explanation','textarea',4)}${field('Explication après réponse · anglais',d.quiz?.explanationEN||'','quiz.explanationEN','textarea',4)}</details>`;
@@ -987,7 +988,7 @@ function render(){
  (s.questions||[]).forEach((q,j)=>{h+=`<div class="ra-quiz-question"><p class="ra-quiz-prompt">${esc(en?(q.questionEN||q.question):q.question)}</p><div class="quiz-actions">${q.mode==='reveal'?`<button type="button" data-act="sectionquizreveal" data-i="${i}" data-q="${j}" aria-controls="sectionQuizResult-${i}-${j}" aria-expanded="false">${en?'Reveal the answer':'Voir la réponse'}</button>`:(q.options||[]).slice(0,2).map((o,k)=>`<button type="button" data-act="sectionquizanswer" data-i="${i}" data-q="${j}" data-choice="${k}" aria-pressed="false">${esc(en?(o.en||o.fr):o.fr)}</button>`).join('')}</div><div class="quiz-result" id="sectionQuizResult-${i}-${j}" role="status" hidden></div></div>`});
  }
  else if(s.type==='technique'){h+=`<div class="site-art"><figure>${w?im(w.image,w.title):''}<figcaption>${esc(artworkCaption(w,en))}</figcaption></figure><div class="site-notes"><h3>${esc(s.technique||s.title)}</h3><p>${fmt(en?s.techniqueTextEN:s.techniqueText)}</p></div></div>${s.techniqueImage?`<figure>${im(s.techniqueImage,s.technique||'Technique')}<figcaption>${esc(s.techniqueCredit||'')}</figcaption></figure>`:''}`;}
- else if(s.type==='oeuvre'){h+=`<div class="site-art" data-work-layout="${attr(s.layout||ap.workLayout||'masaccio-two-columns')}"><figure>${w?.image?`<div class="artwork-image">${im(w.image,en?(w.titleEN||w.title):w.title)}<button type="button" class="artwork-zoom-button" data-artwork-zoom aria-label="${en?'Enlarge the image':'Agrandir l’image'}"><span aria-hidden="true">⤢</span></button></div>`:''}<figcaption>${esc(artworkCaption(w,en))}</figcaption></figure><div class="site-notes"><h3>${en?'Look closely':'À regarder'}</h3>${fmt(tr(s.look,s.lookEN||d.legacy?.blocks?.find(b=>b.titleFR===s.title)?.look?.en))}<div class="understand"><h3>${en?'Understanding':'À comprendre'}</h3>${fmt(tr(s.understand,s.understandEN||d.legacy?.blocks?.find(b=>b.titleFR===s.title)?.understand?.en))}</div>`}
+ else if(s.type==='oeuvre'){h+=`<div class="site-art" ${s.readingMode==='progressive'?'data-progressive="true"':''} data-work-layout="${attr(s.layout||ap.workLayout||'masaccio-two-columns')}"><figure>${w?.image?`<div class="artwork-image">${im(w.image,en?(w.titleEN||w.title):w.title)}<button type="button" class="artwork-zoom-button" data-artwork-zoom aria-label="${en?'Enlarge the image':'Agrandir l’image'}"><span aria-hidden="true">⤢</span></button></div>`:''}<figcaption>${esc(artworkCaption(w,en))}</figcaption></figure><div class="site-notes"><h3>${en?'Look closely':'À regarder'}</h3>${progressiveLook(s,en,fmt(tr(s.look,s.lookEN||d.legacy?.blocks?.find(b=>b.titleFR===s.title)?.look?.en)))}<div class="understand"><h3>${en?'Understanding':'À comprendre'}</h3>${fmt(tr(s.understand,s.understandEN||d.legacy?.blocks?.find(b=>b.titleFR===s.title)?.understand?.en))}</div>`}
  else{let wa=work(s.work1),wb=work(s.work2);h+=`<div class="site-compare">${[wa,wb].map(x=>`<figure>${x?im(x.image,x.title):''}<figcaption>${esc(artworkCaption(x,en))}${fmt(en?(x===wa?s.caption1EN:s.caption2EN):(x===wa?s.caption1:s.caption2))}</figcaption></figure>`).join('')}</div><p>${fmt(en?s.compareGlobalEN:s.compareGlobal)}</p><div class="site-notes"><h3>${en?'Look closely':'À regarder'}</h3>${fmt(tr(s.look,s.lookEN||d.legacy?.blocks?.find(b=>b.titleFR===s.title)?.look?.en))}<div class="understand"><h3>${en?'Understanding':'À comprendre'}</h3>${fmt(tr(s.understand,s.understandEN||d.legacy?.blocks?.find(b=>b.titleFR===s.title)?.understand?.en))}</div></div>`}
  let medals=d.medallions.filter(m=>medallionSection2026(m)===s);if(medals.length){h+='<div class="site-medals">';medals.forEach((m,j)=>{let ico=medallionIcon206(m);h+=`<a class="ra-reveal-link" id="medaillon-${d.medallions.indexOf(m)}" href="${storyFilename(m,en)}" ><span><img src="${ico}" alt=""></span><span class="ra-reveal-copy"><strong>${esc(medallionTitle(m,en))}</strong><small>${medallionPrompt(m.kind,en)}</small></span></a>`});h+='</div>'}if(s.type==='oeuvre')h+='</div></div>';h+='</section>'});
  if(d.recognize?.length){h+=`<section class="site-section" id="reconnaitre"><h2>${en?`How to recognise ${esc(a.name)}?`:`Comment reconnaître ${esc(a.name)} ?`}</h2><div class="recognize-grid">`;d.recognize.forEach(p=>{const heading=en?(p.titleEN||''):(p.titleFR||'');const body=en?(p.textEN||''):(p.text||'');h+=`<div class="recognize-item">${p.image?`<div class="recognize-photo">${im(p.image,heading)}</div>`:''}<div class="recognize-copy">${heading?`<h3>${esc(heading)}</h3>`:''}<div class="ra-recognize-body">${fmt(body)}</div></div></div>`});h+='</div></section>'}
@@ -2932,6 +2933,124 @@ storyPage=function(m,lang){
 };
 const validateBeforeMedalV6=validateRich209;
 validateRich209=function(error){validateBeforeMedalV6(error);for(const m of d.medallions||[]){if(m.photoWorkId&&!work(m.photoWorkId))error('Photographie de bibliothèque introuvable : '+m.title);if(m.detailCrop&&!detailCropValid2026(m.detailCrop))error('Cadrage du médaillon invalide : '+m.title);}};
+
+function progressiveLook(s,en,html){
+ if(s.readingMode!=='progressive')return html;
+ const box=document.createElement('div');
+ box.innerHTML=html;
+ const paragraphs=[...box.children].filter(el=>el.matches('p')&&el.textContent.trim());
+ const count=Math.max(1,Math.floor(Number(s.visibleParagraphs)||3));
+ const last=paragraphs[count-1];
+ if(!last?.nextElementSibling)return html;
+ const label=String(en?s.readMoreEN||'':s.readMore||'').trim()||(en?'Take a closer look':'Approfondir le regard');
+ const fold=document.createElement('details');
+ fold.className='ra-reading';
+ fold.innerHTML='<summary><span>＋ '+esc(label)+'</span><span>− '+(en?'Show less':'Réduire')+'</span></summary>';
+ while(last.nextSibling)fold.append(last.nextSibling);
+ box.append(fold);
+ return box.innerHTML;
+}
+function readingControls(s,i){
+ const path='sections.'+i+'.';
+ return `<fieldset class="reading-settings" data-reading="${i}"><legend>À regarder · lecture progressive</legend>
+ <label>Affichage <select data-path="${path}readingMode"><option value="">Selon la disposition</option><option value="progressive" ${s.readingMode==='progressive'?'selected':''}>Activer la lecture progressive</option></select></label>
+ <div class="reading-options"><label>Paragraphes visibles <input type="number" min="1" step="1" data-path="${path}visibleParagraphs" value="${attr(s.visibleParagraphs||3)}"></label>
+ <div class="cols"><div>${field('Bouton · français',s.readMore||'Approfondir le regard',path+'readMore')}</div><div>${field('Bouton · English',s.readMoreEN||'Take a closer look',path+'readMoreEN')}</div></div>
+ <p class="hint">Un seul bouton regroupe la suite, même en disposition concentrée. « À comprendre » reste visible.</p>
+ <div class="cols"><div lang="fr"></div><div lang="en"></div></div></div></fieldset>`;
+}
+function refreshReading(panel){
+ const s=d.sections[panel.dataset.reading];
+ panel.querySelector('.reading-options').hidden=s.readingMode!=='progressive';
+ if(s.readingMode!=='progressive')return;
+ for(const en of [false,true]){
+  const area=panel.querySelector(en?'[lang=en]':'[lang=fr]');
+  area.innerHTML=progressiveLook(s,en,richText(en?s.lookEN:s.look));
+ }
+}
+document.addEventListener('input',event=>{
+ const match=event.target.dataset.path?.match(/^sections\.(\d+)\.(look|lookEN|readingMode|visibleParagraphs|readMore|readMoreEN)$/);
+ const panel=match&&document.querySelector('[data-reading="'+match[1]+'"]');
+ if(panel)refreshReading(panel);
+});
+/* Disposition concentrée — option native des présentations d’œuvre.
+   Les textes sources restent intacts ; seuls leurs intertitres structurent
+   les rubriques d’observation. À comprendre reste toujours visible. */
+const concentratedStyle=document.createElement('style');
+concentratedStyle.id='atelier-concentrated-layout';
+concentratedStyle.textContent=`
+.reading-settings{min-width:0;margin:16px 0;padding:14px;border:1px solid #c9c1b6}
+.ra-reading{margin:1em 0;border-block:1px solid #c9c1b6}
+.ra-reading>summary{list-style:none;cursor:pointer;padding:12px 0;color:#173653;font-weight:600;text-align:left}
+.ra-reading>summary::-webkit-details-marker{display:none}
+.ra-reading>summary:focus-visible{outline:2px solid currentColor}
+.ra-reading[open]>summary span:first-child,.ra-reading:not([open])>summary span:last-child{display:none}
+
+.site-preview:has(.site-art[data-work-layout="concentrated"]){overflow:visible;overflow:clip}
+.site-preview .site-art[data-work-layout="concentrated"]{grid-template-columns:minmax(0,1fr) minmax(0,1fr);align-items:start;gap:28px}
+.site-preview .site-art[data-work-layout="concentrated"]>figure{position:sticky;top:20px;align-self:start;width:100%;min-width:0;margin:0;text-align:center}
+.site-preview .site-art[data-work-layout="concentrated"]>figure>.artwork-image{display:inline-block;max-width:100%}
+.site-preview .site-art[data-work-layout="concentrated"]>figure>.artwork-image:has(.ra-step-frame){display:block;width:100%}
+.site-preview .site-art[data-work-layout="concentrated"]>figure img.zoomable{max-height:min(65vh,680px)!important;margin-inline:auto!important}
+.site-preview .site-art[data-work-layout="concentrated"]>figure .ra-trace-controls{justify-content:center}
+.site-preview .site-art[data-work-layout="concentrated"]>.site-notes{min-width:0}
+.site-preview .ra-concentrated-observation{border-block-start:1px solid #c9c1b6;margin:0;padding:0}
+.site-preview .ra-concentrated-observation:last-of-type{border-block-end:1px solid #c9c1b6;margin-bottom:20px}
+.site-preview .ra-concentrated-observation>summary{display:flex;align-items:center;justify-content:space-between;gap:16px;list-style:none;padding:14px 0;cursor:pointer;color:var(--secondary,#26382e);text-align:start;font-weight:600;line-height:1.45}
+.site-preview .ra-concentrated-observation>summary::-webkit-details-marker{display:none}
+.site-preview .ra-concentrated-observation>summary::after{content:'+';flex:none;font:24px/1 Arial,sans-serif;font-weight:400}
+.site-preview .ra-concentrated-observation[open]>summary::after{content:'−'}
+.site-preview .ra-concentrated-observation>summary:focus-visible{outline:2px solid currentColor;outline-offset:3px;border-radius:2px}
+.site-preview .ra-concentrated-observation>summary h4{margin:0;font:inherit;color:inherit}
+.site-preview .ra-concentrated-body{padding:0 0 12px}
+@media(max-width:760px){
+ .site-preview .site-art[data-work-layout="concentrated"]{grid-template-columns:minmax(0,1fr);gap:20px}
+ .site-preview .site-art[data-work-layout="concentrated"]>figure{position:static}
+ .site-preview .site-art[data-work-layout="concentrated"]>figure img.zoomable{max-height:min(45vh,380px)!important}
+}
+.preview-viewport[data-preview-device="mobile"] .site-preview .site-art[data-work-layout="concentrated"]{grid-template-columns:minmax(0,1fr)}
+.preview-viewport[data-preview-device="mobile"] .site-preview .site-art[data-work-layout="concentrated"]>figure{position:static}
+.preview-viewport[data-preview-device="mobile"] .site-preview .site-art[data-work-layout="concentrated"]>figure img.zoomable{max-height:min(45vh,380px)!important}
+`;
+document.head.append(concentratedStyle);
+
+function concentratedRuntime(){
+ if(document.__raConcentratedRuntime)return;
+ document.__raConcentratedRuntime=true;
+ // Capture is required: toggle does not bubble in all supported browsers.
+ document.addEventListener('toggle',event=>{
+  const opened=event.target;
+  if(!opened.matches?.('details.ra-concentrated-observation')||!opened.open)return;
+  for(const other of opened.parentElement.children)
+   if(other!==opened&&other.matches('details.ra-concentrated-observation')&&other.open)other.open=false;
+ },true);
+}
+function applyConcentratedLayout(root=document){
+ for(const notes of root.querySelectorAll('.site-art[data-work-layout="concentrated"]>.site-notes')){
+  if(notes.parentElement.dataset.progressive||notes.dataset.concentratedReady)continue;
+  notes.dataset.concentratedReady='true';
+  let body=null;
+  for(const node of [...notes.childNodes]){
+   if(node.nodeType===1&&node.matches('.understand,.site-medals'))break;
+   if(node.nodeType===1&&node.matches('h4.ra-intertitle')&&node.textContent.trim()){
+    const details=notes.ownerDocument.createElement('details');
+    details.className='ra-concentrated-observation';
+    const summary=notes.ownerDocument.createElement('summary');
+    body=notes.ownerDocument.createElement('div');body.className='ra-concentrated-body';
+    node.before(details);summary.append(node);details.append(summary,body);
+   }else if(body)body.append(node);
+  }
+ }
+}
+const renderBeforeConcentrated=render;
+render=function(){renderBeforeConcentrated();if(tab==='sections')document.querySelectorAll('[data-reading]').forEach(refreshReading);if(d&&tab==='apercu'){applyConcentratedLayout();concentratedRuntime();}};
+const exportBeforeConcentrated=exportedPage;
+exportedPage=function(lang){
+ const html=exportBeforeConcentrated(lang);
+ if(!d.sections.some(s=>s.type==='oeuvre'&&(s.layout||d.appearance?.workLayout)==='concentrated'))return html;
+ return html.replace('</body>','<script>('+concentratedRuntime.toString()+')();<\/script></body>');
+};
+
 
 render();
 </script></body></html>
