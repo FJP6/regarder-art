@@ -1745,9 +1745,13 @@ async function syncPlaces2027(merge, entries, read){
      (ids&&(ids.size!==keys.size||rows.some(w=>!ids.has(w.id)))))
     throw Error('Lieux : identifiants absents, dupliqués ou différents en FR et EN.');
   ids=keys;
-  const cities=new Map();
+  const cities=new Map(), countries=new Map();
   const safe=value=>String(value).replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;').replaceAll('"','&quot;');
   const cards=rows.map(w=>{
+   if(!w.country?.trim()||norm206(w.country)==='europe'||
+      (countries.has(w.city)&&countries.get(w.city)!==w.country))
+    throw Error('Pays manquant ou incohérent pour '+w.city+' ('+lang+').');
+   countries.set(w.city,w.country);
    if(!cities.has(w.city))cities.set(w.city,new Set());
    cities.get(w.city).add(w.museum);
    const venue=w.official? `<a href="${safe(w.official)}">${safe(w.museum)}</a>`:safe(w.museum);
@@ -1863,7 +1867,7 @@ async function index2027(merge,entries,sources,warning){
        if(!old&&rows.some(r=>r.id===stable))throw Error('Identifiant de vue déjà utilisé pour '+w.title);
        const row=old||{id:stable,description:'',moreLinks:[]};
        Object.assign(row,{artist:owner,artistIds:row.artistIds?.length?row.artistIds:[id],city,museum:venue,
-         country:(en?w.countryEN:w.country)||place?.country||row.country||region?.country||w.country||'',
+         country:region?.country||place?.country||(en?w.countryEN:w.country)||row.country||w.country||'',
          official:(en&&w.officialEN)||w.official||place?.official||row.official||'',location:venue+' — '+city,
          title:owner+' — '+displayTitle,displayTitle,alt:displayTitle,date:(en&&w.dateEN)||w.date||row.date||'',
          image:pre+w.image,credit:photoCredit206(w,en)||row.credit||'',license:(en&&w.credit?.licenseEN)||w.credit?.license||row.license||'',

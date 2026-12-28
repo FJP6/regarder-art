@@ -54,6 +54,12 @@ def synchronize(out):
         if not ids or len(ids) != len(rows) or (reference is not None and ids != reference):
             raise ValueError('Identifiants absents, dupliqués ou différents en FR et EN')
         reference = ids
+        countries = {}
+        for w in rows:
+            country = w['country'].strip()
+            if (not country or country.casefold() == 'europe'
+                    or countries.setdefault(w['city'], country) != country):
+                raise ValueError(f"Pays manquant ou incohérent pour {w['city']} ({lang})")
         html, count = re.subn(r'(<p\b[^>]*\bid="count"[^>]*>)[^<]*(</p>)',
                               lambda m: m[1] + counter(rows, lang) + m[2], html)
         if count != 1:
