@@ -5,7 +5,7 @@ import subprocess
 from pathlib import Path
 from urllib.parse import unquote
 
-from export_lieux import card
+from export_lieux import card, counter
 
 
 def test_catalogues():
@@ -21,6 +21,7 @@ def test_catalogues():
         assert reference is None or reference == ids
         reference = ids
         html = Path(prefix + 'lieux.html').read_text()
+        assert re.findall(r'id="count"[^>]*>([^<]*)</p>', html) == [counter(rows, lang)]
         results = html.split('<div id="results">')[1].split('</div><section class="no-results"')[0]
         assert results == ''.join(map(card, rows))
         for w in rows:

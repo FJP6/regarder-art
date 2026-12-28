@@ -1623,7 +1623,7 @@ render=function(){originalRender206();if(!d)return;
  if(tab==='identite')document.querySelector('#view .panel').insertAdjacentHTML('beforeend',`<h3>Identifier la fiche et l’artiste</h3><p class="hint">Le nom identifie le cartouche unique. L’identifiant de fiche permet plusieurs pages pour cet artiste.</p>${field('Identifiant de cette fiche (sans .html)',d.artist.slug,'artist.slug')}${field('Identifiant commun de l’artiste (ex. botticelli, identique pour ses deux fiches)',d.artist.artistKey||'','artist.artistKey')}${field('Titre de cette fiche · français',d.artist.pageTitle||'','artist.pageTitle')}${field('Titre de cette fiche · anglais',d.artist.pageTitleEN||'','artist.pageTitleEN')}<label>Discipline principale</label><select data-a206="discipline">${['peinture','sculpture','architecture'].map(v=>`<option ${v===(d.artist.discipline||'peinture')?'selected':''}>${v}</option>`).join('')}</select>${field('Position chronologique (0 = Cimabue, 10 = Botticelli, décimales possibles)',d.artist.chronologyOrder??'','artist.chronologyOrder')}`);
  if(tab==='site'){
  const p=options206();const actions=[['none','Ne rien modifier'],['add','Ajouter une fiche'],['update','Mettre à jour la date']];
- $('view').innerHTML=`<section class="panel"><h2>7 · Publier sur GitHub · 2027</h2><p>L’Atelier fait foi. Le dossier du site sert à préserver les autres contenus et à comparer les fichiers.</p><h3>1 · Charger le site actuel</h3><input type="file" id="folder206" webkitdirectory directory multiple><p>${siteFiles.length} fichiers du dossier et ${selectedHTMLFiles.length} fichiers séparés disponibles.</p><details><summary>Voir les noms et chemins chargés</summary><pre style="white-space:pre-wrap;overflow-wrap:anywhere">${esc([...siteFiles.map(f=>siteRelative(f)),...selectedHTMLFiles.map(f=>canonical206(f.name))].join("\n")||"Aucun fichier sélectionné dans cette application.")}</pre></details><label>Ou choisir les fichiers JS de assets/catalogues, assets/nouveautes.json et sitemap.xml</label><input type="file" id="files206" multiple accept=".html,.js,.json,.xml"><p class="hint">Le dossier complet est recommandé : il conserve les chemins en/ et permet de vérifier les images et les liens. Les fichiers séparés sont classés selon leur langue HTML.</p><h3>Images de l’artiste</h3><label>Charger le dossier des photos de cette fiche</label><input type="file" id="images206" webkitdirectory directory multiple><label>Ou choisir plusieurs photographies</label><input type="file" id="photos206" accept="image/*" multiple><p>${artistFiles.length} image(s) du dossier et ${imageFiles.size} fichier(s) individuel(s) disponibles. Les fichiers restent sur votre ordinateur : aucun envoi sur Internet.</p><p class="hint">Le nom d’une image dans le JSON ne charge pas sa photographie. Sélectionnez les fichiers réels ici ou le dossier complet du site ci-dessus.</p><h3>2 · Périmètre</h3><p>Le ZIP complet inclut les fiches, récits, compléments et photos, ainsi que les changements dans Artistes, Nouveautés, Lieux & musées et le sitemap. Chargez la dernière version du site. Dans la bibliothèque, cochez les œuvres à ajouter à Lieux. Les œuvres déjà publiées restent en ligne. Les pages de crédits restent à gérer séparément.</p>${check206('Fiche seule — exclure les fichiers partagés pour une branche atelier/ ou le contrôle par verifier.py','publication.ficheSeule',options206().ficheSeule===true)}<p class="hint">Pour une pull request avec fichiers partagés, utiliser une branche de maintenance hors atelier/ avec le libellé maintenance-site.</p><h3>3 · Contrôler puis télécharger</h3><button id="audit206">Vérifier les données et les fichiers</button> <button id="export206">📦 Télécharger le ZIP GitHub FR + EN</button><pre id="alerts206" style="white-space:pre-wrap" role="status">Le contrôle est relancé à chaque export. Les erreurs bloquent le téléchargement.</pre><div id="exportStatus" class="status"></div><p class="hint">Seuls les fichiers ajoutés ou réellement modifiés entrent dans le ZIP. Sauvegardez votre JSON avec le bouton de l’onglet Commencer. Les fichiers choisis sur votre ordinateur doivent être sélectionnés de nouveau après fermeture du navigateur.</p></section>`;
+ $('view').innerHTML=`<section class="panel"><h2>7 · Publier sur GitHub · 2027</h2><p>L’Atelier fait foi. Le dossier du site sert à préserver les autres contenus et à comparer les fichiers.</p><h3>1 · Charger le site actuel</h3><input type="file" id="folder206" webkitdirectory directory multiple><p>${siteFiles.length} fichiers du dossier et ${selectedHTMLFiles.length} fichiers séparés disponibles.</p><details><summary>Voir les noms et chemins chargés</summary><pre style="white-space:pre-wrap;overflow-wrap:anywhere">${esc([...siteFiles.map(f=>siteRelative(f)),...selectedHTMLFiles.map(f=>canonical206(f.name))].join("\n")||"Aucun fichier sélectionné dans cette application.")}</pre></details><label>Ou choisir lieux.html, en/lieux.html, les fichiers JS de assets/catalogues, assets/nouveautes.json et sitemap.xml</label><input type="file" id="files206" multiple accept=".html,.js,.json,.xml"><p class="hint">Le dossier complet est recommandé : il conserve les chemins en/ et permet de vérifier les images et les liens. Les fichiers séparés sont classés selon leur langue HTML.</p><h3>Images de l’artiste</h3><label>Charger le dossier des photos de cette fiche</label><input type="file" id="images206" webkitdirectory directory multiple><label>Ou choisir plusieurs photographies</label><input type="file" id="photos206" accept="image/*" multiple><p>${artistFiles.length} image(s) du dossier et ${imageFiles.size} fichier(s) individuel(s) disponibles. Les fichiers restent sur votre ordinateur : aucun envoi sur Internet.</p><p class="hint">Le nom d’une image dans le JSON ne charge pas sa photographie. Sélectionnez les fichiers réels ici ou le dossier complet du site ci-dessus.</p><h3>2 · Périmètre</h3><p>Le ZIP complet inclut les fiches, récits, compléments et photos, ainsi que les changements dans Artistes, Nouveautés, Lieux & musées et le sitemap. Chargez la dernière version du site. Dans la bibliothèque, cochez les œuvres à ajouter à Lieux. Les œuvres déjà publiées restent en ligne. Les pages de crédits restent à gérer séparément.</p>${check206('Fiche seule — exclure les fichiers partagés pour une branche atelier/ ou le contrôle par verifier.py','publication.ficheSeule',options206().ficheSeule===true)}<p class="hint">Pour une pull request avec fichiers partagés, utiliser une branche de maintenance hors atelier/ avec le libellé maintenance-site.</p><h3>3 · Contrôler puis télécharger</h3><button id="audit206">Vérifier les données et les fichiers</button> <button id="export206">📦 Télécharger le ZIP GitHub FR + EN</button><pre id="alerts206" style="white-space:pre-wrap" role="status">Le contrôle est relancé à chaque export. Les erreurs bloquent le téléchargement.</pre><div id="exportStatus" class="status"></div><p class="hint">Seuls les fichiers ajoutés ou réellement modifiés entrent dans le ZIP. Sauvegardez votre JSON avec le bouton de l’onglet Commencer. Les fichiers choisis sur votre ordinateur doivent être sélectionnés de nouveau après fermeture du navigateur.</p></section>`;
  $('folder206').onchange=e=>{siteFiles=Array.from(e.target.files);rebuildPreviewImages();render()};
  $('images206').onchange=e=>{artistFiles=Array.from(e.target.files).filter(f=>/\.(png|jpe?g|webp|gif|svg)$/i.test(f.name));rebuildPreviewImages();render()};
  $('photos206').onchange=e=>{try{for(const f of e.target.files){const dest=imageDestination206(f,'images/'+d.artist.slug+'/'+f.name);imageFiles.set(dest,f)}rebuildPreviewImages();render()}catch(err){alert(err.message)}};
@@ -1719,8 +1719,67 @@ async function sources206(alerts){
  return map;
 }
 function generated206(){const m=new Map();for(const lang of ['fr','en']){const pre=lang==='en'?'en/':'';m.set(pre+githubSlug()+'.html',encoder.encode(exportedPage(lang).replace(/(src|href)="assets\//g,(_,a)=>a+'="'+(lang==='en'?'../':'')+'assets/')));for(const med of d.medallions)m.set(pre+storyFilename(med,false),encoder.encode(storyPage(med,lang)));for(const s of d.sections.filter(s=>s.type==='complement'))m.set(pre+complementFilename(s),encoder.encode(complementPage(s,lang)))}return m}
-const shared2027 = ['sitemap.xml','assets/nouveautes.json','assets/catalogues/artist-filters.js',
+const shared2027 = ['lieux.html','en/lieux.html','sitemap.xml','assets/nouveautes.json','assets/catalogues/artist-filters.js',
  ...['fr','en'].flatMap(lang=>['artistes','lieux'].map(k=>'assets/catalogues/'+k+'-'+lang+'.js'))];
+
+// Ne remplacer que les zones générées. La sérialisation DOM de la page
+// entière modifierait aussi le balisage éditorial et les scripts intégrés.
+async function syncPlaces2027(merge, entries, read){
+ const current=path=>entries.has(path)?new TextDecoder().decode(entries.get(path)):read(path);
+ async function version(source){
+  const digest=await crypto.subtle.digest('SHA-256',encoder.encode(source));
+  return Array.from(new Uint8Array(digest,0,6),b=>b.toString(16).padStart(2,'0')).join('');
+ }
+ const filters='assets/catalogues/artist-filters.js';
+ const labels=await current(filters);
+ if(labels===null)return;
+ const filterVersion=await version(labels);
+ let ids;
+ for(const lang of ['fr','en']){
+  const en=lang==='en', catalog='assets/catalogues/lieux-'+lang+'.js';
+  const source=await current(catalog);
+  if(source===null)return;
+  const rows=JSON.parse(source.replace(/^\s*const\s+works\s*=\s*/,'').replace(/;?\s*$/,''));
+  const keys=new Set(rows.map(w=>w.id));
+  if(!rows.length||keys.size!==rows.length||rows.some(w=>!w.id)||
+     (ids&&(ids.size!==keys.size||rows.some(w=>!ids.has(w.id)))))
+    throw Error('Lieux : identifiants absents, dupliqués ou différents en FR et EN.');
+  ids=keys;
+  const cities=new Map();
+  const safe=value=>String(value).replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;').replaceAll('"','&quot;');
+  const cards=rows.map(w=>{
+   if(!cities.has(w.city))cities.set(w.city,new Set());
+   cities.get(w.city).add(w.museum);
+   const venue=w.official? `<a href="${safe(w.official)}">${safe(w.museum)}</a>`:safe(w.museum);
+   return `<article class="work" data-place-id="${safe(w.id)}"><img src="${safe(w.image)}" alt="${safe(w.title)}" style="max-width:160px;height:auto"><div><p>${safe(w.city)} · ${venue}</p><h3>${safe(w.displayTitle)}</h3><a href="${safe(w.link)}">${safe(w.artist)} →</a></div></article>`;
+  }).join('');
+  const n=rows.length,m=[...cities.values()].reduce((sum,set)=>sum+set.size,0),c=cities.size;
+  const count=en?
+   `${n} artwork${n>1?'s':''} · ${m} place${m>1?'s':''} · ${c} ${c===1?'city':'cities'}`:
+   `${n} repère${n>1?'s':''} · ${m} lieu${m>1?'x':''} · ${c} ville${c>1?'s':''}`;
+  const catalogVersion=await version(source);
+  await merge((en?'en/':'')+'lieux.html',html=>{
+   const doc=parse206(html);
+   for(const selector of ['#results','#count']){
+    if(doc.querySelectorAll(selector).length!==1)throw Error('Zone absente ou ambiguë : '+selector);
+   }
+   const start='<div id="results">', end='</div><section class="no-results"';
+   const i=html.indexOf(start),j=html.indexOf(end,i);
+   if(i<0||j<0)throw Error('Zone de résultats non reconnue.');
+   html=html.slice(0,i+start.length)+cards+html.slice(j);
+   const counter=/<p\b[^>]*\bid="count"[^>]*>[^<]*<\/p>/g;
+   if(html.match(counter)?.length!==1)throw Error('Compteur non reconnu.');
+   html=html.replace(counter,tag=>tag.slice(0,tag.indexOf('>')+1)+count+'</p>');
+   for(const [path,v] of [[filters,filterVersion],[catalog,catalogVersion]]){
+    const src=(en?'../':'')+path;
+    const scripts=[...doc.querySelectorAll('script[src]')].map(t=>t.getAttribute('src')).filter(s=>s.split('?')[0]===src);
+    if(scripts.length!==1)throw Error('Script absent ou ambigu : '+src);
+    html=html.replace('src="'+scripts[0]+'"','src="'+src+'?v='+v+'"');
+   }
+   return html;
+  });
+ }
+}
 
 async function index2027(merge,entries,sources,warning){
  const a=d.artist, slug=githubSlug(), link=slug+'.html', key=a.artistKey||slug;
@@ -1843,7 +1902,13 @@ async function build206(){const alerts=[],p=options206(),sources=await sources20
  async function read(path){const f=sources.get(path);if(!f){error('Fichier actuel indispensable absent : '+path);return null}return f.text()}
  async function merge(path,fn){const source=await read(path);if(source===null)return;try{const next=fn(source);if(next!==source){entries.set(path,encoder.encode(next));modified.add(path)}}catch(e){error(path+' : '+e.message)}}
  if(!alerts.some(a=>a.level==='error')){try{for(const [path,b]of generated206())entries.set(path,b)}catch(e){error('Génération : '+e.message)}}
- if(!p.ficheSeule&&!alerts.some(a=>a.level==='error'))await index2027(merge,entries,sources,warning);
+ if(!p.ficheSeule&&!alerts.some(a=>a.level==='error')){
+  await index2027(merge,entries,sources,warning);
+  if(!alerts.some(a=>a.level==='error')){
+   try{await syncPlaces2027(merge,entries,read)}
+   catch(e){error('Synchronisation des lieux : '+e.message)}
+  }
+ }
  const assets=selectedImages206();
  for(const expected of imagePaths206()){if(assets.has(expected)||sources.has(expected))continue;const matches=[...sources].filter(([p])=>/\.(png|jpe?g|webp|gif|svg)$/i.test(p)&&imageKey206(p)===imageKey206(expected));if(matches.length===1){assets.set(expected,matches[0][1]);warning('Image retrouvée par son nom : '+matches[0][0]+' → '+expected+' (copiée au chemin attendu dans le ZIP).')}else if(matches.length>1){if(!alerts.some(a=>a.level==='error'&&a.text.includes(expected)))error('Plusieurs fichiers possibles pour '+expected+' : indiquez son chemin complet dans la rubrique concernée.');}else{const fallback=bundledImage206(expected);if(fallback){assets.set(expected,fallback);warning('Portrait fourni intégré à l’Atelier utilisé : '+expected)}}}
 

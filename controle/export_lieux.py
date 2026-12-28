@@ -27,6 +27,15 @@ def card(w):
             '<a href="{link}">{artist} →</a></div></article>').format(**a)
 
 
+def counter(rows, lang):
+    n = len(rows)
+    m = len({(w['city'], w['museum']) for w in rows})
+    c = len({w['city'] for w in rows})
+    if lang == 'en':
+        return f"{n} artwork{'s' if n > 1 else ''} · {m} place{'s' if m > 1 else ''} · {c} {'cities' if c != 1 else 'city'}"
+    return f"{n} repère{'s' if n > 1 else ''} · {m} lieu{'x' if m > 1 else ''} · {c} ville{'s' if c > 1 else ''}"
+
+
 def synchronize(out):
     reference = None
     for lang, prefix in [('fr', ''), ('en', 'en/')]:
@@ -45,6 +54,10 @@ def synchronize(out):
         if not ids or len(ids) != len(rows) or (reference is not None and ids != reference):
             raise ValueError('Identifiants absents, dupliqués ou différents en FR et EN')
         reference = ids
+        html, count = re.subn(r'(<p\b[^>]*\bid="count"[^>]*>)[^<]*(</p>)',
+                              lambda m: m[1] + counter(rows, lang) + m[2], html)
+        if count != 1:
+            raise ValueError(f'Compteur absent ou ambigu dans {path}')
         start = '<div id="results">'
         end = '</div><section class="no-results"'
         left = html.index(start) + len(start)
