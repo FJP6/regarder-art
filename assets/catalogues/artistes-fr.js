@@ -362,5 +362,21 @@ const artists=[
     "addedAt": "2026-12-23T17:01:41+01:00",
     "recent": true,
     "chronologyOrder": 11.5
+  },
+  {
+    "artistKey": "giorgione",
+    "link": "giorgione.html",
+    "order": 22,
+    "sortName": "Giorgione",
+    "addedAt": "2026-12-28T12:00:00Z",
+    "recent": true,
+    "chronologyOrder": 18.5,
+    "image": "images/giorgione/portrait-detoure.png",
+    "name": "Giorgione",
+    "alt": "Giorgione",
+    "dates": "Vers 1477–1478 – 1510",
+    "discipline": "peinture",
+    "description": "Et si la couleur pouvait, à elle seule, faire naître les formes ?",
+    "pageTitle": "Giorgione — La révolution de la peinture tonale"
   }
 ];

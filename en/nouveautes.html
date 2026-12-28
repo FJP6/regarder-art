@@ -20,7 +20,7 @@
  const locale="en";
  const fmt=new Intl.DateTimeFormat(locale==='fr'?'fr-FR':'en-GB',{day:'numeric',month:'long',year:'numeric',timeZone:'UTC'});
  try{
-  const response=await fetch("../assets/nouveautes.json",{cache:'no-cache'});
+  const response=await fetch("../assets/nouveautes.json?v=522347468122",{cache:'no-cache'});
   if(!response.ok)throw Error('HTTP '+response.status);
   const entries=await response.json();
   if(!entries.some(item=>item[locale]&&item[locale].url&&item[locale].url.split("#")[0].endsWith("botticelli.html")))entries.unshift({"date": "2026-10-17", "type": "new", "en": {"title": "Botticelli: four paintings to learn to see", "description": "Discover the Medici, Venus, Primavera and the Calumny of Apelles, with guided details, three stories and a comparison game.", "url": "botticelli.html"}});

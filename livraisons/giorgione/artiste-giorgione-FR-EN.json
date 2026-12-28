@@ -4,15 +4,18 @@
     "name": "Giorgione",
     "slug": "giorgione",
     "dates": "Vers 1477–1478 – 1510",
-    "thesis": "Quand la peinture devient poésie",
-    "thesisEN": "When Painting Becomes Poetry",
-    "bio": "Giorgio da Castelfranco, dit Giorgione. Renaissance vénitienne. Portrait : Autoportrait en David, identification traditionnelle (Brunswick), détouré à partir de la reproduction.",
-    "bioEN": "Giorgio da Castelfranco, known as Giorgione. Venetian Renaissance. Portrait: Self-Portrait as David, traditional identification (Braunschweig), cut out from the reproduction.",
+    "thesis": "La révolution de la peinture tonale",
+    "thesisEN": "The Revolution of Tonal Painting",
+    "bio": "Et si la couleur pouvait, à elle seule, faire naître les formes ?\nAu début du XVIe siècle, à Venise, Giorgione transforme profondément la manière de peindre. Par de subtiles variations de tons, il modèle les visages, construit les paysages et unit les figures à leur environnement.\nPionnier de la peinture tonale vénitienne, il ouvre la voie à Titien et à toute une génération de peintres.\nWith him, painting becomes poetry.",
+    "bioEN": "What if colour alone could bring forms to life?\n\nIn early sixteenth-century Venice, Giorgione profoundly transforms the art of painting. Through subtle variations in tone, he models faces, constructs landscapes and unites figures with their surroundings.\n\nA pioneer of Venetian tonal painting, he paves the way for Titian and an entire generation of painters.\n",
     "portrait": "images/giorgione/portrait-detoure.png",
-    "takeaway": "",
-    "takeawayEN": "",
-    "intro": "La lumière enveloppe les figures, le paysage accompagne les émotions, les couleurs se répondent.\n\nAu début du XVIe siècle, à Venise, Giorgione explore une peinture qui ne cherche plus seulement à raconter, mais aussi à suggérer.\n\nSa carrière est courte, mais son influence transforme durablement la peinture vénitienne.\n\nAvec lui, la peinture devient poésie.",
-    "introEN": "Light envelops the figures, the landscape accompanies emotions, and colours echo one another.\n\nIn early sixteenth-century Venice, Giorgione explores a painting that seeks not only to tell stories, but also to suggest.\n\nHis career is short, but his influence transforms Venetian painting for generations.\n\nWith him, painting becomes poetry."
+    "takeaway": "Giorgione est l’un des pionniers de la **peinture tonale vénitienne**.\n\nPar de subtiles variations de couleurs et de lumière, il construit les volumes, suggère la profondeur et crée une atmosphère qui unit les figures au paysage.\n\nChez lui, la nature devient une composante essentielle de l’expression des émotions.\n\nSes personnages silencieux et ses compositions énigmatiques laissent une place nouvelle à l’imagination du spectateur.\n\nMalgré une carrière très courte, il transforme durablement la peinture vénitienne et ouvre la voie à Titien.\n\n**Avec Giorgione, la couleur construit le tableau et la peinture devient poésie.**",
+    "takeawayEN": "Giorgione is one of the pioneers of **Venetian tonal painting**.\n\nThrough subtle variations in colour and light, he creates volume, suggests depth and establishes an atmosphere that unites figures and landscape.\n\nIn his paintings, nature becomes an essential means of expressing emotion.\n\nHis silent figures and enigmatic compositions give the viewer’s imagination a new role.\n\nDespite his very short career, he profoundly transforms Venetian painting and paves the way for Titian.\n\n**With Giorgione, colour gives structure to the painting, and painting becomes poetry.**",
+    "intro": "Et si la couleur pouvait, à elle seule, faire naître les formes ?",
+    "introEN": "What if colour alone could bring forms to life?",
+    "chronologyOrder": 18.5,
+    "pageTitle": "Giorgione — La révolution de la peinture tonale",
+    "pageTitleEN": "Giorgione — The Revolution of Tonal Painting"
   },
   "library": [
     {
@@ -31,7 +34,7 @@
         "source": "Cathédrale de Castelfranco Veneto",
         "sourceUrl": "https://commons.wikimedia.org/wiki/File:Giorgione_-_Pala_di_Castelfranco.jpg",
         "license": "Public domain",
-        "photographer": "",
+        "photographer": "Source de la reproduction / Image source — The Yorck Project (2002)",
         "originalReference": "The Yorck Project (2002)       10.000 Meisterwerke der Malerei (DVD-ROM), distributed by DIRECTMEDIA Publishing GmbH.  ISBN:  3936122202."
       },
       "imageWidth": 1931,
@@ -47,7 +50,17 @@
       "altEN": "The Castelfranco Altarpiece",
       "artistIds": [
         "giorgione"
-      ]
+      ],
+      "city": "Castelfranco Veneto",
+      "cityEN": "Castelfranco Veneto",
+      "museum": "Cathédrale de Castelfranco Veneto",
+      "museumEN": "Castelfranco Veneto Cathedral",
+      "country": "Italie",
+      "countryEN": "Italy",
+      "dateEN": "Early 16th century",
+      "official": "https://www.museocasagiorgione.it/",
+      "createMuseum": true,
+      "publishPlace": true
     },
     {
       "id": "laura",
@@ -65,7 +78,7 @@
         "source": "Kunsthistorisches Museum, Vienne",
         "sourceUrl": "https://commons.wikimedia.org/wiki/File:Giorgione_-_Young_Woman_(%E2%80%9CLaura%E2%80%9D)_-_Google_Art_Project.jpg",
         "license": "Public domain",
-        "photographer": "",
+        "photographer": "Source de la reproduction / Image source — Google Arts & Culture",
         "originalReference": "2AHcYc7WLAap-g at Google Cultural Institute maximum zoom level"
       },
       "imageWidth": 2475,
@@ -81,7 +94,18 @@
       "altEN": "Laura",
       "artistIds": [
         "giorgione"
-      ]
+      ],
+      "city": "Vienne",
+      "cityEN": "Vienna",
+      "museum": "Kunsthistorisches Museum",
+      "museumEN": "Kunsthistorisches Museum",
+      "country": "Autriche",
+      "countryEN": "Austria",
+      "dateEN": "1506",
+      "official": "https://www.khm.at/",
+      "createMuseum": true,
+      "publishPlace": true,
+      "placeId": "work-160"
     },
     {
       "id": "tempete",
@@ -99,7 +123,7 @@
         "source": "Gallerie dell’Accademia, Venise",
         "sourceUrl": "https://commons.wikimedia.org/wiki/File:Giorgione,_The_tempest.jpg",
         "license": "Public domain",
-        "photographer": "",
+        "photographer": "Source de la reproduction / Image source — Gallerie dell’Accademia",
         "originalReference": "http://www.gallerieaccademia.it/la-tempesta"
       },
       "imageWidth": 2683,
@@ -115,7 +139,16 @@
       "altEN": "The Tempest",
       "artistIds": [
         "giorgione"
-      ]
+      ],
+      "city": "Venise",
+      "cityEN": "Venice",
+      "museum": "Gallerie dell’Accademia",
+      "museumEN": "Gallerie dell’Accademia",
+      "country": "Italie",
+      "countryEN": "Italy",
+      "dateEN": "c. 1506–1508",
+      "official": "https://www.gallerieaccademia.it/",
+      "publishPlace": true
     },
     {
       "id": "philosophes",
@@ -133,7 +166,7 @@
         "source": "Kunsthistorisches Museum, Vienne",
         "sourceUrl": "https://commons.wikimedia.org/wiki/File:Giorgione_-_Three_Philosophers_-_Google_Art_Project.jpg",
         "license": "Public domain",
-        "photographer": "",
+        "photographer": "Source de la reproduction / Image source — Google Arts & Culture",
         "originalReference": "BgHUbgqFqIwtjA at Google Cultural Institute maximum zoom level"
       },
       "imageWidth": 3000,
@@ -149,7 +182,17 @@
       "altEN": "The Three Philosophers",
       "artistIds": [
         "giorgione"
-      ]
+      ],
+      "city": "Vienne",
+      "cityEN": "Vienna",
+      "museum": "Kunsthistorisches Museum",
+      "museumEN": "Kunsthistorisches Museum",
+      "country": "Autriche",
+      "countryEN": "Austria",
+      "dateEN": "c. 1504–1509",
+      "official": "https://www.khm.at/",
+      "createMuseum": true,
+      "publishPlace": true
     },
     {
       "id": "vieille",
@@ -183,7 +226,16 @@
       "altEN": "The Old Woman",
       "artistIds": [
         "giorgione"
-      ]
+      ],
+      "city": "Venise",
+      "cityEN": "Venice",
+      "museum": "Gallerie dell’Accademia",
+      "museumEN": "Gallerie dell’Accademia",
+      "country": "Italie",
+      "countryEN": "Italy",
+      "dateEN": "c. 1506–1510",
+      "official": "https://www.gallerieaccademia.it/",
+      "publishPlace": true
     },
     {
       "id": "venus",
@@ -201,7 +253,7 @@
         "source": "Gemäldegalerie Alte Meister, Dresde",
         "sourceUrl": "https://commons.wikimedia.org/wiki/File:Giorgione_-_Sleeping_Venus_-_Google_Art_Project_2.jpg",
         "license": "Public domain",
-        "photographer": "",
+        "photographer": "Source de la reproduction / Image source — Google Arts & Culture",
         "originalReference": "Google Art Project: Home – pic Maximum resolution."
       },
       "imageWidth": 3000,
@@ -218,7 +270,17 @@
       "attribution": "Giorgione ; participation de Titien à l’achèvement selon un témoignage ancien",
       "artistIds": [
         "giorgione"
-      ]
+      ],
+      "city": "Dresde",
+      "cityEN": "Dresden",
+      "museum": "Gemäldegalerie Alte Meister",
+      "museumEN": "Gemäldegalerie Alte Meister",
+      "country": "Allemagne",
+      "countryEN": "Germany",
+      "dateEN": "c. 1508–1510",
+      "official": "https://gemaeldegalerie.skd.museum/",
+      "publishPlace": true,
+      "placeId": "work-169"
     },
     {
       "id": "bellini",
@@ -236,7 +298,7 @@
         "source": "The Frick Collection, New York",
         "sourceUrl": "https://commons.wikimedia.org/wiki/File:Giovanni_Bellini_-_Saint_Francis_in_the_Desert_-_Google_Art_Project.jpg",
         "license": "Public domain",
-        "photographer": "",
+        "photographer": "Source de la reproduction / Image source — Google Arts & Culture",
         "originalReference": "Google Arts & Culture  — egGQB5gOZujX4g"
       },
       "imageWidth": 3000,
@@ -249,7 +311,17 @@
       "reproductionStatus": "Public domain",
       "licenseUrl": "",
       "alt": "Saint François au désert",
-      "altEN": "Saint Francis in the Desert"
+      "altEN": "Saint Francis in the Desert",
+      "city": "New York",
+      "cityEN": "New York",
+      "museum": "Frick Collection",
+      "museumEN": "Frick Collection",
+      "country": "États-Unis",
+      "countryEN": "United States",
+      "dateEN": "c. 1475–1480",
+      "official": "https://www.frick.org/",
+      "publishPlace": true,
+      "placeId": "atelier-imagesgiovannibellinigiovannibellinistfrancisinecstasyjpg"
     },
     {
       "id": "joconde",
@@ -267,7 +339,7 @@
         "source": "Musée du Louvre, Paris",
         "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mona_Lisa,_by_Leonardo_da_Vinci,_from_C2RMF_retouched.jpg",
         "license": "Public domain",
-        "photographer": "",
+        "photographer": "Source de la reproduction / Image source — C2RMF",
         "originalReference": "Cropped and relevelled from File:Mona Lisa, by Leonardo da Vinci, from C2RMF.jpg. Originally C2RMF: Galerie de tableaux en très haute définition: image page"
       },
       "imageWidth": 2013,
@@ -280,7 +352,16 @@
       "reproductionStatus": "Public domain",
       "licenseUrl": "",
       "alt": "La Joconde",
-      "altEN": "Mona Lisa"
+      "altEN": "Mona Lisa",
+      "city": "Paris",
+      "cityEN": "Paris",
+      "museum": "Musée du Louvre",
+      "museumEN": "Louvre Museum",
+      "country": "France",
+      "countryEN": "France",
+      "dateEN": "c. 1503–1519",
+      "official": "https://www.louvre.fr/",
+      "publishPlace": true
     },
     {
       "id": "urbino",
@@ -298,7 +379,7 @@
         "source": "Galeries des Offices, Florence",
         "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tiziano_-_Venere_di_Urbino_-_Google_Art_Project.jpg",
         "license": "Public domain",
-        "photographer": "",
+        "photographer": "Source de la reproduction / Image source — Google Arts & Culture",
         "originalReference": "Google Arts & Culture  — bQGS8pnP5vr2Jg"
       },
       "imageWidth": 3000,
@@ -311,7 +392,17 @@
       "reproductionStatus": "Public domain",
       "licenseUrl": "",
       "alt": "La Vénus d’Urbin",
-      "altEN": "Venus of Urbino"
+      "altEN": "Venus of Urbino",
+      "city": "Florence",
+      "cityEN": "Florence",
+      "museum": "Galerie des Offices",
+      "museumEN": "Uffizi Gallery",
+      "country": "Italie",
+      "countryEN": "Italy",
+      "dateEN": "1538",
+      "official": "https://www.uffizi.it/",
+      "publishPlace": true,
+      "placeId": "work-170"
     },
     {
       "id": "concert",
@@ -329,7 +420,7 @@
         "source": "Musée du Louvre, Paris",
         "sourceUrl": "https://commons.wikimedia.org/wiki/File:Le_Concert_champ%C3%AAtre,_by_Titian,_from_C2RMF_retouched.jpg",
         "license": "Public domain",
-        "photographer": "",
+        "photographer": "Source de la reproduction / Image source — C2RMF",
         "originalReference": "Retouched from File:Le Concert champêtre, by Titian, from C2RMF.jpg, originally C2RMF: Galerie de tableaux en très haute définition: image page"
       },
       "imageWidth": 3000,
@@ -345,7 +436,16 @@
       "altEN": "The Pastoral Concert",
       "artistIds": [
         "titien"
-      ]
+      ],
+      "city": "Paris",
+      "cityEN": "Paris",
+      "museum": "Musée du Louvre",
+      "museumEN": "Louvre Museum",
+      "country": "France",
+      "countryEN": "France",
+      "dateEN": "c. 1509",
+      "official": "https://www.louvre.fr/",
+      "publishPlace": true
     },
     {
       "id": "venise",
@@ -363,7 +463,7 @@
         "source": "Museo Correr, Venise",
         "sourceUrl": "https://commons.wikimedia.org/wiki/File:Jacopo_de%27_Barbari_-_Venetie_MD.jpg",
         "license": "Public domain",
-        "photographer": "",
+        "photographer": "Godromil",
         "originalReference": "Own work Godromil Taken on 18 March 2008"
       },
       "imageWidth": 2570,
@@ -376,7 +476,17 @@
       "reproductionStatus": "Public domain",
       "licenseUrl": "",
       "alt": "Vue de Venise",
-      "altEN": "View of Venice"
+      "altEN": "View of Venice",
+      "city": "Venise",
+      "cityEN": "Venice",
+      "museum": "Museo Correr",
+      "museumEN": "Museo Correr",
+      "country": "Italie",
+      "countryEN": "Italy",
+      "dateEN": "1500",
+      "official": "https://correr.visitmuve.it/",
+      "createMuseum": true,
+      "publishPlace": true
     },
     {
       "id": "portrait",
@@ -394,7 +504,7 @@
         "source": "Herzog Anton Ulrich-Museum, Brunswick",
         "sourceUrl": "https://commons.wikimedia.org/wiki/File:Giorgione,_Self-Portrait_braunschweig.jpg",
         "license": "Public domain",
-        "photographer": "",
+        "photographer": "Source de la reproduction / Image source — Kulturerbe Niedersachsen / Web Gallery of Art",
         "originalReference": "2. Kulturerbe Niedersachsen1. Web Gallery of Art:   Image  Info about artworkwga QS:P11807,\"g/giorgion/portrait/05selfpo\""
       },
       "imageWidth": 1110,
@@ -410,7 +520,17 @@
       "altEN": "Self-Portrait as David, traditional identification",
       "artistIds": [
         "giorgione"
-      ]
+      ],
+      "city": "Brunswick",
+      "cityEN": "Braunschweig",
+      "museum": "Herzog Anton Ulrich-Museum",
+      "museumEN": "Herzog Anton Ulrich-Museum",
+      "country": "Allemagne",
+      "countryEN": "Germany",
+      "dateEN": "c. 1508–1510",
+      "official": "https://3landesmuseen-braunschweig.de/herzog-anton-ulrich-museum/",
+      "publishPlace": true,
+      "createMuseum": true
     },
     {
       "id": "botticelli",
@@ -428,7 +548,7 @@
         "source": "Städel Museum, Francfort",
         "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sandro_Botticelli_-_Idealized_Portrait_of_a_Lady_(Portrait_of_Simonetta_Vespucci_as_Nymph)_-_Google_Art_Project.jpg",
         "license": "Public domain",
-        "photographer": "",
+        "photographer": "Source de la reproduction / Image source — Google Arts & Culture",
         "originalReference": "Google Arts & Culture  — GwFKQCuQs0yvFA"
       },
       "imageWidth": 1992,
@@ -441,7 +561,17 @@
       "reproductionStatus": "Public domain",
       "licenseUrl": "",
       "alt": "Portrait idéal d’une jeune femme",
-      "altEN": "Idealised Portrait of a Lady"
+      "altEN": "Idealised Portrait of a Lady",
+      "city": "Francfort",
+      "cityEN": "Frankfurt",
+      "museum": "Städel Museum",
+      "museumEN": "Städel Museum",
+      "country": "Allemagne",
+      "countryEN": "Germany",
+      "dateEN": "c. 1480–1485",
+      "official": "https://www.staedelmuseum.de/",
+      "publishPlace": true,
+      "createMuseum": true
     }
   ],
   "sections": [
@@ -477,13 +607,12 @@
           "shapes": [
             {
               "type": "line",
-              "x1": 50,
-              "y1": 5,
-              "x2": 50,
-              "y2": 82,
-              "color": "#B3A07B",
-              "width": 1,
-              "opacity": 1
+              "x1": 51.59709618874773,
+              "y1": 99.60474308300395,
+              "x2": 51.30671506352087,
+              "y2": 0.31620553359683795,
+              "color": "#fafafa",
+              "width": 2
             }
           ]
         },
@@ -495,13 +624,12 @@
           "shapes": [
             {
               "type": "triangle",
-              "x1": 12,
-              "y1": 5,
-              "x2": 91,
-              "y2": 91,
-              "color": "#B3A07B",
-              "width": 1,
-              "opacity": 1
+              "x1": 8.498197485272135,
+              "y1": 0.3063862381514697,
+              "x2": 94.03411588850787,
+              "y2": 90.58819774678454,
+              "color": "#ffffff",
+              "width": 3
             }
           ]
         },
@@ -513,13 +641,12 @@
           "shapes": [
             {
               "type": "rect",
-              "x1": 39,
-              "y1": 64,
-              "x2": 61,
-              "y2": 79,
-              "color": "#B3A07B",
-              "width": 1,
-              "opacity": 1
+              "x1": 36.635012749494415,
+              "y1": 61.78789136054639,
+              "x2": 65.05319616635892,
+              "y2": 80.98809561803849,
+              "color": "#fafafa",
+              "width": 2
             }
           ]
         },
@@ -531,13 +658,21 @@
           "shapes": [
             {
               "type": "rect",
-              "x1": 62,
-              "y1": 22,
-              "x2": 99,
-              "y2": 42,
-              "color": "#B3A07B",
-              "width": 1,
-              "opacity": 1
+              "x1": 1.1826255165743427,
+              "y1": 13.174608240513198,
+              "x2": 31.289017849292183,
+              "y2": 36.255704847923916,
+              "color": "#f5f5f5",
+              "width": 3
+            },
+            {
+              "type": "rect",
+              "x1": 64.49045986107448,
+              "y1": 12.97035074841222,
+              "x2": 100,
+              "y2": 35.030159895318036,
+              "color": "#f5f5f5",
+              "width": 3
             }
           ]
         }
@@ -564,14 +699,13 @@
           "textEN": "Observe this feature in the complete reproduction.",
           "shapes": [
             {
-              "type": "rect",
-              "x1": 27,
-              "y1": 28,
-              "x2": 58,
-              "y2": 56,
-              "color": "#B3A07B",
-              "width": 1,
-              "opacity": 1
+              "type": "ellipse",
+              "x1": 26.10986905142127,
+              "y1": 18.023121768057706,
+              "x2": 63.66975407218142,
+              "y2": 55.1233490332993,
+              "color": "#fafafa",
+              "width": 3
             }
           ]
         },
@@ -582,14 +716,13 @@
           "textEN": "Observe this feature in the complete reproduction.",
           "shapes": [
             {
-              "type": "rect",
-              "x1": 28,
-              "y1": 32,
-              "x2": 49,
-              "y2": 49,
-              "color": "#B3A07B",
-              "width": 1,
-              "opacity": 1
+              "type": "ellipse",
+              "x1": 57.3036750483559,
+              "y1": 28.698177640187662,
+              "x2": 34.77369439071566,
+              "y2": 61.37937637634443,
+              "color": "#ffffff",
+              "width": 2.5
             }
           ]
         },
@@ -601,13 +734,12 @@
           "shapes": [
             {
               "type": "rect",
-              "x1": 39,
-              "y1": 54,
-              "x2": 78,
-              "y2": 92,
-              "color": "#B3A07B",
-              "width": 1,
-              "opacity": 1
+              "x1": 26.355899419729205,
+              "y1": 50.34947180289152,
+              "x2": 80.08123791102516,
+              "y2": 87.72859285737083,
+              "color": "#fafafa",
+              "width": 2
             }
           ]
         },
@@ -619,13 +751,12 @@
           "shapes": [
             {
               "type": "rect",
-              "x1": 53,
-              "y1": 5,
-              "x2": 96,
-              "y2": 41,
-              "color": "#B3A07B",
-              "width": 1,
-              "opacity": 1
+              "x1": 56.313346228239844,
+              "y1": 0.5106437302524495,
+              "x2": 97.65957446808511,
+              "y2": 61.17511888424345,
+              "color": "#f8f8f7",
+              "width": 3
             }
           ]
         }
@@ -639,7 +770,7 @@
       "workId": "tempete",
       "title": "La Tempête — Quand le paysage prend la parole",
       "titleEN": "The Tempest — When the landscape speaks",
-      "layout": "stacked",
+      "layout": "",
       "look": "Un éclair traverse le ciel.\n\nUne femme allaite son enfant. Un homme se tient à quelques pas d’elle.\n\nEntre eux, une rivière, des arbres, des ruines et une ville.\n\nQue se passe-t-il exactement ?\n\nDepuis des siècles, plusieurs interprétations sont proposées, sans qu’aucune ne fasse l’unanimité.\n\nPourtant, le tableau nous touche avant même que nous ayons compris son histoire.\n\n### Le ciel\nUn éclair traverse les nuages.\n\nCette lumière soudaine donne à la scène une tension qui contraste avec l’immobilité des personnages.\n\nL’orage n’est pas seulement représenté : il transforme l’atmosphère du tableau.\n\n### L’homme\nÀ gauche, un homme se tient debout, appuyé sur un bâton.\n\nSon attitude paraît calme. Il ne semble pas engagé dans une action précise.\n\nSon identité demeure incertaine.\n\n### Les colonnes brisées\nDerrière lui apparaissent des fragments de colonnes.\n\nCes éléments introduisent la présence de ruines dans un paysage vivant.\n\nIls ont suscité plusieurs interprétations symboliques. Il convient de les observer avant de leur attribuer une signification.\n\n### La femme et l’enfant\nÀ droite, une femme allaite son enfant.\n\nSon regard se tourne vers nous.\n\nCe geste intime contraste avec la menace du ciel. La femme semble établir avec le spectateur une relation que l’homme ne partage pas.\n\n### La rivière et le pont\nLe cours d’eau organise l’espace entre les deux figures.\n\nLe pont conduit ensuite notre regard vers la ville.\n\nGiorgione construit une continuité entre les premiers plans et l’horizon sans placer une action humaine au centre de la composition.\n\n### La ville et la lumière\nLes bâtiments lointains se détachent sous le ciel d’orage.\n\nLes verts, les bruns et les nuances lumineuses relient la végétation, l’eau, les constructions et les personnages.\n\nLe paysage devient une présence qui donne son unité au tableau.",
       "lookEN": "Lightning cuts across the sky.\n\nA woman nurses her child. A man stands a few steps away from her.\n\nBetween them are a river, trees, ruins and a town.\n\nWhat exactly is happening?\n\nFor centuries, different interpretations have been proposed, with none commanding universal agreement.\n\nYet the painting moves us even before we have understood its story.\n\n### The sky\nLightning cuts through the clouds.\n\nThis sudden light gives the scene a tension that contrasts with the stillness of the figures.\n\nThe storm is not simply depicted: it transforms the painting’s atmosphere.\n\n### The man\nOn the left, a man stands leaning on a staff.\n\nHis attitude seems calm. He does not appear to be engaged in any specific action.\n\nHis identity remains uncertain.\n\n### The broken columns\nFragments of columns appear behind him.\n\nThese elements introduce ruins into a living landscape.\n\nThey have prompted several symbolic interpretations. We should observe them before assigning them a meaning.\n\n### The woman and child\nOn the right, a woman nurses her child.\n\nShe turns her gaze towards us.\n\nThis intimate gesture contrasts with the threatening sky. The woman seems to establish a relationship with the viewer that the man does not share.\n\n### The river and bridge\nThe watercourse organises the space between the two figures.\n\nThe bridge then leads our gaze towards the town.\n\nGiorgione creates continuity between the foreground and the horizon without placing a human action at the centre of the composition.\n\n### The town and the light\nThe distant buildings stand out beneath the stormy sky.\n\nGreens, browns and luminous nuances link the vegetation, water, buildings and figures.\n\nThe landscape becomes a presence that gives the painting its unity.",
       "understand": "En 1530, Marcantonio Michiel décrit cette peinture dans la collection de Gabriele Vendramin.\n\nSon témoignage identifie les principaux éléments visibles, mais ne fournit pas de récit permettant d’expliquer définitivement la scène.\n\nLes historiens ont proposé des lectures bibliques, mythologiques, allégoriques et historiques.\n\nL’incertitude ne doit pas empêcher l’observation.\n\nL’une des grandes originalités de Giorgione réside dans sa capacité à donner une cohérence à l’image par les relations entre les couleurs, la lumière et la nature.\n\nLe paysage n’est plus seulement le lieu dans lequel se déroule une histoire. Il devient l’un des sujets de la peinture.\n\nUne histoire dont le sens nous échappe en partie, mais une atmosphère que nous pouvons immédiatement éprouver.\n\nAvec La Tempête, Giorgione nous invite à regarder autrement.",
@@ -657,9 +788,11 @@
               "y1": 10,
               "x2": 73,
               "y2": 30,
-              "color": "#B3A07B",
-              "width": 1,
-              "opacity": 1
+              "color": "#f5f5f4",
+              "width": 3,
+              "opacity": 1,
+              "dx": 0,
+              "dy": 0
             }
           ],
           "stepCrop": {
@@ -681,11 +814,13 @@
               "type": "rect",
               "x1": 1,
               "y1": 55,
-              "x2": 22,
-              "y2": 97,
-              "color": "#B3A07B",
-              "width": 1,
-              "opacity": 1
+              "x2": 21.79638154373193,
+              "y2": 101.82235981233843,
+              "color": "#fcfaf8",
+              "width": 3,
+              "opacity": 1,
+              "dx": -0.22838382757020526,
+              "dy": -3.676634857817632
             }
           ],
           "stepCrop": {
@@ -707,11 +842,13 @@
               "type": "rect",
               "x1": 22,
               "y1": 41,
-              "x2": 38,
-              "y2": 61,
-              "color": "#B3A07B",
-              "width": 1,
-              "opacity": 1
+              "x2": 42.57930985262106,
+              "y2": 62.604921328950304,
+              "color": "#ffffff",
+              "width": 3,
+              "opacity": 1,
+              "dx": 0,
+              "dy": 0
             }
           ],
           "stepCrop": {
@@ -733,11 +870,13 @@
               "type": "rect",
               "x1": 59,
               "y1": 52,
-              "x2": 96,
-              "y2": 81,
-              "color": "#B3A07B",
-              "width": 1,
-              "opacity": 1
+              "x2": 97.1630446419013,
+              "y2": 84.25621549165416,
+              "color": "#f8f8f7",
+              "width": 3,
+              "opacity": 1,
+              "dx": 0,
+              "dy": -1.2255449526058797
             }
           ],
           "stepCrop": {
@@ -761,9 +900,11 @@
               "y1": 42,
               "x2": 70,
               "y2": 78,
-              "color": "#B3A07B",
-              "width": 1,
-              "opacity": 1
+              "color": "#fcfaf8",
+              "width": 3,
+              "opacity": 1,
+              "dx": 0,
+              "dy": 0
             }
           ],
           "stepCrop": {
@@ -785,11 +926,13 @@
               "type": "rect",
               "x1": 30,
               "y1": 24,
-              "x2": 80,
-              "y2": 48,
-              "color": "#B3A07B",
-              "width": 1,
-              "opacity": 1
+              "x2": 79.57748991899511,
+              "y2": 50.96224427919446,
+              "color": "#fafafa",
+              "width": 3,
+              "opacity": 1,
+              "dx": 0,
+              "dy": 0
             }
           ],
           "stepCrop": {
@@ -827,11 +970,13 @@
               "type": "rect",
               "x1": 45,
               "y1": 60,
-              "x2": 58,
-              "y2": 73,
-              "color": "#B3A07B",
-              "width": 1,
-              "opacity": 1
+              "x2": 61.93065560445105,
+              "y2": 77.04621059912388,
+              "color": "#fafafa",
+              "width": 3,
+              "opacity": 1,
+              "dx": -0.17938728032064688,
+              "dy": -5.059121899805675
             }
           ]
         },
@@ -847,9 +992,11 @@
               "y1": 39,
               "x2": 99,
               "y2": 60,
-              "color": "#B3A07B",
-              "width": 1,
-              "opacity": 1
+              "color": "#fafafa",
+              "width": 3,
+              "opacity": 1,
+              "dx": 0,
+              "dy": 0
             }
           ]
         },
@@ -865,9 +1012,11 @@
               "y1": 22,
               "x2": 99,
               "y2": 96,
-              "color": "#B3A07B",
-              "width": 1,
-              "opacity": 1
+              "color": "#f3f3f1",
+              "width": 3,
+              "opacity": 1,
+              "dx": 0,
+              "dy": 0
             }
           ]
         },
@@ -883,9 +1032,11 @@
               "y1": 1,
               "x2": 65,
               "y2": 58,
-              "color": "#B3A07B",
-              "width": 1,
-              "opacity": 1
+              "color": "#f8f8f7",
+              "width": 3,
+              "opacity": 1,
+              "dx": 0,
+              "dy": 0
             }
           ]
         }
@@ -915,11 +1066,13 @@
               "type": "rect",
               "x1": 43,
               "y1": 39,
-              "x2": 52,
-              "y2": 44,
-              "color": "#B3A07B",
-              "width": 1,
-              "opacity": 1
+              "x2": 64.77874838894458,
+              "y2": 46.48221343873517,
+              "color": "#ffffff",
+              "width": 3,
+              "opacity": 1,
+              "dx": -6.873836459974228,
+              "dy": -2.9512516469038204
             }
           ]
         },
@@ -933,11 +1086,13 @@
               "type": "rect",
               "x1": 41,
               "y1": 35,
-              "x2": 57,
-              "y2": 51,
-              "color": "#B3A07B",
-              "width": 1,
-              "opacity": 1
+              "x2": 58.771290803760365,
+              "y2": 52.596304216002295,
+              "color": "#ffffff",
+              "width": 3,
+              "opacity": 1,
+              "dx": 1.3320845041107319,
+              "dy": 2.2468324131107806
             }
           ]
         },
@@ -951,11 +1106,13 @@
               "type": "rect",
               "x1": 39,
               "y1": 59,
-              "x2": 61,
-              "y2": 75,
-              "color": "#B3A07B",
-              "width": 1,
-              "opacity": 1
+              "x2": 64.76567107225866,
+              "y2": 74.8603708550091,
+              "color": "#fafafa",
+              "width": 3,
+              "opacity": 1,
+              "dx": -13.098830957088843,
+              "dy": -0.20425749210097877
             }
           ]
         },
@@ -969,11 +1126,13 @@
               "type": "rect",
               "x1": 31,
               "y1": 62,
-              "x2": 43,
-              "y2": 69,
-              "color": "#B3A07B",
-              "width": 1,
-              "opacity": 1
+              "x2": 46.7825302667638,
+              "y2": 69.7539335524846,
+              "color": "#fafafa",
+              "width": 3,
+              "opacity": 1,
+              "dx": -4.662295764387558,
+              "dy": -0.8170299684039151
             }
           ]
         }
@@ -1005,9 +1164,11 @@
               "y1": 32,
               "x2": 99,
               "y2": 89,
-              "color": "#B3A07B",
-              "width": 1,
-              "opacity": 1
+              "color": "#ffffff",
+              "width": 3,
+              "opacity": 1,
+              "dx": 0,
+              "dy": 0
             }
           ]
         },
@@ -1023,9 +1184,11 @@
               "y1": 3,
               "x2": 95,
               "y2": 36,
-              "color": "#B3A07B",
-              "width": 1,
-              "opacity": 1
+              "color": "#ffffff",
+              "width": 3,
+              "opacity": 1,
+              "dx": 0,
+              "dy": 0
             }
           ]
         },
@@ -1041,9 +1204,11 @@
               "y1": 17,
               "x2": 99,
               "y2": 91,
-              "color": "#B3A07B",
-              "width": 1,
-              "opacity": 1
+              "color": "#ffffff",
+              "width": 3,
+              "opacity": 1,
+              "dx": -1.2045169385194483,
+              "dy": -3.4743663692192843
             }
           ]
         }
@@ -1190,30 +1355,6 @@
         }
       ],
       "collapsible": true
-    },
-    {
-      "id": "lieux",
-      "type": "libre",
-      "title": "Lieux et musées",
-      "titleEN": "Places and museums",
-      "blocks": [
-        {
-          "text": "Castelfranco Veneto — Cathédrale : Le Retable de Castelfranco.\n\nVenise — Gallerie dell’Accademia : La Tempête, La Vieille Femme et le fragment La Nuda.\n\nVienne — Kunsthistorisches Museum : Laura et Les Trois Philosophes.\n\nDresde — Gemäldegalerie Alte Meister : La Vénus endormie.\n\nParis — Musée du Louvre : Le Concert champêtre, attribué à Titien.\n\nLes salles et les conditions de présentation peuvent changer : consulter les musées avant une visite.",
-          "textEN": "Castelfranco Veneto — Cathedral: The Castelfranco Altarpiece.\n\nVenice — Gallerie dell’Accademia: The Tempest, The Old Woman and the La Nuda fragment.\n\nVienna — Kunsthistorisches Museum: Laura and The Three Philosophers.\n\nDresden — Gemäldegalerie Alte Meister: Sleeping Venus.\n\nParis — Musée du Louvre: The Pastoral Concert, attributed to Titian.\n\nGallery locations and display conditions may change: consult the museums before visiting."
-        }
-      ]
-    },
-    {
-      "id": "sources",
-      "type": "libre",
-      "title": "Bibliographie, sources et crédits",
-      "titleEN": "Bibliography, sources and credits",
-      "blocks": [
-        {
-          "text": "Enrico Maria dal Pozzolo, Giorgione, Actes Sud.\n\nOuvrage présent dans la bibliothèque personnelle du responsable éditorial. Non consulté pour cette livraison ; pages et interprétations précises à ajouter après consultation.\n\n### Sources documentaires\n[Gallerie dell’Accademia — La Tempête](https://www.gallerieaccademia.it/opera/la-tempesta/)\n\n[Kunsthistorisches Museum — Laura (notice publiée par le musée sur Google Arts & Culture)](https://artsandculture.google.com/asset/young-woman-%E2%80%9Claura%E2%80%9D-giorgione/2AHcYc7WLAap-g?hl=en)\n\n[Kunsthistorisches Museum — Les Trois Philosophes](https://zeitendernatur.khm.at/en/chapter-i-a-new-way-of-looking-at-the-world/)\n\n[Staatliche Kunstsammlungen Dresden — Sleeping Venus (notice du musée)](https://artsandculture.google.com/asset/sleeping-venus/xgFm1GCECrnfQA?hl=en)\n\n[Musée Casa Giorgione — La Pala](https://www.museocasagiorgione.it/index.php?area=61&lingua=4&menu=49)\n\n[Musée du Louvre — Le Concert champêtre](https://collections.louvre.fr/ark:/53355/cl010062281)\n\n[Gallerie dell’Accademia — La Nuda](https://www.gallerieaccademia.it/opera/la-nuda/)\n\n[Catalogue du ministère italien de la Culture — La Nuda](https://catalogo.beniculturali.it/detail/HistoricOrArtisticProperty/0500401953)\n\n[Treccani — Giorgione](https://www.treccani.it/enciclopedia/giorgione/)\n\n[Jill Dunkerton — National Gallery Technical Bulletin, 2010](https://www.nationalgallery.org.uk/media/15400/dunkerton_2010.pdf)\n\n[Giorgio Castelfranco, « Note su Giorgione », Bollettino d’Arte, 1955, IV, p. 298–310, notamment p. 303](https://bollettinodarte.cultura.gov.it/wp-content/uploads/Importer/1481044910161_05_-_Castelfranco_298.pdf)\n\n[Web Gallery of Art — Sleeping Venus (source secondaire, repeint du Cupidon à confirmer)](https://www.wga.hu/html/g/giorgion/various/venus.html)\n\n[Catalogue photographique — radiographie de La Tempête, fonds Morassi](https://catalogo.cultura.gov.it/detail/Veneto/PhotographicHeritage/CRV-F_0031668)\n\n[National Gallery — Giorgione : carrière, peste et lettres d’Isabelle d’Este](https://www.nationalgallery.org.uk/artists/giorgione)\n\n### Images et crédits\n\nGiorgione — Le Retable de Castelfranco / The Castelfranco Altarpiece · Début du XVIe siècle · Huile sur panneau · 200,5 × 144,5 cm · Cathédrale de Castelfranco Veneto\nNotice / Collection entry : https://www.museocasagiorgione.it/index.php?area=61&lingua=4&menu=49\nReproduction : [Le Retable de Castelfranco](https://commons.wikimedia.org/wiki/File:Giorgione_-_Pala_di_Castelfranco.jpg)\nŒuvre / Artwork : domaine public / public domain. Reproduction : Public domain. Photographe individuel non identifié / individual photographer not identified in the retrieved metadata.\nSource: The Yorck Project (2002)       10.000 Meisterwerke der Malerei (DVD-ROM), distributed by DIRECTMEDIA Publishing GmbH.  ISBN:  3936122202.\n\nGiorgione — Laura / Laura · 1506 · Huile sur toile marouflée sur bois · 41 × 33,5 cm · Kunsthistorisches Museum, Vienne\nNotice / Collection entry : https://artsandculture.google.com/asset/young-woman-%E2%80%9Claura%E2%80%9D-giorgione/2AHcYc7WLAap-g?hl=en\nReproduction : [Laura](https://commons.wikimedia.org/wiki/File:Giorgione_-_Young_Woman_(%E2%80%9CLaura%E2%80%9D)_-_Google_Art_Project.jpg)\nŒuvre / Artwork : domaine public / public domain. Reproduction : Public domain. Photographe individuel non identifié / individual photographer not identified in the retrieved metadata.\nSource: 2AHcYc7WLAap-g at Google Cultural Institute maximum zoom level\n\nGiorgione — La Tempête / The Tempest · Vers 1506–1508 · Huile sur toile · 82 × 73 cm · Gallerie dell’Accademia, Venise\nNotice / Collection entry : https://www.gallerieaccademia.it/opera/la-tempesta/\nReproduction : [La Tempête](https://commons.wikimedia.org/wiki/File:Giorgione,_The_tempest.jpg)\nŒuvre / Artwork : domaine public / public domain. Reproduction : Public domain. Photographe individuel non identifié / individual photographer not identified in the retrieved metadata.\nSource: http://www.gallerieaccademia.it/la-tempesta\n\nGiorgione — Les Trois Philosophes / The Three Philosophers · Vers 1504–1509 · Huile sur toile · 125,5 × 146,2 cm · Kunsthistorisches Museum, Vienne\nNotice / Collection entry : https://zeitendernatur.khm.at/en/chapter-i-a-new-way-of-looking-at-the-world/\nReproduction : [Les Trois Philosophes](https://commons.wikimedia.org/wiki/File:Giorgione_-_Three_Philosophers_-_Google_Art_Project.jpg)\nŒuvre / Artwork : domaine public / public domain. Reproduction : Public domain. Photographe individuel non identifié / individual photographer not identified in the retrieved metadata.\nSource: BgHUbgqFqIwtjA at Google Cultural Institute maximum zoom level\n\nGiorgione — La Vieille Femme / The Old Woman · Vers 1506–1510 · Huile sur toile · 68 × 59 cm · Gallerie dell’Accademia, Venise\nNotice / Collection entry : https://www.gallerieaccademia.it/opera/la-vecchia/\nReproduction : [La Vieille Femme](https://commons.wikimedia.org/wiki/File:Giorgione,_la_vecchia,_1506_ca._01.JPG)\nŒuvre / Artwork : domaine public / public domain. Reproduction : CC BY-SA 3.0. Photo: Sailko. Redimensionnement uniquement / resized only.\nSource: Own work\n\nGiorgione — La Vénus endormie / Sleeping Venus · Vers 1508–1510 · Huile sur toile · 108,5 × 175 cm · Gemäldegalerie Alte Meister, Dresde\nNotice / Collection entry : https://artsandculture.google.com/asset/sleeping-venus/xgFm1GCECrnfQA?hl=en\nReproduction : [La Vénus endormie](https://commons.wikimedia.org/wiki/File:Giorgione_-_Sleeping_Venus_-_Google_Art_Project_2.jpg)\nŒuvre / Artwork : domaine public / public domain. Reproduction : Public domain. Photographe individuel non identifié / individual photographer not identified in the retrieved metadata.\nSource: Google Art Project: Home – pic Maximum resolution.\n\nGiovanni Bellini — Saint François au désert / Saint Francis in the Desert · Vers 1475–1480 · Huile sur panneau · 124,4 × 141,9 cm · The Frick Collection, New York\nNotice / Collection entry : https://www.frick.org/exhibitions/bellini\nReproduction : [Saint François au désert](https://commons.wikimedia.org/wiki/File:Giovanni_Bellini_-_Saint_Francis_in_the_Desert_-_Google_Art_Project.jpg)\nŒuvre / Artwork : domaine public / public domain. Reproduction : Public domain. Photographe individuel non identifié / individual photographer not identified in the retrieved metadata.\nSource: Google Arts & Culture  — egGQB5gOZujX4g\n\nLéonard de Vinci — La Joconde / Mona Lisa · Vers 1503–1519 · Huile sur panneau de peuplier · 79,4 × 53,4 cm · Musée du Louvre, Paris\nNotice / Collection entry : https://collections.louvre.fr/ark:/53355/cl010062370\nReproduction : [La Joconde](https://commons.wikimedia.org/wiki/File:Mona_Lisa,_by_Leonardo_da_Vinci,_from_C2RMF_retouched.jpg)\nŒuvre / Artwork : domaine public / public domain. Reproduction : Public domain. Photographe individuel non identifié / individual photographer not identified in the retrieved metadata.\nSource: Cropped and relevelled from File:Mona Lisa, by Leonardo da Vinci, from C2RMF.jpg. Originally C2RMF: Galerie de tableaux en très haute définition: image page\n\nTitien — La Vénus d’Urbin / Venus of Urbino · 1538 · Huile sur toile · 119 × 165 cm · Galeries des Offices, Florence\nNotice / Collection entry : https://www.uffizi.it/en/artworks/venus-urbino-titian\nReproduction : [La Vénus d’Urbin](https://commons.wikimedia.org/wiki/File:Tiziano_-_Venere_di_Urbino_-_Google_Art_Project.jpg)\nŒuvre / Artwork : domaine public / public domain. Reproduction : Public domain. Photographe individuel non identifié / individual photographer not identified in the retrieved metadata.\nSource: Google Arts & Culture  — bQGS8pnP5vr2Jg\n\nTitien — Le Concert champêtre / The Pastoral Concert · Vers 1509 · Huile sur toile · 105 × 137 cm · Musée du Louvre, Paris\nNotice / Collection entry : https://collections.louvre.fr/ark:/53355/cl010062281\nReproduction : [Le Concert champêtre](https://commons.wikimedia.org/wiki/File:Le_Concert_champ%C3%AAtre,_by_Titian,_from_C2RMF_retouched.jpg)\nŒuvre / Artwork : domaine public / public domain. Reproduction : Public domain. Photographe individuel non identifié / individual photographer not identified in the retrieved metadata.\nSource: Retouched from File:Le Concert champêtre, by Titian, from C2RMF.jpg, originally C2RMF: Galerie de tableaux en très haute définition: image page\n\nJacopo de’ Barbari — Vue de Venise / View of Venice · 1500 · Xylographie en six feuilles · Dimensions à confirmer / dimensions to confirm · Museo Correr, Venise\nNotice / Collection entry : https://correr.visitmuve.it/\nReproduction : [Vue de Venise](https://commons.wikimedia.org/wiki/File:Jacopo_de%27_Barbari_-_Venetie_MD.jpg)\nŒuvre / Artwork : domaine public / public domain. Reproduction : Public domain. Photographe individuel non identifié / individual photographer not identified in the retrieved metadata.\nSource: Own work Godromil Taken on 18 March 2008\n\nGiorgione — Autoportrait en David, identification traditionnelle / Self-Portrait as David, traditional identification · Vers 1508–1510 · Huile sur toile · Dimensions à confirmer / dimensions to confirm · Herzog Anton Ulrich-Museum, Brunswick\nNotice / Collection entry : https://3landesmuseen-braunschweig.de/herzog-anton-ulrich-museum/veranstaltung/giorgione\nReproduction : [Autoportrait en David, identification traditionnelle](https://commons.wikimedia.org/wiki/File:Giorgione,_Self-Portrait_braunschweig.jpg)\nŒuvre / Artwork : domaine public / public domain. Reproduction : Public domain. Photographe individuel non identifié / individual photographer not identified in the retrieved metadata.\nSource: 2. Kulturerbe Niedersachsen1. Web Gallery of Art:   Image  Info about artworkwga QS:P11807,\"g/giorgion/portrait/05selfpo\"\n\nSandro Botticelli — Portrait idéal d’une jeune femme / Idealised Portrait of a Lady · Vers 1480–1485 · Tempera sur bois · Dimensions à confirmer / dimensions to confirm · Städel Museum, Francfort\nNotice / Collection entry : https://sammlung.staedelmuseum.de/en/work/idealised-portrait-of-a-lady\nReproduction : [Portrait idéal d’une jeune femme](https://commons.wikimedia.org/wiki/File:Sandro_Botticelli_-_Idealized_Portrait_of_a_Lady_(Portrait_of_Simonetta_Vespucci_as_Nymph)_-_Google_Art_Project.jpg)\nŒuvre / Artwork : domaine public / public domain. Reproduction : Public domain. Photographe individuel non identifié / individual photographer not identified in the retrieved metadata.\nSource: Google Arts & Culture  — GwFKQCuQs0yvFA",
-          "textEN": "Enrico Maria dal Pozzolo, Giorgione, Actes Sud.\n\nHeld in the editorial director’s personal library. Not consulted for this delivery; precise page references and interpretations will be added after consultation.\n\n### Documentary sources\n[Gallerie dell’Accademia — La Tempête](https://www.gallerieaccademia.it/opera/la-tempesta/)\n\n[Kunsthistorisches Museum — Laura (notice publiée par le musée sur Google Arts & Culture)](https://artsandculture.google.com/asset/young-woman-%E2%80%9Claura%E2%80%9D-giorgione/2AHcYc7WLAap-g?hl=en)\n\n[Kunsthistorisches Museum — Les Trois Philosophes](https://zeitendernatur.khm.at/en/chapter-i-a-new-way-of-looking-at-the-world/)\n\n[Staatliche Kunstsammlungen Dresden — Sleeping Venus (notice du musée)](https://artsandculture.google.com/asset/sleeping-venus/xgFm1GCECrnfQA?hl=en)\n\n[Musée Casa Giorgione — La Pala](https://www.museocasagiorgione.it/index.php?area=61&lingua=4&menu=49)\n\n[Musée du Louvre — Le Concert champêtre](https://collections.louvre.fr/ark:/53355/cl010062281)\n\n[Gallerie dell’Accademia — La Nuda](https://www.gallerieaccademia.it/opera/la-nuda/)\n\n[Catalogue du ministère italien de la Culture — La Nuda](https://catalogo.beniculturali.it/detail/HistoricOrArtisticProperty/0500401953)\n\n[Treccani — Giorgione](https://www.treccani.it/enciclopedia/giorgione/)\n\n[Jill Dunkerton — National Gallery Technical Bulletin, 2010](https://www.nationalgallery.org.uk/media/15400/dunkerton_2010.pdf)\n\n[Giorgio Castelfranco, « Note su Giorgione », Bollettino d’Arte, 1955, IV, p. 298–310, notamment p. 303](https://bollettinodarte.cultura.gov.it/wp-content/uploads/Importer/1481044910161_05_-_Castelfranco_298.pdf)\n\n[Web Gallery of Art — Sleeping Venus (source secondaire, repeint du Cupidon à confirmer)](https://www.wga.hu/html/g/giorgion/various/venus.html)\n\n[Catalogue photographique — radiographie de La Tempête, fonds Morassi](https://catalogo.cultura.gov.it/detail/Veneto/PhotographicHeritage/CRV-F_0031668)\n\n[National Gallery — Giorgione : carrière, peste et lettres d’Isabelle d’Este](https://www.nationalgallery.org.uk/artists/giorgione)\n\n### Images and credits\n\nGiorgione — Le Retable de Castelfranco / The Castelfranco Altarpiece · Début du XVIe siècle · Huile sur panneau · 200,5 × 144,5 cm · Cathédrale de Castelfranco Veneto\nNotice / Collection entry : https://www.museocasagiorgione.it/index.php?area=61&lingua=4&menu=49\nReproduction : [Le Retable de Castelfranco](https://commons.wikimedia.org/wiki/File:Giorgione_-_Pala_di_Castelfranco.jpg)\nŒuvre / Artwork : domaine public / public domain. Reproduction : Public domain. Photographe individuel non identifié / individual photographer not identified in the retrieved metadata.\nSource: The Yorck Project (2002)       10.000 Meisterwerke der Malerei (DVD-ROM), distributed by DIRECTMEDIA Publishing GmbH.  ISBN:  3936122202.\n\nGiorgione — Laura / Laura · 1506 · Huile sur toile marouflée sur bois · 41 × 33,5 cm · Kunsthistorisches Museum, Vienne\nNotice / Collection entry : https://artsandculture.google.com/asset/young-woman-%E2%80%9Claura%E2%80%9D-giorgione/2AHcYc7WLAap-g?hl=en\nReproduction : [Laura](https://commons.wikimedia.org/wiki/File:Giorgione_-_Young_Woman_(%E2%80%9CLaura%E2%80%9D)_-_Google_Art_Project.jpg)\nŒuvre / Artwork : domaine public / public domain. Reproduction : Public domain. Photographe individuel non identifié / individual photographer not identified in the retrieved metadata.\nSource: 2AHcYc7WLAap-g at Google Cultural Institute maximum zoom level\n\nGiorgione — La Tempête / The Tempest · Vers 1506–1508 · Huile sur toile · 82 × 73 cm · Gallerie dell’Accademia, Venise\nNotice / Collection entry : https://www.gallerieaccademia.it/opera/la-tempesta/\nReproduction : [La Tempête](https://commons.wikimedia.org/wiki/File:Giorgione,_The_tempest.jpg)\nŒuvre / Artwork : domaine public / public domain. Reproduction : Public domain. Photographe individuel non identifié / individual photographer not identified in the retrieved metadata.\nSource: http://www.gallerieaccademia.it/la-tempesta\n\nGiorgione — Les Trois Philosophes / The Three Philosophers · Vers 1504–1509 · Huile sur toile · 125,5 × 146,2 cm · Kunsthistorisches Museum, Vienne\nNotice / Collection entry : https://zeitendernatur.khm.at/en/chapter-i-a-new-way-of-looking-at-the-world/\nReproduction : [Les Trois Philosophes](https://commons.wikimedia.org/wiki/File:Giorgione_-_Three_Philosophers_-_Google_Art_Project.jpg)\nŒuvre / Artwork : domaine public / public domain. Reproduction : Public domain. Photographe individuel non identifié / individual photographer not identified in the retrieved metadata.\nSource: BgHUbgqFqIwtjA at Google Cultural Institute maximum zoom level\n\nGiorgione — La Vieille Femme / The Old Woman · Vers 1506–1510 · Huile sur toile · 68 × 59 cm · Gallerie dell’Accademia, Venise\nNotice / Collection entry : https://www.gallerieaccademia.it/opera/la-vecchia/\nReproduction : [La Vieille Femme](https://commons.wikimedia.org/wiki/File:Giorgione,_la_vecchia,_1506_ca._01.JPG)\nŒuvre / Artwork : domaine public / public domain. Reproduction : CC BY-SA 3.0. Photo: Sailko. Redimensionnement uniquement / resized only.\nSource: Own work\n\nGiorgione — La Vénus endormie / Sleeping Venus · Vers 1508–1510 · Huile sur toile · 108,5 × 175 cm · Gemäldegalerie Alte Meister, Dresde\nNotice / Collection entry : https://artsandculture.google.com/asset/sleeping-venus/xgFm1GCECrnfQA?hl=en\nReproduction : [La Vénus endormie](https://commons.wikimedia.org/wiki/File:Giorgione_-_Sleeping_Venus_-_Google_Art_Project_2.jpg)\nŒuvre / Artwork : domaine public / public domain. Reproduction : Public domain. Photographe individuel non identifié / individual photographer not identified in the retrieved metadata.\nSource: Google Art Project: Home – pic Maximum resolution.\n\nGiovanni Bellini — Saint François au désert / Saint Francis in the Desert · Vers 1475–1480 · Huile sur panneau · 124,4 × 141,9 cm · The Frick Collection, New York\nNotice / Collection entry : https://www.frick.org/exhibitions/bellini\nReproduction : [Saint François au désert](https://commons.wikimedia.org/wiki/File:Giovanni_Bellini_-_Saint_Francis_in_the_Desert_-_Google_Art_Project.jpg)\nŒuvre / Artwork : domaine public / public domain. Reproduction : Public domain. Photographe individuel non identifié / individual photographer not identified in the retrieved metadata.\nSource: Google Arts & Culture  — egGQB5gOZujX4g\n\nLéonard de Vinci — La Joconde / Mona Lisa · Vers 1503–1519 · Huile sur panneau de peuplier · 79,4 × 53,4 cm · Musée du Louvre, Paris\nNotice / Collection entry : https://collections.louvre.fr/ark:/53355/cl010062370\nReproduction : [La Joconde](https://commons.wikimedia.org/wiki/File:Mona_Lisa,_by_Leonardo_da_Vinci,_from_C2RMF_retouched.jpg)\nŒuvre / Artwork : domaine public / public domain. Reproduction : Public domain. Photographe individuel non identifié / individual photographer not identified in the retrieved metadata.\nSource: Cropped and relevelled from File:Mona Lisa, by Leonardo da Vinci, from C2RMF.jpg. Originally C2RMF: Galerie de tableaux en très haute définition: image page\n\nTitien — La Vénus d’Urbin / Venus of Urbino · 1538 · Huile sur toile · 119 × 165 cm · Galeries des Offices, Florence\nNotice / Collection entry : https://www.uffizi.it/en/artworks/venus-urbino-titian\nReproduction : [La Vénus d’Urbin](https://commons.wikimedia.org/wiki/File:Tiziano_-_Venere_di_Urbino_-_Google_Art_Project.jpg)\nŒuvre / Artwork : domaine public / public domain. Reproduction : Public domain. Photographe individuel non identifié / individual photographer not identified in the retrieved metadata.\nSource: Google Arts & Culture  — bQGS8pnP5vr2Jg\n\nTitien — Le Concert champêtre / The Pastoral Concert · Vers 1509 · Huile sur toile · 105 × 137 cm · Musée du Louvre, Paris\nNotice / Collection entry : https://collections.louvre.fr/ark:/53355/cl010062281\nReproduction : [Le Concert champêtre](https://commons.wikimedia.org/wiki/File:Le_Concert_champ%C3%AAtre,_by_Titian,_from_C2RMF_retouched.jpg)\nŒuvre / Artwork : domaine public / public domain. Reproduction : Public domain. Photographe individuel non identifié / individual photographer not identified in the retrieved metadata.\nSource: Retouched from File:Le Concert champêtre, by Titian, from C2RMF.jpg, originally C2RMF: Galerie de tableaux en très haute définition: image page\n\nJacopo de’ Barbari — Vue de Venise / View of Venice · 1500 · Xylographie en six feuilles · Dimensions à confirmer / dimensions to confirm · Museo Correr, Venise\nNotice / Collection entry : https://correr.visitmuve.it/\nReproduction : [Vue de Venise](https://commons.wikimedia.org/wiki/File:Jacopo_de%27_Barbari_-_Venetie_MD.jpg)\nŒuvre / Artwork : domaine public / public domain. Reproduction : Public domain. Photographe individuel non identifié / individual photographer not identified in the retrieved metadata.\nSource: Own work Godromil Taken on 18 March 2008\n\nGiorgione — Autoportrait en David, identification traditionnelle / Self-Portrait as David, traditional identification · Vers 1508–1510 · Huile sur toile · Dimensions à confirmer / dimensions to confirm · Herzog Anton Ulrich-Museum, Brunswick\nNotice / Collection entry : https://3landesmuseen-braunschweig.de/herzog-anton-ulrich-museum/veranstaltung/giorgione\nReproduction : [Autoportrait en David, identification traditionnelle](https://commons.wikimedia.org/wiki/File:Giorgione,_Self-Portrait_braunschweig.jpg)\nŒuvre / Artwork : domaine public / public domain. Reproduction : Public domain. Photographe individuel non identifié / individual photographer not identified in the retrieved metadata.\nSource: 2. Kulturerbe Niedersachsen1. Web Gallery of Art:   Image  Info about artworkwga QS:P11807,\"g/giorgion/portrait/05selfpo\"\n\nSandro Botticelli — Portrait idéal d’une jeune femme / Idealised Portrait of a Lady · Vers 1480–1485 · Tempera sur bois · Dimensions à confirmer / dimensions to confirm · Städel Museum, Francfort\nNotice / Collection entry : https://sammlung.staedelmuseum.de/en/work/idealised-portrait-of-a-lady\nReproduction : [Portrait idéal d’une jeune femme](https://commons.wikimedia.org/wiki/File:Sandro_Botticelli_-_Idealized_Portrait_of_a_Lady_(Portrait_of_Simonetta_Vespucci_as_Nymph)_-_Google_Art_Project.jpg)\nŒuvre / Artwork : domaine public / public domain. Reproduction : Public domain. Photographe individuel non identifié / individual photographer not identified in the retrieved metadata.\nSource: Google Arts & Culture  — GwFKQCuQs0yvFA"
-        }
-      ]
     }
   ],
   "medallions": [
@@ -1223,9 +1364,10 @@
       "target": "medaillons",
       "title": "Sa vie",
       "titleEN": "His life",
-      "text": "### Une vie courte, une révolution durable\nNé à Castelfranco Veneto vers 1477-1478, Giorgione appartient à une génération qui renouvelle profondément la peinture vénitienne.\n\nSa formation est traditionnellement rapprochée de Giovanni Bellini.\n\nLes documents relatifs à sa carrière sont rares. Ils témoignent néanmoins de commandes publiques importantes, notamment pour le palais des Doges et le Fondaco dei Tedeschi.\n\nIl meurt de la peste en 1510.\n\nAprès sa mort, Isabelle d’Este cherche à acquérir l’une de ses peintures, signe de l’intérêt que son œuvre suscite déjà auprès des collectionneurs.\n\n### Courte chronologie\n- Vers 1477–1478 : naissance à Castelfranco Veneto ; date incertaine.\n- 1506 : inscription au revers de Laura.\n- 1507–1508 : commande pour le palais des Doges.\n- 1508 : fresques du Fondaco dei Tedeschi.\n- 1510 : mort à Venise.",
-      "textEN": "### A short life, a lasting revolution\nBorn in Castelfranco Veneto around 1477–1478, Giorgione belongs to a generation that profoundly renews Venetian painting.\n\nHis training is traditionally associated with Giovanni Bellini.\n\nDocuments concerning his career are rare. Nevertheless, they record important public commissions, notably for the Doge’s Palace and the Fondaco dei Tedeschi.\n\nHe dies of plague in 1510.\n\nAfter his death, Isabella d’Este seeks to acquire one of his paintings, a sign of collectors’ early interest in his work.\n\n### A short chronology\n- Around 1477–1478: born in Castelfranco Veneto; date uncertain.\n- 1506: inscription on the reverse of Laura.\n- 1507–1508: commission for the Doge’s Palace.\n- 1508: frescoes at the Fondaco dei Tedeschi.\n- 1510: dies in Venice.",
-      "icon": "images/giorgione/icone-livre.png"
+      "text": "### Sa vie — Un peintre aussi mystérieux que ses tableaux\nGiorgione est l’un des peintres les plus célèbres de la Renaissance vénitienne. Il est aussi l’un des plus mystérieux.\n\nNé vers 1477-1478 à Castelfranco Veneto, une petite ville située entre Venise et les contreforts des Alpes, Giorgio da Castelfranco gagne Venise, où il se forme probablement auprès de Giovanni Bellini.\n\nÀ cette époque, Venise est une ville prospère, ouverte sur le monde. Marchands, humanistes, musiciens et artistes s’y rencontrent. Dans les palais privés, on collectionne les tableaux, on lit de la poésie, on joue de la musique.\n\nC’est dans ce milieu que Giorgione développe une peinture nouvelle.\nLa lumière enveloppe les figures, le paysage accompagne les émotions et les couleurs se répondent. Ses tableaux invitent autant à la contemplation qu’à l’interprétation.\n\nEn 1508, il participe avec le jeune Titien à la décoration des façades du Fondaco dei Tedeschi, près du pont du Rialto.\nDeux ans plus tard, en 1510, Giorgione meurt vraisemblablement de la peste. Il a à peine plus de trente ans.\nIl laisse derrière lui peu de documents, peu de certitudes et un nombre restreint de tableaux dont l’attribution fait consensus.\nPourtant, en quelques années, il a profondément transformé la peinture vénitienne.\n\nAvec lui, la peinture devient poésie.",
+      "textEN": "### His life — A painter as mysterious as his paintings\nGiorgione is one of the most celebrated painters of the Venetian Renaissance. He is also one of the most mysterious.\n\nBorn around 1477–1478 in Castelfranco Veneto, a small town between Venice and the foothills of the Alps, Giorgio da Castelfranco moved to Venice, where he probably trained under Giovanni Bellini.\n\nAt the time, Venice was a prosperous city, open to the world. Merchants, humanists, musicians and artists mingled there. In private palaces, people collected paintings, read poetry and played music.\n\nIt was in this environment that Giorgione developed a new approach to painting.\nLight envelops the figures, the landscape echoes their emotions, and colours respond to one another. His paintings invite contemplation as much as interpretation.\n\nIn 1508, he worked alongside the young Titian on the decoration of the façades of the Fondaco dei Tedeschi, near the Rialto Bridge.\nTwo years later, in 1510, Giorgione died, most likely of the plague. He was barely in his thirties.\nHe left behind few documents, few certainties and only a small number of paintings that are universally accepted as his work.\nYet in just a few years, he had profoundly transformed Venetian painting.\n\nWith him, painting becomes poetry.",
+      "icon": "images/giorgione/icone-livre.png",
+      "workId": "portrait"
     },
     {
       "id": "venise",
@@ -1233,8 +1375,8 @@
       "target": "medaillons",
       "title": "Venise autour de 1500",
       "titleEN": "Venice around 1500",
-      "text": "### Une ville ouverte sur le monde\nVenise est un carrefour commercial, culturel et intellectuel.\n\nLes livres, les objets précieux et les idées circulent dans la ville.\n\nÀ côté des commandes religieuses et publiques se développe une clientèle privée qui rassemble des tableaux dans ses demeures.\n\nCes œuvres peuvent être contemplées, commentées et discutées.\n\nLa peinture dialogue avec la poésie, la musique, la philosophie et les textes antiques.\n\nCe contexte favorise l’émergence de compositions plus intimes et parfois ouvertes à plusieurs interprétations.",
-      "textEN": "### A city open to the world\nVenice is a commercial, cultural and intellectual crossroads.\n\nBooks, precious objects and ideas circulate through the city.\n\nAlongside religious and public commissions, a private clientele develops, collecting paintings in their homes.\n\nThese works can be contemplated, commented on and discussed.\n\nPainting engages with poetry, music, philosophy and ancient texts.\n\nThis context encourages more intimate compositions, sometimes open to several interpretations.",
+      "text": "### Une ville ouverte sur le monde\nAu début du XVIe siècle, Venise est l’une des villes les plus prospères d’Europe.\n\nDans les ports et sur les quais se croisent des marchands venus de toute la Méditerranée. Les navires apportent des épices, des étoffes précieuses, des pigments et des objets rares.\n\nMais les marchandises ne sont pas seules à voyager. Les idées circulent aussi.\n\n### Un foyer de vie intellectuelle\nVenise est alors l’un des grands centres européens de l’imprimerie. Dans les ateliers d’Alde Manuce, on publie les textes des auteurs grecs et latins que les humanistes redécouvrent avec passion.\n\nDans les palais qui bordent le Grand Canal, une société cultivée se réunit pour écouter de la musique, lire de la poésie, discuter de philosophie et contempler des œuvres d’art.\n\n### La peinture entre dans les demeures privées\nÀ côté des grands retables destinés aux églises et des peintures qui célèbrent la République, une autre forme de peinture se développe.\n\nDes tableaux de dimensions plus modestes entrent dans les demeures privées. On peut les regarder de près, revenir sur un détail, s’interroger sur le sens d’un geste ou partager une interprétation entre amis.\n\n### Le plaisir de l’interprétation\nC’est dans cet univers que Giorgione trouve une partie de ses commanditaires.\n\nSes paysages habités de figures silencieuses, ses personnages songeurs et ses scènes énigmatiques répondent à ce goût pour la contemplation et le plaisir de l’interprétation.\n\n**Un tableau peut désormais être regardé comme on lit un poème. Plusieurs fois, et chaque fois différemment.**",
+      "textEN": "### A city open to the world\nAt the beginning of the sixteenth century, Venice was one of the most prosperous cities in Europe.\n\nIn its harbours and along its quays, merchants from across the Mediterranean crossed paths. Ships brought spices, precious fabrics, pigments and rare objects.\n\nBut goods were not the only things that travelled. Ideas circulated too.\n\n### A centre of intellectual life\nVenice was then one of Europe’s leading centres of printing. In the workshops of Aldus Manutius, the works of Greek and Latin authors were published as humanists eagerly rediscovered them.\n\nIn the palaces lining the Grand Canal, a cultured society gathered to listen to music, read poetry, discuss philosophy and contemplate works of art.\n\n### Painting enters private homes\nAlongside the great altarpieces destined for churches and the paintings celebrating the Republic, another form of painting was emerging.\n\nSmaller paintings found their way into private homes. They could be examined at close range, inviting viewers to return to a detail, ponder the meaning of a gesture or share an interpretation with friends.\n\n### The pleasure of interpretation\nIt was within this world that Giorgione found some of his patrons.\n\nHis landscapes inhabited by silent figures, his pensive characters and his enigmatic scenes appealed to this taste for contemplation and the pleasure of interpretation.\n\n**A painting could now be contemplated as one reads a poem. Time and again, and differently each time.**",
       "photo": "images/giorgione/venise.jpg",
       "photoWorkId": "venise",
       "photoCaption": "Jacopo de’ Barbari — Vue de Venise, 1500.",
@@ -1242,7 +1384,8 @@
       "icon": "images/giorgione/icone-livre.png",
       "photoCredit": "Own work Godromil Taken on 18 March 2008",
       "photoLicense": "Public domain",
-      "photoSource": "https://commons.wikimedia.org/wiki/File:Jacopo_de%27_Barbari_-_Venetie_MD.jpg"
+      "photoSource": "https://commons.wikimedia.org/wiki/File:Jacopo_de%27_Barbari_-_Venetie_MD.jpg",
+      "workId": "venise"
     },
     {
       "id": "maniere",
@@ -1250,14 +1393,15 @@
       "target": "medaillons",
       "title": "Sa manière de peindre",
       "titleEN": "His way of painting",
-      "text": "### Construire par la couleur\nChez Giorgione, les couleurs ne servent pas uniquement à remplir des formes préalablement définies.\n\nLeurs rapports contribuent à construire les volumes, la profondeur et l’atmosphère.\n\nUne forme claire se détache d’une zone sombre. Une nuance devient progressivement plus froide ou moins contrastée. Un contour s’adoucit.\n\nCes transitions relient les différents éléments du tableau.\n\nC’est l’un des principes de la peinture tonale vénitienne.\n\n### Comparer avec Botticelli\nRegardez le contour du visage dans un portrait de Botticelli, puis les passages entre la joue et l’ombre dans Laura. Le dessin peut rendre le bord d’une forme très lisible ; les rapports de tons peuvent faire émerger son volume. Les deux moyens se combinent chez les peintres de Florence comme chez ceux de Venise : il ne s’agit pas d’opposer deux écoles de façon absolue.\n\n[Revoir Laura](giorgione.html#section-2).",
-      "textEN": "### Building through colour\nIn Giorgione’s painting, colours do more than fill previously defined forms.\n\nTheir relationships help construct volume, depth and atmosphere.\n\nA light form stands out against a dark area. A hue gradually becomes cooler or less contrasted. A contour softens.\n\nThese transitions connect the different elements of the painting.\n\nThis is one of the principles of Venetian tonal painting.\n\n### Comparing with Botticelli\nLook at the outline of the face in a portrait by Botticelli, then the passages between cheek and shadow in Laura. Drawing can make the edge of a form very clear; relationships of tone can bring out its volume. Both approaches combine in Florentine as well as Venetian painting: the two schools should not be treated as absolute opposites.\n\n[Return to Laura](giorgione.html#section-2).",
+      "text": "### Construire par la couleur\nComment donner du volume à un visage, suggérer la profondeur d’un paysage ou rendre sensible la douceur de la lumière sur une étoffe ?\n\nChez Giorgione, la couleur joue un rôle essentiel dans la construction même du tableau.\n\nLes différences de luminosité, les variations de teintes et les passages progressifs entre les tons permettent de modeler les formes et de les inscrire dans l’espace.\n\nUne joue s’arrondit à mesure que la lumière s’atténue. Un vêtement prend du relief grâce aux variations d’une même couleur. Une montagne s’éloigne parce que ses couleurs deviennent plus froides et ses contrastes moins marqués.\n\nLe regard perçoit ainsi des volumes, des distances et une atmosphère.\n\n### Qu’est-ce que la peinture tonale ?\nImaginez un visage éclairé par une fenêtre.\n\nEntre la partie du visage qui reçoit directement la lumière et celle qui demeure dans l’ombre, il existe une multitude de nuances intermédiaires.\n\nLa lumière glisse sur le front, accompagne la courbe de la joue, s’atténue sous le menton.\n\nAucune ligne ne vient nécessairement marquer le passage d’une zone à l’autre.\n\nC’est en observant ces variations et en travaillant leurs relations que le peintre donne vie aux formes.\n\nOn appelle **peinture tonale** cette manière de construire l’image en accordant une importance particulière aux rapports entre les tons.\n\n### Regardez le visage de Laura\nObservez attentivement sa joue, son menton et son cou.\n\nEssayez de déterminer l’endroit précis où la lumière laisse place à l’ombre.\n\nLe passage est si progressif qu’il devient parfois difficile de tracer une limite.\n\nRegardez également la manière dont certaines mèches de cheveux se confondent avec le fond sombre, tandis que d’autres accrochent la lumière.\n\nLes formes semblent émerger de l’ombre avec une grande douceur.\n\n[Revoir Laura](giorgione.html#section-2)\n\n### Comparer avec Botticelli\nPour mieux comprendre cette manière de peindre, rapprochons Laura du Portrait idéal d’une jeune femme de Botticelli.\n\nChez Botticelli, suivez du regard la ligne du front, l’arête du nez, le dessin des lèvres et la courbe du menton.\n\nLe contour guide votre regard. Il donne au profil sa précision, son élégance et son rythme.\n\nRevenez maintenant à Laura.\n\nVotre regard passe de la lumière à l’ombre, de la peau à la fourrure, des cheveux au fond sombre.\n\nChez Giorgione, les variations de tons participent pleinement à la perception des volumes.\n\nLes deux peintres utilisent le dessin et la couleur, mais ils ne leur accordent pas toujours la même importance.\n\nCette comparaison permet de mieux comprendre deux sensibilités artistiques de la Renaissance, sans enfermer Florence et Venise dans une opposition trop rigide.\n\n### Une même lumière pour tout le tableau\nCette recherche dépasse la représentation des visages.\n\nDans La Tempête, observez les relations entre le ciel chargé de nuages, les feuillages, les reflets de l’eau, les architectures et les personnages.\n\nLes couleurs se répondent d’un endroit à l’autre du tableau.\n\nLa lumière semble circuler entre les figures et le paysage. L’air lui-même paraît devenir visible.\n\nTous les éléments participent à une même atmosphère.\n\n### De Giorgione à Titien\nCette manière de construire le tableau par les relations entre les couleurs marque profondément la peinture vénitienne.\n\nTitien poursuit ces recherches tout au long de sa carrière, en donnant à la couleur et à la matière picturale une liberté toujours plus grande.\n\nAvec Giorgione, une nouvelle manière de regarder le monde s’affirme.\n\n**La couleur donne aux formes leur volume, à l’espace sa profondeur et au tableau son unité. Elle devient aussi le langage de l’émotion.**",
+      "textEN": "### Building with colour\nHow can a painter give volume to a face, suggest the depth of a landscape or capture the softness of light falling on a piece of fabric?\n\nFor Giorgione, colour plays an essential role in the very construction of a painting.\n\nDifferences in brightness, variations in hue and gradual transitions between tones allow him to model forms and give them their place in space.\n\nA cheek becomes rounded as the light gradually fades. A garment acquires volume through variations of a single colour. A mountain recedes into the distance as its colours become cooler and its contrasts less pronounced.\n\nIn this way, the eye perceives volume, distance and atmosphere.\n\n### What is tonal painting?\nImagine a face illuminated by a window.\n\nBetween the part of the face that receives direct light and the part that remains in shadow, there are countless intermediate shades.\n\nLight glides across the forehead, follows the curve of the cheek and gradually fades beneath the chin.\n\nThere is no need for a line to mark the transition from one area to another.\n\nBy observing these variations and exploring the relationships between them, the painter brings forms to life.\n\nThis approach to constructing an image, in which particular importance is given to the relationships between tones, is known as **tonal painting**.\n\n### Look closely at Laura’s face\nObserve her cheek, her chin and her neck.\n\nTry to identify the precise point at which light gives way to shadow.\n\nThe transition is so gradual that it is sometimes difficult to draw a boundary.\n\nNotice also how some strands of hair merge into the dark background, while others catch the light.\n\nThe forms seem to emerge gently from the shadows.\n\n[Look at Laura again](giorgione.html#section-2)\n\n### Comparing Giorgione with Botticelli\nTo better understand this approach to painting, let us compare Laura with Botticelli’s Idealised Portrait of a Young Woman.\n\nIn Botticelli’s portrait, let your eyes follow the line of the forehead, the bridge of the nose, the shape of the lips and the curve of the chin.\n\nThe outline guides your gaze. It gives the profile its precision, elegance and rhythm.\n\nNow return to Laura.\n\nYour eyes move from light to shadow, from skin to fur, from hair to the dark background.\n\nIn Giorgione’s painting, variations in tone play a central role in our perception of volume.\n\nBoth painters use drawing and colour, although they do not always give them equal prominence.\n\nThis comparison helps us understand two artistic sensibilities of the Renaissance, while avoiding an overly rigid distinction between Florence and Venice.\n\n### A single light unites the painting\nGiorgione’s exploration of colour extends beyond the representation of faces.\n\nIn The Tempest, observe the relationships between the cloud-laden sky, the foliage, the reflections in the water, the buildings and the figures.\n\nColours echo one another across the painting.\n\nLight seems to flow between the figures and the landscape. The air itself almost becomes visible.\n\nEvery element contributes to a shared atmosphere.\n\n### From Giorgione to Titian\nThis approach to constructing a painting through the relationships between colours profoundly influenced Venetian painting.\n\nTitian continued to explore these possibilities throughout his career, handling colour and paint with ever greater freedom.\n\nWith Giorgione, a new way of looking at the world emerges.\n\n**Colour gives forms their volume, space its depth and the painting its unity. It also becomes the language of emotion.**",
       "photo": "images/giorgione/botticelli.jpg",
       "photoWorkId": "botticelli",
       "icon": "images/giorgione/icone-livre.png",
       "photoCredit": "Google Arts & Culture  — GwFKQCuQs0yvFA",
       "photoLicense": "Public domain",
-      "photoSource": "https://commons.wikimedia.org/wiki/File:Sandro_Botticelli_-_Idealized_Portrait_of_a_Lady_(Portrait_of_Simonetta_Vespucci_as_Nymph)_-_Google_Art_Project.jpg"
+      "photoSource": "https://commons.wikimedia.org/wiki/File:Sandro_Botticelli_-_Idealized_Portrait_of_a_Lady_(Portrait_of_Simonetta_Vespucci_as_Nymph)_-_Google_Art_Project.jpg",
+      "workId": "laura"
     }
   ],
   "recognize": [],
@@ -1272,12 +1416,12 @@
     "pageBackground": "#F3EEE3",
     "understandBackground": "#ece9dd",
     "understandAccent": "#754B38",
-    "headingColor": "#26382E",
     "workLayout": "masaccio-two-columns",
     "font": "Tahoma",
-    "titleFont": "Georgia",
     "bannerStyle": "dark",
     "showPortrait": true,
+    "headingColor": "#26382E",
+    "titleFont": "Georgia",
     "wallpaper": "none",
     "sectionNavigation": "no",
     "portraitStyle": "fade"

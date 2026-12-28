@@ -1720,7 +1720,7 @@ async function sources206(alerts){
  return map;
 }
 function generated206(){const m=new Map();for(const lang of ['fr','en']){const pre=lang==='en'?'en/':'';m.set(pre+githubSlug()+'.html',encoder.encode(exportedPage(lang).replace(/(src|href)="assets\//g,(_,a)=>a+'="'+(lang==='en'?'../':'')+'assets/')));for(const med of d.medallions)m.set(pre+storyFilename(med,false),encoder.encode(storyPage(med,lang)));for(const s of d.sections.filter(s=>s.type==='complement'))m.set(pre+complementFilename(s),encoder.encode(complementPage(s,lang)))}return m}
-const shared2027 = ['lieux.html','en/lieux.html','sitemap.xml','assets/nouveautes.json','assets/catalogues/artist-filters.js',
+const shared2027 = [...['','en/'].flatMap(dir=>['index','artistes','nouveautes'].map(name=>dir+name+'.html')),'lieux.html','en/lieux.html','sitemap.xml','assets/nouveautes.json','assets/catalogues/artist-filters.js',
  ...['fr','en'].flatMap(lang=>['artistes','lieux'].map(k=>'assets/catalogues/'+k+'-'+lang+'.js'))];
 
 // Ne remplacer que les zones générées. La sérialisation DOM de la page
@@ -1905,15 +1905,48 @@ async function index2027(merge,entries,sources,warning){
      }
    });
  }
+ let newDiscovery=false;
  await merge('assets/nouveautes.json',source=>{
    const list=JSON.parse(source);
    const item=list.find(x=>x.fr?.url===link||x.en?.url===link);
    if(item){
      if(!item.atelier2027)return source;
      Object.assign(item,{fr:news.fr,en:news.en});
-   }else list.unshift({...news,atelier2027:true});
+   }else {newDiscovery=true;list.unshift({...news,atelier2027:true})}
    return format(list)+'\n';
  });
+ // Les pages de liste utilisent des données externes. Renouveler leur URL
+ // uniquement quand le contenu change. L'accueil contient deux cartes statiques.
+ for(const lang of ['fr','en']){
+   const en=lang==='en',dir=en?'en/':'',item=news[lang];
+   for(const [name,data] of [['artistes','assets/catalogues/artistes-'+lang+'.js'],['nouveautes','assets/nouveautes.json']]){
+     const path=dir+name+'.html';
+     if(!entries.has(data))continue;
+     if(!sources.has(path)||!sources.get(path).size){warning('Page à fournir pour actualiser la version : '+path);continue}
+     const digest=await crypto.subtle.digest('SHA-256',entries.get(data));
+     const tag=Array.from(new Uint8Array(digest,0,6),b=>b.toString(16).padStart(2,'0')).join('');
+     await merge(path,source=>{
+       const ref=new RegExp(data.replaceAll('.','[.]')+'(?:[?]v=[a-zA-Z0-9._-]+)?(?=["\x27])','g');
+       if(!ref.test(source)){warning('Référence absente dans '+path);return source}
+       return source.replace(ref,data+'?v='+tag);
+     });
+   }
+   const path=dir+'index.html';
+   if(!sources.has(path)||!sources.get(path).size){warning('Accueil absent : '+path);continue}
+   await merge(path,source=>{
+     const grid=source.match(/<div class="latest-grid">([\s\S]*?)<\/div>\s*<a class="latest-all"/);
+     const cards=grid?.[1].match(/<article class="latest-card">[\s\S]*?<\/article>/g);
+     if(!cards?.length||cards.join('')!==grid[1].trim()){warning('Cartes à vérifier : '+path);return source}
+     const idx=cards.findIndex(c=>c.includes('href="'+link+'"'));
+     if(idx<0&&!newDiscovery)return source;
+     const image=d.library.find(w=>w.image===a.portrait)?.image||d.library.find(w=>w.image)?.image||a.portrait;
+     if(!image)return source;
+     const label=en?'Discover '+a.name:'Découvrir '+a.name;
+     const card=`<article class="latest-card"><a class="latest-image" href="${attr(link)}" aria-label="${attr(label)}"><img src="${attr((en?'../':'')+image)}" alt="${attr(a.name)}" loading="lazy" decoding="async"></a><div class="latest-label">${en?'Artists':'Artistes'}</div><h3>${esc(item.title)}</h3><p>${esc(item.description.split('\n')[0])}</p><a class="latest-link" href="${attr(link)}">${esc(label)} →</a></article>`;
+     if(idx<0){cards.pop();cards.unshift(card)}else cards[idx]=card;
+     return source.replace(grid[0],()=>grid[0].replace(grid[1],()=>cards.join('')));
+   });
+ }
  await merge('sitemap.xml',source=>updateSitemap206(source,pages,sources,entries));
 }
 

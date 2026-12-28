@@ -20,7 +20,7 @@
  const locale="fr";
  const fmt=new Intl.DateTimeFormat(locale==='fr'?'fr-FR':'en-GB',{day:'numeric',month:'long',year:'numeric',timeZone:'UTC'});
  try{
-  const response=await fetch("assets/nouveautes.json",{cache:'no-cache'});
+  const response=await fetch("assets/nouveautes.json?v=522347468122",{cache:'no-cache'});
   if(!response.ok)throw Error('HTTP '+response.status);
   const entries=await response.json();
   if(!entries.some(item=>item[locale]&&item[locale].url&&item[locale].url.split("#")[0].endsWith("botticelli.html")))entries.unshift({"date": "2026-10-17", "type": "new", "fr": {"title": "Botticelli : quatre tableaux pour apprendre à voir", "description": "Découvrez les Médicis, Vénus, Le Printemps et La Calomnie d’Apelle, avec des détails guidés, trois récits et une comparaison à explorer.", "url": "botticelli.html"}});

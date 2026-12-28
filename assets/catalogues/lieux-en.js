@@ -4,7 +4,9 @@ const works=[
     "museum": "Palais des Beaux-Arts de Lille",
     "official": "https://pba.lille.fr/",
     "artist": "Donatello",
-    "artistIds": ["donatello"],
+    "artistIds": [
+      "donatello"
+    ],
     "title": "Donatello — The Feast of Herod",
     "date": "c.1435",
     "location": "Palais des Beaux-Arts de Lille — Lille",
@@ -26,7 +28,9 @@ const works=[
     "museum": "Scrovegni Chapel",
     "official": "https://padovamusei.it/it",
     "artist": "Giotto",
-    "artistIds": ["giotto"],
+    "artistIds": [
+      "giotto"
+    ],
     "title": "Giotto — Frescoes of the Scrovegni Chapel",
     "date": "",
     "location": "Scrovegni Chapel — Padua",
@@ -77,7 +81,9 @@ const works=[
     "museum": "Eremitani Civic Museums",
     "official": "https://padovamusei.it/it",
     "artist": "Giotto",
-    "artistIds": ["giotto"],
+    "artistIds": [
+      "giotto"
+    ],
     "title": "Giotto — Painted Crucifix",
     "date": "",
     "location": "Eremitani Civic Museums — Padua",
@@ -99,7 +105,9 @@ const works=[
     "museum": "Florence Cathedral — Santa Maria del Fiore",
     "official": "https://duomo.firenze.it/",
     "artist": "Paolo Uccello",
-    "artistIds": ["paolo-uccello"],
+    "artistIds": [
+      "paolo-uccello"
+    ],
     "title": "Uccello — Equestrian Monument to John Hawkwood",
     "date": "1436",
     "location": "Florence Cathedral — Santa Maria del Fiore — Florence",
@@ -121,7 +129,9 @@ const works=[
     "museum": "San Marco Museum",
     "official": "https://museitoscana.cultura.gov.it/luoghi_della_cultura/museo_di_san_marco/",
     "artist": "Fra Angelico",
-    "artistIds": ["fra-angelico"],
+    "artistIds": [
+      "fra-angelico"
+    ],
     "title": "The Annunciation at San Marco",
     "date": "c.1440–1445",
     "location": "San Marco Museum — Florence",
@@ -143,7 +153,9 @@ const works=[
     "museum": "San Marco Museum",
     "official": "https://museitoscana.cultura.gov.it/luoghi_della_cultura/museo_di_san_marco/",
     "artist": "Fra Angelico",
-    "artistIds": ["fra-angelico"],
+    "artistIds": [
+      "fra-angelico"
+    ],
     "title": "The Deposition from the Cross",
     "date": "c.1432–1434",
     "location": "San Marco Museum — Florence",
@@ -194,7 +206,9 @@ const works=[
     "museum": "Uffizi Gallery",
     "official": "https://www.uffizi.it/",
     "artist": "Piero della Francesca",
-    "artistIds": ["piero-della-francesca"],
+    "artistIds": [
+      "piero-della-francesca"
+    ],
     "title": "Piero della Francesca — Federico da Montefeltro and Battista Sforza",
     "date": "c.1473–1475",
     "location": "Uffizi Gallery — Florence",
@@ -216,7 +230,9 @@ const works=[
     "museum": "Uffizi Gallery",
     "official": "https://www.uffizi.it/",
     "artist": "Paolo Uccello",
-    "artistIds": ["paolo-uccello"],
+    "artistIds": [
+      "paolo-uccello"
+    ],
     "title": "Uccello — The Battle of San Romano — The Unhorsing of Bernardino della Carda",
     "date": "c.1435–1440",
     "location": "Uffizi Gallery — Florence",
@@ -238,7 +254,9 @@ const works=[
     "museum": "Uffizi Gallery",
     "official": "https://www.uffizi.it/",
     "artist": "Cimabue",
-    "artistIds": ["cimabue"],
+    "artistIds": [
+      "cimabue"
+    ],
     "title": "Santa Trinita Maestà",
     "date": "c. 1290–1300",
     "location": "Uffizi Gallery — Florence",
@@ -260,7 +278,9 @@ const works=[
     "museum": "Basilica of Santa Croce",
     "official": "https://www.santacroceopera.it/",
     "artist": "Cimabue",
-    "artistIds": ["cimabue"],
+    "artistIds": [
+      "cimabue"
+    ],
     "title": "Crucifix of Santa Croce",
     "date": "before 1288",
     "location": "Basilica of Santa Croce — Florence",
@@ -282,7 +302,9 @@ const works=[
     "museum": "Basilica of Santa Croce",
     "official": "https://www.santacroceopera.it/",
     "artist": "Donatello",
-    "artistIds": ["donatello"],
+    "artistIds": [
+      "donatello"
+    ],
     "title": "Donatello — Crucifix of Santa Croce",
     "date": "c.1406–1408",
     "location": "Basilica of Santa Croce — Florence",
@@ -304,7 +326,9 @@ const works=[
     "museum": "Palazzo Medici Riccardi",
     "official": "https://www.palazzomediciriccardi.it/",
     "artist": "Benozzo Gozzoli",
-    "artistIds": ["benozzo-gozzoli"],
+    "artistIds": [
+      "benozzo-gozzoli"
+    ],
     "title": "Procession of the Magi",
     "date": "from 1459",
     "location": "Palazzo Medici Riccardi — Florence",
@@ -326,7 +350,9 @@ const works=[
     "museum": "Basilica of Santa Maria Novella",
     "official": "https://www.smn.it/",
     "artist": "Masaccio",
-    "artistIds": ["masaccio"],
+    "artistIds": [
+      "masaccio"
+    ],
     "title": "Masaccio — The Holy Trinity",
     "date": "c.1425–1428",
     "location": "Basilica of Santa Maria Novella — Florence",
@@ -353,7 +379,9 @@ const works=[
     "museum": "Basilica of Santa Maria Novella",
     "official": "https://www.smn.it/",
     "artist": "Filippo Brunelleschi",
-    "artistIds": ["filippo-brunelleschi"],
+    "artistIds": [
+      "filippo-brunelleschi"
+    ],
     "title": "Brunelleschi — Crucifix of Santa Maria Novella",
     "date": "c.1410–1415",
     "location": "Basilica of Santa Maria Novella — Florence",
@@ -375,7 +403,9 @@ const works=[
     "museum": "Brancacci Chapel — Santa Maria del Carmine",
     "official": "https://cultura.comune.fi.it/pagina/musei-civici-fiorentini/cappella-brancacci",
     "artist": "Masaccio",
-    "artistIds": ["masaccio"],
+    "artistIds": [
+      "masaccio"
+    ],
     "title": "Masaccio et Filippino Lippi — Raising of the Son of Theophilus and Saint Peter Enthroned",
     "date": "15th century (completed by Filippino Lippi)",
     "location": "Brancacci Chapel — Santa Maria del Carmine — Florence",
@@ -426,7 +456,9 @@ const works=[
     "museum": "Brancacci Chapel — Santa Maria del Carmine",
     "official": "https://cultura.comune.fi.it/pagina/musei-civici-fiorentini/cappella-brancacci",
     "artist": "Masaccio",
-    "artistIds": ["masaccio"],
+    "artistIds": [
+      "masaccio"
+    ],
     "title": "Masaccio — Saint Peter Healing the Sick with His Shadow",
     "date": "c.1425–1427",
     "location": "Brancacci Chapel — Santa Maria del Carmine — Florence",
@@ -448,7 +480,9 @@ const works=[
     "museum": "Bargello National Museum",
     "official": "https://www.bargellomusei.beniculturali.it/",
     "artist": "Donatello",
-    "artistIds": ["donatello"],
+    "artistIds": [
+      "donatello"
+    ],
     "title": "Donatello — Saint George",
     "date": "c.1415–1417",
     "location": "Bargello National Museum — Florence",
@@ -475,7 +509,9 @@ const works=[
     "museum": "Bargello National Museum",
     "official": "https://www.bargellomusei.beniculturali.it/",
     "artist": "Donatello",
-    "artistIds": ["donatello"],
+    "artistIds": [
+      "donatello"
+    ],
     "title": "Donatello — David",
     "date": "Mid-15th century",
     "location": "Bargello National Museum — Florence",
@@ -506,7 +542,9 @@ const works=[
     "museum": "Bargello National Museum",
     "official": "https://www.bargellomusei.beniculturali.it/",
     "artist": "Donatello",
-    "artistIds": ["donatello"],
+    "artistIds": [
+      "donatello"
+    ],
     "title": "Donatello — Saint George and the Dragon",
     "date": "c.1417",
     "location": "Bargello National Museum — Florence",
@@ -528,7 +566,9 @@ const works=[
     "museum": "Museo dell’Opera del Duomo",
     "official": "https://duomo.firenze.it/",
     "artist": "Donatello",
-    "artistIds": ["donatello"],
+    "artistIds": [
+      "donatello"
+    ],
     "title": "Donatello — Penitent Mary Magdalene",
     "date": "c.1453–1455",
     "location": "Museo dell’Opera del Duomo — Florence",
@@ -550,7 +590,9 @@ const works=[
     "museum": "Basilica of Santa Maria Novella",
     "official": "https://www.smn.it/",
     "artist": "Leon Battista Alberti",
-    "artistIds": ["leon-battista-alberti"],
+    "artistIds": [
+      "leon-battista-alberti"
+    ],
     "title": "Alberti — Façade of Santa Maria Novella",
     "date": "15th century",
     "location": "Basilica of Santa Maria Novella — Florence",
@@ -572,7 +614,9 @@ const works=[
     "museum": "Palazzo Rucellai",
     "official": "",
     "artist": "Leon Battista Alberti",
-    "artistIds": ["leon-battista-alberti"],
+    "artistIds": [
+      "leon-battista-alberti"
+    ],
     "title": "Alberti — Palazzo Rucellai",
     "date": "15th century",
     "location": "Palazzo Rucellai — Florence",
@@ -594,7 +638,9 @@ const works=[
     "museum": "Palazzo Rucellai",
     "official": "",
     "artist": "Leon Battista Alberti",
-    "artistIds": ["leon-battista-alberti"],
+    "artistIds": [
+      "leon-battista-alberti"
+    ],
     "title": "Palazzo Rucellai — historical engraving",
     "date": "15th century",
     "location": "Palazzo Rucellai — Florence",
@@ -616,7 +662,9 @@ const works=[
     "museum": "Museo Masaccio d’Arte Sacra",
     "official": "https://www.museomasaccio.it/",
     "artist": "Masaccio",
-    "artistIds": ["masaccio"],
+    "artistIds": [
+      "masaccio"
+    ],
     "title": "Masaccio — San Giovenale Triptych",
     "date": "1422",
     "location": "Museo Masaccio d’Arte Sacra — Cascia di Reggello (Tuscany)",
@@ -638,7 +686,9 @@ const works=[
     "museum": "Basilica of Sant’Andrea",
     "official": "",
     "artist": "Leon Battista Alberti",
-    "artistIds": ["leon-battista-alberti"],
+    "artistIds": [
+      "leon-battista-alberti"
+    ],
     "title": "Alberti — Façade of Sant’Andrea",
     "date": "15th century",
     "location": "Basilica of Sant’Andrea — Mantua",
@@ -665,7 +715,9 @@ const works=[
     "museum": "Basilica of Sant’Andrea",
     "official": "",
     "artist": "Leon Battista Alberti",
-    "artistIds": ["leon-battista-alberti"],
+    "artistIds": [
+      "leon-battista-alberti"
+    ],
     "title": "Sant’Andrea — Dome and vaults",
     "date": "15th century",
     "location": "Basilica of Sant’Andrea — Mantua",
@@ -687,7 +739,9 @@ const works=[
     "museum": "Basilica of Sant’Andrea",
     "official": "",
     "artist": "Leon Battista Alberti",
-    "artistIds": ["leon-battista-alberti"],
+    "artistIds": [
+      "leon-battista-alberti"
+    ],
     "title": "Sant’Andrea — Crypt of the Precious Blood",
     "date": "15th century",
     "location": "Basilica of Sant’Andrea — Mantua",
@@ -709,7 +763,9 @@ const works=[
     "museum": "Tempio Malatestiano",
     "official": "",
     "artist": "Leon Battista Alberti",
-    "artistIds": ["leon-battista-alberti"],
+    "artistIds": [
+      "leon-battista-alberti"
+    ],
     "title": "Alberti — Tempio Malatestiano",
     "date": "15th century",
     "location": "Tempio Malatestiano — Rimini",
@@ -736,7 +792,9 @@ const works=[
     "museum": "Louvre Museum",
     "official": "https://www.louvre.fr/",
     "artist": "Paolo Uccello",
-    "artistIds": ["paolo-uccello"],
+    "artistIds": [
+      "paolo-uccello"
+    ],
     "title": "Uccello — The Battle of San Romano — Micheletto’s Counterattack",
     "date": "15th century (catalogue: 1450–1475)",
     "location": "Louvre Museum — Paris",
@@ -758,7 +816,9 @@ const works=[
     "museum": "Louvre Museum",
     "official": "https://www.louvre.fr/",
     "artist": "Fra Angelico",
-    "artistIds": ["fra-angelico"],
+    "artistIds": [
+      "fra-angelico"
+    ],
     "title": "The Coronation of the Virgin",
     "date": "c.1430–1432",
     "location": "Louvre Museum — Paris",
@@ -780,7 +840,9 @@ const works=[
     "museum": "National Gallery",
     "official": "https://www.nationalgallery.org.uk/",
     "artist": "Piero della Francesca",
-    "artistIds": ["piero-della-francesca"],
+    "artistIds": [
+      "piero-della-francesca"
+    ],
     "title": "Piero della Francesca — The Baptism of Christ",
     "date": "Probablement c.1437–1445",
     "location": "National Gallery — London",
@@ -802,7 +864,9 @@ const works=[
     "museum": "National Gallery",
     "official": "https://www.nationalgallery.org.uk/",
     "artist": "Paolo Uccello",
-    "artistIds": ["paolo-uccello"],
+    "artistIds": [
+      "paolo-uccello"
+    ],
     "title": "Uccello — The Battle of San Romano — Niccolò da Tolentino",
     "date": "c.1438–1440",
     "location": "National Gallery — London",
@@ -824,7 +888,9 @@ const works=[
     "museum": "National Gallery",
     "official": "https://www.nationalgallery.org.uk/",
     "artist": "Paolo Uccello",
-    "artistIds": ["paolo-uccello"],
+    "artistIds": [
+      "paolo-uccello"
+    ],
     "title": "Uccello — Saint George and the Dragon",
     "date": "c.1470",
     "location": "National Gallery — London",
@@ -846,7 +912,9 @@ const works=[
     "museum": "Galleria Nazionale delle Marche",
     "official": "https://gndm.it/",
     "artist": "Piero della Francesca",
-    "artistIds": ["piero-della-francesca"],
+    "artistIds": [
+      "piero-della-francesca"
+    ],
     "title": "Piero della Francesca — The Flagellation of Christ",
     "date": "1459–1460, according to the museum",
     "location": "Galleria Nazionale delle Marche — Urbino",
@@ -868,7 +936,9 @@ const works=[
     "museum": "Museo Civico",
     "official": "https://www.museocivicosansepolcro.it/",
     "artist": "Piero della Francesca",
-    "artistIds": ["piero-della-francesca"],
+    "artistIds": [
+      "piero-della-francesca"
+    ],
     "title": "Piero della Francesca — The Resurrection",
     "date": "c.1460",
     "location": "Museo Civico — Sansepolcro",
@@ -890,7 +960,9 @@ const works=[
     "museum": "Pinacoteca di Brera",
     "official": "https://pinacotecabrera.org/",
     "artist": "Piero della Francesca",
-    "artistIds": ["piero-della-francesca"],
+    "artistIds": [
+      "piero-della-francesca"
+    ],
     "title": "Piero della Francesca — The Sacred Conversation",
     "date": "1472–1474",
     "location": "Pinacoteca di Brera — Milan",
@@ -912,7 +984,9 @@ const works=[
     "museum": "Hospital of the Innocents",
     "official": "",
     "artist": "Filippo Brunelleschi",
-    "artistIds": ["filippo-brunelleschi"],
+    "artistIds": [
+      "filippo-brunelleschi"
+    ],
     "title": "Brunelleschi — Hospital of the Innocents",
     "date": "",
     "location": "Hospital of the Innocents — Florence",
@@ -934,7 +1008,9 @@ const works=[
     "museum": "Piazza del Santo",
     "official": "",
     "artist": "Donatello",
-    "artistIds": ["donatello"],
+    "artistIds": [
+      "donatello"
+    ],
     "title": "Donatello — Gattamelata",
     "date": "",
     "location": "Piazza del Santo — Padua",
@@ -956,7 +1032,9 @@ const works=[
     "museum": "Loggia dei Lanzi",
     "official": "",
     "artist": "Giambologna",
-    "artistIds": ["giambologna"],
+    "artistIds": [
+      "giambologna"
+    ],
     "title": "Giambologna — Hercules and the Centaur Nessus",
     "date": "",
     "location": "Loggia dei Lanzi — Florence",
@@ -978,7 +1056,9 @@ const works=[
     "museum": "Villa Farnesina",
     "official": "https://www.villafarnesina.it/",
     "artist": "Raphaël",
-    "artistIds": ["raphael"],
+    "artistIds": [
+      "raphael"
+    ],
     "title": "The Triumph of Galatea",
     "date": "1511",
     "location": "Villa Farnesina — Rome",
@@ -1034,7 +1114,9 @@ const works=[
     "museum": "Palazzo Te",
     "official": "",
     "artist": "Giulio Romano",
-    "artistIds": ["giulio-romano"],
+    "artistIds": [
+      "giulio-romano"
+    ],
     "title": "Giulio Romano — The Hall of the Giants",
     "date": "",
     "location": "Palazzo Te — Mantua",
@@ -1056,7 +1138,9 @@ const works=[
     "museum": "National Gallery",
     "official": "https://www.nationalgallery.org.uk/",
     "artist": "Titien",
-    "artistIds": ["titien"],
+    "artistIds": [
+      "titien"
+    ],
     "title": "Titien — Bacchus and Ariadne",
     "date": "",
     "location": "National Gallery — London",
@@ -1078,7 +1162,9 @@ const works=[
     "museum": "Kunsthistorisches Museum",
     "official": "",
     "artist": "Corrège",
-    "artistIds": ["correge"],
+    "artistIds": [
+      "correge"
+    ],
     "title": "Corrège — Jupiter and Io",
     "date": "",
     "location": "Kunsthistorisches Museum — Vienna",
@@ -1100,7 +1186,9 @@ const works=[
     "museum": "National Gallery",
     "official": "https://www.nationalgallery.org.uk/",
     "artist": "Tintoret",
-    "artistIds": ["tintoret"],
+    "artistIds": [
+      "tintoret"
+    ],
     "title": "Tintoret — The Origin of the Milky Way",
     "date": "",
     "location": "National Gallery — London",
@@ -1122,7 +1210,9 @@ const works=[
     "museum": "Scrovegni Chapel",
     "official": "https://padovamusei.it/it",
     "artist": "Giotto",
-    "artistIds": ["giotto"],
+    "artistIds": [
+      "giotto"
+    ],
     "title": "Giotto — The Lamentation of Christ",
     "date": "",
     "location": "Scrovegni Chapel — Padua",
@@ -1144,7 +1234,9 @@ const works=[
     "museum": "Scrovegni Chapel",
     "official": "https://padovamusei.it/it",
     "artist": "Giotto",
-    "artistIds": ["giotto"],
+    "artistIds": [
+      "giotto"
+    ],
     "title": "Giotto — The Kiss of Judas",
     "date": "",
     "location": "Scrovegni Chapel — Padua",
@@ -1166,7 +1258,9 @@ const works=[
     "museum": "Brancacci Chapel — Santa Maria del Carmine",
     "official": "https://cultura.comune.fi.it/pagina/musei-civici-fiorentini/cappella-brancacci",
     "artist": "Masaccio",
-    "artistIds": ["masaccio"],
+    "artistIds": [
+      "masaccio"
+    ],
     "title": "Masaccio — The Tribute Money",
     "date": "",
     "location": "Brancacci Chapel — Santa Maria del Carmine — Florence",
@@ -1188,7 +1282,9 @@ const works=[
     "museum": "Museo del Cenacolo Vinciano — réfectoire de Santa Maria delle Grazie",
     "official": "https://cenacolovinciano.org/",
     "artist": "Léonard de Vinci",
-    "artistIds": ["leonard-de-vinci"],
+    "artistIds": [
+      "leonard-de-vinci"
+    ],
     "title": "The Last Supper",
     "date": "1495–1498",
     "location": "Museo del Cenacolo Vinciano — réfectoire de Santa Maria delle Grazie — Milan",
@@ -1239,7 +1335,9 @@ const works=[
     "museum": "Prado Museum",
     "official": "",
     "artist": "Sandro Botticelli",
-    "artistIds": ["sandro-botticelli"],
+    "artistIds": [
+      "sandro-botticelli"
+    ],
     "title": "Botticelli — The Story of Nastagio degli Onesti",
     "date": "",
     "location": "Prado Museum — Madrid",
@@ -1261,7 +1359,9 @@ const works=[
     "museum": "Louvre Museum",
     "official": "https://www.louvre.fr/",
     "artist": "Véronèse",
-    "artistIds": ["veronese"],
+    "artistIds": [
+      "veronese"
+    ],
     "title": "Véronèse — The Wedding at Cana",
     "date": "",
     "location": "Louvre Museum — Paris",
@@ -1283,7 +1383,9 @@ const works=[
     "museum": "Louvre Museum",
     "official": "https://www.louvre.fr/",
     "artist": "Antonello de Messine",
-    "artistIds": ["antonello-de-messine"],
+    "artistIds": [
+      "antonello-de-messine"
+    ],
     "title": "Antonello de Messine — Portrait of a Man",
     "date": "",
     "location": "Louvre Museum — Paris",
@@ -1305,7 +1407,9 @@ const works=[
     "museum": "Musée des Princes Czartoryski — Musée national de Cracovie",
     "official": "https://mnk.pl/en/",
     "artist": "Léonard de Vinci",
-    "artistIds": ["leonard-de-vinci"],
+    "artistIds": [
+      "leonard-de-vinci"
+    ],
     "title": "Lady with an Ermine",
     "date": "vers 1490",
     "location": "Musée des Princes Czartoryski — Musée national de Cracovie — Cracovie",
@@ -1327,7 +1431,9 @@ const works=[
     "museum": "Kunsthistorisches Museum",
     "official": "",
     "artist": "Giorgione",
-    "artistIds": ["giorgione"],
+    "artistIds": [
+      "giorgione"
+    ],
     "title": "Giorgione — Laura",
     "date": "",
     "location": "Kunsthistorisches Museum — Vienna",
@@ -1349,7 +1455,9 @@ const works=[
     "museum": "Loggia dei Lanzi",
     "official": "",
     "artist": "Giambologna",
-    "artistIds": ["giambologna"],
+    "artistIds": [
+      "giambologna"
+    ],
     "title": "Giambologna — The Rape of the Sabine Women",
     "date": "",
     "location": "Loggia dei Lanzi — Florence",
@@ -1371,7 +1479,9 @@ const works=[
     "museum": "Vatican Pinacoteca",
     "official": "",
     "artist": "Raphaël",
-    "artistIds": ["raphael"],
+    "artistIds": [
+      "raphael"
+    ],
     "title": "Raphaël — The Transfiguration",
     "date": "",
     "location": "Vatican Pinacoteca — Vatican City",
@@ -1393,7 +1503,9 @@ const works=[
     "museum": "Basilica of Santa Maria Gloriosa dei Frari",
     "official": "",
     "artist": "Titien",
-    "artistIds": ["titien"],
+    "artistIds": [
+      "titien"
+    ],
     "title": "Titien — The Assumption of the Virgin",
     "date": "",
     "location": "Basilica of Santa Maria Gloriosa dei Frari — Venice",
@@ -1415,7 +1527,9 @@ const works=[
     "museum": "Brancacci Chapel — Santa Maria del Carmine",
     "official": "https://cultura.comune.fi.it/pagina/musei-civici-fiorentini/cappella-brancacci",
     "artist": "Masaccio",
-    "artistIds": ["masaccio"],
+    "artistIds": [
+      "masaccio"
+    ],
     "title": "Masaccio — The Baptism of the Neophytes",
     "date": "",
     "location": "Brancacci Chapel — Santa Maria del Carmine — Florence",
@@ -1437,7 +1551,9 @@ const works=[
     "museum": "Louvre Museum",
     "official": "https://www.louvre.fr/",
     "artist": "Michel-Ange",
-    "artistIds": ["michel-ange"],
+    "artistIds": [
+      "michel-ange"
+    ],
     "title": "Michel-Ange — The Dying Slave",
     "date": "",
     "location": "Louvre Museum — Paris",
@@ -1459,7 +1575,9 @@ const works=[
     "museum": "Cathedral — San Brizio Chapel",
     "official": "",
     "artist": "Luca Signorelli",
-    "artistIds": ["luca-signorelli"],
+    "artistIds": [
+      "luca-signorelli"
+    ],
     "title": "Luca Signorelli — The Resurrection of the Flesh",
     "date": "",
     "location": "Cathedral — San Brizio Chapel — Orvieto",
@@ -1481,7 +1599,9 @@ const works=[
     "museum": "Condé Museum",
     "official": "",
     "artist": "Raphaël",
-    "artistIds": ["raphael"],
+    "artistIds": [
+      "raphael"
+    ],
     "title": "Raphaël — The Three Graces",
     "date": "",
     "location": "Condé Museum — Chantilly",
@@ -1503,7 +1623,9 @@ const works=[
     "museum": "Gemäldegalerie Alte Meister",
     "official": "",
     "artist": "Giorgione",
-    "artistIds": ["giorgione"],
+    "artistIds": [
+      "giorgione"
+    ],
     "title": "Giorgione — The Sleeping Venus",
     "date": "",
     "location": "Gemäldegalerie Alte Meister — Dresden",
@@ -1525,7 +1647,9 @@ const works=[
     "museum": "Uffizi Gallery",
     "official": "https://www.uffizi.it/",
     "artist": "Titien",
-    "artistIds": ["titien"],
+    "artistIds": [
+      "titien"
+    ],
     "title": "Titien — The Venus of Urbino",
     "date": "",
     "location": "Uffizi Gallery — Florence",
@@ -1547,7 +1671,9 @@ const works=[
     "museum": "National Gallery",
     "official": "https://www.nationalgallery.org.uk/",
     "artist": "Bronzino",
-    "artistIds": ["bronzino"],
+    "artistIds": [
+      "bronzino"
+    ],
     "title": "Bronzino — An Allegory with Venus and Cupid",
     "date": "",
     "location": "National Gallery — London",
@@ -1569,7 +1695,9 @@ const works=[
     "museum": "Galleria dell’Accademia",
     "official": "https://www.galleriaaccademiafirenze.it/fr/opere/david-michelangelo/",
     "artist": "Michel-Ange",
-    "artistIds": ["michel-ange"],
+    "artistIds": [
+      "michel-ange"
+    ],
     "title": "Michel-Ange — David",
     "date": "1501–1504",
     "location": "Galleria dell’Accademia — Florence",
@@ -1596,7 +1724,9 @@ const works=[
     "museum": "Vatican Pinacoteca",
     "official": "",
     "artist": "Melozzo da Forlì",
-    "artistIds": ["melozzo-da-forli"],
+    "artistIds": [
+      "melozzo-da-forli"
+    ],
     "title": "Melozzo da Forlì — Sixtus IV Appointing Platina Librarian",
     "date": "",
     "location": "Vatican Pinacoteca — Vatican City",
@@ -1618,7 +1748,9 @@ const works=[
     "museum": "National Gallery",
     "official": "https://www.nationalgallery.org.uk/",
     "artist": "Carlo Crivelli",
-    "artistIds": ["carlo-crivelli"],
+    "artistIds": [
+      "carlo-crivelli"
+    ],
     "title": "Carlo Crivelli — The Annunciation with Saint Emidius",
     "date": "",
     "location": "National Gallery — London",
@@ -1640,7 +1772,9 @@ const works=[
     "museum": "Bibliothèque nationale de France",
     "official": "",
     "artist": "Francesco di Giorgio Martini",
-    "artistIds": ["francesco-di-giorgio-martini"],
+    "artistIds": [
+      "francesco-di-giorgio-martini"
+    ],
     "title": "Francesco di Giorgio Martini — Worker Operating a Hydraulic Machine",
     "date": "",
     "location": "Bibliothèque nationale de France — Paris",
@@ -1662,7 +1796,9 @@ const works=[
     "museum": "Florence Cathedral — Santa Maria del Fiore",
     "official": "https://duomo.firenze.it/",
     "artist": "Filippo Brunelleschi",
-    "artistIds": ["filippo-brunelleschi"],
+    "artistIds": [
+      "filippo-brunelleschi"
+    ],
     "title": "Brunelleschi — Florence Cathedral Dome",
     "date": "",
     "location": "Florence Cathedral — Santa Maria del Fiore — Florence",
@@ -1684,7 +1820,9 @@ const works=[
     "museum": "Biblioteca Ambrosiana",
     "official": "",
     "artist": "Léonard de Vinci",
-    "artistIds": ["leonard-de-vinci"],
+    "artistIds": [
+      "leonard-de-vinci"
+    ],
     "title": "Léonard de Vinci — Studies for a Self-Propelled Cart",
     "date": "",
     "location": "Biblioteca Ambrosiana — Milan",
@@ -1706,7 +1844,9 @@ const works=[
     "museum": "Metropolitan Museum of Art",
     "official": "https://www.metmuseum.org/fr",
     "artist": "Michel-Ange",
-    "artistIds": ["michel-ange"],
+    "artistIds": [
+      "michel-ange"
+    ],
     "title": "Michel-Ange — Studies for the Libyan Sibyl",
     "date": "",
     "location": "Metropolitan Museum of Art — New York",
@@ -1728,7 +1868,9 @@ const works=[
     "museum": "Metropolitan Museum of Art",
     "official": "https://www.metmuseum.org/fr",
     "artist": "Antonio del Pollaiuolo",
-    "artistIds": ["antonio-del-pollaiuolo"],
+    "artistIds": [
+      "antonio-del-pollaiuolo"
+    ],
     "title": "Antonio del Pollaiuolo — Battle of the Ten Nude Men",
     "date": "",
     "location": "Metropolitan Museum of Art — New York",
@@ -1750,7 +1892,9 @@ const works=[
     "museum": "Gallerie dell’Accademia",
     "official": "",
     "artist": "Léonard de Vinci",
-    "artistIds": ["leonard-de-vinci"],
+    "artistIds": [
+      "leonard-de-vinci"
+    ],
     "title": "Léonard de Vinci — Vitruvian Man",
     "date": "",
     "location": "Gallerie dell’Accademia — Venice",
@@ -1772,7 +1916,9 @@ const works=[
     "museum": "Louvre Museum",
     "official": "https://www.louvre.fr/",
     "artist": "Pisanello",
-    "artistIds": ["pisanello"],
+    "artistIds": [
+      "pisanello"
+    ],
     "title": "Pisanello — Study of a Horse’s Head",
     "date": "",
     "location": "Louvre Museum — Paris",
@@ -1794,7 +1940,9 @@ const works=[
     "museum": "Royal Collection",
     "official": "",
     "artist": "Léonard de Vinci",
-    "artistIds": ["leonard-de-vinci"],
+    "artistIds": [
+      "leonard-de-vinci"
+    ],
     "title": "Léonard de Vinci — Botanical Studies",
     "date": "",
     "location": "Royal Collection — Windsor",
@@ -1816,7 +1964,9 @@ const works=[
     "museum": "Alte Pinakothek",
     "official": "",
     "artist": "Jacopo de’ Barbari",
-    "artistIds": ["jacopo-de-barbari"],
+    "artistIds": [
+      "jacopo-de-barbari"
+    ],
     "title": "Jacopo de’ Barbari — Dead Partridge, Gauntlets and Crossbow Bolts",
     "date": "",
     "location": "Alte Pinakothek — Munich",
@@ -1838,7 +1988,9 @@ const works=[
     "museum": "Pinacoteca di Brera",
     "official": "https://pinacotecabrera.org/",
     "artist": "Giovanni Bellini",
-    "artistIds": ["giovanni-bellini"],
+    "artistIds": [
+      "giovanni-bellini"
+    ],
     "title": "Giovanni Bellini — Pietà",
     "date": "",
     "location": "Pinacoteca di Brera — Milan",
@@ -1860,7 +2012,9 @@ const works=[
     "museum": "Collegio Alberoni",
     "official": "",
     "artist": "Antonello de Messine",
-    "artistIds": ["antonello-de-messine"],
+    "artistIds": [
+      "antonello-de-messine"
+    ],
     "title": "Antonello de Messine — Ecce Homo",
     "date": "",
     "location": "Collegio Alberoni — Piacenza",
@@ -1882,7 +2036,9 @@ const works=[
     "museum": "Santa Trinita — Sassetti Chapel",
     "official": "",
     "artist": "Domenico Ghirlandaio",
-    "artistIds": ["domenico-ghirlandaio"],
+    "artistIds": [
+      "domenico-ghirlandaio"
+    ],
     "title": "Ghirlandaio — Confirmation of the Franciscan Rule",
     "date": "",
     "location": "Santa Trinita — Sassetti Chapel — Florence",
@@ -1904,7 +2060,9 @@ const works=[
     "museum": "Bargello National Museum",
     "official": "https://www.bargellomusei.beniculturali.it/",
     "artist": "Desiderio da Settignano",
-    "artistIds": ["desiderio-da-settignano"],
+    "artistIds": [
+      "desiderio-da-settignano"
+    ],
     "title": "Desiderio da Settignano — Bust of Niccolò da Uzzano",
     "date": "",
     "location": "Bargello National Museum — Florence",
@@ -1926,7 +2084,9 @@ const works=[
     "museum": "National Gallery of Art",
     "official": "",
     "artist": "Andrea del Verrocchio",
-    "artistIds": ["andrea-del-verrocchio"],
+    "artistIds": [
+      "andrea-del-verrocchio"
+    ],
     "title": "Verrocchio — Bust of Giuliano de’ Medici",
     "date": "",
     "location": "National Gallery of Art — Washington",
@@ -1948,7 +2108,9 @@ const works=[
     "museum": "Campo Santi Giovanni e Paolo",
     "official": "",
     "artist": "Andrea del Verrocchio",
-    "artistIds": ["andrea-del-verrocchio"],
+    "artistIds": [
+      "andrea-del-verrocchio"
+    ],
     "title": "Verrocchio — The Colleoni Monument",
     "date": "",
     "location": "Campo Santi Giovanni e Paolo — Venice",
@@ -1970,7 +2132,9 @@ const works=[
     "museum": "Uffizi Gallery",
     "official": "https://www.uffizi.it/",
     "artist": "Andrea del Castagno",
-    "artistIds": ["andrea-del-castagno"],
+    "artistIds": [
+      "andrea-del-castagno"
+    ],
     "title": "Andrea del Castagno — Pippo Spano, Famous Men Cycle",
     "date": "",
     "location": "Uffizi Gallery — Florence",
@@ -1992,7 +2156,9 @@ const works=[
     "museum": "Palazzo Vecchio",
     "official": "",
     "artist": "Domenico Ghirlandaio",
-    "artistIds": ["domenico-ghirlandaio"],
+    "artistIds": [
+      "domenico-ghirlandaio"
+    ],
     "title": "Ghirlandaio — Roman Heroes, Hall of Lilies",
     "date": "",
     "location": "Palazzo Vecchio — Hall of Lilies — Florence",
@@ -2015,7 +2181,9 @@ const works=[
     "museum": "Palazzo Vecchio",
     "official": "",
     "artist": "Donatello",
-    "artistIds": ["donatello"],
+    "artistIds": [
+      "donatello"
+    ],
     "title": "Donatello — Judith and Holofernes",
     "date": "",
     "location": "Palazzo Vecchio — Florence",
@@ -2037,7 +2205,9 @@ const works=[
     "museum": "Basilica of Santa Croce",
     "official": "https://www.santacroceopera.it/",
     "artist": "Bernardo Rossellino",
-    "artistIds": ["bernardo-rossellino"],
+    "artistIds": [
+      "bernardo-rossellino"
+    ],
     "title": "Bernardo Rossellino — Tomb of Leonardo Bruni",
     "date": "",
     "location": "Basilica of Santa Croce — Florence",
@@ -2059,7 +2229,9 @@ const works=[
     "museum": "Basilica of Santa Croce",
     "official": "https://www.santacroceopera.it/",
     "artist": "Desiderio da Settignano",
-    "artistIds": ["desiderio-da-settignano"],
+    "artistIds": [
+      "desiderio-da-settignano"
+    ],
     "title": "Desiderio da Settignano — Tomb of Carlo Marsuppini",
     "date": "",
     "location": "Basilica of Santa Croce — Florence",
@@ -2081,7 +2253,9 @@ const works=[
     "museum": "Medici Chapels — New Sacristy",
     "official": "",
     "artist": "Michel-Ange",
-    "artistIds": ["michel-ange"],
+    "artistIds": [
+      "michel-ange"
+    ],
     "title": "Michel-Ange — Tomb of Giuliano de’ Medici",
     "date": "",
     "location": "Medici Chapels — New Sacristy — Florence",
@@ -2103,7 +2277,9 @@ const works=[
     "museum": "Uffizi Gallery",
     "official": "https://www.uffizi.it/",
     "artist": "Sandro Botticelli",
-    "artistIds": ["sandro-botticelli"],
+    "artistIds": [
+      "sandro-botticelli"
+    ],
     "title": "Botticelli — Primavera (Spring)",
     "date": "Around 1480",
     "location": "Uffizi Gallery — Florence",
@@ -2130,7 +2306,9 @@ const works=[
     "museum": "Uffizi Gallery",
     "official": "https://www.uffizi.it/",
     "artist": "Sandro Botticelli",
-    "artistIds": ["sandro-botticelli"],
+    "artistIds": [
+      "sandro-botticelli"
+    ],
     "title": "Botticelli — The Birth of Venus",
     "date": "Around 1485",
     "location": "Uffizi Gallery — Florence",
@@ -2157,7 +2335,9 @@ const works=[
     "museum": "Uffizi Gallery",
     "official": "https://www.uffizi.it/",
     "artist": "Sandro Botticelli",
-    "artistIds": ["sandro-botticelli"],
+    "artistIds": [
+      "sandro-botticelli"
+    ],
     "title": "Botticelli — Adoration of the Magi",
     "date": "Around 1475",
     "location": "Uffizi Gallery — Florence",
@@ -2179,7 +2359,9 @@ const works=[
     "museum": "Uffizi Gallery",
     "official": "https://www.uffizi.it/",
     "artist": "Sandro Botticelli",
-    "artistIds": ["sandro-botticelli"],
+    "artistIds": [
+      "sandro-botticelli"
+    ],
     "title": "Botticelli — The Calumny of Apelles",
     "date": "Around 1495",
     "location": "Uffizi Gallery — Florence",
@@ -2201,7 +2383,9 @@ const works=[
     "museum": "Badia Fiorentina",
     "official": "https://www.badiadifirenze.it/",
     "artist": "Filippino Lippi",
-    "artistIds": ["filippino-lippi"],
+    "artistIds": [
+      "filippino-lippi"
+    ],
     "title": "Filippino Lippi — The Apparition of the Virgin to Saint Bernard",
     "date": "1482–1486",
     "location": "Badia Fiorentina — Florence",
@@ -2223,7 +2407,9 @@ const works=[
     "museum": "Uffizi Gallery",
     "official": "https://www.uffizi.it/",
     "artist": "Filippino Lippi",
-    "artistIds": ["filippino-lippi"],
+    "artistIds": [
+      "filippino-lippi"
+    ],
     "title": "Filippino Lippi — Adoration of the Magi",
     "date": "1496",
     "location": "Uffizi Gallery — Florence",
@@ -2245,7 +2431,9 @@ const works=[
     "museum": "Basilica of Santa Maria Novella",
     "official": "https://www.smn.it/",
     "artist": "Filippino Lippi",
-    "artistIds": ["filippino-lippi"],
+    "artistIds": [
+      "filippino-lippi"
+    ],
     "title": "Filippino Lippi — Saint Philip and the Dragon",
     "date": "1487–1502",
     "location": "Basilica of Santa Maria Novella — Florence",
@@ -2269,7 +2457,9 @@ const works=[
     "official": "https://www.bargellomusei.beniculturali.it/",
     "country": "Italy",
     "artist": "Andrea del Verrocchio",
-    "artistIds": ["andrea-del-verrocchio"],
+    "artistIds": [
+      "andrea-del-verrocchio"
+    ],
     "title": "David",
     "displayTitle": "David",
     "date": "1466-1469",
@@ -2291,7 +2481,9 @@ const works=[
     "official": "https://bargellomusei.it/musei/orsanmichele/",
     "country": "Italy",
     "artist": "Andrea del Verrocchio",
-    "artistIds": ["andrea-del-verrocchio"],
+    "artistIds": [
+      "andrea-del-verrocchio"
+    ],
     "title": "Christ and Saint Thomas",
     "displayTitle": "Christ and Saint Thomas",
     "date": "1467-1483",
@@ -2313,7 +2505,9 @@ const works=[
     "official": "https://museoomero.it/opere/dama-del-mazzolino/",
     "country": "Italy",
     "artist": "Andrea del Verrocchio",
-    "artistIds": ["andrea-del-verrocchio"],
+    "artistIds": [
+      "andrea-del-verrocchio"
+    ],
     "title": "Lady with a Bunch of Flowers (Dama col mazzolino)",
     "displayTitle": "Lady with a Bunch of Flowers (Dama col mazzolino)",
     "date": "Vers 1475",
@@ -2335,7 +2529,10 @@ const works=[
     "official": "https://www.uffizi.it/en/artworks/verrocchio-leonardo-baptism-of-christ",
     "country": "Italy",
     "artist": "Andrea del Verrocchio et Léonard de Vinci",
-    "artistIds": ["andrea-del-verrocchio", "leonard-de-vinci"],
+    "artistIds": [
+      "andrea-del-verrocchio",
+      "leonard-de-vinci"
+    ],
     "title": "The Baptism of Christ",
     "displayTitle": "The Baptism of Christ",
     "date": "Vers 1470–1475",
@@ -2357,7 +2554,9 @@ const works=[
     "official": "https://cultura.comune.fi.it/contributobuonoscuola/pagina/musei-civici-fiorentini-museo-di-palazzo-vecchio-visita-il-museo/secondo-piano-torre-e",
     "country": "Italy",
     "artist": "Andrea del Verrocchio",
-    "artistIds": ["andrea-del-verrocchio"],
+    "artistIds": [
+      "andrea-del-verrocchio"
+    ],
     "title": "Putto with a Dolphin",
     "displayTitle": "Putto with a Dolphin",
     "date": "Vers 1470–1480",
@@ -2379,7 +2578,9 @@ const works=[
     "official": "https://artsandculture.google.com/asset/sleeping-youth-andrea-del-verrocchio/2QGGdRpDu5onIg?hl=en",
     "country": "Germany",
     "artist": "Andrea del Verrocchio",
-    "artistIds": ["andrea-del-verrocchio"],
+    "artistIds": [
+      "andrea-del-verrocchio"
+    ],
     "title": "Sleeping Youth",
     "displayTitle": "Sleeping Youth",
     "date": "Vers 1475–1480",
@@ -2401,7 +2602,9 @@ const works=[
     "official": "https://www.collegiodelcambio.it/",
     "country": "Italy",
     "artist": "Pietro Vannucci, dit Le Pérugin",
-    "artistIds": ["pietro-vannucci-dit-le-perugin"],
+    "artistIds": [
+      "pietro-vannucci-dit-le-perugin"
+    ],
     "title": "Perugino, Self-Portrait",
     "displayTitle": "Perugino, Self-Portrait",
     "date": "vers 1497–1500",
@@ -2452,7 +2655,9 @@ const works=[
     "official": "https://www.uffizi.it/",
     "country": "Italy",
     "artist": "Pietro Vannucci, dit Le Pérugin",
-    "artistIds": ["pietro-vannucci-dit-le-perugin"],
+    "artistIds": [
+      "pietro-vannucci-dit-le-perugin"
+    ],
     "title": "Pietà",
     "displayTitle": "Pietà",
     "date": "Vers 1493–1496",
@@ -2474,7 +2679,9 @@ const works=[
     "official": "https://www.nationalgallery.org.uk/",
     "country": "United Kingdom",
     "artist": "Pietro Vannucci, dit Le Pérugin",
-    "artistIds": ["pietro-vannucci-dit-le-perugin"],
+    "artistIds": [
+      "pietro-vannucci-dit-le-perugin"
+    ],
     "title": "The Virgin and Child with an Angel",
     "displayTitle": "The Virgin and Child with an Angel",
     "date": "Vers 1496–1500",
@@ -2496,7 +2703,9 @@ const works=[
     "official": "https://mba.caen.fr/",
     "country": "France",
     "artist": "Pietro Vannucci, dit Le Pérugin",
-    "artistIds": ["pietro-vannucci-dit-le-perugin"],
+    "artistIds": [
+      "pietro-vannucci-dit-le-perugin"
+    ],
     "title": "The Marriage of the Virgin",
     "displayTitle": "The Marriage of the Virgin",
     "date": "1504",
@@ -2518,7 +2727,9 @@ const works=[
     "official": "https://pinacotecabrera.org/",
     "country": "Italy",
     "artist": "Raphaël",
-    "artistIds": ["raphael"],
+    "artistIds": [
+      "raphael"
+    ],
     "title": "The Marriage of the Virgin",
     "displayTitle": "The Marriage of the Virgin",
     "date": "1504",
@@ -2540,7 +2751,9 @@ const works=[
     "official": "https://www.smb.museum/en/museums-institutions/gemaeldegalerie/home/",
     "country": "Germany",
     "artist": "Andrea Mantegna",
-    "artistIds": ["andrea-mantegna"],
+    "artistIds": [
+      "andrea-mantegna"
+    ],
     "title": "Presumed self-portrait, detail",
     "displayTitle": "Presumed self-portrait, detail",
     "date": "Vers 1454",
@@ -2562,7 +2775,9 @@ const works=[
     "official": "https://mantovaducale.cultura.gov.it/",
     "country": "Italy",
     "artist": "Andrea Mantegna",
-    "artistIds": ["andrea-mantegna"],
+    "artistIds": [
+      "andrea-mantegna"
+    ],
     "title": "The Bridal Chamber — Ceiling oculus",
     "displayTitle": "The Bridal Chamber — Ceiling oculus",
     "date": "1465–1474",
@@ -2590,7 +2805,9 @@ const works=[
     "official": "https://mantovaducale.cultura.gov.it/",
     "country": "Italy",
     "artist": "Andrea Mantegna",
-    "artistIds": ["andrea-mantegna"],
+    "artistIds": [
+      "andrea-mantegna"
+    ],
     "title": "Camera degli Sposi — exchanges at court",
     "displayTitle": "Camera degli Sposi — exchanges at court",
     "date": "1465–1474",
@@ -2613,7 +2830,9 @@ const works=[
     "official": "https://pinacotecabrera.org/",
     "country": "Italy",
     "artist": "Andrea Mantegna",
-    "artistIds": ["andrea-mantegna"],
+    "artistIds": [
+      "andrea-mantegna"
+    ],
     "title": "The Dead Christ",
     "displayTitle": "The Dead Christ",
     "date": "Vers 1483",
@@ -2640,7 +2859,9 @@ const works=[
     "official": "https://www.louvre.fr/",
     "country": "France",
     "artist": "Andrea Mantegna",
-    "artistIds": ["andrea-mantegna"],
+    "artistIds": [
+      "andrea-mantegna"
+    ],
     "title": "The Triumph of Virtue — Minerva Expelling the Vices from the Garden of Virtue",
     "displayTitle": "The Triumph of Virtue — Minerva Expelling the Vices from the Garden of Virtue",
     "date": "Vers 1502",
@@ -2662,7 +2883,9 @@ const works=[
     "official": "https://www.louvre.fr/",
     "country": "France",
     "artist": "Andrea Mantegna",
-    "artistIds": ["andrea-mantegna"],
+    "artistIds": [
+      "andrea-mantegna"
+    ],
     "title": "Saint Sebastian",
     "displayTitle": "Saint Sebastian",
     "date": "Dernier quart du XVe siècle",
@@ -2684,7 +2907,9 @@ const works=[
     "official": "https://www.smb.museum/en/museums-institutions/gemaeldegalerie/home/",
     "country": "Germany",
     "artist": "Sandro Botticelli",
-    "artistIds": ["sandro-botticelli"],
+    "artistIds": [
+      "sandro-botticelli"
+    ],
     "title": "Saint Sebastian",
     "displayTitle": "Saint Sebastian",
     "date": "1474",
@@ -2706,7 +2931,9 @@ const works=[
     "official": "https://www.smn.it/",
     "country": "Italy",
     "artist": "Domenico Ghirlandaio",
-    "artistIds": ["domenico-ghirlandaio"],
+    "artistIds": [
+      "domenico-ghirlandaio"
+    ],
     "title": "The Birth of the Virgin",
     "displayTitle": "The Birth of the Virgin",
     "date": "1485–1490",
@@ -2729,7 +2956,9 @@ const works=[
     "official": "https://www.smn.it/",
     "country": "Italy",
     "artist": "Domenico Ghirlandaio",
-    "artistIds": ["domenico-ghirlandaio"],
+    "artistIds": [
+      "domenico-ghirlandaio"
+    ],
     "title": "The Massacre of the Innocents",
     "displayTitle": "The Massacre of the Innocents",
     "date": "1485–1490",
@@ -2752,7 +2981,9 @@ const works=[
     "official": "",
     "country": "Italy",
     "artist": "Domenico Ghirlandaio",
-    "artistIds": ["domenico-ghirlandaio"],
+    "artistIds": [
+      "domenico-ghirlandaio"
+    ],
     "title": "Saint Francis Receiving the Stigmata",
     "displayTitle": "Saint Francis Receiving the Stigmata",
     "date": "1483–1485",
@@ -2774,7 +3005,9 @@ const works=[
     "official": "https://www.louvre.fr/",
     "country": "France",
     "artist": "Domenico Ghirlandaio",
-    "artistIds": ["domenico-ghirlandaio"],
+    "artistIds": [
+      "domenico-ghirlandaio"
+    ],
     "title": "Portrait of an Old Man and a Young Boy",
     "displayTitle": "Portrait of an Old Man and a Young Boy",
     "date": "1490",
@@ -2796,7 +3029,9 @@ const works=[
     "official": "https://www.metmuseum.org/fr",
     "country": "United States",
     "artist": "Berlinghiero",
-    "artistIds": ["berlinghiero"],
+    "artistIds": [
+      "berlinghiero"
+    ],
     "title": "Byzantine icon",
     "displayTitle": "Byzantine icon",
     "date": "c. 1230",
@@ -2818,7 +3053,9 @@ const works=[
     "official": "https://www.santacroceopera.it/",
     "country": "Italy",
     "artist": "Cimabue",
-    "artistIds": ["cimabue"],
+    "artistIds": [
+      "cimabue"
+    ],
     "title": "Santa Croce Crucifix",
     "displayTitle": "Santa Croce Crucifix",
     "date": "Avant 1288",
@@ -2840,7 +3077,9 @@ const works=[
     "official": "",
     "country": "United States",
     "artist": "Cimabue",
-    "artistIds": ["cimabue"],
+    "artistIds": [
+      "cimabue"
+    ],
     "title": "The Flagellation of Christ",
     "displayTitle": "The Flagellation of Christ",
     "date": "c. 1280",
@@ -2862,7 +3101,9 @@ const works=[
     "official": "https://www.uffizi.it/",
     "country": "Italy",
     "artist": "Léonard de Vinci",
-    "artistIds": ["leonard-de-vinci"],
+    "artistIds": [
+      "leonard-de-vinci"
+    ],
     "title": "The Annunciation",
     "displayTitle": "The Annunciation",
     "date": "vers 1472",
@@ -2884,7 +3125,9 @@ const works=[
     "official": "https://collections.louvre.fr/ark:/53355/cl010065016",
     "country": "France",
     "artist": "Antonello de Messine",
-    "artistIds": ["antonello-de-messine"],
+    "artistIds": [
+      "antonello-de-messine"
+    ],
     "title": "Portrait of a Man, known as Il Condottiere",
     "displayTitle": "Portrait of a Man, known as Il Condottiere",
     "date": "1475",
@@ -2906,7 +3149,9 @@ const works=[
     "official": "",
     "country": "Italy",
     "artist": "Giovanni Bellini",
-    "artistIds": ["giovanni-bellini"],
+    "artistIds": [
+      "giovanni-bellini"
+    ],
     "title": "The Frari Triptych",
     "displayTitle": "The Frari Triptych",
     "date": "1488",
@@ -2928,7 +3173,9 @@ const works=[
     "official": "",
     "country": "Italy",
     "artist": "Giovanni Bellini",
-    "artistIds": ["giovanni-bellini"],
+    "artistIds": [
+      "giovanni-bellini"
+    ],
     "title": "Alzano Madonna (Madonna and Child with a fruit)",
     "displayTitle": "Alzano Madonna (Madonna and Child with a fruit)",
     "date": "1485–1487",
@@ -2950,7 +3197,9 @@ const works=[
     "official": "",
     "country": "United States",
     "artist": "Giovanni Bellini",
-    "artistIds": ["giovanni-bellini"],
+    "artistIds": [
+      "giovanni-bellini"
+    ],
     "title": "Saint Francis in the Desert",
     "displayTitle": "Saint Francis in the Desert",
     "date": "vers 1480",
@@ -2972,7 +3221,9 @@ const works=[
     "official": "https://pinacotecabrera.org/",
     "country": "Italy",
     "artist": "Giovanni Bellini",
-    "artistIds": ["giovanni-bellini"],
+    "artistIds": [
+      "giovanni-bellini"
+    ],
     "title": "The Brera Pietà",
     "displayTitle": "The Brera Pietà",
     "date": "vers 1460",
@@ -2994,7 +3245,9 @@ const works=[
     "official": "https://www.smb.museum/en/museums-institutions/gemaeldegalerie/home/",
     "country": "Germany",
     "artist": "Andrea Mantegna",
-    "artistIds": ["andrea-mantegna"],
+    "artistIds": [
+      "andrea-mantegna"
+    ],
     "title": "The Presentation at the Temple — Mantegna",
     "displayTitle": "The Presentation at the Temple — Mantegna",
     "date": "vers 1454–1455",
@@ -3016,7 +3269,9 @@ const works=[
     "official": "https://www.louvre.fr/",
     "country": "France",
     "artist": "Léonard de Vinci",
-    "artistIds": ["leonard-de-vinci"],
+    "artistIds": [
+      "leonard-de-vinci"
+    ],
     "title": "The Virgin of the Rocks — Louvre Version",
     "displayTitle": "The Virgin of the Rocks — Louvre Version",
     "date": "vers 1483–1494",
@@ -3038,7 +3293,9 @@ const works=[
     "official": "https://www.basilicasanpietro.va/en/san-pietro/the-pieta-of-saint-peter-s",
     "country": "Italy",
     "artist": "Michel-Ange",
-    "artistIds": ["michel-ange"],
+    "artistIds": [
+      "michel-ange"
+    ],
     "title": "The Vatican Pietà",
     "displayTitle": "The Vatican Pietà",
     "date": "1498–1499",
@@ -3060,7 +3317,9 @@ const works=[
     "official": "https://www.uffizi.it/en/artworks/holy-family-known-as-the-doni-tondo",
     "country": "Italy",
     "artist": "Michel-Ange",
-    "artistIds": ["michel-ange"],
+    "artistIds": [
+      "michel-ange"
+    ],
     "title": "The Doni Tondo",
     "displayTitle": "The Doni Tondo",
     "date": "vers 1505–1507",
@@ -3111,7 +3370,9 @@ const works=[
     "official": "https://www.turismoroma.it/en/node/6133",
     "country": "Italy",
     "artist": "Michel-Ange",
-    "artistIds": ["michel-ange"],
+    "artistIds": [
+      "michel-ange"
+    ],
     "title": "Moses",
     "displayTitle": "Moses",
     "date": "vers 1513–1515",
@@ -3133,7 +3394,9 @@ const works=[
     "official": "https://www.galleriaaccademiafirenze.it/fr/opere/atlas-michelangelo-fr/",
     "country": "Italy",
     "artist": "Michel-Ange",
-    "artistIds": ["michel-ange"],
+    "artistIds": [
+      "michel-ange"
+    ],
     "title": "The Prisoners — Atlas",
     "displayTitle": "The Prisoners — Atlas",
     "date": "années 1520–1530",
@@ -3155,7 +3418,9 @@ const works=[
     "official": "https://catalogo.duomo.firenze.it/operedarte/662",
     "country": "Italy",
     "artist": "Michel-Ange",
-    "artistIds": ["michel-ange"],
+    "artistIds": [
+      "michel-ange"
+    ],
     "title": "The Bandini Pietà",
     "displayTitle": "The Bandini Pietà",
     "date": "vers 1547–1555",
@@ -3177,7 +3442,9 @@ const works=[
     "official": "https://www.comune.milano.it/web/castello-sforzesco/i-musei/museo-pieta-rondanini-michelangelo/la-pieta-rondanini",
     "country": "Italy",
     "artist": "Michel-Ange",
-    "artistIds": ["michel-ange"],
+    "artistIds": [
+      "michel-ange"
+    ],
     "title": "The Rondanini Pietà",
     "displayTitle": "The Rondanini Pietà",
     "date": "1552–1564",
@@ -3199,7 +3466,9 @@ const works=[
     "official": "https://dati.cultura.gov.it/lodview-arco/resource/HistoricOrArtisticProperty/0900007363.html",
     "country": "Italy",
     "artist": "Donatello",
-    "artistIds": ["donatello"],
+    "artistIds": [
+      "donatello"
+    ],
     "title": "David, front view",
     "displayTitle": "David, front view",
     "date": "vers 1440",
@@ -3221,7 +3490,9 @@ const works=[
     "official": "",
     "country": "United States",
     "artist": "Auguste Rodin",
-    "artistIds": ["auguste-rodin"],
+    "artistIds": [
+      "auguste-rodin"
+    ],
     "title": "Thought",
     "displayTitle": "Thought",
     "date": "1901 (conçue en 1895)",
@@ -3243,7 +3514,9 @@ const works=[
     "official": "https://www.khm.at/",
     "country": "Austria",
     "artist": "Raphaël",
-    "artistIds": ["raphael"],
+    "artistIds": [
+      "raphael"
+    ],
     "title": "Madonna in the Meadow",
     "displayTitle": "Madonna in the Meadow",
     "date": "1505–1506",
@@ -3265,7 +3538,9 @@ const works=[
     "official": "https://www.skd.museum/",
     "country": "Germany",
     "artist": "Raphaël",
-    "artistIds": ["raphael"],
+    "artistIds": [
+      "raphael"
+    ],
     "title": "The Sistine Madonna",
     "displayTitle": "The Sistine Madonna",
     "date": "Vers 1512–1513",
@@ -3287,7 +3562,9 @@ const works=[
     "official": "https://www.barberinicorsini.org/",
     "country": "Italy",
     "artist": "Raphaël",
-    "artistIds": ["raphael"],
+    "artistIds": [
+      "raphael"
+    ],
     "title": "La Fornarina",
     "displayTitle": "La Fornarina",
     "date": "Vers 1520",
@@ -3307,7 +3584,9 @@ const works=[
     "museum": "Scrovegni Chapel",
     "official": "https://padovamusei.it/it",
     "artist": "Giotto",
-    "artistIds": ["giotto"],
+    "artistIds": [
+      "giotto"
+    ],
     "title": "Giotto — The Nativity",
     "date": "1305",
     "location": "Scrovegni Chapel — Padua",
@@ -3329,7 +3608,9 @@ const works=[
     "museum": "Uffizi Gallery",
     "official": "https://www.uffizi.it/",
     "artist": "Hugo van der Goes",
-    "artistIds": ["hugo-van-der-goes"],
+    "artistIds": [
+      "hugo-van-der-goes"
+    ],
     "title": "Hugo van der Goes — The Adoration of the Shepherds, central panel of the Portinari Triptych",
     "date": "1475–1478",
     "location": "Uffizi Gallery — Florence",
@@ -3351,7 +3632,9 @@ const works=[
     "museum": "National Gallery",
     "official": "https://www.nationalgallery.org.uk/paintings/sandro-botticelli-mystic-nativity",
     "artist": "Sandro Botticelli",
-    "artistIds": ["sandro-botticelli"],
+    "artistIds": [
+      "sandro-botticelli"
+    ],
     "title": "Sandro Botticelli — The Mystic Nativity",
     "date": "1500",
     "location": "National Gallery — London",
@@ -3373,7 +3656,9 @@ const works=[
     "museum": "Gemäldegalerie Alte Meister",
     "official": "https://www.skd.museum/",
     "artist": "Corrège",
-    "artistIds": ["correge"],
+    "artistIds": [
+      "correge"
+    ],
     "title": "Corrège — The Adoration of the Shepherds, known as The Holy Night",
     "date": "1522–1530",
     "location": "Gemäldegalerie Alte Meister — Dresden",
@@ -3395,7 +3680,9 @@ const works=[
     "museum": "Prado Museum",
     "official": "https://www.museodelprado.es/",
     "artist": "El Greco",
-    "artistIds": ["le-greco"],
+    "artistIds": [
+      "le-greco"
+    ],
     "title": "El Greco — The Adoration of the Shepherds",
     "date": "1612–1614",
     "location": "Prado Museum — Madrid",
@@ -3417,7 +3704,9 @@ const works=[
     "museum": "Musée de Grenoble",
     "official": "https://www.museedegrenoble.fr/oeuvre/493/1922-l-adoration-des-bergers.htm",
     "artist": "Francisco de Zurbarán",
-    "artistIds": ["francisco-de-zurbaran"],
+    "artistIds": [
+      "francisco-de-zurbaran"
+    ],
     "title": "Francisco de Zurbarán — The Adoration of the Shepherds",
     "date": "1638",
     "location": "Musée de Grenoble — Grenoble",
@@ -3439,7 +3728,9 @@ const works=[
     "museum": "Musée des Beaux-Arts de Rennes",
     "official": "https://mba.rennes.fr/",
     "artist": "Georges de La Tour",
-    "artistIds": ["georges-de-la-tour"],
+    "artistIds": [
+      "georges-de-la-tour"
+    ],
     "title": "Georges de La Tour — The Newborn Child",
     "date": "1645",
     "location": "Musée des Beaux-Arts de Rennes — Rennes",
@@ -3461,7 +3752,9 @@ const works=[
     "museum": "Neue Pinakothek",
     "official": "https://www.sammlung.pinakothek.de/de/artwork/M0xydQB4pl",
     "artist": "Paul Gauguin",
-    "artistIds": ["paul-gauguin"],
+    "artistIds": [
+      "paul-gauguin"
+    ],
     "title": "Paul Gauguin — Te tamari no atua (The Birth)",
     "date": "1896",
     "location": "Neue Pinakothek — Munich",
@@ -4437,5 +4730,221 @@ const works=[
     "source": "Wikimedia Commons",
     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Last_Judgement_%28Michelangelo%29.jpg",
     "link": "chapelle-sixtine.html#jugement-dernier"
+  },
+  {
+    "id": "atelier-giorgione-castelfranco",
+    "description": "",
+    "moreLinks": [],
+    "artist": "Giorgione",
+    "artistIds": [
+      "giorgione"
+    ],
+    "city": "Castelfranco Veneto",
+    "museum": "Castelfranco Veneto Cathedral",
+    "country": "Italy",
+    "official": "https://www.museocasagiorgione.it/",
+    "location": "Castelfranco Veneto Cathedral — Castelfranco Veneto",
+    "title": "Giorgione — The Castelfranco Altarpiece",
+    "displayTitle": "The Castelfranco Altarpiece",
+    "alt": "The Castelfranco Altarpiece",
+    "date": "Early 16th century",
+    "image": "../images/giorgione/castelfranco.jpg",
+    "credit": "Source de la reproduction / Image source — The Yorck Project (2002)",
+    "license": "Public domain",
+    "source": "Cathédrale de Castelfranco Veneto",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Giorgione_-_Pala_di_Castelfranco.jpg",
+    "link": "giorgione.html#section-1"
+  },
+  {
+    "id": "atelier-giorgione-tempete",
+    "description": "",
+    "moreLinks": [],
+    "artist": "Giorgione",
+    "artistIds": [
+      "giorgione"
+    ],
+    "city": "Venice",
+    "museum": "Gallerie dell’Accademia",
+    "country": "Italy",
+    "official": "https://www.gallerieaccademia.it/",
+    "location": "Gallerie dell’Accademia — Venice",
+    "title": "Giorgione — The Tempest",
+    "displayTitle": "The Tempest",
+    "alt": "The Tempest",
+    "date": "c. 1506–1508",
+    "image": "../images/giorgione/tempete.jpg",
+    "credit": "Source de la reproduction / Image source — Gallerie dell’Accademia",
+    "license": "Public domain",
+    "source": "Gallerie dell’Accademia, Venise",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Giorgione,_The_tempest.jpg",
+    "link": "giorgione.html#section-3"
+  },
+  {
+    "id": "atelier-giorgione-philosophes",
+    "description": "",
+    "moreLinks": [],
+    "artist": "Giorgione",
+    "artistIds": [
+      "giorgione"
+    ],
+    "city": "Vienna",
+    "museum": "Kunsthistorisches Museum",
+    "country": "Austria",
+    "official": "https://www.khm.at/",
+    "location": "Kunsthistorisches Museum — Vienna",
+    "title": "Giorgione — The Three Philosophers",
+    "displayTitle": "The Three Philosophers",
+    "alt": "The Three Philosophers",
+    "date": "c. 1504–1509",
+    "image": "../images/giorgione/philosophes.jpg",
+    "credit": "Source de la reproduction / Image source — Google Arts & Culture",
+    "license": "Public domain",
+    "source": "Kunsthistorisches Museum, Vienne",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Giorgione_-_Three_Philosophers_-_Google_Art_Project.jpg",
+    "link": "giorgione.html#section-4"
+  },
+  {
+    "id": "atelier-giorgione-vieille",
+    "description": "",
+    "moreLinks": [],
+    "artist": "Giorgione",
+    "artistIds": [
+      "giorgione"
+    ],
+    "city": "Venice",
+    "museum": "Gallerie dell’Accademia",
+    "country": "Italy",
+    "official": "https://www.gallerieaccademia.it/",
+    "location": "Gallerie dell’Accademia — Venice",
+    "title": "Giorgione — The Old Woman",
+    "displayTitle": "The Old Woman",
+    "alt": "The Old Woman",
+    "date": "c. 1506–1510",
+    "image": "../images/giorgione/vieille.jpg",
+    "credit": "Sailko",
+    "license": "CC BY-SA 3.0",
+    "source": "Gallerie dell’Accademia, Venise",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Giorgione,_la_vecchia,_1506_ca._01.JPG",
+    "link": "giorgione.html#section-5"
+  },
+  {
+    "id": "atelier-giorgione-joconde",
+    "description": "",
+    "moreLinks": [],
+    "artist": "Léonard de Vinci",
+    "artistIds": [
+      "leonard-de-vinci"
+    ],
+    "city": "Paris",
+    "museum": "Louvre Museum",
+    "country": "France",
+    "official": "https://www.louvre.fr/",
+    "location": "Louvre Museum — Paris",
+    "title": "Léonard de Vinci — Mona Lisa",
+    "displayTitle": "Mona Lisa",
+    "alt": "Mona Lisa",
+    "date": "c. 1503–1519",
+    "image": "../images/giorgione/joconde.jpg",
+    "credit": "Source de la reproduction / Image source — C2RMF",
+    "license": "Public domain",
+    "source": "Musée du Louvre, Paris",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mona_Lisa,_by_Leonardo_da_Vinci,_from_C2RMF_retouched.jpg",
+    "link": "giorgione.html#section-8"
+  },
+  {
+    "id": "atelier-giorgione-concert",
+    "description": "",
+    "moreLinks": [],
+    "artist": "Titien",
+    "artistIds": [
+      "titien"
+    ],
+    "city": "Paris",
+    "museum": "Louvre Museum",
+    "country": "France",
+    "official": "https://www.louvre.fr/",
+    "location": "Louvre Museum — Paris",
+    "title": "Titien — The Pastoral Concert",
+    "displayTitle": "The Pastoral Concert",
+    "alt": "The Pastoral Concert",
+    "date": "c. 1509",
+    "image": "../images/giorgione/concert.jpg",
+    "credit": "Source de la reproduction / Image source — C2RMF",
+    "license": "Public domain",
+    "source": "Musée du Louvre, Paris",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Le_Concert_champ%C3%AAtre,_by_Titian,_from_C2RMF_retouched.jpg",
+    "link": "giorgione.html#section-13"
+  },
+  {
+    "id": "atelier-giorgione-venise",
+    "description": "",
+    "moreLinks": [],
+    "artist": "Jacopo de’ Barbari",
+    "artistIds": [
+      "jacopo-de-barbari"
+    ],
+    "city": "Venice",
+    "museum": "Museo Correr",
+    "country": "Italy",
+    "official": "https://correr.visitmuve.it/",
+    "location": "Museo Correr — Venice",
+    "title": "Jacopo de’ Barbari — View of Venice",
+    "displayTitle": "View of Venice",
+    "alt": "View of Venice",
+    "date": "1500",
+    "image": "../images/giorgione/venise.jpg",
+    "credit": "Godromil",
+    "license": "Public domain",
+    "source": "Museo Correr, Venise",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Jacopo_de%27_Barbari_-_Venetie_MD.jpg",
+    "link": "giorgione.html"
+  },
+  {
+    "id": "atelier-giorgione-portrait",
+    "description": "",
+    "moreLinks": [],
+    "artist": "Giorgione",
+    "artistIds": [
+      "giorgione"
+    ],
+    "city": "Braunschweig",
+    "museum": "Herzog Anton Ulrich-Museum",
+    "country": "Germany",
+    "official": "https://3landesmuseen-braunschweig.de/herzog-anton-ulrich-museum/",
+    "location": "Herzog Anton Ulrich-Museum — Braunschweig",
+    "title": "Giorgione — Self-Portrait as David, traditional identification",
+    "displayTitle": "Self-Portrait as David, traditional identification",
+    "alt": "Self-Portrait as David, traditional identification",
+    "date": "c. 1508–1510",
+    "image": "../images/giorgione/portrait.jpg",
+    "credit": "Source de la reproduction / Image source — Kulturerbe Niedersachsen / Web Gallery of Art",
+    "license": "Public domain",
+    "source": "Herzog Anton Ulrich-Museum, Brunswick",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Giorgione,_Self-Portrait_braunschweig.jpg",
+    "link": "giorgione.html"
+  },
+  {
+    "id": "atelier-giorgione-botticelli",
+    "description": "",
+    "moreLinks": [],
+    "artist": "Sandro Botticelli",
+    "artistIds": [
+      "sandro-botticelli"
+    ],
+    "city": "Frankfurt",
+    "museum": "Städel Museum",
+    "country": "Germany",
+    "official": "https://www.staedelmuseum.de/",
+    "location": "Städel Museum — Frankfurt",
+    "title": "Sandro Botticelli — Idealised Portrait of a Lady",
+    "displayTitle": "Idealised Portrait of a Lady",
+    "alt": "Idealised Portrait of a Lady",
+    "date": "c. 1480–1485",
+    "image": "../images/giorgione/botticelli.jpg",
+    "credit": "Source de la reproduction / Image source — Google Arts & Culture",
+    "license": "Public domain",
+    "source": "Städel Museum, Francfort",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sandro_Botticelli_-_Idealized_Portrait_of_a_Lady_(Portrait_of_Simonetta_Vespucci_as_Nymph)_-_Google_Art_Project.jpg",
+    "link": "giorgione.html"
   }
 ];
