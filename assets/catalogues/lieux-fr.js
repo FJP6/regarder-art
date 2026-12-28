@@ -2535,7 +2535,7 @@ const works=[
     "description": "Levez les yeux : l’oculus ouvre une fenêtre imaginaire dans le plafond.",
     "moreLinks": [
       {
-        "href": "mantegna.html#chambre",
+        "href": "mantegna.html#section-0",
         "label": "Autre accès à l’œuvre"
       }
     ],
@@ -2586,7 +2586,7 @@ const works=[
     "description": "Un raccourci spectaculaire transforme le corps du Christ en présence saisissante.",
     "moreLinks": [
       {
-        "href": "mantegna.html#christ",
+        "href": "mantegna.html#section-1",
         "label": "Autre accès à l’œuvre"
       }
     ]
@@ -2613,7 +2613,7 @@ const works=[
     "description": "Minerve chasse les Vices : une mythologie foisonnante à observer en détail.",
     "moreLinks": [
       {
-        "href": "mantegna.html#vertu",
+        "href": "mantegna.html#section-2",
         "label": "Autre accès à l’œuvre"
       }
     ]
