@@ -169,6 +169,7 @@ def test_catalogues():
         text=True).splitlines())
     reference = None
     groups = {}
+    previews = {}
     for lang, prefix in [('fr', ''), ('en', 'en/')]:
         data = Path(f'assets/catalogues/lieux-{lang}.js').read_text()
         rows = json.loads(data.split('=', 1)[1].strip().rstrip(';'))
@@ -198,6 +199,11 @@ def test_catalogues():
         for w in rows:
             image = (Path(prefix) / unquote(w['image'])).resolve().relative_to(Path.cwd())
             assert str(image) in tracked, image
+            if w.get('thumbnail'):
+                preview = (Path(prefix) / w['thumbnail']).resolve().relative_to(Path.cwd())
+                assert preview != image and preview.suffix == '.webp', preview
+                assert preview.is_file() or str(preview) in tracked, preview
+                assert previews.setdefault(w['id'], preview) == preview, w['id']
             links = [w['link']] + [item['href'] for item in w['moreLinks']]
             secondary += len(links) - 1
             for index, href in enumerate(links):

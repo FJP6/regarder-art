@@ -21,7 +21,8 @@ const works=[
     "id": "work-0",
     "country": "France",
     "displayTitle": "The Feast of Herod",
-    "moreLinks": []
+    "moreLinks": [],
+    "thumbnail": "../assets/vignettes/lieux/b9ee8d6ad6cd6aac.webp"
   },
   {
     "city": "Padua",
@@ -45,7 +46,8 @@ const works=[
     "id": "work-1",
     "country": "Italy",
     "displayTitle": "Frescoes of the Scrovegni Chapel",
-    "moreLinks": []
+    "moreLinks": [],
+    "thumbnail": "../assets/vignettes/lieux/bd00b946a6c2cc90.webp"
   },
   {
     "city": "Padua",
@@ -74,7 +76,8 @@ const works=[
         "href": "chapelle-sixtine.html#comparaison-jugements",
         "label": "Compare in the Sistine Chapel dossier"
       }
-    ]
+    ],
+    "thumbnail": "../assets/vignettes/lieux/3fc7e967c38fe919.webp"
   },
   {
     "city": "Padua",
@@ -98,7 +101,8 @@ const works=[
     "id": "work-3",
     "country": "Italy",
     "displayTitle": "Painted Crucifix",
-    "moreLinks": []
+    "moreLinks": [],
+    "thumbnail": "../assets/vignettes/lieux/3b47647796ee4285.webp"
   },
   {
     "city": "Florence",
@@ -122,7 +126,8 @@ const works=[
     "id": "work-4",
     "country": "Italy",
     "displayTitle": "Equestrian Monument to John Hawkwood",
-    "moreLinks": []
+    "moreLinks": [],
+    "thumbnail": "../assets/vignettes/lieux/0344967bdc6ae282.webp"
   },
   {
     "city": "Florence",
@@ -146,7 +151,8 @@ const works=[
     "id": "work-5",
     "country": "Italy",
     "displayTitle": "The Annunciation at San Marco",
-    "moreLinks": []
+    "moreLinks": [],
+    "thumbnail": "../assets/vignettes/lieux/64e9856e38e297d3.webp"
   },
   {
     "city": "Florence",
@@ -170,7 +176,8 @@ const works=[
     "id": "work-6",
     "country": "Italy",
     "displayTitle": "The Deposition from the Cross",
-    "moreLinks": []
+    "moreLinks": [],
+    "thumbnail": "../assets/vignettes/lieux/1d4b3b3ce02faaa2.webp"
   },
   {
     "city": "Florence",
@@ -199,7 +206,8 @@ const works=[
         "href": "chapelle-sixtine.html#comparaison-jugements",
         "label": "Compare in the Sistine Chapel dossier"
       }
-    ]
+    ],
+    "thumbnail": "../assets/vignettes/lieux/3d59551dc8150f41.webp"
   },
   {
     "city": "Florence",
@@ -223,7 +231,8 @@ const works=[
     "id": "work-8",
     "country": "Italy",
     "displayTitle": "Federico da Montefeltro and Battista Sforza",
-    "moreLinks": []
+    "moreLinks": [],
+    "thumbnail": "../assets/vignettes/lieux/98ded80d0e235c45.webp"
   },
   {
     "city": "Florence",
@@ -247,7 +256,8 @@ const works=[
     "id": "work-9",
     "country": "Italy",
     "displayTitle": "The Battle of San Romano — The Unhorsing of Bernardino della Carda",
-    "moreLinks": []
+    "moreLinks": [],
+    "thumbnail": "../assets/vignettes/lieux/31480f552e98750c.webp"
   },
   {
     "city": "Florence",
@@ -271,7 +281,8 @@ const works=[
     "id": "work-10",
     "country": "Italy",
     "displayTitle": "Santa Trinita Maestà",
-    "moreLinks": []
+    "moreLinks": [],
+    "thumbnail": "../assets/vignettes/lieux/26f19043b157915a.webp"
   },
   {
     "city": "Florence",
@@ -300,7 +311,8 @@ const works=[
         "href": "giotto.html#pour-aller-plus-loin",
         "label": "Explore with Giotto"
       }
-    ]
+    ],
+    "thumbnail": "../assets/vignettes/lieux/d0bd8d8276a2b303.webp"
   },
   {
     "city": "Florence",
@@ -324,7 +336,8 @@ const works=[
     "id": "work-12",
     "country": "Italy",
     "displayTitle": "Crucifix of Santa Croce",
-    "moreLinks": []
+    "moreLinks": [],
+    "thumbnail": "../assets/vignettes/lieux/b2381f25b7eb20ea.webp"
   },
   {
     "city": "Florence",
@@ -348,7 +361,8 @@ const works=[
     "id": "work-13",
     "country": "Italy",
     "displayTitle": "Procession of the Magi",
-    "moreLinks": []
+    "moreLinks": [],
+    "thumbnail": "../assets/vignettes/lieux/740d0350f23673c2.webp"
   },
   {
     "city": "Florence",
@@ -377,7 +391,8 @@ const works=[
         "href": "../parcours-homme-en.html#chapitre-1",
         "label": "Thematic journey"
       }
-    ]
+    ],
+    "thumbnail": "../assets/vignettes/lieux/dcc4fd4a629c3528.webp"
   },
   {
     "city": "Florence",
@@ -406,7 +421,8 @@ const works=[
         "href": "donatello.html#section-5",
         "label": "Explore with Donatello"
       }
-    ]
+    ],
+    "thumbnail": "../assets/vignettes/lieux/1f98d64b6cde2557.webp"
   },
   {
     "city": "Florence",
@@ -430,7 +446,8 @@ const works=[
     "id": "work-16",
     "country": "Italy",
     "displayTitle": "Raising of the Son of Theophilus and Saint Peter Enthroned",
-    "moreLinks": []
+    "moreLinks": [],
+    "thumbnail": "../assets/vignettes/lieux/0de3d73c175bf8fb.webp"
   },
   {
     "city": "Florence",
@@ -459,7 +476,8 @@ const works=[
         "href": "chapelle-sixtine.html#comparaison-masaccio",
         "label": "Compare in the Sistine Chapel dossier"
       }
-    ]
+    ],
+    "thumbnail": "../assets/vignettes/lieux/cf1e1ea0e0fbde55.webp"
   },
   {
     "city": "Florence",
@@ -483,7 +501,8 @@ const works=[
     "id": "work-18",
     "country": "Italy",
     "displayTitle": "Saint Peter Healing the Sick with His Shadow",
-    "moreLinks": []
+    "moreLinks": [],
+    "thumbnail": "../assets/vignettes/lieux/8f6c3f0f2598e4da.webp"
   },
   {
     "city": "Florence",
@@ -512,7 +531,8 @@ const works=[
         "href": "../parcours-homme-en.html#chapitre-6",
         "label": "Thematic journey"
       }
-    ]
+    ],
+    "thumbnail": "../assets/vignettes/lieux/999005011f386372.webp"
   },
   {
     "city": "Florence",
@@ -553,7 +573,8 @@ const works=[
         "href": "michel-ange.html#comparaison-trois-david",
         "label": "Explore with Michelangelo"
       }
-    ]
+    ],
+    "thumbnail": "../assets/vignettes/lieux/0b3b43d889bc49e7.webp"
   },
   {
     "city": "Florence",
@@ -577,7 +598,8 @@ const works=[
     "id": "work-21",
     "country": "Italy",
     "displayTitle": "Saint George and the Dragon",
-    "moreLinks": []
+    "moreLinks": [],
+    "thumbnail": "../assets/vignettes/lieux/84cd71614798abdf.webp"
   },
   {
     "city": "Florence",
@@ -601,7 +623,8 @@ const works=[
     "id": "work-22",
     "country": "Italy",
     "displayTitle": "Penitent Mary Magdalene",
-    "moreLinks": []
+    "moreLinks": [],
+    "thumbnail": "../assets/vignettes/lieux/7b2d8c89b2267f0a.webp"
   },
   {
     "city": "Florence",
@@ -625,7 +648,8 @@ const works=[
     "id": "work-23",
     "country": "Italy",
     "displayTitle": "Façade of Santa Maria Novella",
-    "moreLinks": []
+    "moreLinks": [],
+    "thumbnail": "../assets/vignettes/lieux/33f2ead0686b6ccd.webp"
   },
   {
     "city": "Florence",
@@ -649,7 +673,8 @@ const works=[
     "id": "work-24",
     "country": "Italy",
     "displayTitle": "Palazzo Rucellai",
-    "moreLinks": []
+    "moreLinks": [],
+    "thumbnail": "../assets/vignettes/lieux/4d60abaa1b53aaa3.webp"
   },
   {
     "city": "Florence",
@@ -673,7 +698,8 @@ const works=[
     "id": "work-25",
     "country": "Italy",
     "displayTitle": "Palazzo Rucellai — historical engraving",
-    "moreLinks": []
+    "moreLinks": [],
+    "thumbnail": "../assets/vignettes/lieux/fb14762db97887ed.webp"
   },
   {
     "city": "Cascia di Reggello (Tuscany)",
@@ -697,7 +723,8 @@ const works=[
     "id": "work-26",
     "country": "Italy",
     "displayTitle": "San Giovenale Triptych",
-    "moreLinks": []
+    "moreLinks": [],
+    "thumbnail": "../assets/vignettes/lieux/bcf11822578c2590.webp"
   },
   {
     "city": "Mantua",
@@ -726,7 +753,8 @@ const works=[
         "href": "parcours-antiquite.html#chapitre-1",
         "label": "Another route to the artwork"
       }
-    ]
+    ],
+    "thumbnail": "../assets/vignettes/lieux/48f64734a6e09187.webp"
   },
   {
     "city": "Mantua",
@@ -750,7 +778,8 @@ const works=[
     "id": "work-28",
     "country": "Italy",
     "displayTitle": "Sant’Andrea — Dome and vaults",
-    "moreLinks": []
+    "moreLinks": [],
+    "thumbnail": "../assets/vignettes/lieux/30868262e673fb00.webp"
   },
   {
     "city": "Mantua",
@@ -774,7 +803,8 @@ const works=[
     "id": "work-29",
     "country": "Italy",
     "displayTitle": "Sant’Andrea — Crypt of the Precious Blood",
-    "moreLinks": []
+    "moreLinks": [],
+    "thumbnail": "../assets/vignettes/lieux/4cffd3735f6d3180.webp"
   },
   {
     "city": "Rimini",
@@ -803,7 +833,8 @@ const works=[
         "href": "parcours-antiquite.html#chapitre-1",
         "label": "Another route to the artwork"
       }
-    ]
+    ],
+    "thumbnail": "../assets/vignettes/lieux/37ef4fa64d038fa6.webp"
   },
   {
     "city": "Paris",
@@ -827,7 +858,8 @@ const works=[
     "id": "work-31",
     "country": "France",
     "displayTitle": "The Battle of San Romano — Micheletto’s Counterattack",
-    "moreLinks": []
+    "moreLinks": [],
+    "thumbnail": "../assets/vignettes/lieux/9d6ca2af963ca979.webp"
   },
   {
     "city": "Paris",
@@ -851,7 +883,8 @@ const works=[
     "id": "work-32",
     "country": "France",
     "displayTitle": "The Coronation of the Virgin",
-    "moreLinks": []
+    "moreLinks": [],
+    "thumbnail": "../assets/vignettes/lieux/6b72f30719b3b667.webp"
   },
   {
     "city": "London",
@@ -875,7 +908,8 @@ const works=[
     "id": "work-33",
     "country": "United Kingdom",
     "displayTitle": "The Baptism of Christ",
-    "moreLinks": []
+    "moreLinks": [],
+    "thumbnail": "../assets/vignettes/lieux/7bff84937158db7f.webp"
   },
   {
     "city": "London",
@@ -899,7 +933,8 @@ const works=[
     "id": "work-34",
     "country": "United Kingdom",
     "displayTitle": "The Battle of San Romano — Niccolò da Tolentino",
-    "moreLinks": []
+    "moreLinks": [],
+    "thumbnail": "../assets/vignettes/lieux/4c76bb986074737c.webp"
   },
   {
     "city": "London",
@@ -923,7 +958,8 @@ const works=[
     "id": "work-35",
     "country": "United Kingdom",
     "displayTitle": "Saint George and the Dragon",
-    "moreLinks": []
+    "moreLinks": [],
+    "thumbnail": "../assets/vignettes/lieux/bc726e4d2ddcde4c.webp"
   },
   {
     "city": "Urbino",
@@ -947,7 +983,8 @@ const works=[
     "id": "work-36",
     "country": "Italy",
     "displayTitle": "The Flagellation of Christ",
-    "moreLinks": []
+    "moreLinks": [],
+    "thumbnail": "../assets/vignettes/lieux/e82eb5d430162d27.webp"
   },
   {
     "city": "Sansepolcro",
@@ -971,7 +1008,8 @@ const works=[
     "id": "work-37",
     "country": "Italy",
     "displayTitle": "The Resurrection",
-    "moreLinks": []
+    "moreLinks": [],
+    "thumbnail": "../assets/vignettes/lieux/d945a61f06fc2bf2.webp"
   },
   {
     "city": "Milan",
@@ -995,7 +1033,8 @@ const works=[
     "id": "work-38",
     "country": "Italy",
     "displayTitle": "The Sacred Conversation",
-    "moreLinks": []
+    "moreLinks": [],
+    "thumbnail": "../assets/vignettes/lieux/26e05ef2372fec46.webp"
   },
   {
     "city": "Florence",
@@ -1024,7 +1063,8 @@ const works=[
         "href": "brunelleschi.html#innocenti",
         "label": "Explore with Brunelleschi"
       }
-    ]
+    ],
+    "thumbnail": "../assets/vignettes/lieux/5579ae4ea5e5ac3b.webp"
   },
   {
     "city": "Padua",
@@ -1053,7 +1093,8 @@ const works=[
         "href": "verrocchio.html#section-5",
         "label": "Explore with Verrocchio"
       }
-    ]
+    ],
+    "thumbnail": "../assets/vignettes/lieux/3a2ed8d104c1c7bd.webp"
   },
   {
     "city": "Florence",
@@ -1077,7 +1118,8 @@ const works=[
     "id": "work-141",
     "country": "Italy",
     "displayTitle": "Hercules and the Centaur Nessus",
-    "moreLinks": []
+    "moreLinks": [],
+    "thumbnail": "../assets/vignettes/lieux/c2acd7077758cb71.webp"
   },
   {
     "city": "Rome",
@@ -1106,7 +1148,8 @@ const works=[
         "href": "raphael.html",
         "label": "Raphaël"
       }
-    ]
+    ],
+    "thumbnail": "../assets/vignettes/lieux/acc6548fc26a4b9c.webp"
   },
   {
     "city": "Vatican City",
@@ -1139,7 +1182,8 @@ const works=[
         "href": "bramante.html#section-7",
         "label": "Explore with Bramante"
       }
-    ]
+    ],
+    "thumbnail": "../assets/vignettes/lieux/70edc69f9077b7d3.webp"
   },
   {
     "city": "Mantua",
@@ -1163,7 +1207,8 @@ const works=[
     "id": "work-147",
     "country": "Italy",
     "displayTitle": "The Hall of the Giants",
-    "moreLinks": []
+    "moreLinks": [],
+    "thumbnail": "../assets/vignettes/lieux/332ade67c30436ca.webp"
   },
   {
     "city": "London",
@@ -1187,7 +1232,8 @@ const works=[
     "id": "work-148",
     "country": "United Kingdom",
     "displayTitle": "Bacchus and Ariadne",
-    "moreLinks": []
+    "moreLinks": [],
+    "thumbnail": "../assets/vignettes/lieux/d4bd3d15e76e0d4d.webp"
   },
   {
     "city": "Vienna",
@@ -1211,7 +1257,8 @@ const works=[
     "id": "work-149",
     "country": "Austria",
     "displayTitle": "Jupiter and Io",
-    "moreLinks": []
+    "moreLinks": [],
+    "thumbnail": "../assets/vignettes/lieux/510ff194e5cc507b.webp"
   },
   {
     "city": "London",
@@ -1235,7 +1282,8 @@ const works=[
     "id": "work-150",
     "country": "United Kingdom",
     "displayTitle": "The Origin of the Milky Way",
-    "moreLinks": []
+    "moreLinks": [],
+    "thumbnail": "../assets/vignettes/lieux/e33265d8375d428d.webp"
   },
   {
     "city": "Padua",
@@ -1259,7 +1307,8 @@ const works=[
     "id": "work-151",
     "country": "Italy",
     "displayTitle": "The Lamentation of Christ",
-    "moreLinks": []
+    "moreLinks": [],
+    "thumbnail": "../assets/vignettes/lieux/f1506c7c011563bb.webp"
   },
   {
     "city": "Padua",
@@ -1288,7 +1337,8 @@ const works=[
         "href": "giotto.html#les-deux-baisers",
         "label": "Explore with Giotto"
       }
-    ]
+    ],
+    "thumbnail": "../assets/vignettes/lieux/589f3ca5cc6873a0.webp"
   },
   {
     "city": "Florence",
@@ -1312,7 +1362,8 @@ const works=[
     "id": "work-153",
     "country": "Italy",
     "displayTitle": "The Tribute Money",
-    "moreLinks": []
+    "moreLinks": [],
+    "thumbnail": "../assets/vignettes/lieux/a0cf4438bdca902b.webp"
   },
   {
     "city": "Milan",
@@ -1341,7 +1392,8 @@ const works=[
         "href": "bramante.html#section-4",
         "label": "Explore with Bramante"
       }
-    ]
+    ],
+    "thumbnail": "../assets/vignettes/lieux/6c4103341564f3ee.webp"
   },
   {
     "city": "Vatican City",
@@ -1370,7 +1422,8 @@ const works=[
         "href": "chambres-raphael.html#section-11",
         "label": "Raphael’s Rooms"
       }
-    ]
+    ],
+    "thumbnail": "../assets/vignettes/lieux/afcf0724b68b9709.webp"
   },
   {
     "city": "Madrid",
@@ -1394,7 +1447,8 @@ const works=[
     "id": "work-156",
     "country": "Spain",
     "displayTitle": "The Story of Nastagio degli Onesti",
-    "moreLinks": []
+    "moreLinks": [],
+    "thumbnail": "../assets/vignettes/lieux/47828c8db2f922a0.webp"
   },
   {
     "city": "Paris",
@@ -1418,7 +1472,8 @@ const works=[
     "id": "work-157",
     "country": "France",
     "displayTitle": "The Wedding at Cana",
-    "moreLinks": []
+    "moreLinks": [],
+    "thumbnail": "../assets/vignettes/lieux/4d7e45ae8e546705.webp"
   },
   {
     "city": "Paris",
@@ -1447,7 +1502,8 @@ const works=[
         "href": "antonello-de-messine.html#section-0",
         "label": "Explore with Antonello da Messina"
       }
-    ]
+    ],
+    "thumbnail": "../assets/vignettes/lieux/16fb94031af021b5.webp"
   },
   {
     "city": "Cracovie",
@@ -1471,7 +1527,8 @@ const works=[
     "id": "work-159",
     "country": "Poland",
     "displayTitle": "Lady with an Ermine",
-    "moreLinks": []
+    "moreLinks": [],
+    "thumbnail": "../assets/vignettes/lieux/6241cfa9aaaf5723.webp"
   },
   {
     "city": "Vienna",
@@ -1500,7 +1557,8 @@ const works=[
         "href": "giorgione.html#section-2",
         "label": "Explore with Giorgione"
       }
-    ]
+    ],
+    "thumbnail": "../assets/vignettes/lieux/f6c71ff47987b52e.webp"
   },
   {
     "city": "Florence",
@@ -1524,7 +1582,8 @@ const works=[
     "id": "work-161",
     "country": "Italy",
     "displayTitle": "The Rape of the Sabine Women",
-    "moreLinks": []
+    "moreLinks": [],
+    "thumbnail": "../assets/vignettes/lieux/fb45a0dd3e397959.webp"
   },
   {
     "city": "Vatican City",
@@ -1553,7 +1612,8 @@ const works=[
         "href": "raphael.html#section-6",
         "label": "Explore with Raphael"
       }
-    ]
+    ],
+    "thumbnail": "../assets/vignettes/lieux/f048b0856fff5f88.webp"
   },
   {
     "city": "Venice",
@@ -1577,7 +1637,8 @@ const works=[
     "id": "work-163",
     "country": "Italy",
     "displayTitle": "The Assumption of the Virgin",
-    "moreLinks": []
+    "moreLinks": [],
+    "thumbnail": "../assets/vignettes/lieux/8b7095d341e4a08c.webp"
   },
   {
     "city": "Florence",
@@ -1601,7 +1662,8 @@ const works=[
     "id": "work-165",
     "country": "Italy",
     "displayTitle": "The Baptism of the Neophytes",
-    "moreLinks": []
+    "moreLinks": [],
+    "thumbnail": "../assets/vignettes/lieux/3adca825cba52c5e.webp"
   },
   {
     "city": "Paris",
@@ -1625,7 +1687,8 @@ const works=[
     "id": "work-166",
     "country": "France",
     "displayTitle": "The Dying Slave",
-    "moreLinks": []
+    "moreLinks": [],
+    "thumbnail": "../assets/vignettes/lieux/843725cdf6900590.webp"
   },
   {
     "city": "Orvieto",
@@ -1649,7 +1712,8 @@ const works=[
     "id": "work-167",
     "country": "Italy",
     "displayTitle": "The Resurrection of the Flesh",
-    "moreLinks": []
+    "moreLinks": [],
+    "thumbnail": "../assets/vignettes/lieux/f500adb29f809c91.webp"
   },
   {
     "city": "Chantilly",
@@ -1673,7 +1737,8 @@ const works=[
     "id": "work-168",
     "country": "France",
     "displayTitle": "The Three Graces",
-    "moreLinks": []
+    "moreLinks": [],
+    "thumbnail": "../assets/vignettes/lieux/969dd68519297ab1.webp"
   },
   {
     "city": "Dresden",
@@ -1702,7 +1767,8 @@ const works=[
         "href": "giorgione.html#section-6",
         "label": "Explore with Giorgione"
       }
-    ]
+    ],
+    "thumbnail": "../assets/vignettes/lieux/cd88bd12f175123a.webp"
   },
   {
     "city": "Florence",
@@ -1731,7 +1797,8 @@ const works=[
         "href": "giorgione.html#section-10",
         "label": "Explore with Giorgione"
       }
-    ]
+    ],
+    "thumbnail": "../assets/vignettes/lieux/8bfcac4bc8978c36.webp"
   },
   {
     "city": "London",
@@ -1755,7 +1822,8 @@ const works=[
     "id": "work-171",
     "country": "United Kingdom",
     "displayTitle": "An Allegory with Venus and Cupid",
-    "moreLinks": []
+    "moreLinks": [],
+    "thumbnail": "../assets/vignettes/lieux/ddc43c4118714cdb.webp"
   },
   {
     "city": "Florence",
@@ -1788,7 +1856,8 @@ const works=[
         "href": "michel-ange.html#section-2",
         "label": "Explore with Michelangelo"
       }
-    ]
+    ],
+    "thumbnail": "../assets/vignettes/lieux/30ec32b67c2c2795.webp"
   },
   {
     "city": "Vatican City",
@@ -1812,7 +1881,8 @@ const works=[
     "id": "work-73",
     "country": "Vatican City",
     "displayTitle": "Sixtus IV Appointing Platina Librarian",
-    "moreLinks": []
+    "moreLinks": [],
+    "thumbnail": "../assets/vignettes/lieux/503b063a92ee6fd1.webp"
   },
   {
     "city": "London",
@@ -1836,7 +1906,8 @@ const works=[
     "id": "work-74",
     "country": "United Kingdom",
     "displayTitle": "The Annunciation with Saint Emidius",
-    "moreLinks": []
+    "moreLinks": [],
+    "thumbnail": "../assets/vignettes/lieux/8b517f762ab86a35.webp"
   },
   {
     "city": "Paris",
@@ -1860,7 +1931,8 @@ const works=[
     "id": "work-75",
     "country": "France",
     "displayTitle": "Worker Operating a Hydraulic Machine",
-    "moreLinks": []
+    "moreLinks": [],
+    "thumbnail": "../assets/vignettes/lieux/ecda963d4ce9eec6.webp"
   },
   {
     "city": "Florence",
@@ -1884,7 +1956,8 @@ const works=[
     "id": "work-76",
     "country": "Italy",
     "displayTitle": "Florence Cathedral Dome",
-    "moreLinks": []
+    "moreLinks": [],
+    "thumbnail": "../assets/vignettes/lieux/a3a385d086629f61.webp"
   },
   {
     "city": "Milan",
@@ -1908,7 +1981,8 @@ const works=[
     "id": "work-77",
     "country": "Italy",
     "displayTitle": "Studies for a Self-Propelled Cart",
-    "moreLinks": []
+    "moreLinks": [],
+    "thumbnail": "../assets/vignettes/lieux/647e50e314cf2899.webp"
   },
   {
     "city": "New York",
@@ -1932,7 +2006,8 @@ const works=[
     "id": "work-78",
     "country": "United States",
     "displayTitle": "Studies for the Libyan Sibyl",
-    "moreLinks": []
+    "moreLinks": [],
+    "thumbnail": "../assets/vignettes/lieux/4d0a86410a6b4317.webp"
   },
   {
     "city": "New York",
@@ -1956,7 +2031,8 @@ const works=[
     "id": "work-79",
     "country": "United States",
     "displayTitle": "Battle of the Ten Nude Men",
-    "moreLinks": []
+    "moreLinks": [],
+    "thumbnail": "../assets/vignettes/lieux/310196640cf7632a.webp"
   },
   {
     "city": "Venice",
@@ -1980,7 +2056,8 @@ const works=[
     "id": "work-80",
     "country": "Italy",
     "displayTitle": "Vitruvian Man",
-    "moreLinks": []
+    "moreLinks": [],
+    "thumbnail": "../assets/vignettes/lieux/e5e8a86f80f98856.webp"
   },
   {
     "city": "Paris",
@@ -2004,7 +2081,8 @@ const works=[
     "id": "work-81",
     "country": "France",
     "displayTitle": "Study of a Horse’s Head",
-    "moreLinks": []
+    "moreLinks": [],
+    "thumbnail": "../assets/vignettes/lieux/d902f809009d960e.webp"
   },
   {
     "city": "Windsor",
@@ -2028,7 +2106,8 @@ const works=[
     "id": "work-82",
     "country": "United Kingdom",
     "displayTitle": "Botanical Studies",
-    "moreLinks": []
+    "moreLinks": [],
+    "thumbnail": "../assets/vignettes/lieux/384ccfe6deffadd2.webp"
   },
   {
     "city": "Munich",
@@ -2052,7 +2131,8 @@ const works=[
     "id": "work-83",
     "country": "Germany",
     "displayTitle": "Dead Partridge, Gauntlets and Crossbow Bolts",
-    "moreLinks": []
+    "moreLinks": [],
+    "thumbnail": "../assets/vignettes/lieux/f890677e19d902cc.webp"
   },
   {
     "city": "Milan",
@@ -2081,7 +2161,8 @@ const works=[
         "href": "bellini.html#section-3",
         "label": "Explore with Giovanni Bellini"
       }
-    ]
+    ],
+    "thumbnail": "../assets/vignettes/lieux/6f37eaf2a9041514.webp"
   },
   {
     "city": "Piacenza",
@@ -2105,7 +2186,8 @@ const works=[
     "id": "work-85",
     "country": "Italy",
     "displayTitle": "Ecce Homo",
-    "moreLinks": []
+    "moreLinks": [],
+    "thumbnail": "../assets/vignettes/lieux/2ad8cd41b92a6e41.webp"
   },
   {
     "city": "Florence",
@@ -2129,7 +2211,8 @@ const works=[
     "id": "work-86",
     "country": "Italy",
     "displayTitle": "Confirmation of the Franciscan Rule",
-    "moreLinks": []
+    "moreLinks": [],
+    "thumbnail": "../assets/vignettes/lieux/49cb1b08a716949b.webp"
   },
   {
     "city": "Florence",
@@ -2153,7 +2236,8 @@ const works=[
     "id": "work-87",
     "country": "Italy",
     "displayTitle": "Bust of Niccolò da Uzzano",
-    "moreLinks": []
+    "moreLinks": [],
+    "thumbnail": "../assets/vignettes/lieux/f19eb6a8e3f258df.webp"
   },
   {
     "city": "Washington",
@@ -2177,7 +2261,8 @@ const works=[
     "id": "work-88",
     "country": "United States",
     "displayTitle": "Bust of Giuliano de’ Medici",
-    "moreLinks": []
+    "moreLinks": [],
+    "thumbnail": "../assets/vignettes/lieux/a2623d6239a3975c.webp"
   },
   {
     "city": "Venice",
@@ -2206,7 +2291,8 @@ const works=[
         "href": "verrocchio.html#section-5",
         "label": "Explore with Verrocchio"
       }
-    ]
+    ],
+    "thumbnail": "../assets/vignettes/lieux/e87c9130e07d00b9.webp"
   },
   {
     "city": "Florence",
@@ -2230,7 +2316,8 @@ const works=[
     "id": "work-90",
     "country": "Italy",
     "displayTitle": "Pippo Spano, Famous Men Cycle",
-    "moreLinks": []
+    "moreLinks": [],
+    "thumbnail": "../assets/vignettes/lieux/b293eabc03dc21f4.webp"
   },
   {
     "city": "Florence",
@@ -2255,7 +2342,8 @@ const works=[
     "country": "Italy",
     "displayTitle": "Roman Heroes, Hall of Lilies",
     "moreLinks": [],
-    "sublocation": "Hall of Lilies"
+    "sublocation": "Hall of Lilies",
+    "thumbnail": "../assets/vignettes/lieux/de05114ad855d7bb.webp"
   },
   {
     "city": "Florence",
@@ -2279,7 +2367,8 @@ const works=[
     "id": "work-92",
     "country": "Italy",
     "displayTitle": "Judith and Holofernes",
-    "moreLinks": []
+    "moreLinks": [],
+    "thumbnail": "../assets/vignettes/lieux/1af17d4b028fedab.webp"
   },
   {
     "city": "Florence",
@@ -2303,7 +2392,8 @@ const works=[
     "id": "work-93",
     "country": "Italy",
     "displayTitle": "Tomb of Leonardo Bruni",
-    "moreLinks": []
+    "moreLinks": [],
+    "thumbnail": "../assets/vignettes/lieux/bb2ba856d4ec3988.webp"
   },
   {
     "city": "Florence",
@@ -2327,7 +2417,8 @@ const works=[
     "id": "work-94",
     "country": "Italy",
     "displayTitle": "Tomb of Carlo Marsuppini",
-    "moreLinks": []
+    "moreLinks": [],
+    "thumbnail": "../assets/vignettes/lieux/89ee8a2eeccfaf2b.webp"
   },
   {
     "city": "Florence",
@@ -2351,7 +2442,8 @@ const works=[
     "id": "work-95",
     "country": "Italy",
     "displayTitle": "Tomb of Giuliano de’ Medici",
-    "moreLinks": []
+    "moreLinks": [],
+    "thumbnail": "../assets/vignettes/lieux/b9d57d8218cca784.webp"
   },
   {
     "city": "Florence",
@@ -2380,7 +2472,8 @@ const works=[
         "href": "parcours-antiquite.html#chapitre-3",
         "label": "Also in the Antiquity route"
       }
-    ]
+    ],
+    "thumbnail": "../assets/vignettes/lieux/7236f62080d3041d.webp"
   },
   {
     "city": "Florence",
@@ -2409,7 +2502,8 @@ const works=[
         "href": "parcours-antiquite.html#chapitre-3",
         "label": "Also in the Antiquity route"
       }
-    ]
+    ],
+    "thumbnail": "../assets/vignettes/lieux/476603cfc02528e4.webp"
   },
   {
     "city": "Florence",
@@ -2433,7 +2527,8 @@ const works=[
     "id": "botticelli-adoration",
     "country": "Italy",
     "displayTitle": "Adoration of the Magi",
-    "moreLinks": []
+    "moreLinks": [],
+    "thumbnail": "../assets/vignettes/lieux/5f8c482998ef9e17.webp"
   },
   {
     "city": "Florence",
@@ -2457,7 +2552,8 @@ const works=[
     "id": "botticelli-calomnie",
     "country": "Italy",
     "displayTitle": "The Calumny of Apelles",
-    "moreLinks": []
+    "moreLinks": [],
+    "thumbnail": "../assets/vignettes/lieux/ca09d315677ae1f6.webp"
   },
   {
     "city": "Florence",
@@ -2481,7 +2577,8 @@ const works=[
     "id": "filippino-1",
     "country": "Italy",
     "displayTitle": "The Apparition of the Virgin to Saint Bernard",
-    "moreLinks": []
+    "moreLinks": [],
+    "thumbnail": "../assets/vignettes/lieux/dc2c2f0966e36120.webp"
   },
   {
     "city": "Florence",
@@ -2505,7 +2602,8 @@ const works=[
     "id": "filippino-2",
     "country": "Italy",
     "displayTitle": "Adoration of the Magi",
-    "moreLinks": []
+    "moreLinks": [],
+    "thumbnail": "../assets/vignettes/lieux/688a6fa037f64dfb.webp"
   },
   {
     "city": "Florence",
@@ -2529,7 +2627,8 @@ const works=[
     "id": "filippino-3",
     "country": "Italy",
     "displayTitle": "Saint Philip and the Dragon",
-    "moreLinks": []
+    "moreLinks": [],
+    "thumbnail": "../assets/vignettes/lieux/53bce7903bb5ef57.webp"
   },
   {
     "id": "atelier-imagesverrocchiodavidandreadelverrocchioca146669bargelloflorenz01jpg",
@@ -2558,7 +2657,8 @@ const works=[
         "href": "michel-ange.html#comparaison-trois-david",
         "label": "Explore with Michelangelo"
       }
-    ]
+    ],
+    "thumbnail": "../assets/vignettes/lieux/992aa0446555dbb7.webp"
   },
   {
     "id": "atelier-imagesverrocchioandreadelverrocchioincredulitadisantommaso146783orsanmichelejpg",
@@ -2582,7 +2682,8 @@ const works=[
     "alt": "Christ and Saint Thomas",
     "link": "verrocchio.html",
     "description": "",
-    "moreLinks": []
+    "moreLinks": [],
+    "thumbnail": "../assets/vignettes/lieux/b0da5677d4da268e.webp"
   },
   {
     "id": "atelier-imagesverrocchioandreadelverrocchiodamadalmazzolino1475cabargello01jpg",
@@ -2606,7 +2707,8 @@ const works=[
     "alt": "Lady with a Bunch of Flowers (Dama col mazzolino)",
     "link": "verrocchio.html",
     "description": "",
-    "moreLinks": []
+    "moreLinks": [],
+    "thumbnail": "../assets/vignettes/lieux/55531503ff6ab984.webp"
   },
   {
     "id": "atelier-imagesverrocchiothebaptismofchristverrocchioleonardojpg",
@@ -2631,7 +2733,8 @@ const works=[
     "alt": "The Baptism of Christ",
     "link": "verrocchio.html",
     "description": "",
-    "moreLinks": []
+    "moreLinks": [],
+    "thumbnail": "../assets/vignettes/lieux/c6f04b846ae6c29d.webp"
   },
   {
     "id": "atelier-imagesverrocchioputtocoldelfinodiverrocchio02jpg",
@@ -2655,7 +2758,8 @@ const works=[
     "alt": "Putto with a Dolphin",
     "link": "verrocchio.html",
     "description": "",
-    "moreLinks": []
+    "moreLinks": [],
+    "thumbnail": "../assets/vignettes/lieux/d434ff2e855bffb3.webp"
   },
   {
     "id": "atelier-imagesverrocchioandreadelverrocchiogiovaneaddormentato146575cabodemuseum01jpg",
@@ -2679,7 +2783,8 @@ const works=[
     "alt": "Sleeping Youth",
     "link": "verrocchio.html",
     "description": "",
-    "moreLinks": []
+    "moreLinks": [],
+    "thumbnail": "../assets/vignettes/lieux/a714a74b28c68934.webp"
   },
   {
     "id": "atelier-imagesleperuginpietroperugino031jpg",
@@ -2703,7 +2808,8 @@ const works=[
     "alt": "Perugino, Self-Portrait",
     "link": "perugin.html",
     "description": "",
-    "moreLinks": []
+    "moreLinks": [],
+    "thumbnail": "../assets/vignettes/lieux/ad94ecab0374978e.webp"
   },
   {
     "id": "atelier-imagesleperuginentregadelasllavesasanpedroperuginojpg",
@@ -2732,7 +2838,8 @@ const works=[
         "href": "chapelle-sixtine.html#section-2",
         "label": "Sistine Chapel"
       }
-    ]
+    ],
+    "thumbnail": "../assets/vignettes/lieux/372862f5941e2198.webp"
   },
   {
     "id": "atelier-imagesleperuginpietroperuginopietawga17278jpg",
@@ -2756,7 +2863,8 @@ const works=[
     "alt": "Pietà",
     "link": "perugin.html",
     "description": "",
-    "moreLinks": []
+    "moreLinks": [],
+    "thumbnail": "../assets/vignettes/lieux/7bf1b6b0a7cfa6bf.webp"
   },
   {
     "id": "atelier-imagesleperuginperuginovirginchildwithanangelc1499jpg",
@@ -2780,7 +2888,8 @@ const works=[
     "alt": "The Virgin and Child with an Angel",
     "link": "perugin.html",
     "description": "",
-    "moreLinks": []
+    "moreLinks": [],
+    "thumbnail": "../assets/vignettes/lieux/dc4d9650c6b9e5cf.webp"
   },
   {
     "id": "atelier-imagesleperuginpietroperuginocat66jpg",
@@ -2804,7 +2913,8 @@ const works=[
     "alt": "The Marriage of the Virgin",
     "link": "perugin.html",
     "description": "",
-    "moreLinks": []
+    "moreLinks": [],
+    "thumbnail": "../assets/vignettes/lieux/b8937361c455db04.webp"
   },
   {
     "id": "atelier-imagesleperuginraffaellospozaliziowebgalleryofartjpg",
@@ -2833,7 +2943,8 @@ const works=[
         "href": "bramante.html#section-6",
         "label": "Explore with Bramante"
       }
-    ]
+    ],
+    "thumbnail": "../assets/vignettes/lieux/1aa1711c0e9b2fc3.webp"
   },
   {
     "id": "atelier-imagesmantegnamantegnaautoportraitpresumejpg",
@@ -2857,7 +2968,8 @@ const works=[
     "alt": "Presumed self-portrait, detail",
     "link": "mantegna.html",
     "description": "",
-    "moreLinks": []
+    "moreLinks": [],
+    "thumbnail": "../assets/vignettes/lieux/60f566d55edaa7f0.webp"
   },
   {
     "id": "atelier-imagesmantegnamantegnacameradeglisposijpg",
@@ -2891,7 +3003,8 @@ const works=[
         "label": "Explore with Mantegna"
       }
     ],
-    "sublocation": "Camera degli Sposi"
+    "sublocation": "Camera degli Sposi",
+    "thumbnail": "../assets/vignettes/lieux/d392515357aa45f8.webp"
   },
   {
     "id": "atelier-imagesmantegnamantegnafiguresthumbjpg",
@@ -2916,7 +3029,8 @@ const works=[
     "link": "mantegna.html",
     "description": "",
     "moreLinks": [],
-    "sublocation": "Camera degli Sposi"
+    "sublocation": "Camera degli Sposi",
+    "thumbnail": "../assets/vignettes/lieux/2cf83890ae618c41.webp"
   },
   {
     "id": "atelier-imagesmantegnaandreamantegnathelamentationoverthedeadchristwga13981jpg",
@@ -2949,7 +3063,8 @@ const works=[
         "href": "mantegna.html#section-1",
         "label": "Explore with Mantegna"
       }
-    ]
+    ],
+    "thumbnail": "../assets/vignettes/lieux/756800df4c3b0e87.webp"
   },
   {
     "id": "atelier-imagesmantegnamantegnatriomphevertusanscadrejpg",
@@ -2978,7 +3093,8 @@ const works=[
         "href": "mantegna.html#section-2",
         "label": "Explore with Mantegna"
       }
-    ]
+    ],
+    "thumbnail": "../assets/vignettes/lieux/742dd876e9de0f55.webp"
   },
   {
     "id": "atelier-imagesmantegnamantegnasaintsebastienrecitjpg",
@@ -3002,7 +3118,8 @@ const works=[
     "alt": "Saint Sebastian",
     "link": "mantegna.html",
     "description": "",
-    "moreLinks": []
+    "moreLinks": [],
+    "thumbnail": "../assets/vignettes/lieux/69fc960f19f2c6d1.webp"
   },
   {
     "id": "atelier-imagesmantegnasandrobotticellistsebastianwga2706jpg",
@@ -3026,7 +3143,8 @@ const works=[
     "alt": "Saint Sebastian",
     "link": "mantegna.html",
     "description": "",
-    "moreLinks": []
+    "moreLinks": [],
+    "thumbnail": "../assets/vignettes/lieux/db30018a3a128c47.webp"
   },
   {
     "id": "atelier-imagesghirlandaionaissanceviergejpg",
@@ -3051,7 +3169,8 @@ const works=[
     "link": "ghirlandaio.html",
     "description": "",
     "moreLinks": [],
-    "sublocation": "Tornabuoni Chapel"
+    "sublocation": "Tornabuoni Chapel",
+    "thumbnail": "../assets/vignettes/lieux/c37d36115584127a.webp"
   },
   {
     "id": "atelier-imagesghirlandaiomassacreinnocentsjpg",
@@ -3076,7 +3195,8 @@ const works=[
     "link": "ghirlandaio.html",
     "description": "",
     "moreLinks": [],
-    "sublocation": "Tornabuoni Chapel"
+    "sublocation": "Tornabuoni Chapel",
+    "thumbnail": "../assets/vignettes/lieux/65f70ad07df9d3f9.webp"
   },
   {
     "id": "atelier-imagesghirlandaiostigmatisationsaintfrancoisjpg",
@@ -3100,7 +3220,8 @@ const works=[
     "alt": "Saint Francis Receiving the Stigmata",
     "link": "ghirlandaio.html",
     "description": "",
-    "moreLinks": []
+    "moreLinks": [],
+    "thumbnail": "../assets/vignettes/lieux/63f52246272c06fe.webp"
   },
   {
     "id": "atelier-imagesghirlandaiovieillardjeunegarconjpg",
@@ -3124,7 +3245,8 @@ const works=[
     "alt": "Portrait of an Old Man and a Young Boy",
     "link": "ghirlandaio.html",
     "description": "",
-    "moreLinks": []
+    "moreLinks": [],
+    "thumbnail": "../assets/vignettes/lieux/9957a999e6927971.webp"
   },
   {
     "id": "atelier-imagescimabueiconeavantcimabuepng",
@@ -3148,7 +3270,8 @@ const works=[
     "alt": "Byzantine icon",
     "link": "cimabue.html",
     "description": "",
-    "moreLinks": []
+    "moreLinks": [],
+    "thumbnail": "../assets/vignettes/lieux/ba400c5eaba357bd.webp"
   },
   {
     "id": "atelier-imagescimabuecrucifixcimabuesantacrocebefore1966jpg",
@@ -3177,7 +3300,8 @@ const works=[
         "href": "giotto.html#pour-aller-plus-loin",
         "label": "Explore with Giotto"
       }
-    ]
+    ],
+    "thumbnail": "../assets/vignettes/lieux/fc8982b414434860.webp"
   },
   {
     "id": "atelier-imagescimabuecimabueflagellationpng",
@@ -3201,7 +3325,8 @@ const works=[
     "alt": "The Flagellation of Christ",
     "link": "cimabue.html",
     "description": "",
-    "moreLinks": []
+    "moreLinks": [],
+    "thumbnail": "../assets/vignettes/lieux/c81ad3b359e370d8.webp"
   },
   {
     "id": "atelier-imagesleonarddevinciannonciationjpg",
@@ -3225,7 +3350,8 @@ const works=[
     "alt": "The Annunciation",
     "link": "leonard-de-vinci.html",
     "description": "",
-    "moreLinks": []
+    "moreLinks": [],
+    "thumbnail": "../assets/vignettes/lieux/8383cb70c7ef212f.webp"
   },
   {
     "id": "atelier-imagesantonellodemessineantonellocondottierejpg",
@@ -3254,7 +3380,8 @@ const works=[
         "href": "parcours-figures.html#chapitre-4",
         "label": "Bringing Figures to Life"
       }
-    ]
+    ],
+    "thumbnail": "../assets/vignettes/lieux/16fb94031af021b5.webp"
   },
   {
     "id": "atelier-imagesgiovannibellinigiovannibellinitritticodeifrarijpeg",
@@ -3278,7 +3405,8 @@ const works=[
     "alt": "The Frari Triptych",
     "link": "bellini.html",
     "description": "",
-    "moreLinks": []
+    "moreLinks": [],
+    "thumbnail": "../assets/vignettes/lieux/ec5e7a7beb78a49a.webp"
   },
   {
     "id": "atelier-imagesgiovannibellinibellinigiovannimadonnadialzanoaccademiacarrarajpg",
@@ -3302,7 +3430,8 @@ const works=[
     "alt": "Alzano Madonna (Madonna and Child with a fruit)",
     "link": "bellini.html",
     "description": "",
-    "moreLinks": []
+    "moreLinks": [],
+    "thumbnail": "../assets/vignettes/lieux/5bb1ad31df68f140.webp"
   },
   {
     "id": "atelier-imagesgiovannibellinigiovannibellinistfrancisinecstasyjpg",
@@ -3331,7 +3460,8 @@ const works=[
         "href": "giorgione.html#section-7",
         "label": "Explore with Giorgione"
       }
-    ]
+    ],
+    "thumbnail": "../assets/vignettes/lieux/80085b9453881633.webp"
   },
   {
     "id": "atelier-imagesgiovannibellinipietabellinijpg",
@@ -3360,7 +3490,8 @@ const works=[
         "href": "../parcours-sciences-en.html#chapitre-5",
         "label": "Art and Science"
       }
-    ]
+    ],
+    "thumbnail": "../assets/vignettes/lieux/daef48ca700a2aa9.webp"
   },
   {
     "id": "atelier-imagesgiovannibelliniandreamantegnathepresentationgoogleartprojectfxdjpg",
@@ -3384,7 +3515,8 @@ const works=[
     "alt": "The Presentation at the Temple — Mantegna",
     "link": "bellini.html",
     "description": "",
-    "moreLinks": []
+    "moreLinks": [],
+    "thumbnail": "../assets/vignettes/lieux/2ec4ba1092d5534e.webp"
   },
   {
     "id": "atelier-imagesleonarddevinciviergeauxrochersjpg",
@@ -3408,7 +3540,8 @@ const works=[
     "alt": "The Virgin of the Rocks — Louvre Version",
     "link": "leonard-de-vinci.html",
     "description": "",
-    "moreLinks": []
+    "moreLinks": [],
+    "thumbnail": "../assets/vignettes/lieux/0679610fe009cafd.webp"
   },
   {
     "id": "atelier-imagesmichelangepietavaticanjpg",
@@ -3432,7 +3565,8 @@ const works=[
     "alt": "The Vatican Pietà",
     "link": "michel-ange.html",
     "description": "",
-    "moreLinks": []
+    "moreLinks": [],
+    "thumbnail": "../assets/vignettes/lieux/7b778004d63682b0.webp"
   },
   {
     "id": "atelier-imagesmichelangetondodonijpg",
@@ -3456,7 +3590,8 @@ const works=[
     "alt": "The Doni Tondo",
     "link": "michel-ange.html",
     "description": "",
-    "moreLinks": []
+    "moreLinks": [],
+    "thumbnail": "../assets/vignettes/lieux/69c67896fb71b140.webp"
   },
   {
     "id": "atelier-imagesmichelangecreationadamjpg",
@@ -3485,7 +3620,8 @@ const works=[
         "href": "chapelle-sixtine.html#section-15",
         "label": "Sistine Chapel"
       }
-    ]
+    ],
+    "thumbnail": "../assets/vignettes/lieux/7b132d5023552dfa.webp"
   },
   {
     "id": "atelier-imagesmichelangemoisejpg",
@@ -3509,7 +3645,8 @@ const works=[
     "alt": "Moses",
     "link": "michel-ange.html",
     "description": "",
-    "moreLinks": []
+    "moreLinks": [],
+    "thumbnail": "../assets/vignettes/lieux/1118f1d47c992a41.webp"
   },
   {
     "id": "atelier-imagesmichelangeprisonniersjpg",
@@ -3533,7 +3670,8 @@ const works=[
     "alt": "The Prisoners — Atlas",
     "link": "michel-ange.html",
     "description": "",
-    "moreLinks": []
+    "moreLinks": [],
+    "thumbnail": "../assets/vignettes/lieux/87fca42ae3dd1ba8.webp"
   },
   {
     "id": "atelier-imagesmichelangepietabandinijpg",
@@ -3557,7 +3695,8 @@ const works=[
     "alt": "The Bandini Pietà",
     "link": "michel-ange.html",
     "description": "",
-    "moreLinks": []
+    "moreLinks": [],
+    "thumbnail": "../assets/vignettes/lieux/3322ca37adea931d.webp"
   },
   {
     "id": "atelier-imagesmichelangepietarondaninijpg",
@@ -3581,7 +3720,8 @@ const works=[
     "alt": "The Rondanini Pietà",
     "link": "michel-ange.html",
     "description": "",
-    "moreLinks": []
+    "moreLinks": [],
+    "thumbnail": "../assets/vignettes/lieux/664ff55882f223ec.webp"
   },
   {
     "id": "atelier-imagesmichelangedonatellodavidflorencejpg",
@@ -3614,7 +3754,8 @@ const works=[
         "href": "verrocchio.html#section-2",
         "label": "Explore with Verrocchio"
       }
-    ]
+    ],
+    "thumbnail": "../assets/vignettes/lieux/0b3b43d889bc49e7.webp"
   },
   {
     "id": "atelier-imagesmichelangeaugusterodinthoughtjpg",
@@ -3638,7 +3779,8 @@ const works=[
     "alt": "Thought",
     "link": "michel-ange.html",
     "description": "",
-    "moreLinks": []
+    "moreLinks": [],
+    "thumbnail": "../assets/vignettes/lieux/b8c5ff16278233d3.webp"
   },
   {
     "id": "atelier-imagesraphaelprairiejpg",
@@ -3662,7 +3804,8 @@ const works=[
     "alt": "Madonna in the Meadow",
     "link": "raphael.html",
     "description": "",
-    "moreLinks": []
+    "moreLinks": [],
+    "thumbnail": "../assets/vignettes/lieux/9368e33611b43e6d.webp"
   },
   {
     "id": "atelier-imagesraphaelsixtinejpg",
@@ -3686,7 +3829,8 @@ const works=[
     "alt": "The Sistine Madonna",
     "link": "raphael.html",
     "description": "",
-    "moreLinks": []
+    "moreLinks": [],
+    "thumbnail": "../assets/vignettes/lieux/7af100684299f8e8.webp"
   },
   {
     "id": "atelier-imagesraphaelfornarinajpg",
@@ -3710,7 +3854,8 @@ const works=[
     "alt": "La Fornarina",
     "link": "raphael.html",
     "description": "",
-    "moreLinks": []
+    "moreLinks": [],
+    "thumbnail": "../assets/vignettes/lieux/07451a02d6d299d1.webp"
   },
   {
     "city": "Padua",
@@ -3734,7 +3879,8 @@ const works=[
     "id": "nativite-oeuvre-1",
     "country": "Italy",
     "displayTitle": "The Nativity",
-    "moreLinks": []
+    "moreLinks": [],
+    "thumbnail": "../assets/vignettes/lieux/baa1f2fa6e1d6ac2.webp"
   },
   {
     "city": "Florence",
@@ -3758,7 +3904,8 @@ const works=[
     "id": "nativite-oeuvre-2",
     "country": "Italy",
     "displayTitle": "The Adoration of the Shepherds, central panel of the Portinari Triptych",
-    "moreLinks": []
+    "moreLinks": [],
+    "thumbnail": "../assets/vignettes/lieux/c0c95535ef293446.webp"
   },
   {
     "city": "London",
@@ -3782,7 +3929,8 @@ const works=[
     "id": "nativite-oeuvre-3",
     "country": "United Kingdom",
     "displayTitle": "The Mystic Nativity",
-    "moreLinks": []
+    "moreLinks": [],
+    "thumbnail": "../assets/vignettes/lieux/031502eb1c86ac9d.webp"
   },
   {
     "city": "Dresden",
@@ -3806,7 +3954,8 @@ const works=[
     "id": "nativite-oeuvre-4",
     "country": "Germany",
     "displayTitle": "The Adoration of the Shepherds, known as The Holy Night",
-    "moreLinks": []
+    "moreLinks": [],
+    "thumbnail": "../assets/vignettes/lieux/e2d63c179e5830ad.webp"
   },
   {
     "city": "Madrid",
@@ -3830,7 +3979,8 @@ const works=[
     "id": "nativite-oeuvre-5",
     "country": "Spain",
     "displayTitle": "The Adoration of the Shepherds",
-    "moreLinks": []
+    "moreLinks": [],
+    "thumbnail": "../assets/vignettes/lieux/a1e00d9f364aa841.webp"
   },
   {
     "city": "Grenoble",
@@ -3854,7 +4004,8 @@ const works=[
     "id": "nativite-oeuvre-6",
     "country": "France",
     "displayTitle": "The Adoration of the Shepherds",
-    "moreLinks": []
+    "moreLinks": [],
+    "thumbnail": "../assets/vignettes/lieux/d0269fcb98259af3.webp"
   },
   {
     "city": "Rennes",
@@ -3878,7 +4029,8 @@ const works=[
     "id": "nativite-oeuvre-7",
     "country": "France",
     "displayTitle": "The Newborn Child",
-    "moreLinks": []
+    "moreLinks": [],
+    "thumbnail": "../assets/vignettes/lieux/190e32421c4fb362.webp"
   },
   {
     "city": "Munich",
@@ -3902,7 +4054,8 @@ const works=[
     "id": "nativite-oeuvre-8",
     "country": "Germany",
     "displayTitle": "Te tamari no atua (The Birth)",
-    "moreLinks": []
+    "moreLinks": [],
+    "thumbnail": "../assets/vignettes/lieux/f0a92c6fefa06095.webp"
   },
   {
     "city": "Milan",
@@ -3926,7 +4079,8 @@ const works=[
     "id": "bramante-nef",
     "country": "Italy",
     "displayTitle": "The false choir seen from the nave",
-    "moreLinks": []
+    "moreLinks": [],
+    "thumbnail": "../assets/vignettes/lieux/425fa52eda09b2bb.webp"
   },
   {
     "city": "Milan",
@@ -3950,7 +4104,8 @@ const works=[
     "id": "bramante-choeur",
     "country": "Italy",
     "displayTitle": "The false choir from the side",
-    "moreLinks": []
+    "moreLinks": [],
+    "thumbnail": "../assets/vignettes/lieux/816c3397de4f6636.webp"
   },
   {
     "city": "Milan",
@@ -3974,7 +4129,8 @@ const works=[
     "id": "bramante-christ",
     "country": "Italy",
     "displayTitle": "Christ at the Column",
-    "moreLinks": []
+    "moreLinks": [],
+    "thumbnail": "../assets/vignettes/lieux/d764df79fef5c336.webp"
   },
   {
     "city": "Milan",
@@ -3998,7 +4154,8 @@ const works=[
     "id": "bramante-tribune",
     "country": "Italy",
     "displayTitle": "The tribune from the cloister",
-    "moreLinks": []
+    "moreLinks": [],
+    "thumbnail": "../assets/vignettes/lieux/778f1c3a092dbe73.webp"
   },
   {
     "city": "Milan",
@@ -4022,7 +4179,8 @@ const works=[
     "id": "bramante-coupole",
     "country": "Italy",
     "displayTitle": "Beneath the dome",
-    "moreLinks": []
+    "moreLinks": [],
+    "thumbnail": "../assets/vignettes/lieux/5a5896161a21358e.webp"
   },
   {
     "city": "Rome",
@@ -4046,7 +4204,8 @@ const works=[
     "id": "bramante-tempietto",
     "country": "Italy",
     "displayTitle": "The Tempietto",
-    "moreLinks": []
+    "moreLinks": [],
+    "thumbnail": "../assets/vignettes/lieux/6218e14902f99181.webp"
   },
   {
     "city": "Florence",
@@ -4070,7 +4229,8 @@ const works=[
     "id": "bramante-plan",
     "country": "Italy",
     "displayTitle": "St Peter’s — Plan and sections",
-    "moreLinks": []
+    "moreLinks": [],
+    "thumbnail": "../assets/vignettes/lieux/409487f7e934ef3d.webp"
   },
   {
     "id": "lippi-madonna",
@@ -4094,7 +4254,8 @@ const works=[
     "license": "CC BY-SA 4.0",
     "source": "Wikimedia Commons",
     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Madonna_and_Child_and_Two_Angels_(Lippi).jpg",
-    "link": "fra-filippo-lippi.html#section-0"
+    "link": "fra-filippo-lippi.html#section-0",
+    "thumbnail": "../assets/vignettes/lieux/85613cb7a47204d5.webp"
   },
   {
     "id": "lippi-herod",
@@ -4118,7 +4279,8 @@ const works=[
     "license": "Public domain — PD-Art / Public Domain Mark 1.0",
     "source": "Wikimedia Commons / Web Gallery of Art",
     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Fra_Filippo_Lippi_-_Herod%27s_Banquet_-_WGA13286.jpg",
-    "link": "fra-filippo-lippi.html#section-1"
+    "link": "fra-filippo-lippi.html#section-1",
+    "thumbnail": "../assets/vignettes/lieux/a1d47de63f3398bc.webp"
   },
   {
     "id": "lippi-crown",
@@ -4142,7 +4304,8 @@ const works=[
     "license": "Public domain — PD-Art / Public Domain Mark 1.0",
     "source": "Wikimedia Commons",
     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Fra_Filippo_Lippi_007.jpg",
-    "link": "fra-filippo-lippi.html#section-2"
+    "link": "fra-filippo-lippi.html#section-2",
+    "thumbnail": "../assets/vignettes/lieux/9a926d8f84f5dc3d.webp"
   },
   {
     "id": "atelier-imagesmichelangedavidjpg",
@@ -4175,7 +4338,8 @@ const works=[
     "license": "CC BY-SA 3.0",
     "source": "Wikimedia Commons",
     "sourceUrl": "https://commons.wikimedia.org/wiki/File:%27David%27_by_Michelangelo_Fir_JBU005.jpg",
-    "link": "michel-ange.html#section-2"
+    "link": "michel-ange.html#section-2",
+    "thumbnail": "../assets/vignettes/lieux/d327251267f00050.webp"
   },
   {
     "id": "chambres-raphael-dispute",
@@ -4199,7 +4363,8 @@ const works=[
     "license": "Public domain fresco · Photo licence unconfirmed",
     "source": "Musei Vaticani",
     "sourceUrl": "",
-    "link": "chambres-raphael.html#section-4"
+    "link": "chambres-raphael.html#section-4",
+    "thumbnail": "../assets/vignettes/lieux/8cde6fb64bcedb10.webp"
   },
   {
     "id": "chambres-raphael-parnasse",
@@ -4223,7 +4388,8 @@ const works=[
     "license": "Public domain fresco · Photo licence unconfirmed",
     "source": "Musei Vaticani",
     "sourceUrl": "",
-    "link": "chambres-raphael.html#section-6"
+    "link": "chambres-raphael.html#section-6",
+    "thumbnail": "../assets/vignettes/lieux/9addb13300b91ab3.webp"
   },
   {
     "id": "chambres-raphael-vertus",
@@ -4247,7 +4413,8 @@ const works=[
     "license": "Public domain fresco · Photo licence unconfirmed",
     "source": "Musei Vaticani",
     "sourceUrl": "",
-    "link": "chambres-raphael.html#section-8"
+    "link": "chambres-raphael.html#section-8",
+    "thumbnail": "../assets/vignettes/lieux/fbe29dadeac3867f.webp"
   },
   {
     "id": "chambres-raphael-bolsena",
@@ -4271,7 +4438,8 @@ const works=[
     "license": "Public domain fresco · Photo licence unconfirmed",
     "source": "Musei Vaticani",
     "sourceUrl": "",
-    "link": "chambres-raphael.html#section-13"
+    "link": "chambres-raphael.html#section-13",
+    "thumbnail": "../assets/vignettes/lieux/40124fadae30caa5.webp"
   },
   {
     "id": "chambres-raphael-pierre",
@@ -4295,7 +4463,8 @@ const works=[
     "license": "Public domain fresco · Photo licence unconfirmed",
     "source": "Musei Vaticani",
     "sourceUrl": "",
-    "link": "chambres-raphael.html#section-15"
+    "link": "chambres-raphael.html#section-15",
+    "thumbnail": "../assets/vignettes/lieux/dc11586c3a52dbcc.webp"
   },
   {
     "id": "chambres-raphael-attila",
@@ -4319,7 +4488,8 @@ const works=[
     "license": "Public domain fresco · Photo licence unconfirmed",
     "source": "Musei Vaticani",
     "sourceUrl": "",
-    "link": "chambres-raphael.html#section-17"
+    "link": "chambres-raphael.html#section-17",
+    "thumbnail": "../assets/vignettes/lieux/475b379321e4273e.webp"
   },
   {
     "id": "chambres-raphael-incendie",
@@ -4343,7 +4513,8 @@ const works=[
     "license": "Public domain fresco · Photo licence unconfirmed",
     "source": "Musei Vaticani",
     "sourceUrl": "",
-    "link": "chambres-raphael.html#section-20"
+    "link": "chambres-raphael.html#section-20",
+    "thumbnail": "../assets/vignettes/lieux/20d3736b2327eeba.webp"
   },
   {
     "id": "chambres-raphael-ostie",
@@ -4367,7 +4538,8 @@ const works=[
     "license": "Public domain fresco · Photo licence unconfirmed",
     "source": "Musei Vaticani",
     "sourceUrl": "",
-    "link": "chambres-raphael.html#section-22"
+    "link": "chambres-raphael.html#section-22",
+    "thumbnail": "../assets/vignettes/lieux/d037b1a217495308.webp"
   },
   {
     "id": "chambres-raphael-charlemagne",
@@ -4391,7 +4563,8 @@ const works=[
     "license": "Public domain fresco · Photo licence unconfirmed",
     "source": "Musei Vaticani",
     "sourceUrl": "",
-    "link": "chambres-raphael.html#section-24"
+    "link": "chambres-raphael.html#section-24",
+    "thumbnail": "../assets/vignettes/lieux/54e858676a705180.webp"
   },
   {
     "id": "chambres-raphael-serment",
@@ -4415,7 +4588,8 @@ const works=[
     "license": "Public domain fresco · Photo licence unconfirmed",
     "source": "Musei Vaticani",
     "sourceUrl": "",
-    "link": "chambres-raphael.html#section-26"
+    "link": "chambres-raphael.html#section-26",
+    "thumbnail": "../assets/vignettes/lieux/66fdc2260300245c.webp"
   },
   {
     "id": "chambres-raphael-vision",
@@ -4439,7 +4613,8 @@ const works=[
     "license": "Public domain fresco · Photo licence unconfirmed",
     "source": "Musei Vaticani",
     "sourceUrl": "",
-    "link": "chambres-raphael.html#section-29"
+    "link": "chambres-raphael.html#section-29",
+    "thumbnail": "../assets/vignettes/lieux/8f519c31ca638015.webp"
   },
   {
     "id": "chambres-raphael-milvius",
@@ -4463,7 +4638,8 @@ const works=[
     "license": "Public domain fresco · Photo licence unconfirmed",
     "source": "Musei Vaticani",
     "sourceUrl": "",
-    "link": "chambres-raphael.html#section-31"
+    "link": "chambres-raphael.html#section-31",
+    "thumbnail": "../assets/vignettes/lieux/09ae355741e585bb.webp"
   },
   {
     "id": "chambres-raphael-bapteme",
@@ -4487,7 +4663,8 @@ const works=[
     "license": "Public domain fresco · Photo licence unconfirmed",
     "source": "Musei Vaticani",
     "sourceUrl": "",
-    "link": "chambres-raphael.html#section-33"
+    "link": "chambres-raphael.html#section-33",
+    "thumbnail": "../assets/vignettes/lieux/48f1f9f3082372dd.webp"
   },
   {
     "id": "chambres-raphael-donation",
@@ -4511,7 +4688,8 @@ const works=[
     "license": "Public domain fresco · Photo licence unconfirmed",
     "source": "Musei Vaticani",
     "sourceUrl": "",
-    "link": "chambres-raphael.html#section-35"
+    "link": "chambres-raphael.html#section-35",
+    "thumbnail": "../assets/vignettes/lieux/e9bf3287db072e2e.webp"
   },
   {
     "id": "sixtine-botticelli-moise",
@@ -4535,7 +4713,8 @@ const works=[
     "license": "Public domain — PD-Art",
     "source": "Wikimedia Commons",
     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sandro_Botticelli_-_The_Trials_and_Calling_of_Moses_-_WGA2739.jpg",
-    "link": "chapelle-sixtine.html#section-4"
+    "link": "chapelle-sixtine.html#section-4",
+    "thumbnail": "../assets/vignettes/lieux/0172ec9b197b9a31.webp"
   },
   {
     "id": "sixtine-ghirlandaio-apotres",
@@ -4559,7 +4738,8 @@ const works=[
     "license": "Public domain — PD-Art / Public Domain Mark 1.0",
     "source": "Wikimedia Commons",
     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Domenico_Ghirlandaio_-_Llamada_a_los_primeros_ap%C3%B3stoles_%28Capilla_Sixtina%2C_Roma%2C_1481-82%29.jpg",
-    "link": "chapelle-sixtine.html#section-6"
+    "link": "chapelle-sixtine.html#section-6",
+    "thumbnail": "../assets/vignettes/lieux/7ca6e6aaad84dd0d.webp"
   },
   {
     "id": "sixtine-voute",
@@ -4583,7 +4763,8 @@ const works=[
     "license": "Public domain — PD-Art",
     "source": "Wikimedia Commons",
     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sistine_ceiling.jpg",
-    "link": "chapelle-sixtine.html#voute"
+    "link": "chapelle-sixtine.html#voute",
+    "thumbnail": "../assets/vignettes/lieux/ccc73fbc7227d703.webp"
   },
   {
     "id": "sixtine-lumiere",
@@ -4607,7 +4788,8 @@ const works=[
     "license": "Public domain — PD-Art / Public Domain Mark 1.0",
     "source": "Wikimedia Commons",
     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Michelangelo%2C_Separation_of_Light_from_Darkness_00.jpg",
-    "link": "chapelle-sixtine.html#section-11"
+    "link": "chapelle-sixtine.html#section-11",
+    "thumbnail": "../assets/vignettes/lieux/2158ed0199e15fa5.webp"
   },
   {
     "id": "sixtine-astres",
@@ -4631,7 +4813,8 @@ const works=[
     "license": "Public domain — PD-Art / Public Domain Mark 1.0",
     "source": "Wikimedia Commons",
     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Michelangelo%2C_Creation_of_the_Sun%2C_Moon%2C_and_Plants_01.jpg",
-    "link": "chapelle-sixtine.html#section-12"
+    "link": "chapelle-sixtine.html#section-12",
+    "thumbnail": "../assets/vignettes/lieux/4ffede9526499a91.webp"
   },
   {
     "id": "sixtine-eaux",
@@ -4655,7 +4838,8 @@ const works=[
     "license": "Public domain — PD-Art / Public Domain Mark 1.0",
     "source": "Wikimedia Commons",
     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Michelangelo%2C_Separation_of_the_Earth_from_the_Waters_00.jpg",
-    "link": "chapelle-sixtine.html#section-13"
+    "link": "chapelle-sixtine.html#section-13",
+    "thumbnail": "../assets/vignettes/lieux/84e403f3c435a36a.webp"
   },
   {
     "id": "sixtine-eve",
@@ -4679,7 +4863,8 @@ const works=[
     "license": "Public domain — PD-Art",
     "source": "Wikimedia Commons",
     "sourceUrl": "https://commons.wikimedia.org/wiki/File:The_Creation_of_Eve_%281%29.png",
-    "link": "chapelle-sixtine.html#section-16"
+    "link": "chapelle-sixtine.html#section-16",
+    "thumbnail": "../assets/vignettes/lieux/1d77ea7dba7e228b.webp"
   },
   {
     "id": "sixtine-chute",
@@ -4703,7 +4888,8 @@ const works=[
     "license": "Public domain — PD-Art / Public Domain Mark 1.0",
     "source": "Wikimedia Commons",
     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Michelangelo_S%C3%BCndenfall.jpg",
-    "link": "chapelle-sixtine.html#section-18"
+    "link": "chapelle-sixtine.html#section-18",
+    "thumbnail": "../assets/vignettes/lieux/fcb7e918673a211a.webp"
   },
   {
     "id": "sixtine-sacrifice",
@@ -4727,7 +4913,8 @@ const works=[
     "license": "Public domain — PD-Art / Public Domain Mark 1.0",
     "source": "Wikimedia Commons",
     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Michelangelo%2C_Sacrifice_of_Noah_00.jpg",
-    "link": "chapelle-sixtine.html#section-20"
+    "link": "chapelle-sixtine.html#section-20",
+    "thumbnail": "../assets/vignettes/lieux/537c3685c400bb00.webp"
   },
   {
     "id": "sixtine-deluge",
@@ -4751,7 +4938,8 @@ const works=[
     "license": "Public domain — PD-Art / Public Domain Mark 1.0",
     "source": "Wikimedia Commons",
     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Deluge%2C_Michelangelo.png",
-    "link": "chapelle-sixtine.html#section-21"
+    "link": "chapelle-sixtine.html#section-21",
+    "thumbnail": "../assets/vignettes/lieux/a255df240c8e0b7e.webp"
   },
   {
     "id": "sixtine-ivresse",
@@ -4775,7 +4963,8 @@ const works=[
     "license": "Public domain — PD-Art / Public Domain Mark 1.0",
     "source": "Wikimedia Commons",
     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Michelangelo%2C_Drunkenness_of_Noah_00.jpg",
-    "link": "chapelle-sixtine.html#section-22"
+    "link": "chapelle-sixtine.html#section-22",
+    "thumbnail": "../assets/vignettes/lieux/afa2575fd87b59f4.webp"
   },
   {
     "id": "sixtine-jonas",
@@ -4799,7 +4988,8 @@ const works=[
     "license": "Public domain — PD-Art / Public Domain Mark 1.0",
     "source": "Wikimedia Commons",
     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Michelangelo_jonah.jpg",
-    "link": "chapelle-sixtine.html#section-25"
+    "link": "chapelle-sixtine.html#section-25",
+    "thumbnail": "../assets/vignettes/lieux/22ad47f05331b0fa.webp"
   },
   {
     "id": "sixtine-sibylle-libyque",
@@ -4823,7 +5013,8 @@ const works=[
     "license": "Public domain — PD-Art / Public Domain Mark 1.0",
     "source": "Wikimedia Commons",
     "sourceUrl": "https://commons.wikimedia.org/wiki/File:LibyanSibyl_SistineChapel.jpg",
-    "link": "chapelle-sixtine.html#section-27"
+    "link": "chapelle-sixtine.html#section-27",
+    "thumbnail": "../assets/vignettes/lieux/68540e11e33d1f04.webp"
   },
   {
     "id": "sixtine-david-goliath",
@@ -4847,7 +5038,8 @@ const works=[
     "license": "Public domain — PD-Art",
     "source": "Wikimedia Commons",
     "sourceUrl": "https://commons.wikimedia.org/wiki/File:David_and_Goliath_%281%29.png",
-    "link": "chapelle-sixtine.html#ignudi"
+    "link": "chapelle-sixtine.html#ignudi",
+    "thumbnail": "../assets/vignettes/lieux/e5c65e05dcb1d822.webp"
   },
   {
     "id": "sixtine-jugement",
@@ -4871,7 +5063,8 @@ const works=[
     "license": "Public domain — PD-Art / Public Domain Mark 1.0",
     "source": "Wikimedia Commons",
     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Last_Judgement_%28Michelangelo%29.jpg",
-    "link": "chapelle-sixtine.html#jugement-dernier"
+    "link": "chapelle-sixtine.html#jugement-dernier",
+    "thumbnail": "../assets/vignettes/lieux/9f9995fc7adbdc2e.webp"
   },
   {
     "id": "atelier-giorgione-castelfranco",
@@ -4895,7 +5088,8 @@ const works=[
     "license": "Public domain",
     "source": "Cathédrale de Castelfranco Veneto",
     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Giorgione_-_Pala_di_Castelfranco.jpg",
-    "link": "giorgione.html#section-1"
+    "link": "giorgione.html#section-1",
+    "thumbnail": "../assets/vignettes/lieux/afa11fc64587da65.webp"
   },
   {
     "id": "atelier-giorgione-tempete",
@@ -4919,7 +5113,8 @@ const works=[
     "license": "Public domain",
     "source": "Gallerie dell’Accademia, Venise",
     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Giorgione,_The_tempest.jpg",
-    "link": "giorgione.html#section-3"
+    "link": "giorgione.html#section-3",
+    "thumbnail": "../assets/vignettes/lieux/86ebfe10fe855d10.webp"
   },
   {
     "id": "atelier-giorgione-philosophes",
@@ -4943,7 +5138,8 @@ const works=[
     "license": "Public domain",
     "source": "Kunsthistorisches Museum, Vienne",
     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Giorgione_-_Three_Philosophers_-_Google_Art_Project.jpg",
-    "link": "giorgione.html#section-4"
+    "link": "giorgione.html#section-4",
+    "thumbnail": "../assets/vignettes/lieux/6e045fcc866ee498.webp"
   },
   {
     "id": "atelier-giorgione-vieille",
@@ -4967,7 +5163,8 @@ const works=[
     "license": "CC BY-SA 3.0",
     "source": "Gallerie dell’Accademia, Venise",
     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Giorgione,_la_vecchia,_1506_ca._01.JPG",
-    "link": "giorgione.html#section-5"
+    "link": "giorgione.html#section-5",
+    "thumbnail": "../assets/vignettes/lieux/124cb7118e7b6849.webp"
   },
   {
     "id": "atelier-giorgione-joconde",
@@ -4991,7 +5188,8 @@ const works=[
     "license": "Public domain",
     "source": "Musée du Louvre, Paris",
     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mona_Lisa,_by_Leonardo_da_Vinci,_from_C2RMF_retouched.jpg",
-    "link": "giorgione.html#section-8"
+    "link": "giorgione.html#section-8",
+    "thumbnail": "../assets/vignettes/lieux/e7fa616ed883cdd3.webp"
   },
   {
     "id": "atelier-giorgione-concert",
@@ -5015,7 +5213,8 @@ const works=[
     "license": "Public domain",
     "source": "Musée du Louvre, Paris",
     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Le_Concert_champ%C3%AAtre,_by_Titian,_from_C2RMF_retouched.jpg",
-    "link": "giorgione.html#section-13"
+    "link": "giorgione.html#section-13",
+    "thumbnail": "../assets/vignettes/lieux/bd00b082b1b146aa.webp"
   },
   {
     "id": "atelier-giorgione-venise",
@@ -5039,7 +5238,8 @@ const works=[
     "license": "Public domain",
     "source": "Museo Correr, Venise",
     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Jacopo_de%27_Barbari_-_Venetie_MD.jpg",
-    "link": "giorgione.html"
+    "link": "giorgione.html",
+    "thumbnail": "../assets/vignettes/lieux/89ead74b5c33a5c0.webp"
   },
   {
     "id": "atelier-giorgione-portrait",
@@ -5063,7 +5263,8 @@ const works=[
     "license": "Public domain",
     "source": "Herzog Anton Ulrich-Museum, Brunswick",
     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Giorgione,_Self-Portrait_braunschweig.jpg",
-    "link": "giorgione.html"
+    "link": "giorgione.html",
+    "thumbnail": "../assets/vignettes/lieux/ceb5f14a8a4273ac.webp"
   },
   {
     "id": "atelier-giorgione-botticelli",
@@ -5087,7 +5288,8 @@ const works=[
     "license": "Public domain",
     "source": "Städel Museum, Francfort",
     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sandro_Botticelli_-_Idealized_Portrait_of_a_Lady_(Portrait_of_Simonetta_Vespucci_as_Nymph)_-_Google_Art_Project.jpg",
-    "link": "giorgione.html"
+    "link": "giorgione.html",
+    "thumbnail": "../assets/vignettes/lieux/8d1fc2fd287d991a.webp"
   },
   {
     "id": "antonello-annonciation-palerme",
@@ -5111,7 +5313,8 @@ const works=[
     "license": "Public domain",
     "source": "Wikimedia Commons (PD-Art)",
     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Virgin_Annunciate_(by_Antonello_da_Messina)_-_Galleria_Regionale_della_Sicilia,_Palermo.jpg",
-    "link": "antonello-de-messine.html#section-1"
+    "link": "antonello-de-messine.html#section-1",
+    "thumbnail": "../assets/vignettes/lieux/d55ea4b9efcf318f.webp"
   },
   {
     "id": "antonello-saint-jerome",
@@ -5135,7 +5338,8 @@ const works=[
     "license": "Public domain",
     "source": "Wikimedia Commons",
     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Antonello_da_Messina_-_St_Jerome_in_his_study_-_National_Gallery_London.jpg",
-    "link": "antonello-de-messine.html#section-2"
+    "link": "antonello-de-messine.html#section-2",
+    "thumbnail": "../assets/vignettes/lieux/8ea9ecfb923bc7a6.webp"
   },
   {
     "id": "antonello-pieta-prado",
@@ -5159,7 +5363,8 @@ const works=[
     "license": "Public domain",
     "source": "Wikimedia Commons",
     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cristo_muerto,_sostenido_por_un_%C3%A1ngel_(Antonello_da_Messina).jpg",
-    "link": "antonello-de-messine.html#section-3"
+    "link": "antonello-de-messine.html#section-3",
+    "thumbnail": "../assets/vignettes/lieux/fd09438e9eb01047.webp"
   },
   {
     "id": "bellini-presentation-temple",
@@ -5183,7 +5388,8 @@ const works=[
     "license": "Public domain",
     "source": "Wikimedia Commons",
     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bellini,_Giovanni_-_Darbringung_Christi_im_Tempel_-_Querini_Stampalia.jpg",
-    "link": "bellini.html#section-4"
+    "link": "bellini.html#section-4",
+    "thumbnail": "../assets/vignettes/lieux/62befc69e94d25d7.webp"
   },
   {
     "id": "bramantino-adoration-londres",
@@ -5207,7 +5413,8 @@ const works=[
     "license": "Public domain artwork · reproduction to be verified",
     "source": "National Gallery · NG3073",
     "sourceUrl": "",
-    "link": "bramante.html#section-2"
+    "link": "bramante.html#section-2",
+    "thumbnail": "../assets/vignettes/lieux/db2886854a2b1528.webp"
   },
   {
     "id": "brunelleschi-san-lorenzo",
@@ -5231,7 +5438,8 @@ const works=[
     "license": "CC BY 4.0",
     "source": "Regarder l’Art · Brunelleschi",
     "sourceUrl": "",
-    "link": "brunelleschi.html#lorenzo"
+    "link": "brunelleschi.html#lorenzo",
+    "thumbnail": "../assets/vignettes/lieux/92c2d00625923e35.webp"
   },
   {
     "id": "brunelleschi-santo-spirito",
@@ -5255,7 +5463,8 @@ const works=[
     "license": "CC BY 3.0 (artist page, attribution unverified)",
     "source": "Regarder l’Art · Brunelleschi",
     "sourceUrl": "",
-    "link": "brunelleschi.html#spirito"
+    "link": "brunelleschi.html#spirito",
+    "thumbnail": "../assets/vignettes/lieux/430beddb08cab857.webp"
   },
   {
     "id": "leonard-adoration-offices",
@@ -5279,7 +5488,8 @@ const works=[
     "license": "CC BY-SA 4.0",
     "source": "Justin Benttinen · Wikimedia Commons",
     "sourceUrl": "https://www.uffizi.it/en/artworks/leonardo-adoration-of-the-magi",
-    "link": "filippino-lippi.html#section-3"
+    "link": "filippino-lippi.html#section-3",
+    "thumbnail": "../assets/vignettes/lieux/e8981b76cc322ed6.webp"
   },
   {
     "id": "giotto-porte-doree",
@@ -5303,7 +5513,8 @@ const works=[
     "license": "CC BY-SA 3.0",
     "source": "Wikimedia Commons",
     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Giotto_-_Scrovegni_-_-06-_-_Meeting_at_the_Golden_Gate.jpg",
-    "link": "giotto.html#les-deux-baisers"
+    "link": "giotto.html#les-deux-baisers",
+    "thumbnail": "../assets/vignettes/lieux/a9484c8c1402a85e.webp"
   },
   {
     "id": "raphael-deposition-borghese",
@@ -5327,7 +5538,8 @@ const works=[
     "license": "Public domain",
     "source": "Wikimedia Commons",
     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Raffaello,_pala_baglioni,_deposizione.jpg",
-    "link": "raphael.html#section-1"
+    "link": "raphael.html#section-1",
+    "thumbnail": "../assets/vignettes/lieux/58e7e962cd5be08a.webp"
   },
   {
     "id": "raphael-castiglione",
@@ -5351,6 +5563,7 @@ const works=[
     "license": "Public domain",
     "source": "Wikimedia Commons",
     "sourceUrl": "https://commons.wikimedia.org/wiki/Special:MediaSearch?type=image&search=Portrait%20of%20Baldassare%20Castiglione",
-    "link": "raphael.html#section-4"
+    "link": "raphael.html#section-4",
+    "thumbnail": "../assets/vignettes/lieux/1d1b69c62e62aec1.webp"
   }
 ];
