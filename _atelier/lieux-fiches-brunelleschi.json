@@ -20,8 +20,8 @@
       "countryEN": "Italy",
       "museum": "Basilique San Lorenzo",
       "museumEN": "Basilica of San Lorenzo",
-      "date": "",
-      "dateEN": "",
+      "date": "XVe siècle (reconstruction)",
+      "dateEN": "15th century (rebuilding)",
       "credit": {
         "photographer": "Zairon",
         "photographerEN": "Zairon",
@@ -47,15 +47,15 @@
       "countryEN": "Italy",
       "museum": "Basilique Santo Spirito",
       "museumEN": "Basilica of Santo Spirito",
-      "date": "",
-      "dateEN": "",
+      "date": "Début des travaux en 1444",
+      "dateEN": "Construction began in 1444",
       "credit": {
         "photographer": "Photographe à confirmer",
         "photographerEN": "Photographer unconfirmed",
         "source": "Regarder l’Art · Brunelleschi",
         "sourceUrl": "",
-        "license": "CC BY 3.0",
-        "licenseEN": "CC BY 3.0"
+        "license": "CC BY 3.0 (selon la fiche, attribution à vérifier)",
+        "licenseEN": "CC BY 3.0 (artist page, attribution unverified)"
       }
     }
   ]
