@@ -295,7 +295,12 @@ const works=[
     "id": "work-11",
     "country": "Italie",
     "displayTitle": "Crucifix de Santa Croce",
-    "moreLinks": []
+    "moreLinks": [
+      {
+        "href": "giotto.html#pour-aller-plus-loin",
+        "label": "Voir chez Giotto"
+      }
+    ]
   },
   {
     "city": "Florence",
@@ -396,7 +401,12 @@ const works=[
     "id": "work-15",
     "country": "Italie",
     "displayTitle": "Crucifix de Santa Maria Novella",
-    "moreLinks": []
+    "moreLinks": [
+      {
+        "href": "donatello.html#section-5",
+        "label": "Voir chez Donatello"
+      }
+    ]
   },
   {
     "city": "Florence",
@@ -534,6 +544,14 @@ const works=[
       {
         "href": "parcours-antiquite.html#chapitre-2",
         "label": "Parcours thématique"
+      },
+      {
+        "href": "verrocchio.html#section-2",
+        "label": "Voir chez Verrocchio"
+      },
+      {
+        "href": "michel-ange.html#comparaison-trois-david",
+        "label": "Voir chez Michel-Ange"
       }
     ]
   },
@@ -1001,7 +1019,12 @@ const works=[
     "id": "work-139",
     "country": "Italie",
     "displayTitle": "L’Hôpital des Innocents",
-    "moreLinks": []
+    "moreLinks": [
+      {
+        "href": "brunelleschi.html#innocenti",
+        "label": "Voir chez Brunelleschi"
+      }
+    ]
   },
   {
     "city": "Padoue",
@@ -1025,7 +1048,12 @@ const works=[
     "id": "work-140",
     "country": "Italie",
     "displayTitle": "Gattamelata",
-    "moreLinks": []
+    "moreLinks": [
+      {
+        "href": "verrocchio.html#section-5",
+        "label": "Voir chez Verrocchio"
+      }
+    ]
   },
   {
     "city": "Florence",
@@ -1164,6 +1192,10 @@ const works=[
       {
         "href": "chambres-raphael.html#section-2",
         "label": "Chambres de Raphaël"
+      },
+      {
+        "href": "bramante.html#section-7",
+        "label": "Voir chez Bramante"
       }
     ]
   },
@@ -1309,7 +1341,12 @@ const works=[
     "id": "work-152",
     "country": "Italie",
     "displayTitle": "Le Baiser de Judas",
-    "moreLinks": []
+    "moreLinks": [
+      {
+        "href": "giotto.html#les-deux-baisers",
+        "label": "Voir chez Giotto"
+      }
+    ]
   },
   {
     "city": "Florence",
@@ -1357,7 +1394,12 @@ const works=[
     "id": "work-154",
     "country": "Italie",
     "displayTitle": "La Cène",
-    "moreLinks": []
+    "moreLinks": [
+      {
+        "href": "bramante.html#section-4",
+        "label": "Voir chez Bramante"
+      }
+    ]
   },
   {
     "city": "Vatican",
@@ -1458,7 +1500,12 @@ const works=[
     "id": "work-158",
     "country": "France",
     "displayTitle": "Portrait d’un homme",
-    "moreLinks": []
+    "moreLinks": [
+      {
+        "href": "antonello-de-messine.html#section-0",
+        "label": "Voir chez Antonello de Messine"
+      }
+    ]
   },
   {
     "city": "Cracovie",
@@ -1506,7 +1553,12 @@ const works=[
     "id": "work-160",
     "country": "Autriche",
     "displayTitle": "Laura",
-    "moreLinks": []
+    "moreLinks": [
+      {
+        "href": "giorgione.html#section-2",
+        "label": "Voir chez Giorgione"
+      }
+    ]
   },
   {
     "city": "Florence",
@@ -1554,7 +1606,12 @@ const works=[
     "id": "work-162",
     "country": "Cité du Vatican",
     "displayTitle": "La Transfiguration",
-    "moreLinks": []
+    "moreLinks": [
+      {
+        "href": "raphael.html#section-6",
+        "label": "Voir chez Raphaël"
+      }
+    ]
   },
   {
     "city": "Venise",
@@ -1698,7 +1755,12 @@ const works=[
     "id": "work-169",
     "country": "Allemagne",
     "displayTitle": "La Vénus endormie",
-    "moreLinks": []
+    "moreLinks": [
+      {
+        "href": "giorgione.html#section-6",
+        "label": "Voir chez Giorgione"
+      }
+    ]
   },
   {
     "city": "Florence",
@@ -1722,7 +1784,12 @@ const works=[
     "id": "work-170",
     "country": "Italie",
     "displayTitle": "La Vénus d’Urbin",
-    "moreLinks": []
+    "moreLinks": [
+      {
+        "href": "giorgione.html#section-10",
+        "label": "Voir chez Giorgione"
+      }
+    ]
   },
   {
     "city": "Londres",
@@ -1774,6 +1841,10 @@ const works=[
       {
         "href": "parcours-homme.html#chapitre-6",
         "label": "Parcours thématique"
+      },
+      {
+        "href": "michel-ange.html#section-2",
+        "label": "Voir chez Michel-Ange"
       }
     ]
   },
@@ -2063,7 +2134,12 @@ const works=[
     "id": "work-84",
     "country": "Italie",
     "displayTitle": "Pietà",
-    "moreLinks": []
+    "moreLinks": [
+      {
+        "href": "bellini.html#section-3",
+        "label": "Voir chez Giovanni Bellini"
+      }
+    ]
   },
   {
     "city": "Plaisance",
@@ -2183,7 +2259,12 @@ const works=[
     "id": "work-89",
     "country": "Italie",
     "displayTitle": "Le Colleoni",
-    "moreLinks": []
+    "moreLinks": [
+      {
+        "href": "verrocchio.html#section-5",
+        "label": "Voir chez Verrocchio"
+      }
+    ]
   },
   {
     "city": "Florence",
@@ -2472,7 +2553,12 @@ const works=[
     "alt": "David",
     "link": "verrocchio.html",
     "description": "",
-    "moreLinks": []
+    "moreLinks": [
+      {
+        "href": "michel-ange.html#comparaison-trois-david",
+        "label": "Voir chez Michel-Ange"
+      }
+    ]
   },
   {
     "id": "atelier-imagesverrocchioandreadelverrocchioincredulitadisantommaso146783orsanmichelejpg",
@@ -2742,7 +2828,12 @@ const works=[
     "alt": "Le Mariage de la Vierge",
     "link": "perugin.html",
     "description": "",
-    "moreLinks": []
+    "moreLinks": [
+      {
+        "href": "bramante.html#section-6",
+        "label": "Voir chez Bramante"
+      }
+    ]
   },
   {
     "id": "atelier-imagesmantegnamantegnaautoportraitpresumejpg",
@@ -2794,6 +2885,10 @@ const works=[
       {
         "href": "mantegna.html#section-0",
         "label": "Autre accès à l’œuvre"
+      },
+      {
+        "href": "parcours-antiquite.html#chapitre-4",
+        "label": "Parcours thématique"
       }
     ],
     "sublocation": "Chambre des Époux"
@@ -2849,6 +2944,10 @@ const works=[
       {
         "href": "mantegna.html#section-1",
         "label": "Autre accès à l’œuvre"
+      },
+      {
+        "href": "parcours-corps.html#chapitre-1",
+        "label": "Parcours thématique"
       }
     ]
   },
@@ -3073,7 +3172,12 @@ const works=[
     "alt": "Crucifix de Santa Croce — état avant l’inondation de 1966",
     "link": "cimabue.html",
     "description": "",
-    "moreLinks": []
+    "moreLinks": [
+      {
+        "href": "giotto.html#pour-aller-plus-loin",
+        "label": "Voir chez Giotto"
+      }
+    ]
   },
   {
     "id": "atelier-imagescimabuecimabueflagellationpng",
@@ -3145,7 +3249,12 @@ const works=[
     "alt": "Portrait d’homme, dit Le Condottiere",
     "link": "antonello-de-messine.html",
     "description": "",
-    "moreLinks": []
+    "moreLinks": [
+      {
+        "href": "parcours-figures.html#chapitre-4",
+        "label": "Rendre les figures vivantes"
+      }
+    ]
   },
   {
     "id": "atelier-imagesgiovannibellinigiovannibellinitritticodeifrarijpeg",
@@ -3217,7 +3326,12 @@ const works=[
     "alt": "Saint François dans le désert",
     "link": "bellini.html",
     "description": "",
-    "moreLinks": []
+    "moreLinks": [
+      {
+        "href": "giorgione.html#section-7",
+        "label": "Voir chez Giorgione"
+      }
+    ]
   },
   {
     "id": "atelier-imagesgiovannibellinipietabellinijpg",
@@ -3241,7 +3355,12 @@ const works=[
     "alt": "La Pietà de Milan",
     "link": "bellini.html",
     "description": "",
-    "moreLinks": []
+    "moreLinks": [
+      {
+        "href": "parcours-sciences.html#chapitre-5",
+        "label": "L’Art et les sciences"
+      }
+    ]
   },
   {
     "id": "atelier-imagesgiovannibelliniandreamantegnathepresentationgoogleartprojectfxdjpg",
@@ -3337,7 +3456,16 @@ const works=[
     "alt": "Le David",
     "link": "michel-ange.html#section-2",
     "description": "",
-    "moreLinks": []
+    "moreLinks": [
+      {
+        "href": "parcours-corps.html#chapitre-6",
+        "label": "Explorer le corps et la beauté"
+      },
+      {
+        "href": "parcours-homme.html#chapitre-6",
+        "label": "L’Homme au centre du regard"
+      }
+    ]
   },
   {
     "id": "atelier-imagesmichelangetondodonijpg",
@@ -3510,7 +3638,16 @@ const works=[
     "alt": "David, vue de face",
     "link": "michel-ange.html",
     "description": "",
-    "moreLinks": []
+    "moreLinks": [
+      {
+        "href": "donatello.html#section-1",
+        "label": "Voir chez Donatello"
+      },
+      {
+        "href": "verrocchio.html#section-2",
+        "label": "Voir chez Verrocchio"
+      }
+    ]
   },
   {
     "id": "atelier-imagesmichelangeaugusterodinthoughtjpg",

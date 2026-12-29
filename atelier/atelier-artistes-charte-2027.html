@@ -1756,7 +1756,8 @@ async function syncPlaces2027(merge, entries, read){
    if(!cities.has(w.city))cities.set(w.city,new Set());
    cities.get(w.city).add(w.museum);
    const venue=w.official? `<a href="${safe(w.official)}">${safe(w.museum)}</a>`:safe(w.museum);
-   return `<article class="work" data-place-id="${safe(w.id)}"><img src="${safe(w.image)}" alt="${safe(w.title)}" style="max-width:160px;height:auto"><div><p>${safe(w.city)} · ${venue}</p><h3>${safe(w.displayTitle)}</h3><a href="${safe(w.link)}">${safe(w.artist)} →</a></div></article>`;
+   const extra=(w.moreLinks||[]).map(x=>`<br><a href="${safe(x.href)}">${safe(x.label)}</a>`).join('');
+   return `<article class="work" data-place-id="${safe(w.id)}"><img src="${safe(w.image)}" alt="${safe(w.title)}" style="max-width:160px;height:auto"><div><p>${safe(w.city)} · ${venue}</p><h3>${safe(w.displayTitle)}</h3><a href="${safe(w.link)}">${safe(w.artist)} →</a>${extra}</div></article>`;
   }).join('');
   const n=rows.length,m=[...cities.values()].reduce((sum,set)=>sum+set.size,0),c=cities.size;
   const count=en?

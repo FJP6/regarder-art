@@ -128,6 +128,39 @@ def check_artist_additions(rows, lang):
     assert len(expected) == 11
 
 
+def check_artist_returns(rows, prefix, tracked):
+    banner = 'images/fra-angelico/Fra_Angelico_Visage.png'
+    assert banner in tracked
+    src = ('../' if prefix else '') + banner
+    assert f'src="{src}"' in Path(prefix + 'fra-angelico.html').read_text()
+    expected = {
+        "work-152": "giotto.html#les-deux-baisers",
+        "work-11": "giotto.html#pour-aller-plus-loin",
+        "work-139": "brunelleschi.html#innocenti",
+        "work-15": "donatello.html#section-5",
+        "work-20": "verrocchio.html#section-2",
+        "work-89": "verrocchio.html#section-5",
+        "work-140": "verrocchio.html#section-5",
+        "atelier-imagesverrocchiodavidandreadelverrocchioca146669bargelloflorenz01jpg": "michel-ange.html#comparaison-trois-david",
+        "work-162": "raphael.html#section-6",
+        "work-154": "bramante.html#section-4",
+        "atelier-imagesleperuginraffaellospozaliziowebgalleryofartjpg": "bramante.html#section-6",
+        "work-146": "bramante.html#section-7",
+        "work-160": "giorgione.html#section-2",
+        "work-169": "giorgione.html#section-6",
+        "atelier-imagesgiovannibellinigiovannibellinistfrancisinecstasyjpg": "giorgione.html#section-7",
+        "work-170": "giorgione.html#section-10",
+        "atelier-imagesmantegnamantegnacameradeglisposijpg": "mantegna.html#section-0",
+        "atelier-imagesmantegnaandreamantegnathelamentationoverthedeadchristwga13981jpg": "mantegna.html#section-1",
+        "atelier-imagesmantegnamantegnatriomphevertusanscadrejpg": "mantegna.html#section-2"
+    }
+    by_id = {w['id']: w for w in rows}
+    for key, target in expected.items():
+        work = by_id[key]
+        links = [work['link']] + [x['href'] for x in work['moreLinks']]
+        assert links.count(target) == 1, (prefix, key, target)
+
+
 def test_catalogues():
     pages = {}
     errors = []
@@ -139,6 +172,7 @@ def test_catalogues():
     for lang, prefix in [('fr', ''), ('en', 'en/')]:
         data = Path(f'assets/catalogues/lieux-{lang}.js').read_text()
         rows = json.loads(data.split('=', 1)[1].strip().rstrip(';'))
+        check_artist_returns(rows, prefix, tracked)
         check_artist_additions(rows, lang)
         check_rooms(rows, lang)
         check_sistine_chapel(rows, lang)

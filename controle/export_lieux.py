@@ -21,10 +21,14 @@ def card(w):
     if a['official']:
         museum = '<a href="{official}">{museum}</a>'.format(**a)
     a['venue'] = museum
+    a['extra'] = ''.join(
+        '<br><a href="{}">{}</a>'.format(escape(x['href'], quote=False).replace('"', '&quot;'),
+                                        escape(x['label'], quote=False).replace('"', '&quot;'))
+        for x in w.get('moreLinks', []))
     return ('<article class="work" data-place-id="{id}"><img src="{image}" alt="{title}" '
             'style="max-width:160px;height:auto"><div><p>{city} · '
             '{venue}</p><h3>{displayTitle}</h3>'
-            '<a href="{link}">{artist} →</a></div></article>').format(**a)
+            '<a href="{link}">{artist} →</a>{extra}</div></article>').format(**a)
 
 
 def counter(rows, lang):
