@@ -1,0 +1,62 @@
+{
+  "artist": {
+    "name": "Filippo Brunelleschi",
+    "slug": "brunelleschi"
+  },
+  "library": [
+    {
+      "id": "brunelleschi-san-lorenzo",
+      "placeId": "brunelleschi-san-lorenzo",
+      "placeSection": "lorenzo",
+      "artist": "Filippo Brunelleschi",
+      "publishPlace": true,
+      "createMuseum": true,
+      "image": "images/brunelleschi/illustration-06.jpg",
+      "title": "Basilique San Lorenzo",
+      "titleEN": "Basilica of San Lorenzo",
+      "city": "Florence",
+      "cityEN": "Florence",
+      "country": "Italie",
+      "countryEN": "Italy",
+      "museum": "Basilique San Lorenzo",
+      "museumEN": "Basilica of San Lorenzo",
+      "date": "",
+      "dateEN": "",
+      "credit": {
+        "photographer": "Zairon",
+        "photographerEN": "Zairon",
+        "source": "Regarder l’Art · Brunelleschi",
+        "sourceUrl": "",
+        "license": "CC BY 4.0",
+        "licenseEN": "CC BY 4.0"
+      }
+    },
+    {
+      "id": "brunelleschi-santo-spirito",
+      "placeId": "brunelleschi-santo-spirito",
+      "placeSection": "spirito",
+      "artist": "Filippo Brunelleschi",
+      "publishPlace": true,
+      "createMuseum": true,
+      "image": "images/brunelleschi/illustration-08.jpg",
+      "title": "Basilique Santo Spirito",
+      "titleEN": "Basilica of Santo Spirito",
+      "city": "Florence",
+      "cityEN": "Florence",
+      "country": "Italie",
+      "countryEN": "Italy",
+      "museum": "Basilique Santo Spirito",
+      "museumEN": "Basilica of Santo Spirito",
+      "date": "",
+      "dateEN": "",
+      "credit": {
+        "photographer": "Photographe à confirmer",
+        "photographerEN": "Photographer unconfirmed",
+        "source": "Regarder l’Art · Brunelleschi",
+        "sourceUrl": "",
+        "license": "CC BY 3.0",
+        "licenseEN": "CC BY 3.0"
+      }
+    }
+  ]
+}

@@ -1,0 +1,89 @@
+{
+  "artist": {
+    "name": "Antonello de Messine",
+    "slug": "antonello-de-messine"
+  },
+  "library": [
+    {
+      "id": "antonello-annonciation-palerme",
+      "placeId": "antonello-annonciation-palerme",
+      "placeSection": "section-1",
+      "artist": "Antonello de Messine",
+      "publishPlace": true,
+      "createMuseum": true,
+      "image": "images/antonello-de-messine/antonello-annonciation.jpg",
+      "title": "La Vierge de l’Annonciation (Palerme)",
+      "titleEN": "Virgin Annunciate (Palermo)",
+      "city": "Palerme",
+      "cityEN": "Palermo",
+      "country": "Italie",
+      "countryEN": "Italy",
+      "museum": "Galleria Regionale della Sicilia, Palazzo Abatellis",
+      "museumEN": "Galleria Regionale della Sicilia, Palazzo Abatellis",
+      "date": "",
+      "dateEN": "",
+      "credit": {
+        "photographer": "Wikimedia Commons · photographe non précisé",
+        "photographerEN": "Wikimedia Commons · photographer not specified",
+        "source": "Wikimedia Commons",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Virgin_Annunciate_(by_Antonello_da_Messina)_-_Galleria_Regionale_della_Sicilia,_Palermo.jpg",
+        "license": "Domaine public",
+        "licenseEN": "Public domain"
+      }
+    },
+    {
+      "id": "antonello-saint-jerome",
+      "placeId": "antonello-saint-jerome",
+      "placeSection": "section-2",
+      "artist": "Antonello de Messine",
+      "publishPlace": true,
+      "createMuseum": false,
+      "image": "images/antonello-de-messine/antonello-saint-jerome.jpg",
+      "title": "Saint Jérôme dans son étude",
+      "titleEN": "Saint Jerome in his Study",
+      "city": "Londres",
+      "cityEN": "London",
+      "country": "Royaume-Uni",
+      "countryEN": "United Kingdom",
+      "museum": "National Gallery",
+      "museumEN": "National Gallery",
+      "date": "",
+      "dateEN": "",
+      "credit": {
+        "photographer": "The National Gallery, London · Wikimedia Commons",
+        "photographerEN": "The National Gallery, London · Wikimedia Commons",
+        "source": "Wikimedia Commons",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Antonello_da_Messina_-_St_Jerome_in_his_study_-_National_Gallery_London.jpg",
+        "license": "Domaine public",
+        "licenseEN": "Public domain"
+      }
+    },
+    {
+      "id": "antonello-pieta-prado",
+      "placeId": "antonello-pieta-prado",
+      "placeSection": "section-3",
+      "artist": "Antonello de Messine",
+      "publishPlace": true,
+      "createMuseum": false,
+      "image": "images/antonello-de-messine/antonello-pieta.jpg",
+      "title": "Pietà — Le Christ mort soutenu par un ange",
+      "titleEN": "Pietà — The Dead Christ Supported by an Angel",
+      "city": "Madrid",
+      "cityEN": "Madrid",
+      "country": "Espagne",
+      "countryEN": "Spain",
+      "museum": "Musée du Prado",
+      "museumEN": "Prado Museum",
+      "date": "",
+      "dateEN": "",
+      "credit": {
+        "photographer": "Museo Nacional del Prado · Wikimedia Commons",
+        "photographerEN": "Museo Nacional del Prado · Wikimedia Commons",
+        "source": "Wikimedia Commons",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cristo_muerto,_sostenido_por_un_%C3%A1ngel_(Antonello_da_Messina).jpg",
+        "license": "Domaine public",
+        "licenseEN": "Public domain"
+      }
+    }
+  ]
+}

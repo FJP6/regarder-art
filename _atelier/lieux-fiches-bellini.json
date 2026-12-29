@@ -1,0 +1,35 @@
+{
+  "artist": {
+    "name": "Giovanni Bellini",
+    "slug": "bellini"
+  },
+  "library": [
+    {
+      "id": "bellini-presentation-temple",
+      "placeId": "bellini-presentation-temple",
+      "placeSection": "section-4",
+      "artist": "Giovanni Bellini",
+      "publishPlace": true,
+      "createMuseum": true,
+      "image": "images/giovanni-bellini/Bellini,_Giovanni_-_Darbringung_Christi_im_Tempel_-_Querini_Stampalia.jpg",
+      "title": "La Présentation au Temple",
+      "titleEN": "The Presentation at the Temple",
+      "city": "Venise",
+      "cityEN": "Venice",
+      "country": "Italie",
+      "countryEN": "Italy",
+      "museum": "Fondazione Querini Stampalia",
+      "museumEN": "Fondazione Querini Stampalia",
+      "date": "",
+      "dateEN": "",
+      "credit": {
+        "photographer": "Piero Codato",
+        "photographerEN": "Piero Codato",
+        "source": "Wikimedia Commons",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Giovanni_Bellini_-_Presentation_at_the_Temple._Querini_Stampalia.jpg",
+        "license": "Domaine public",
+        "licenseEN": "Public domain"
+      }
+    }
+  ]
+}

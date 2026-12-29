@@ -1,0 +1,36 @@
+{
+  "artist": {
+    "name": "Filippino Lippi",
+    "slug": "filippino-lippi"
+  },
+  "library": [
+    {
+      "id": "leonard-adoration-offices",
+      "placeId": "leonard-adoration-offices",
+      "placeSection": "section-3",
+      "artist": "Léonard de Vinci",
+      "publishPlace": true,
+      "createMuseum": false,
+      "image": "images/filippino-lippi/Adoration of the Magi.jpg",
+      "title": "L’Adoration des Mages",
+      "titleEN": "Adoration of the Magi",
+      "city": "Florence",
+      "cityEN": "Florence",
+      "country": "Italie",
+      "countryEN": "Italy",
+      "museum": "Galerie des Offices",
+      "museumEN": "Uffizi Gallery",
+      "date": "inachevée en 1481",
+      "dateEN": "unfinished in 1481",
+      "credit": {
+        "photographer": "Justin Benttinen",
+        "photographerEN": "Justin Benttinen",
+        "source": "Justin Benttinen · Wikimedia Commons",
+        "sourceUrl": "https://www.uffizi.it/en/artworks/leonardo-adoration-of-the-magi",
+        "license": "CC BY-SA 4.0",
+        "licenseEN": "CC BY-SA 4.0"
+      },
+      "attributionEN": "Leonardo da Vinci"
+    }
+  ]
+}

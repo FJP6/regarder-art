@@ -1,0 +1,35 @@
+{
+  "artist": {
+    "name": "Donato Bramante",
+    "slug": "bramante"
+  },
+  "library": [
+    {
+      "id": "bramantino-adoration-londres",
+      "placeId": "bramantino-adoration-londres",
+      "placeSection": "section-2",
+      "artist": "Bramantino",
+      "publishPlace": true,
+      "createMuseum": false,
+      "image": "images/bramante/mages.jpg",
+      "title": "L’Adoration des Mages",
+      "titleEN": "The Adoration of the Kings",
+      "city": "Londres",
+      "cityEN": "London",
+      "country": "Royaume-Uni",
+      "countryEN": "United Kingdom",
+      "museum": "National Gallery",
+      "museumEN": "National Gallery",
+      "date": "vers 1500",
+      "dateEN": "c. 1500",
+      "credit": {
+        "photographer": "Photographe non indiqué dans la fiche",
+        "photographerEN": "Photographer not listed on the artist page",
+        "source": "Regarder l’Art · Bramante",
+        "sourceUrl": "",
+        "license": "Œuvre du domaine public · reproduction à vérifier",
+        "licenseEN": "Public domain artwork · reproduction to be verified"
+      }
+    }
+  ]
+}

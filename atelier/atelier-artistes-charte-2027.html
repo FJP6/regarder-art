@@ -1931,6 +1931,7 @@ async function index2027(merge,entries,sources,warning){
        return source.replace(ref,data+'?v='+tag);
      });
    }
+   if(!entries.has('assets/nouveautes.json'))continue;
    const path=dir+'index.html';
    if(!sources.has(path)||!sources.get(path).size){warning('Accueil absent : '+path);continue}
    await merge(path,source=>{

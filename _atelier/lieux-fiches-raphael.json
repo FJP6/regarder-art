@@ -1,0 +1,64 @@
+{
+  "artist": {
+    "name": "Raphaël",
+    "slug": "raphael"
+  },
+  "library": [
+    {
+      "id": "raphael-deposition-borghese",
+      "placeId": "raphael-deposition-borghese",
+      "placeSection": "section-1",
+      "artist": "Raphaël",
+      "publishPlace": true,
+      "createMuseum": true,
+      "image": "images/raphael/deposition.jpg",
+      "title": "La Déposition Borghèse",
+      "titleEN": "The Borghese Entombment",
+      "city": "Rome",
+      "cityEN": "Rome",
+      "country": "Italie",
+      "countryEN": "Italy",
+      "museum": "Galerie Borghèse",
+      "museumEN": "Borghese Gallery",
+      "date": "",
+      "dateEN": "",
+      "credit": {
+        "photographer": "aiwaz.net",
+        "photographerEN": "aiwaz.net",
+        "source": "Wikimedia Commons",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Raffaello,_pala_baglioni,_deposizione.jpg",
+        "license": "Domaine public",
+        "licenseEN": "Public domain"
+      },
+      "attributionEN": "Raphael"
+    },
+    {
+      "id": "raphael-castiglione",
+      "placeId": "raphael-castiglione",
+      "placeSection": "section-4",
+      "artist": "Raphaël",
+      "publishPlace": true,
+      "createMuseum": false,
+      "image": "images/raphael/castiglione.jpg",
+      "title": "Portrait de Baldassare Castiglione",
+      "titleEN": "Portrait of Baldassare Castiglione",
+      "city": "Paris",
+      "cityEN": "Paris",
+      "country": "France",
+      "countryEN": "France",
+      "museum": "Musée du Louvre",
+      "museumEN": "Louvre Museum",
+      "date": "",
+      "dateEN": "",
+      "credit": {
+        "photographer": "Elsa Lambert (C2RMF), 2010",
+        "photographerEN": "Elsa Lambert (C2RMF), 2010",
+        "source": "Wikimedia Commons",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/Special:MediaSearch?type=image&search=Portrait%20of%20Baldassare%20Castiglione",
+        "license": "Domaine public",
+        "licenseEN": "Public domain"
+      },
+      "attributionEN": "Raphael"
+    }
+  ]
+}

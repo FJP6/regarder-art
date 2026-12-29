@@ -108,6 +108,26 @@ def check_sistine_chapel(rows, lang):
         assert w['image'].endswith('/david-goliath.png') == (w['link'] == base + 'ignudi')
 
 
+def check_artist_additions(rows, lang):
+    """Les onze repères de la phase 4.3.2 doivent rester liés à leur fiche."""
+    by_id = {row['id']: row for row in rows}
+    expected = set()
+    for path in sorted(Path('_atelier').glob('lieux-fiches-*.json')):
+        fragment = json.loads(path.read_text())
+        slug = fragment['artist']['slug']
+        for item in fragment['library']:
+            key = item['placeId']
+            assert item['publishPlace'] and key not in expected, key
+            expected.add(key)
+            row = by_id[key]
+            image = ('../' if lang == 'en' else '') + item['image']
+            assert row['image'] == image and row['link'] == slug + '.html#' + item['placeSection'], key
+            assert row['displayTitle'] == item['titleEN' if lang == 'en' else 'title'], key
+            assert row['credit'] and row['license'] and row['artistIds'], key
+            assert sum(r['image'] == image for r in rows) == 1, key
+    assert len(expected) == 11
+
+
 def test_catalogues():
     pages = {}
     errors = []
@@ -119,6 +139,7 @@ def test_catalogues():
     for lang, prefix in [('fr', ''), ('en', 'en/')]:
         data = Path(f'assets/catalogues/lieux-{lang}.js').read_text()
         rows = json.loads(data.split('=', 1)[1].strip().rstrip(';'))
+        check_artist_additions(rows, lang)
         check_rooms(rows, lang)
         check_sistine_chapel(rows, lang)
         ids = {w['id'] for w in rows}
