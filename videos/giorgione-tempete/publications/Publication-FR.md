@@ -14,6 +14,8 @@ https://regarder-art.fr/giorgione.html
 
 Apprendre à voir, oser regarder.
 
+Œuvre conservée aux Gallerie dell’Accademia de Venise : @gallerieaccademiavenezia
+
 Crédit capsule : Giorgione, La Tempête, Gallerie dell’Accademia, Venise. Reproduction : Gallerie dell’Accademia via Wikimedia Commons, domaine public (PD-Art).
 
 #Giorgione #RenaissanceItalienne #HistoireDeLArt #Peinture #RegarderLArt

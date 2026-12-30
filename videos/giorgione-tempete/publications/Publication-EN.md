@@ -14,6 +14,8 @@ https://regarder-art.fr/en/giorgione.html
 
 Learn to see, dare to look.
 
+Painting held at the Gallerie dell’Accademia, Venice: @gallerieaccademiavenezia
+
 Capsule image credit: Giorgione, The Tempest, Gallerie dell’Accademia, Venice. Reproduction: Gallerie dell’Accademia via Wikimedia Commons, public domain (PD-Art).
 
 #Giorgione #ItalianRenaissance #ArtHistory #Painting #RegarderLArt
