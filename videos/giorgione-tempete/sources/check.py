@@ -38,7 +38,7 @@ check('Bebas Neue authentique',font(64,True).getname()[0]=='Bebas Neue',str(font
 check('Caveat Bold authentique',font(64).getname()[0]=='Caveat' and b'Bold' in font(64).get_variation_names())
 for d in json.loads((R/'credits/inventaire.json').read_text()):
  check('source intègre '+d['artist'],hashlib.sha256((R/d['file']).read_bytes()).hexdigest()==d['sha256'])
-check('aucun export final avant accord',not list((R/'capsules').glob('*.mp4')) and not list((R/'frises').glob('*.mp4')))
+check('aucun export final avant accord',json.loads((R/'controle/validation.json').read_text()).get('approved') or (not list((R/'capsules').glob('*.mp4')) and not list((R/'frises').glob('*.mp4'))))
 out={'phase':2,'results':checks,'passed':sum(c['passed'] for c in checks),'failed':[c for c in checks if not c['passed']],'final_ffprobe':'not applicable — no final MP4 before approval'}
 (R/'controle/qa-previews.json').write_text(json.dumps(out,ensure_ascii=False,indent=2))
 print(json.dumps({k:v for k,v in out.items() if k!='results'},ensure_ascii=False,indent=2))

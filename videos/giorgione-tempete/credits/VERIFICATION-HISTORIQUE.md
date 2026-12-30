@@ -19,3 +19,9 @@ Les deux requêtes ont répondu HTTP 200, avec des pages intitulées Giorgione e
 - https://regarder-art.fr/en/giorgione.html
 
 Les descriptions de publication sont des brouillons prêts à réviser après validation. Aucune diffusion ni programmation n’a été effectuée.
+
+# Validation et complément bibliographique
+
+Jérôme a répondu « oui » à la demande explicite de validation des aperçus et de poursuite de la production dans cette conversation. Le scénario et les dates montrés dans les aperçus sont conservés dans les fichiers finaux. Les divergences ci-dessus restent documentées ; cette validation ne les transforme pas en certitudes scientifiques.
+
+La recherche dans Open Library confirme **Edgar Wind**, *Giorgione’s Tempesta, with Comments on Giorgione’s Poetic Allegories*, **1969** : https://openlibrary.org/works/OL4889182W. Crossref confirme une recension de Patrice Marandel, 1971, DOI https://doi.org/10.3917/rda.011.0105a. Métadonnées conservées dans `wind-bibliographie.json`. La consultation de l’ouvrage original n’a pas été établie : la formulation relative aux colonnes demeure une réserve bibliographique explicite. Aucun nom de Wind n’est ajouté aux textes de la capsule et aucune hypothèse n’est présentée comme une identification certaine.

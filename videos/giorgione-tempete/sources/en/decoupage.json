@@ -11,29 +11,55 @@
     ],
     "font_px": 70,
     "source": "sources/assets/tempete.jpg",
-    "composition": "crop fills vertical screen",
+    "composition": "uniform scale; authentic blurred background only outside painting",
     "source_size": [
       3241,
       3624
     ],
     "crop_initial_xyxy": [
-      1415.72,
-      153.48,
-      2343.84,
-      1803.48
+      1457.905,
+      228.48,
+      2301.655,
+      1728.48
     ],
     "crop_final_xyxy": [
-      1415.72,
-      153.48,
-      2343.84,
-      1803.48
+      1415.718,
+      153.481,
+      2343.842,
+      1803.479
     ],
     "movement": "slow pan / zoom",
     "curve": "smootherstep 6u^5-15u^4+10u^3 across entire sentence; screen subinterval 0/1",
-    "transition": "continuous camera; text fade 0.3s in/out",
+    "transition": "continuous camera path, quintic easing; narration fade 0.3s",
     "display_seconds": 3.567,
     "music": "no embedded music; mystery",
-    "sentence": 0
+    "sentence": 0,
+    "camera_initial": {
+      "center_scale": [
+        1879.78,
+        978.48,
+        1.28
+      ],
+      "viewport_xyxy": [
+        1457.905,
+        228.48,
+        2301.655,
+        1728.48
+      ]
+    },
+    "camera_final": {
+      "center_scale": [
+        1879.78,
+        978.48,
+        1.1636372999827307
+      ],
+      "viewport_xyxy": [
+        1415.718,
+        153.481,
+        2343.842,
+        1803.479
+      ]
+    }
   },
   {
     "start": 3.567,
@@ -46,29 +72,55 @@
     ],
     "font_px": 70,
     "source": "sources/assets/tempete.jpg",
-    "composition": "crop fills vertical screen",
+    "composition": "uniform scale; authentic blurred background only outside painting",
     "source_size": [
       3241,
       3624
     ],
     "crop_initial_xyxy": [
-      1415.72,
+      1415.717,
       153.48,
-      2343.84,
+      2343.842,
       1803.48
     ],
     "crop_final_xyxy": [
-      1387.59,
-      103.48,
-      2371.97,
-      1853.48
+      1359.47,
+      53.484,
+      2400.09,
+      1903.476
     ],
     "movement": "slow pan / zoom",
     "curve": "smootherstep 6u^5-15u^4+10u^3 across entire sentence; screen subinterval 0/1",
-    "transition": "continuous camera; text fade 0.3s in/out",
+    "transition": "continuous camera path, quintic easing; narration fade 0.3s",
     "display_seconds": 2.2,
     "music": "no embedded music; mystery",
-    "sentence": 1
+    "sentence": 1,
+    "camera_initial": {
+      "center_scale": [
+        1879.78,
+        978.48,
+        1.1636363636363636
+      ],
+      "viewport_xyxy": [
+        1415.717,
+        153.48,
+        2343.842,
+        1803.48
+      ]
+    },
+    "camera_final": {
+      "center_scale": [
+        1879.78,
+        978.48,
+        1.0378421146554637
+      ],
+      "viewport_xyxy": [
+        1359.47,
+        53.484,
+        2400.09,
+        1903.476
+      ]
+    }
   },
   {
     "start": 5.767,
@@ -82,29 +134,55 @@
     ],
     "font_px": 70,
     "source": "sources/assets/tempete.jpg",
-    "composition": "crop fills vertical screen",
+    "composition": "uniform scale; authentic blurred background only outside painting",
     "source_size": [
       3241,
       3624
     ],
     "crop_initial_xyxy": [
-      1387.59,
-      103.48,
-      2371.97,
-      1853.48
+      1359.467,
+      53.48,
+      2400.092,
+      1903.48
     ],
     "crop_final_xyxy": [
-      1937.36,
-      1414.32,
-      3118.61,
-      3514.32
+      1881.103,
+      1314.316,
+      3174.852,
+      3614.314
     ],
     "movement": "slow pan / zoom",
     "curve": "smootherstep 6u^5-15u^4+10u^3 across entire sentence; screen subinterval 0/1",
-    "transition": "continuous camera; text fade 0.3s in/out",
+    "transition": "continuous camera path, quintic easing; narration fade 0.3s",
     "display_seconds": 4.7,
     "music": "no embedded music; mystery",
-    "sentence": 2
+    "sentence": 2,
+    "camera_initial": {
+      "center_scale": [
+        1879.78,
+        978.48,
+        1.037837837837838
+      ],
+      "viewport_xyxy": [
+        1359.467,
+        53.48,
+        2400.092,
+        1903.48
+      ]
+    },
+    "camera_final": {
+      "center_scale": [
+        2527.977712189593,
+        2464.314755754065,
+        0.834783325375483
+      ],
+      "viewport_xyxy": [
+        1881.103,
+        1314.316,
+        3174.852,
+        3614.314
+      ]
+    }
   },
   {
     "start": 10.467,
@@ -118,29 +196,55 @@
     ],
     "font_px": 70,
     "source": "sources/assets/tempete.jpg",
-    "composition": "crop fills vertical screen",
+    "composition": "uniform scale; authentic blurred background only outside painting",
     "source_size": [
       3241,
       3624
     ],
     "crop_initial_xyxy": [
-      1937.36,
-      1414.32,
-      3118.61,
-      3514.32
+      1881.105,
+      1314.32,
+      3174.855,
+      3614.32
     ],
     "crop_final_xyxy": [
-      0.0,
-      1324.0,
-      1293.75,
+      0.021,
+      1124.002,
+      1406.27,
       3624.0
     ],
     "movement": "slow pan / zoom",
     "curve": "smootherstep 6u^5-15u^4+10u^3 across entire sentence; screen subinterval 0/1",
-    "transition": "continuous camera; text fade 0.3s in/out",
+    "transition": "continuous camera path, quintic easing; narration fade 0.3s",
     "display_seconds": 3.2,
     "music": "no embedded music; mystery",
-    "sentence": 3
+    "sentence": 3,
+    "camera_initial": {
+      "center_scale": [
+        2527.98,
+        2464.32,
+        0.8347826086956521
+      ],
+      "viewport_xyxy": [
+        1881.105,
+        1314.32,
+        3174.855,
+        3614.32
+      ]
+    },
+    "camera_final": {
+      "center_scale": [
+        703.1453050451928,
+        2374.0010049848793,
+        0.7680007430858274
+      ],
+      "viewport_xyxy": [
+        0.021,
+        1124.002,
+        1406.27,
+        3624.0
+      ]
+    }
   },
   {
     "start": 13.667,
@@ -153,29 +257,55 @@
     ],
     "font_px": 70,
     "source": "sources/assets/tempete.jpg",
-    "composition": "crop fills vertical screen",
+    "composition": "uniform scale; authentic blurred background only outside painting",
     "source_size": [
       3241,
       3624
     ],
     "crop_initial_xyxy": [
       0.0,
-      1324,
-      1293.75,
-      3624
+      1124.0,
+      1406.25,
+      3624.0
     ],
     "crop_final_xyxy": [
-      945.5,
-      1224,
-      2295.5,
-      3624
+      832.972,
+      824.011,
+      2407.966,
+      3623.999
     ],
     "movement": "slow pan / zoom",
     "curve": "smootherstep 6u^5-15u^4+10u^3 across entire sentence; screen subinterval 0/1",
-    "transition": "continuous camera; text fade 0.3s in/out",
+    "transition": "continuous camera path, quintic easing; narration fade 0.3s",
     "display_seconds": 2.2,
     "music": "no embedded music; mystery",
-    "sentence": 4
+    "sentence": 4,
+    "camera_initial": {
+      "center_scale": [
+        703.125,
+        2374.0,
+        0.768
+      ],
+      "viewport_xyxy": [
+        0.0,
+        1124.0,
+        1406.25,
+        3624.0
+      ]
+    },
+    "camera_final": {
+      "center_scale": [
+        1620.4688116729149,
+        2224.005099603829,
+        0.6857170832112435
+      ],
+      "viewport_xyxy": [
+        832.972,
+        824.011,
+        2407.966,
+        3623.999
+      ]
+    }
   },
   {
     "start": 15.867,
@@ -188,29 +318,55 @@
     ],
     "font_px": 70,
     "source": "sources/assets/tempete.jpg",
-    "composition": "crop fills vertical screen",
+    "composition": "uniform scale; authentic blurred background only outside painting",
     "source_size": [
       3241,
       3624
     ],
     "crop_initial_xyxy": [
-      945.5,
-      1224.0,
-      2295.5,
+      833.0,
+      824.0,
+      2408.0,
       3624.0
     ],
     "crop_final_xyxy": [
-      861.12,
-      824.4,
-      2379.88,
-      3524.4
+      0.058,
+      -1068.771,
+      3240.942,
+      4692.799
     ],
     "movement": "slow pan / zoom",
     "curve": "smootherstep 6u^5-15u^4+10u^3 across entire sentence; screen subinterval 0/1",
-    "transition": "continuous camera; text fade 0.3s in/out",
+    "transition": "continuous camera path, quintic easing; narration fade 0.3s",
     "display_seconds": 2.2,
     "music": "no embedded music; mystery",
-    "sentence": 5
+    "sentence": 5,
+    "camera_initial": {
+      "center_scale": [
+        1620.5,
+        2224.0,
+        0.6857142857142857
+      ],
+      "viewport_xyxy": [
+        833.0,
+        824.0,
+        2408.0,
+        3624.0
+      ]
+    },
+    "camera_final": {
+      "center_scale": [
+        1620.5,
+        1812.014006911851,
+        0.3332424679366749
+      ],
+      "viewport_xyxy": [
+        0.058,
+        -1068.771,
+        3240.942,
+        4692.799
+      ]
+    }
   },
   {
     "start": 18.067,
@@ -224,29 +380,55 @@
     ],
     "font_px": 70,
     "source": "sources/assets/tempete.jpg",
-    "composition": "crop fills vertical screen",
+    "composition": "uniform scale; authentic blurred background only outside painting",
     "source_size": [
       3241,
       3624
     ],
     "crop_initial_xyxy": [
-      861.12,
-      824.4,
-      2379.88,
-      3524.4
+      0.0,
+      -1068.889,
+      3241.0,
+      4692.889
     ],
     "crop_final_xyxy": [
-      833.0,
-      824.0,
-      2408.0,
-      3624.0
+      0.0,
+      -1068.889,
+      3241.0,
+      4692.889
     ],
-    "movement": "slow pan / zoom",
+    "movement": "hold",
     "curve": "smootherstep 6u^5-15u^4+10u^3 across entire sentence; screen subinterval 0/1",
-    "transition": "continuous camera; text fade 0.3s in/out",
+    "transition": "continuous camera path, quintic easing; narration fade 0.3s",
     "display_seconds": 3.967,
     "music": "no embedded music; mystery",
-    "sentence": 6
+    "sentence": 6,
+    "camera_initial": {
+      "center_scale": [
+        1620.5,
+        1812.0,
+        0.33323048441838937
+      ],
+      "viewport_xyxy": [
+        0.0,
+        -1068.889,
+        3241.0,
+        4692.889
+      ]
+    },
+    "camera_final": {
+      "center_scale": [
+        1620.5,
+        1812.0,
+        0.33323048441838937
+      ],
+      "viewport_xyxy": [
+        0.0,
+        -1068.889,
+        3241.0,
+        4692.889
+      ]
+    }
   },
   {
     "start": 22.033,
@@ -260,29 +442,55 @@
     ],
     "font_px": 70,
     "source": "sources/assets/tempete.jpg",
-    "composition": "crop fills vertical screen",
+    "composition": "uniform scale; authentic blurred background only outside painting",
     "source_size": [
       3241,
       3624
     ],
     "crop_initial_xyxy": [
-      833.0,
-      824,
-      2408.0,
-      3624
+      0.0,
+      -1068.889,
+      3241.0,
+      4692.889
     ],
     "crop_final_xyxy": [
-      508.9,
-      824,
-      2083.9,
-      3624
+      0.0,
+      -1068.889,
+      3241.0,
+      4692.889
     ],
-    "movement": "slow pan / zoom",
+    "movement": "hold",
     "curve": "smootherstep 6u^5-15u^4+10u^3 across entire sentence; screen subinterval 0/1",
-    "transition": "continuous camera; text fade 0.3s in/out",
+    "transition": "continuous camera path, quintic easing; narration fade 0.3s",
     "display_seconds": 4.333,
     "music": "no embedded music; mystery",
-    "sentence": 7
+    "sentence": 7,
+    "camera_initial": {
+      "center_scale": [
+        1620.5,
+        1812.0,
+        0.33323048441838937
+      ],
+      "viewport_xyxy": [
+        0.0,
+        -1068.889,
+        3241.0,
+        4692.889
+      ]
+    },
+    "camera_final": {
+      "center_scale": [
+        1620.5,
+        1812.0,
+        0.33323048441838937
+      ],
+      "viewport_xyxy": [
+        0.0,
+        -1068.889,
+        3241.0,
+        4692.889
+      ]
+    }
   },
   {
     "start": 26.367,
@@ -296,29 +504,55 @@
     ],
     "font_px": 70,
     "source": "sources/assets/tempete.jpg",
-    "composition": "crop fills vertical screen",
+    "composition": "uniform scale; authentic blurred background only outside painting",
     "source_size": [
       3241,
       3624
     ],
     "crop_initial_xyxy": [
-      508.9,
-      824,
-      2083.9,
-      3624
+      0.0,
+      -1068.889,
+      3241.0,
+      4692.889
     ],
     "crop_final_xyxy": [
-      1289.15,
-      0,
-      2470.4,
-      2100
+      1204.774,
+      0.0,
+      2554.781,
+      2400.013
     ],
     "movement": "slow pan / zoom",
     "curve": "smootherstep 6u^5-15u^4+10u^3 across entire sentence; screen subinterval 0/1",
-    "transition": "continuous camera; text fade 0.3s in/out",
+    "transition": "continuous camera path, quintic easing; narration fade 0.3s",
     "display_seconds": 3.433,
     "music": "no embedded music; mystery",
-    "sentence": 8
+    "sentence": 8,
+    "camera_initial": {
+      "center_scale": [
+        1620.5,
+        1812.0,
+        0.33323048441838937
+      ],
+      "viewport_xyxy": [
+        0.0,
+        -1068.889,
+        3241.0,
+        4692.889
+      ]
+    },
+    "camera_final": {
+      "center_scale": [
+        1879.7776609636717,
+        1200.0063163178836,
+        0.7999957891435752
+      ],
+      "viewport_xyxy": [
+        1204.774,
+        0.0,
+        2554.781,
+        2400.013
+      ]
+    }
   },
   {
     "start": 29.8,
@@ -332,29 +566,55 @@
     ],
     "font_px": 70,
     "source": "sources/assets/tempete.jpg",
-    "composition": "crop fills vertical screen",
+    "composition": "uniform scale; authentic blurred background only outside painting",
     "source_size": [
       3241,
       3624
     ],
     "crop_initial_xyxy": [
-      1289.15,
-      0,
-      2470.4,
-      2100
+      1204.78,
+      0.0,
+      2554.78,
+      2400.0
     ],
     "crop_final_xyxy": [
-      1004.83,
-      212.0,
-      2495.45,
-      2862.0
+      929.849,
+      412.405,
+      2729.849,
+      3612.405
     ],
     "movement": "slow pan / zoom",
     "curve": "smootherstep 6u^5-15u^4+10u^3 across entire sentence; screen subinterval 0/2",
-    "transition": "continuous camera; text fade 0.3s in/out",
+    "transition": "continuous camera path, quintic easing; narration fade 0.3s",
     "display_seconds": 4.333,
     "music": "no embedded music; mystery",
-    "sentence": 9
+    "sentence": 9,
+    "camera_initial": {
+      "center_scale": [
+        1879.78,
+        1200.0,
+        0.8
+      ],
+      "viewport_xyxy": [
+        1204.78,
+        0.0,
+        2554.78,
+        2400.0
+      ]
+    },
+    "camera_final": {
+      "center_scale": [
+        1829.8486205117956,
+        2012.4053218933348,
+        0.6
+      ],
+      "viewport_xyxy": [
+        929.849,
+        412.405,
+        2729.849,
+        3612.405
+      ]
+    }
   },
   {
     "start": 34.133,
@@ -368,29 +628,55 @@
     ],
     "font_px": 70,
     "source": "sources/assets/tempete.jpg",
-    "composition": "crop fills vertical screen",
+    "composition": "uniform scale; authentic blurred background only outside painting",
     "source_size": [
       3241,
       3624
     ],
     "crop_initial_xyxy": [
-      1004.83,
-      212.0,
-      2495.45,
-      2862.0
+      912.933,
+      411.831,
+      2712.933,
+      3611.831
     ],
     "crop_final_xyxy": [
-      720.5,
-      424,
-      2520.5,
-      3624
+      720.495,
+      320.721,
+      2520.495,
+      3520.721
     ],
     "movement": "slow pan / zoom",
     "curve": "smootherstep 6u^5-15u^4+10u^3 across entire sentence; screen subinterval 1/2",
-    "transition": "continuous camera; text fade 0.3s in/out",
+    "transition": "continuous camera path, quintic easing; narration fade 0.3s",
     "display_seconds": 4.7,
     "music": "no embedded music; mystery",
-    "sentence": 9
+    "sentence": 9,
+    "camera_initial": {
+      "center_scale": [
+        1812.9330041219016,
+        2011.8312034722028,
+        0.6
+      ],
+      "viewport_xyxy": [
+        912.933,
+        411.831,
+        2712.933,
+        3611.831
+      ]
+    },
+    "camera_final": {
+      "center_scale": [
+        1620.4946269704938,
+        1920.7210923597618,
+        0.6
+      ],
+      "viewport_xyxy": [
+        720.495,
+        320.721,
+        2520.495,
+        3520.721
+      ]
+    }
   },
   {
     "start": 38.833,
@@ -404,29 +690,55 @@
     ],
     "font_px": 70,
     "source": "sources/assets/tempete.jpg",
-    "composition": "crop fills vertical screen",
+    "composition": "uniform scale; authentic blurred background only outside painting",
     "source_size": [
       3241,
       3624
     ],
     "crop_initial_xyxy": [
       720.5,
-      424,
+      320.72,
       2520.5,
-      3624
+      3520.72
     ],
     "crop_final_xyxy": [
-      636.12,
-      124,
-      2604.88,
-      3624
+      0.009,
+      -1068.873,
+      3240.991,
+      4692.874
     ],
     "movement": "slow pan / zoom",
     "curve": "smootherstep 6u^5-15u^4+10u^3 across entire sentence; screen subinterval 0/1",
-    "transition": "continuous camera; text fade 0.3s in/out",
+    "transition": "continuous camera path, quintic easing; narration fade 0.3s",
     "display_seconds": 3.8,
     "music": "no embedded music; mystery",
-    "sentence": 10
+    "sentence": 10,
+    "camera_initial": {
+      "center_scale": [
+        1620.5,
+        1920.72,
+        0.6
+      ],
+      "viewport_xyxy": [
+        720.5,
+        320.72,
+        2520.5,
+        3520.72
+      ]
+    },
+    "camera_final": {
+      "center_scale": [
+        1620.5,
+        1812.0007242072668,
+        0.33323226142741946
+      ],
+      "viewport_xyxy": [
+        0.009,
+        -1068.873,
+        3240.991,
+        4692.874
+      ]
+    }
   },
   {
     "start": 42.633,
@@ -439,29 +751,55 @@
     ],
     "font_px": 70,
     "source": "sources/assets/tempete.jpg",
-    "composition": "crop fills vertical screen",
+    "composition": "uniform scale; authentic blurred background only outside painting",
     "source_size": [
       3241,
       3624
     ],
     "crop_initial_xyxy": [
-      636.12,
-      124,
-      2604.88,
-      3624
+      0.0,
+      -1068.889,
+      3241.0,
+      4692.889
     ],
     "crop_final_xyxy": [
-      601.25,
-      0,
-      2639.75,
-      3624
+      0.0,
+      -1068.889,
+      3241.0,
+      4692.889
     ],
-    "movement": "slow pan / zoom",
+    "movement": "hold",
     "curve": "smootherstep 6u^5-15u^4+10u^3 across entire sentence; screen subinterval 0/1",
-    "transition": "continuous camera; text fade 0.3s in/out",
+    "transition": "continuous camera path, quintic easing; narration fade 0.3s",
     "display_seconds": 2.2,
     "music": "no embedded music; mystery",
-    "sentence": 11
+    "sentence": 11,
+    "camera_initial": {
+      "center_scale": [
+        1620.5,
+        1812.0,
+        0.33323048441838937
+      ],
+      "viewport_xyxy": [
+        0.0,
+        -1068.889,
+        3241.0,
+        4692.889
+      ]
+    },
+    "camera_final": {
+      "center_scale": [
+        1620.5,
+        1812.0,
+        0.33323048441838937
+      ],
+      "viewport_xyxy": [
+        0.0,
+        -1068.889,
+        3241.0,
+        4692.889
+      ]
+    }
   },
   {
     "start": 44.833,
@@ -473,31 +811,57 @@
       "Where has Giorgione placed his",
       "figures?"
     ],
-    "font_px": 70,
+    "font_px": 69,
     "source": "sources/assets/tempete.jpg",
-    "composition": "crop fills vertical screen",
+    "composition": "uniform scale; authentic blurred background only outside painting",
     "source_size": [
       3241,
       3624
     ],
     "crop_initial_xyxy": [
-      601.25,
-      0,
-      2639.75,
-      3624
+      0.0,
+      -1068.889,
+      3241.0,
+      4692.889
     ],
     "crop_final_xyxy": [
-      601.25,
-      0,
-      2639.75,
-      3624
+      0.0,
+      -1068.889,
+      3241.0,
+      4692.889
     ],
-    "movement": "slow pan / zoom",
+    "movement": "hold",
     "curve": "smootherstep 6u^5-15u^4+10u^3 across entire sentence; screen subinterval 0/1",
-    "transition": "continuous camera; text fade 0.3s in/out",
+    "transition": "continuous camera path, quintic easing; narration fade 0.3s",
     "display_seconds": 2.9,
     "music": "no embedded music; revelation",
-    "sentence": 12
+    "sentence": 12,
+    "camera_initial": {
+      "center_scale": [
+        1620.5,
+        1812.0,
+        0.33323048441838937
+      ],
+      "viewport_xyxy": [
+        0.0,
+        -1068.889,
+        3241.0,
+        4692.889
+      ]
+    },
+    "camera_final": {
+      "center_scale": [
+        1620.5,
+        1812.0,
+        0.33323048441838937
+      ],
+      "viewport_xyxy": [
+        0.0,
+        -1068.889,
+        3241.0,
+        4692.889
+      ]
+    }
   },
   {
     "start": 47.733,
@@ -510,29 +874,55 @@
     ],
     "font_px": 70,
     "source": "sources/assets/tempete.jpg",
-    "composition": "crop fills vertical screen",
+    "composition": "uniform scale; authentic blurred background only outside painting",
     "source_size": [
       3241,
       3624
     ],
     "crop_initial_xyxy": [
-      601.25,
-      0,
-      2639.75,
-      3624
+      0.0,
+      -1068.889,
+      3241.0,
+      4692.889
     ],
     "crop_final_xyxy": [
       0.0,
-      624,
-      1687.5,
-      3624
+      -1068.889,
+      3241.0,
+      4692.889
     ],
-    "movement": "slow pan / zoom",
+    "movement": "hold",
     "curve": "smootherstep 6u^5-15u^4+10u^3 across entire sentence; screen subinterval 0/1",
-    "transition": "continuous camera; text fade 0.3s in/out",
+    "transition": "continuous camera path, quintic easing; narration fade 0.3s",
     "display_seconds": 2.467,
     "music": "no embedded music; revelation",
-    "sentence": 13
+    "sentence": 13,
+    "camera_initial": {
+      "center_scale": [
+        1620.5,
+        1812.0,
+        0.33323048441838937
+      ],
+      "viewport_xyxy": [
+        0.0,
+        -1068.889,
+        3241.0,
+        4692.889
+      ]
+    },
+    "camera_final": {
+      "center_scale": [
+        1620.5,
+        1812.0,
+        0.33323048441838937
+      ],
+      "viewport_xyxy": [
+        0.0,
+        -1068.889,
+        3241.0,
+        4692.889
+      ]
+    }
   },
   {
     "start": 50.2,
@@ -545,29 +935,55 @@
     ],
     "font_px": 70,
     "source": "sources/assets/tempete.jpg",
-    "composition": "crop fills vertical screen",
+    "composition": "uniform scale; authentic blurred background only outside painting",
     "source_size": [
       3241,
       3624
     ],
     "crop_initial_xyxy": [
       0.0,
-      624,
-      1687.5,
-      3624
+      -1068.889,
+      3241.0,
+      4692.889
     ],
     "crop_final_xyxy": [
-      1553.5,
-      624,
+      0.0,
+      -1068.889,
       3241.0,
-      3624
+      4692.889
     ],
-    "movement": "slow pan / zoom",
+    "movement": "hold",
     "curve": "smootherstep 6u^5-15u^4+10u^3 across entire sentence; screen subinterval 0/1",
-    "transition": "continuous camera; text fade 0.3s in/out",
+    "transition": "continuous camera path, quintic easing; narration fade 0.3s",
     "display_seconds": 2.467,
     "music": "no embedded music; revelation",
-    "sentence": 14
+    "sentence": 14,
+    "camera_initial": {
+      "center_scale": [
+        1620.5,
+        1812.0,
+        0.33323048441838937
+      ],
+      "viewport_xyxy": [
+        0.0,
+        -1068.889,
+        3241.0,
+        4692.889
+      ]
+    },
+    "camera_final": {
+      "center_scale": [
+        1620.5,
+        1812.0,
+        0.33323048441838937
+      ],
+      "viewport_xyxy": [
+        0.0,
+        -1068.889,
+        3241.0,
+        4692.889
+      ]
+    }
   },
   {
     "start": 52.667,
@@ -580,29 +996,55 @@
     ],
     "font_px": 70,
     "source": "sources/assets/tempete.jpg",
-    "composition": "full artwork contained over blurred authentic background",
+    "composition": "uniform scale; authentic blurred background only outside painting",
     "source_size": [
       3241,
       3624
     ],
     "crop_initial_xyxy": [
-      0,
-      0,
-      3241,
-      3624
+      0.0,
+      -1068.889,
+      3241.0,
+      4692.889
     ],
     "crop_final_xyxy": [
-      0,
-      0,
-      3241,
-      3624
+      0.0,
+      -1068.889,
+      3241.0,
+      4692.889
     ],
     "movement": "hold",
     "curve": "smootherstep 6u^5-15u^4+10u^3 across entire sentence; screen subinterval 0/1",
-    "transition": "continuous camera; text fade 0.3s in/out",
+    "transition": "continuous camera path, quintic easing; narration fade 0.3s",
     "display_seconds": 2.2,
     "music": "no embedded music; revelation",
-    "sentence": 15
+    "sentence": 15,
+    "camera_initial": {
+      "center_scale": [
+        1620.5,
+        1812.0,
+        0.33323048441838937
+      ],
+      "viewport_xyxy": [
+        0.0,
+        -1068.889,
+        3241.0,
+        4692.889
+      ]
+    },
+    "camera_final": {
+      "center_scale": [
+        1620.5,
+        1812.0,
+        0.33323048441838937
+      ],
+      "viewport_xyxy": [
+        0.0,
+        -1068.889,
+        3241.0,
+        4692.889
+      ]
+    }
   },
   {
     "start": 54.867,
@@ -610,22 +1052,51 @@
     "text": "",
     "source": "sources/assets/tempete.jpg",
     "crop_initial_xyxy": [
-      0,
-      0,
-      3241,
-      3624
+      0.0,
+      -1068.889,
+      3241.0,
+      4692.889
     ],
     "crop_final_xyxy": [
-      0,
-      0,
-      3241,
-      3624
+      0.0,
+      -1068.889,
+      3241.0,
+      4692.889
     ],
     "movement": "hold",
     "curve": "none",
-    "transition": "none",
+    "transition": "continuous camera path, quintic easing; narration fade 0.3s",
     "display_seconds": 2.5,
-    "music": "breathing space, no effects"
+    "music": "breathing space, no effects",
+    "camera_initial": {
+      "center_scale": [
+        1620.5,
+        1812.0,
+        0.33323048441838937
+      ],
+      "viewport_xyxy": [
+        0.0,
+        -1068.889,
+        3241.0,
+        4692.889
+      ]
+    },
+    "camera_final": {
+      "center_scale": [
+        1620.5,
+        1812.0,
+        0.33323048441838937
+      ],
+      "viewport_xyxy": [
+        0.0,
+        -1068.889,
+        3241.0,
+        4692.889
+      ]
+    },
+    "composition": "uniform scale; authentic blurred background only outside painting",
+    "start_timecode": "00:00:54:26",
+    "end_timecode": "00:00:57:11"
   },
   {
     "start": 57.367,
@@ -638,29 +1109,55 @@
     ],
     "font_px": 70,
     "source": "sources/assets/tempete.jpg",
-    "composition": "crop fills vertical screen",
+    "composition": "uniform scale; authentic blurred background only outside painting",
     "source_size": [
       3241,
       3624
     ],
     "crop_initial_xyxy": [
-      601.25,
       0.0,
-      2639.75,
-      3624.0
+      -1068.889,
+      3241.0,
+      4692.889
     ],
     "crop_final_xyxy": [
-      776.75,
-      275.76,
-      2464.25,
-      3275.76
+      804.869,
+      361.988,
+      2436.131,
+      3262.012
     ],
     "movement": "slow pan / zoom",
     "curve": "smootherstep 6u^5-15u^4+10u^3 across entire sentence; screen subinterval 0/1",
-    "transition": "continuous camera; text fade 0.3s in/out",
+    "transition": "continuous camera path, quintic easing; narration fade 0.3s",
     "display_seconds": 2.833,
     "music": "no embedded music; revelation",
-    "sentence": 16
+    "sentence": 16,
+    "camera_initial": {
+      "center_scale": [
+        1620.5,
+        1812.0,
+        0.33323048441838937
+      ],
+      "viewport_xyxy": [
+        0.0,
+        -1068.889,
+        3241.0,
+        4692.889
+      ]
+    },
+    "camera_final": {
+      "center_scale": [
+        1620.5,
+        1812.0,
+        0.6620637031336896
+      ],
+      "viewport_xyxy": [
+        804.869,
+        361.988,
+        2436.131,
+        3262.012
+      ]
+    }
   },
   {
     "start": 60.2,
@@ -674,29 +1171,55 @@
     ],
     "font_px": 70,
     "source": "sources/assets/tempete.jpg",
-    "composition": "crop fills vertical screen",
+    "composition": "uniform scale; authentic blurred background only outside painting",
     "source_size": [
       3241,
       3624
     ],
     "crop_initial_xyxy": [
-      776.75,
-      275.76,
-      2464.25,
-      3275.76
+      804.875,
+      362.0,
+      2436.125,
+      3262.0
     ],
     "crop_final_xyxy": [
-      776.75,
-      0.0,
-      2464.25,
-      3000.0
+      748.626,
+      8.326,
+      2492.374,
+      3108.322
     ],
     "movement": "slow pan / zoom",
     "curve": "smootherstep 6u^5-15u^4+10u^3 across entire sentence; screen subinterval 0/1",
-    "transition": "continuous camera; text fade 0.3s in/out",
+    "transition": "continuous camera path, quintic easing; narration fade 0.3s",
     "display_seconds": 2.8,
     "music": "no embedded music; revelation",
-    "sentence": 17
+    "sentence": 17,
+    "camera_initial": {
+      "center_scale": [
+        1620.5,
+        1812.0,
+        0.6620689655172414
+      ],
+      "viewport_xyxy": [
+        804.875,
+        362.0,
+        2436.125,
+        3262.0
+      ]
+    },
+    "camera_final": {
+      "center_scale": [
+        1620.5,
+        1558.3242039799197,
+        0.6193555465673383
+      ],
+      "viewport_xyxy": [
+        748.626,
+        8.326,
+        2492.374,
+        3108.322
+      ]
+    }
   },
   {
     "start": 63.0,
@@ -710,29 +1233,55 @@
     ],
     "font_px": 70,
     "source": "sources/assets/tempete.jpg",
-    "composition": "full artwork contained over blurred authentic background",
+    "composition": "uniform scale; authentic blurred background only outside painting",
     "source_size": [
       3241,
       3624
     ],
     "crop_initial_xyxy": [
-      0,
-      0,
-      3241,
-      3624
+      748.625,
+      8.32,
+      2492.375,
+      3108.32
     ],
     "crop_final_xyxy": [
-      0,
-      0,
-      3241,
-      3624
+      328.104,
+      -560.598,
+      2912.896,
+      4034.587
     ],
-    "movement": "hold",
+    "movement": "slow pan / zoom",
     "curve": "smootherstep 6u^5-15u^4+10u^3 across entire sentence; screen subinterval 0/2",
-    "transition": "continuous camera; text fade 0.3s in/out",
+    "transition": "continuous camera path, quintic easing; narration fade 0.3s",
     "display_seconds": 3.567,
     "music": "no embedded music; revelation",
-    "sentence": 18
+    "sentence": 18,
+    "camera_initial": {
+      "center_scale": [
+        1620.5,
+        1558.32,
+        0.6193548387096774
+      ],
+      "viewport_xyxy": [
+        748.625,
+        8.32,
+        2492.375,
+        3108.32
+      ]
+    },
+    "camera_final": {
+      "center_scale": [
+        1620.5,
+        1736.9945715489444,
+        0.41782871756211265
+      ],
+      "viewport_xyxy": [
+        328.104,
+        -560.598,
+        2912.896,
+        4034.587
+      ]
+    }
   },
   {
     "start": 66.567,
@@ -745,29 +1294,55 @@
     ],
     "font_px": 70,
     "source": "sources/assets/tempete.jpg",
-    "composition": "full artwork contained over blurred authentic background",
+    "composition": "uniform scale; authentic blurred background only outside painting",
     "source_size": [
       3241,
       3624
     ],
     "crop_initial_xyxy": [
-      0,
-      0,
-      3241,
-      3624
+      319.454,
+      -573.513,
+      2921.546,
+      4052.428
     ],
     "crop_final_xyxy": [
-      0,
-      0,
-      3241,
-      3624
+      0.003,
+      -1068.885,
+      3240.997,
+      4692.884
     ],
-    "movement": "hold",
+    "movement": "slow pan / zoom",
     "curve": "smootherstep 6u^5-15u^4+10u^3 across entire sentence; screen subinterval 1/2",
-    "transition": "continuous camera; text fade 0.3s in/out",
+    "transition": "continuous camera path, quintic easing; narration fade 0.3s",
     "display_seconds": 2.2,
     "music": "no embedded music; revelation",
-    "sentence": 18
+    "sentence": 18,
+    "camera_initial": {
+      "center_scale": [
+        1620.5,
+        1739.4575831000047,
+        0.415050699627474
+      ],
+      "viewport_xyxy": [
+        319.454,
+        -573.513,
+        2921.546,
+        4052.428
+      ]
+    },
+    "camera_final": {
+      "center_scale": [
+        1620.5,
+        1811.999514376569,
+        0.3332310321505345
+      ],
+      "viewport_xyxy": [
+        0.003,
+        -1068.885,
+        3240.997,
+        4692.884
+      ]
+    }
   },
   {
     "start": 68.767,
@@ -779,31 +1354,57 @@
       "The figures alone no longer tell",
       "the whole story."
     ],
-    "font_px": 70,
+    "font_px": 69,
     "source": "sources/assets/tempete.jpg",
-    "composition": "full artwork contained over blurred authentic background",
+    "composition": "uniform scale; authentic blurred background only outside painting",
     "source_size": [
       3241,
       3624
     ],
     "crop_initial_xyxy": [
-      0,
-      0,
-      3241,
-      3624
+      0.0,
+      -1068.889,
+      3241.0,
+      4692.889
     ],
     "crop_final_xyxy": [
-      0,
-      0,
-      3241,
-      3624
+      0.0,
+      -1068.889,
+      3241.0,
+      4692.889
     ],
     "movement": "hold",
     "curve": "smootherstep 6u^5-15u^4+10u^3 across entire sentence; screen subinterval 0/1",
-    "transition": "continuous camera; text fade 0.3s in/out",
+    "transition": "continuous camera path, quintic easing; narration fade 0.3s",
     "display_seconds": 3.933,
     "music": "no embedded music; revelation",
-    "sentence": 19
+    "sentence": 19,
+    "camera_initial": {
+      "center_scale": [
+        1620.5,
+        1812.0,
+        0.33323048441838937
+      ],
+      "viewport_xyxy": [
+        0.0,
+        -1068.889,
+        3241.0,
+        4692.889
+      ]
+    },
+    "camera_final": {
+      "center_scale": [
+        1620.5,
+        1812.0,
+        0.33323048441838937
+      ],
+      "viewport_xyxy": [
+        0.0,
+        -1068.889,
+        3241.0,
+        4692.889
+      ]
+    }
   },
   {
     "start": 72.7,
@@ -817,29 +1418,55 @@
     ],
     "font_px": 70,
     "source": "sources/assets/tempete.jpg",
-    "composition": "full artwork contained over blurred authentic background",
+    "composition": "uniform scale; authentic blurred background only outside painting",
     "source_size": [
       3241,
       3624
     ],
     "crop_initial_xyxy": [
-      0,
-      0,
-      3241,
-      3624
+      0.0,
+      -1068.889,
+      3241.0,
+      4692.889
     ],
     "crop_final_xyxy": [
-      0,
-      0,
-      3241,
-      3624
+      0.0,
+      -1068.889,
+      3241.0,
+      4692.889
     ],
     "movement": "hold",
     "curve": "smootherstep 6u^5-15u^4+10u^3 across entire sentence; screen subinterval 0/1",
-    "transition": "continuous camera; text fade 0.3s in/out",
+    "transition": "continuous camera path, quintic easing; narration fade 0.3s",
     "display_seconds": 3.1,
     "music": "no embedded music; revelation",
-    "sentence": 20
+    "sentence": 20,
+    "camera_initial": {
+      "center_scale": [
+        1620.5,
+        1812.0,
+        0.33323048441838937
+      ],
+      "viewport_xyxy": [
+        0.0,
+        -1068.889,
+        3241.0,
+        4692.889
+      ]
+    },
+    "camera_final": {
+      "center_scale": [
+        1620.5,
+        1812.0,
+        0.33323048441838937
+      ],
+      "viewport_xyxy": [
+        0.0,
+        -1068.889,
+        3241.0,
+        4692.889
+      ]
+    }
   },
   {
     "start": 75.8,
@@ -853,29 +1480,55 @@
     ],
     "font_px": 70,
     "source": "sources/assets/tempete.jpg",
-    "composition": "full artwork contained over blurred authentic background",
+    "composition": "uniform scale; authentic blurred background only outside painting",
     "source_size": [
       3241,
       3624
     ],
     "crop_initial_xyxy": [
-      0,
-      0,
-      3241,
-      3624
+      0.0,
+      -1068.889,
+      3241.0,
+      4692.889
     ],
     "crop_final_xyxy": [
-      0,
-      0,
-      3241,
-      3624
+      0.0,
+      -1068.889,
+      3241.0,
+      4692.889
     ],
     "movement": "hold",
     "curve": "smootherstep 6u^5-15u^4+10u^3 across entire sentence; screen subinterval 0/1",
-    "transition": "continuous camera; text fade 0.3s in/out",
+    "transition": "continuous camera path, quintic easing; narration fade 0.3s",
     "display_seconds": 3.2,
     "music": "no embedded music; contemplation",
-    "sentence": 21
+    "sentence": 21,
+    "camera_initial": {
+      "center_scale": [
+        1620.5,
+        1812.0,
+        0.33323048441838937
+      ],
+      "viewport_xyxy": [
+        0.0,
+        -1068.889,
+        3241.0,
+        4692.889
+      ]
+    },
+    "camera_final": {
+      "center_scale": [
+        1620.5,
+        1812.0,
+        0.33323048441838937
+      ],
+      "viewport_xyxy": [
+        0.0,
+        -1068.889,
+        3241.0,
+        4692.889
+      ]
+    }
   },
   {
     "start": 79.0,
@@ -889,29 +1542,55 @@
     ],
     "font_px": 70,
     "source": "sources/assets/tempete.jpg",
-    "composition": "full artwork contained over blurred authentic background",
+    "composition": "uniform scale; authentic blurred background only outside painting",
     "source_size": [
       3241,
       3624
     ],
     "crop_initial_xyxy": [
-      0,
-      0,
-      3241,
-      3624
+      0.0,
+      -1068.889,
+      3241.0,
+      4692.889
     ],
     "crop_final_xyxy": [
-      0,
-      0,
-      3241,
-      3624
+      0.0,
+      -1068.889,
+      3241.0,
+      4692.889
     ],
     "movement": "hold",
     "curve": "smootherstep 6u^5-15u^4+10u^3 across entire sentence; screen subinterval 0/1",
-    "transition": "continuous camera; text fade 0.3s in/out",
+    "transition": "continuous camera path, quintic easing; narration fade 0.3s",
     "display_seconds": 2.467,
     "music": "no embedded music; contemplation",
-    "sentence": 22
+    "sentence": 22,
+    "camera_initial": {
+      "center_scale": [
+        1620.5,
+        1812.0,
+        0.33323048441838937
+      ],
+      "viewport_xyxy": [
+        0.0,
+        -1068.889,
+        3241.0,
+        4692.889
+      ]
+    },
+    "camera_final": {
+      "center_scale": [
+        1620.5,
+        1812.0,
+        0.33323048441838937
+      ],
+      "viewport_xyxy": [
+        0.0,
+        -1068.889,
+        3241.0,
+        4692.889
+      ]
+    }
   },
   {
     "start": 81.467,
@@ -925,29 +1604,55 @@
     ],
     "font_px": 70,
     "source": "sources/assets/tempete.jpg",
-    "composition": "full artwork contained over blurred authentic background",
+    "composition": "uniform scale; authentic blurred background only outside painting",
     "source_size": [
       3241,
       3624
     ],
     "crop_initial_xyxy": [
-      0,
-      0,
-      3241,
-      3624
+      0.0,
+      -1068.889,
+      3241.0,
+      4692.889
     ],
     "crop_final_xyxy": [
-      0,
-      0,
-      3241,
-      3624
+      0.0,
+      -1068.889,
+      3241.0,
+      4692.889
     ],
     "movement": "hold",
     "curve": "smootherstep 6u^5-15u^4+10u^3 across entire sentence; screen subinterval 0/2",
-    "transition": "continuous camera; text fade 0.3s in/out",
+    "transition": "continuous camera path, quintic easing; narration fade 0.3s",
     "display_seconds": 4.7,
     "music": "no embedded music; contemplation",
-    "sentence": 23
+    "sentence": 23,
+    "camera_initial": {
+      "center_scale": [
+        1620.5,
+        1812.0,
+        0.33323048441838937
+      ],
+      "viewport_xyxy": [
+        0.0,
+        -1068.889,
+        3241.0,
+        4692.889
+      ]
+    },
+    "camera_final": {
+      "center_scale": [
+        1620.5,
+        1812.0,
+        0.33323048441838937
+      ],
+      "viewport_xyxy": [
+        0.0,
+        -1068.889,
+        3241.0,
+        4692.889
+      ]
+    }
   },
   {
     "start": 86.167,
@@ -959,31 +1664,57 @@
       "figures for something we should",
       "have seen in the landscape?"
     ],
-    "font_px": 70,
+    "font_px": 68,
     "source": "sources/assets/tempete.jpg",
-    "composition": "full artwork contained over blurred authentic background",
+    "composition": "uniform scale; authentic blurred background only outside painting",
     "source_size": [
       3241,
       3624
     ],
     "crop_initial_xyxy": [
-      0,
-      0,
-      3241,
-      3624
+      0.0,
+      -1068.889,
+      3241.0,
+      4692.889
     ],
     "crop_final_xyxy": [
-      0,
-      0,
-      3241,
-      3624
+      0.0,
+      -1068.889,
+      3241.0,
+      4692.889
     ],
     "movement": "hold",
     "curve": "smootherstep 6u^5-15u^4+10u^3 across entire sentence; screen subinterval 1/2",
-    "transition": "continuous camera; text fade 0.3s in/out",
+    "transition": "continuous camera path, quintic easing; narration fade 0.3s",
     "display_seconds": 4.333,
     "music": "no embedded music; contemplation",
-    "sentence": 23
+    "sentence": 23,
+    "camera_initial": {
+      "center_scale": [
+        1620.5,
+        1812.0,
+        0.33323048441838937
+      ],
+      "viewport_xyxy": [
+        0.0,
+        -1068.889,
+        3241.0,
+        4692.889
+      ]
+    },
+    "camera_final": {
+      "center_scale": [
+        1620.5,
+        1812.0,
+        0.33323048441838937
+      ],
+      "viewport_xyxy": [
+        0.0,
+        -1068.889,
+        3241.0,
+        4692.889
+      ]
+    }
   },
   {
     "start": 90.5,
@@ -991,21 +1722,50 @@
     "text": "",
     "source": "sources/assets/tempete.jpg",
     "crop_initial_xyxy": [
-      0,
-      0,
-      3241,
-      3624
+      0.0,
+      -1068.889,
+      3241.0,
+      4692.889
     ],
     "crop_final_xyxy": [
-      0,
-      0,
-      3241,
-      3624
+      0.0,
+      -1068.889,
+      3241.0,
+      4692.889
     ],
     "movement": "hold",
     "curve": "none",
-    "transition": "none",
+    "transition": "continuous camera path, quintic easing; narration fade 0.3s",
     "display_seconds": 2.5,
-    "music": "quiet unresolved ending"
+    "music": "quiet unresolved ending",
+    "camera_initial": {
+      "center_scale": [
+        1620.5,
+        1812.0,
+        0.33323048441838937
+      ],
+      "viewport_xyxy": [
+        0.0,
+        -1068.889,
+        3241.0,
+        4692.889
+      ]
+    },
+    "camera_final": {
+      "center_scale": [
+        1620.5,
+        1812.0,
+        0.33323048441838937
+      ],
+      "viewport_xyxy": [
+        0.0,
+        -1068.889,
+        3241.0,
+        4692.889
+      ]
+    },
+    "composition": "uniform scale; authentic blurred background only outside painting",
+    "start_timecode": "00:01:30:15",
+    "end_timecode": "00:01:33:00"
   }
 ]

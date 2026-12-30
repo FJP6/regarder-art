@@ -1,0 +1,181 @@
+{
+  "passed": 35,
+  "failed": [],
+  "results": [
+    {
+      "check": "fichier Giorgione-Tempete-FR.mp4",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "codec / format Giorgione-Tempete-FR.mp4",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "durée Giorgione-Tempete-FR.mp4",
+      "passed": true,
+      "detail": "99.2"
+    },
+    {
+      "check": "silence Giorgione-Tempete-FR.mp4",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "taille GitHub Giorgione-Tempete-FR.mp4",
+      "passed": true,
+      "detail": "35526818"
+    },
+    {
+      "check": "décodage complet Giorgione-Tempete-FR.mp4",
+      "passed": true,
+      "detail": "2976 frames"
+    },
+    {
+      "check": "aucune bande noire Giorgione-Tempete-FR.mp4",
+      "passed": true,
+      "detail": "[]"
+    },
+    {
+      "check": "fichier Giorgione-Tempete-EN.mp4",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "codec / format Giorgione-Tempete-EN.mp4",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "durée Giorgione-Tempete-EN.mp4",
+      "passed": true,
+      "detail": "93.0"
+    },
+    {
+      "check": "silence Giorgione-Tempete-EN.mp4",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "taille GitHub Giorgione-Tempete-EN.mp4",
+      "passed": true,
+      "detail": "33747006"
+    },
+    {
+      "check": "décodage complet Giorgione-Tempete-EN.mp4",
+      "passed": true,
+      "detail": "2790 frames"
+    },
+    {
+      "check": "aucune bande noire Giorgione-Tempete-EN.mp4",
+      "passed": true,
+      "detail": "[]"
+    },
+    {
+      "check": "fichier Giorgione-Frise-FR.mp4",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "codec / format Giorgione-Frise-FR.mp4",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "durée Giorgione-Frise-FR.mp4",
+      "passed": true,
+      "detail": "20.0"
+    },
+    {
+      "check": "silence Giorgione-Frise-FR.mp4",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "taille GitHub Giorgione-Frise-FR.mp4",
+      "passed": true,
+      "detail": "2009684"
+    },
+    {
+      "check": "décodage complet Giorgione-Frise-FR.mp4",
+      "passed": true,
+      "detail": "600 frames"
+    },
+    {
+      "check": "aucune bande noire Giorgione-Frise-FR.mp4",
+      "passed": true,
+      "detail": "[]"
+    },
+    {
+      "check": "axe 1920px sur les 600 images FR",
+      "passed": true,
+      "detail": "min RGB light 184.17; bad []"
+    },
+    {
+      "check": "fichier Giorgione-Frise-EN.mp4",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "codec / format Giorgione-Frise-EN.mp4",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "durée Giorgione-Frise-EN.mp4",
+      "passed": true,
+      "detail": "20.0"
+    },
+    {
+      "check": "silence Giorgione-Frise-EN.mp4",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "taille GitHub Giorgione-Frise-EN.mp4",
+      "passed": true,
+      "detail": "2025256"
+    },
+    {
+      "check": "décodage complet Giorgione-Frise-EN.mp4",
+      "passed": true,
+      "detail": "600 frames"
+    },
+    {
+      "check": "aucune bande noire Giorgione-Frise-EN.mp4",
+      "passed": true,
+      "detail": "[]"
+    },
+    {
+      "check": "axe 1920px sur les 600 images EN",
+      "passed": true,
+      "detail": "min RGB light 182.0; bad []"
+    },
+    {
+      "check": "texte intégral fr",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "zone narration fr",
+      "passed": true,
+      "detail": "[]"
+    },
+    {
+      "check": "texte intégral en",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "zone narration en",
+      "passed": true,
+      "detail": "[]"
+    },
+    {
+      "check": "validation explicite",
+      "passed": true,
+      "detail": ""
+    }
+  ]
+}

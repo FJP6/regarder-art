@@ -1,40 +1,33 @@
-# Contrôle qualité — phase 2, aperçus
+# Rapport final — Giorgione, La Tempête
 
-**Statut : prêt pour revue des maquettes, validation humaine et arbitrages éditoriaux en attente.** Aucun des quatre MP4 finaux n’a été exporté. Ce rapport ne vaut pas contrôle technique final.
+Les quatre MP4 et les deux JPEG sont produits. Validation explicite des aperçus : réponse « oui » de Jérôme dans cette conversation, enregistrée dans `validation.json` avec référence au commit de préparation.
 
-## Réussites vérifiées
+## Contrôles techniques sur les fichiers réellement encodés
 
-- Deux JPEG 1080 × 1920, véritable Bebas Neue, ivoire #FFF8EA. Licence officielle conservée. Lecture examinée à 324 × 576.
-- Sept écrans de frise par langue, PNG 1080 × 1920 ; planches réduites à 360 × 640 par écran. Caveat réellement réglé sur Bold.
-- Ligne temporelle continue de Y = 0 à 1919, soit 1920 pixels. Continuité contrôlée sur 200 états, transitions et promotion comprises. Repère fixe Y = 330.
-- Échelle constante 8 px/an : Giotto–Piero = 1348 px, Léonard–Giorgione = 32 px. Aucun espacement égal artificiel.
-- Quatre œuvres authentiques, une à la fois, dimensions préservées. Diptyque présenté entier. Images sources, empreintes SHA-256, statut PD-Art affiché sur Commons et licences des polices documentés.
-- Promotion explicite de la nouvelle fiche en FR et EN. Deux pages publiques HTTP 200 vérifiées et liens directs intégrés aux brouillons de publication.
-- Textes FR et EN inchangés, deux lignes maximum par écran. Ancrage X = 475, Y = 1210, largeur 750 px. Le découpage JSON fournit cadrages et paramètres sur la reproduction réellement téléchargée.
-- Durées estimées après affinage des coupures : FR **99,20 s**, EN **93,00 s**, avec 2,5 s de respiration après la question centrale et 2,5 s finales sans texte. Débit de lecture maximal retenu : 17 caractères/s et 2,7 mots/s, hors 0,6 s de fondus. Validation du rythme réel à refaire au montage final.
-- Marges et quatre simulations d’interfaces distinctes conservées. Les rectangles de textes essentiels ont un écart minimal de 8 px. Les masques sont indicatifs : les interfaces des plateformes varient.
-- GIF de démonstration vérifié avec ffprobe : 360 × 640, durée **20,000 s**, un seul flux GIF, aucun flux audio.
-- Aucun contenu extérieur à `videos/giorgione-tempete/` modifié.
+**35 assertions réussies, aucune assertion en échec.** Résultats détaillés dans `qa-final.json` ; métadonnées ffprobe intégrales dans `ffprobe-final.json`. Tous les fichiers sont décodés entièrement pendant le contrôle.
 
-Le détail des assertions et leurs résultats se trouve dans `qa-previews.json`.
+- 1080 × 1920, 30 fps, H.264, yuv420p, MP4 avec faststart.
+- Capsules : FR 99,20 s ; EN 93,00 s. Texte intégral, deux lignes au maximum, Caveat Bold, fondus de 0,3 s, centre X = 475 et haut Y = 1210.
+- Frises : FR et EN 20,00 s, aucun flux audio. Le trait de l’axe est vérifié sur les 1920 pixels et sur chacune des 600 images décodées par langue, y compris les transitions et la promotion.
+- Le repère reste fixe, les graduations se déplacent proportionnellement à 8 px/an. Les dates ne sont pas espacées également. Les images et leur aspect sont préservés.
+- Les rectangles des textes narratifs sont vérifiés dans la zone X = 100–850, Y = 1190–1430. Les contrôles de marges, chevauchements et intervalle de 8 px des frises ont été exécutés à la préparation.
+- Contrôle de décodage de toutes les images et détection de bandes noires. Planches extraites des MP4 dans `controle/Encode-*.jpg`, examinées en complément des vues pleine résolution et des simulations distinctes des quatre interfaces.
+- Tous les fichiers restent sous la limite GitHub de 100 Mio. Tailles et empreintes exactes dans `livraison.json`.
 
-## Anomalies détectées et corrections
+## Contrôle artistique et corrections
 
-1. Les chemins Calomnie et Genèse donnés en référence n’existent pas dans le checkout 2518415013284a32c642a2203ae290926a4d9fa0. Référence Arcimboldo V2 examinée ; polices du dépôt contrôlées. Les consignes de cette mission priment sur l’ancien modèle.
-2. La première couverture répétait une partie du ciel dans son fond. Fond remplacé par un flou très diffus de la reproduction et raccords adoucis ; aucun détail ajouté ni généré.
-3. La dernière ligne pédagogique EN descendait dans la zone indicative TikTok. Bloc remonté à Y = 1370 et taille 48 px, contrôle des marges relancé avec seuil inférieur Y = 1500.
-4. Le premier calcul de lecture FR donnait 103,97 s. Fondus ramenés de 0,4 à 0,3 s et coupures sémantiques améliorées, sans augmenter le débit de lecture ni supprimer de texte. Cible obtenue : 99,20 s.
-5. Première recherche Commons de Giotto en échec. Fichier correct retrouvé et récupéré : scène no 20, avec notice PD-Art. La reproduction WGA d’essai n’est pas utilisée.
+Les quatre images sources sont des reproductions authentiques documentées, sans génération ni déformation. Le diptyque de Piero reste entier. Les couvertures validées sont conservées et utilisent la véritable Bebas Neue ; Caveat est réglée explicitement sur Bold pour les autres textes. Les licences OFL et les crédits PD-Art sont conservés.
 
-## Questions ouvertes avant production définitive
+Le montage utilise une trajectoire de caméra continue, des courbes quintiques et des passages immobiles. Les personnages restent immobiles ; aucun effet de météo, de parallaxe ou d’éclair n’est ajouté. Le paysage est révélé après les interrogations et les deux hypothèses iconographiques. Une pause sans texte de 2,5 s suit « Et au centre ? » ; les 2,5 dernières secondes sont également sans texte.
 
-- Validation explicite par Jérôme des vignettes, frises, marges et démonstration animée : **non reçue**.
-- Dates de Piero et Giorgione : divergences entre le brief et les notices, détaillées dans `credits/VERIFICATION-HISTORIQUE.md`. Aucune date modifiée dans les maquettes.
-- Wind : correction du prénom et surtout vérification primaire de la formulation sur les colonnes encore à établir. La source pédagogique consultée rattache la Force à l’homme. Ne pas modifier le scénario sans Jérôme.
-- Les crédits complets sont conservés dans le dossier et les publications ; les crédits condensés de la frise doivent aussi être approuvés à vitesse réelle. Chaque œuvre dispose de trois secondes dans le brief, dont une partie de fondu : la lecture reste une décision humaine à confirmer.
+Une bordure noire ponctuelle a été repérée pendant le contrôle d’un premier rendu de travail, à une position intermédiaire de caméra. Le cadrage est désormais contraint à l’intérieur de l’image à chaque image interpolée, puis les exports ont été refaits. Les contrôles portent sur ces exports corrigés. Les dépassements de quelques pixels dus aux débords des glyphes de Caveat ont aussi été corrigés : la taille est ajustée de 1 à 3 pixels sur les seuls écrans concernés, après mesure des rectangles réels ; les textes restent inchangés. Les raccords des couvertures et la marge TikTok EN avaient déjà été corrigés à la préparation.
 
-## Contrôles finaux à effectuer après accord
+## Audio et limites explicites
 
-Encodage H.264, yuv420p, 1080 × 1920, 30 fps ; durées des quatre MP4 ; silence total des frises ; absence de bandes noires, de déformation et de texte coupé sur tous les plans ; observation intégrale des mouvements et des fondus ; ffprobe de chaque fichier final. Ces vérifications restent **non exécutées** faute d’exports finaux, conformément à la phase de validation obligatoire.
+Les capsules sont des vidéos textuelles sans voix off et sans musique intégrée. Aucun morceau aux droits non vérifiés n’est inclus. Le prompt Suno est livré comme texte et Jérôme peut ajouter sa propre musique. Les frises restent entièrement silencieuses.
 
-Le prompt Suno est livré comme texte. Aucun morceau n’est intégré et aucune publication sociale n’est programmée. La livraison GitHub finale et son hash attendent la phase 4.
+Les datations retenues dans les aperçus approuvés restent celles du brief. Les variantes institutionnelles et la réserve sur les colonnes chez Wind restent exposées dans `credits/VERIFICATION-HISTORIQUE.md`. Le prénom Edgar et la référence bibliographique de 1969 sont confirmés ; l’ouvrage original n’a pas été consulté. Cette limite n’est pas présentée comme une vérification scientifique complète.
+
+Les liens directs FR et EN de la fiche Giorgione ont été vérifiés (HTTP 200 et contenu d’artiste), puis intégrés aux textes de publication. Les interfaces sociales sont simulées avec des masques indicatifs ; leur affichage peut varier selon appareil et version.
+
+Aucune publication sociale. Aucune modification hors `videos/giorgione-tempete/`. Sources, polices, licences, scénarios, paramètres de caméra, scripts de rendu et de contrôle sont conservés pour la reproduction.

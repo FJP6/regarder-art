@@ -1,0 +1,118 @@
+{
+  "openlibrary": [
+    {
+      "title": "Giorgione's Tempesta with comments on Giorgione's Poetic Allegories",
+      "author_name": [
+        "Edgar Wind"
+      ],
+      "first_publish_year": 1969,
+      "key": "/works/OL4889182W"
+    },
+    {
+      "title": "Giorgione's 'Tempesta'",
+      "author_name": [
+        "Edgar Wind"
+      ],
+      "first_publish_year": 1969,
+      "key": "/works/OL4889173W"
+    },
+    {
+      "title": "Giorgiones Tempesta, with comments on Giorgiones poetic allegories",
+      "author_name": [
+        "Edgar Wind"
+      ],
+      "first_publish_year": 1969,
+      "key": "/works/OL31547189W"
+    }
+  ],
+  "archive": [],
+  "crossref": [
+    {
+      "title": [
+        "Edgar Wind, Giorgione’s Tempesta, with Comments on Giorgione’s Poetic Allegories"
+      ],
+      "author": [
+        {
+          "given": "Patrice",
+          "family": "Marandel",
+          "sequence": "first",
+          "affiliation": [],
+          "role": [
+            {
+              "role": "author",
+              "vocabulary": "crossref"
+            }
+          ]
+        }
+      ],
+      "DOI": "10.3917/rda.011.0105a",
+      "URL": "https://doi.org/10.3917/rda.011.0105a",
+      "published": {
+        "date-parts": [
+          [
+            1971,
+            1,
+            1
+          ]
+        ]
+      }
+    },
+    {
+      "title": [
+        "Giorgiones\n                    <i>Tempesta</i>\n                    und die Tempesta in Sabellicos\n                    <i>Genethliacon</i>\n                    der Stadt Venedig"
+      ],
+      "author": [
+        {
+          "given": "Karin",
+          "family": "Zeleny",
+          "sequence": "first",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        }
+      ],
+      "DOI": "10.1484/m.mac-eb.3.1836",
+      "URL": "https://doi.org/10.1484/m.mac-eb.3.1836",
+      "published": {
+        "date-parts": [
+          [
+            2008,
+            1
+          ]
+        ]
+      }
+    },
+    {
+      "title": [
+        "La Tempesta di Giorgione e un poemetto encomiastico dedicato ai Vendramin"
+      ],
+      "author": [
+        {
+          "given": "Carlo",
+          "family": "Falciani",
+          "sequence": "first",
+          "affiliation": [],
+          "role": [
+            {
+              "role": "author",
+              "vocabulary": "crossref"
+            }
+          ]
+        }
+      ],
+      "DOI": "10.3406/studi.2009.1234",
+      "URL": "https://doi.org/10.3406/studi.2009.1234",
+      "published": {
+        "date-parts": [
+          [
+            2009
+          ]
+        ]
+      }
+    }
+  ]
+}

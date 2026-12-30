@@ -1,0 +1,40 @@
+{
+  "created_at_utc": "2026-12-30T12:44:26.238925+00:00",
+  "approved": true,
+  "files": [
+    {
+      "path": "capsules/Giorgione-Tempete-EN.mp4",
+      "bytes": 33747006,
+      "sha256": "92499c936a0283619a0d2ade63a5e64bff9f7297ae8ffd920431c68a829bab0e",
+      "seconds": 93.0
+    },
+    {
+      "path": "capsules/Giorgione-Tempete-FR.mp4",
+      "bytes": 35526818,
+      "sha256": "27133add5f0903ea5810ae1f61fa642da20a894585cfa2308c50cc1362d8eaf6",
+      "seconds": 99.2
+    },
+    {
+      "path": "frises/Giorgione-Frise-EN.mp4",
+      "bytes": 2025256,
+      "sha256": "1d0426cbd40247084acdc7b414a2b5897973f4e8970bf7ce7535ed0d24c5996c",
+      "seconds": 20.0
+    },
+    {
+      "path": "frises/Giorgione-Frise-FR.mp4",
+      "bytes": 2009684,
+      "sha256": "9936345ef0f393fd5156499d29e545de3431483c8c5b9546e64221eca4830d06",
+      "seconds": 20.0
+    },
+    {
+      "path": "vignettes/Giorgione-Vignette-EN.jpg",
+      "bytes": 1061188,
+      "sha256": "a52f895226b064728a142f6b5740ad5b308ab7b11eb59183624da875267d65e9"
+    },
+    {
+      "path": "vignettes/Giorgione-Vignette-FR.jpg",
+      "bytes": 1063451,
+      "sha256": "aaa9f5062922500704ded096beb7003b731aae4eefe8d1bf52930f92075a851a"
+    }
+  ]
+}

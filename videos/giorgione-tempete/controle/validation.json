@@ -1,13 +1,18 @@
 {
-  "phase": 2,
-  "approved": false,
-  "approved_by": null,
-  "approved_at": null,
+  "phase": 4,
+  "approved": true,
+  "approved_by": "Jérôme / utilisateur dans cette conversation",
+  "approved_at": "2026-12-30T12:21:58.441012+00:00",
   "scope": "Thumbnails FR/EN, timeline FR/EN, margins, continuous timeline demonstration",
   "editorial_issues": [
-    "Piero: institution dates c.1473\u20131475 vs brief c.1472\u20131475",
+    "Piero: institution dates c.1473–1475 vs brief c.1472–1475",
     "Giorgione: dates disputed; Ministry suggests c.1504",
     "Wind: Edgar, not Edward; primary scholarly verification of columns/Fortitude remains incomplete"
   ],
-  "final_exports_authorized": false
+  "final_exports_authorized": true,
+  "approval_message": "oui — réponse à la demande explicite de validation des aperçus pour poursuivre la production",
+  "preview_commit": "a662adc28d0fdf87584acae56f593b7c9a978a95",
+  "editorial_resolution": "Scénario et dates approuvés conservés. Réserves bibliographiques documentées, sans correction éditoriale implicite.",
+  "final_exports_completed": true,
+  "quality_control_passed": true
 }
