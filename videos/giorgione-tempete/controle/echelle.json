@@ -1,0 +1,17 @@
+{
+  "axis_x": 62,
+  "y_start": 0,
+  "y_last_pixel": 1919,
+  "height_pixels": 1920,
+  "fixed_marker_y": 330,
+  "pixels_per_year": 8,
+  "giotto_to_piero_pixels": 1348.0,
+  "leonardo_to_giorgione_pixels": 32,
+  "dates": [
+    1305,
+    1473.5,
+    1503,
+    1507
+  ],
+  "state": "preview / date ranges awaiting editorial decision"
+}

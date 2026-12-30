@@ -1,0 +1,13 @@
+{
+  "phase": 2,
+  "approved": false,
+  "approved_by": null,
+  "approved_at": null,
+  "scope": "Thumbnails FR/EN, timeline FR/EN, margins, continuous timeline demonstration",
+  "editorial_issues": [
+    "Piero: institution dates c.1473\u20131475 vs brief c.1472\u20131475",
+    "Giorgione: dates disputed; Ministry suggests c.1504",
+    "Wind: Edgar, not Edward; primary scholarly verification of columns/Fortitude remains incomplete"
+  ],
+  "final_exports_authorized": false
+}

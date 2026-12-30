@@ -1,0 +1,7 @@
+# Research responses retained locally; bibliography and original artwork files are versioned.
+credits/*.html
+credits/*.txt
+credits/*.pdf
+credits/acquisition*.json
+sources/__pycache__/
+sources/.cache/

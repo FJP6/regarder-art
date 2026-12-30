@@ -1,0 +1,16 @@
+{
+  "fr": {
+    "duration_readable_seconds": 99.2,
+    "target_max_seconds": 100,
+    "within_target": true,
+    "screens": 33,
+    "words": 182
+  },
+  "en": {
+    "duration_readable_seconds": 93.0,
+    "target_max_seconds": 100,
+    "within_target": true,
+    "screens": 29,
+    "words": 183
+  }
+}

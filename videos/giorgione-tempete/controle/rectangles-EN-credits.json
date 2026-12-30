@@ -1,0 +1,142 @@
+[
+  {
+    "text": "Image credits",
+    "box": [
+      240,
+      270,
+      587,
+      333
+    ],
+    "font_px": 72
+  },
+  {
+    "text": "Giotto · Cappella Scrovegni",
+    "box": [
+      240,
+      530,
+      635,
+      572
+    ],
+    "font_px": 43
+  },
+  {
+    "text": "Piero · Uffizi / WGA",
+    "box": [
+      240,
+      645,
+      527,
+      685
+    ],
+    "font_px": 43
+  },
+  {
+    "text": "Leonardo · Louvre / C2RMF",
+    "box": [
+      240,
+      760,
+      655,
+      799
+    ],
+    "font_px": 43
+  },
+  {
+    "text": "Giorgione · Accademia",
+    "box": [
+      240,
+      875,
+      563,
+      915
+    ],
+    "font_px": 43
+  },
+  {
+    "text": "Public domain · Wikimedia Commons",
+    "box": [
+      240,
+      1050,
+      809,
+      1088
+    ],
+    "font_px": 46
+  },
+  {
+    "text": "regarder-art.fr",
+    "box": [
+      240,
+      1280,
+      593,
+      1337
+    ],
+    "font_px": 66
+  },
+  {
+    "text": "Learn to see, dare to look.",
+    "box": [
+      240,
+      1420,
+      682,
+      1460
+    ],
+    "font_px": 50
+  },
+  {
+    "text": "1525",
+    "box": [
+      90,
+      456,
+      161,
+      479
+    ],
+    "font_px": 38
+  },
+  {
+    "text": "1550",
+    "box": [
+      90,
+      656,
+      161,
+      679
+    ],
+    "font_px": 38
+  },
+  {
+    "text": "1575",
+    "box": [
+      90,
+      856,
+      161,
+      880
+    ],
+    "font_px": 38
+  },
+  {
+    "text": "1600",
+    "box": [
+      90,
+      1056,
+      163,
+      1079
+    ],
+    "font_px": 38
+  },
+  {
+    "text": "1625",
+    "box": [
+      90,
+      1256,
+      162,
+      1279
+    ],
+    "font_px": 38
+  },
+  {
+    "text": "1650",
+    "box": [
+      90,
+      1456,
+      162,
+      1479
+    ],
+    "font_px": 38
+  }
+]

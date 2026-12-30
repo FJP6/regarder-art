@@ -1,0 +1,122 @@
+[
+  {
+    "text": "NOUVELLE FICHE ARTISTE",
+    "box": [
+      240,
+      260,
+      847,
+      309
+    ],
+    "font_px": 58
+  },
+  {
+    "text": "Giorgione",
+    "box": [
+      240,
+      500,
+      586,
+      596
+    ],
+    "font_px": 108
+  },
+  {
+    "text": "Découvrez sa nouvelle fiche",
+    "box": [
+      240,
+      740,
+      824,
+      796
+    ],
+    "font_px": 64
+  },
+  {
+    "text": "et explorez ses œuvres.",
+    "box": [
+      240,
+      822,
+      722,
+      883
+    ],
+    "font_px": 64
+  },
+  {
+    "text": "regarder-art.fr",
+    "box": [
+      240,
+      1170,
+      583,
+      1227
+    ],
+    "font_px": 64
+  },
+  {
+    "text": "Apprendre à voir, oser regarder.",
+    "box": [
+      240,
+      1350,
+      832,
+      1401
+    ],
+    "font_px": 54
+  },
+  {
+    "text": "1525",
+    "box": [
+      90,
+      456,
+      161,
+      479
+    ],
+    "font_px": 38
+  },
+  {
+    "text": "1550",
+    "box": [
+      90,
+      656,
+      161,
+      679
+    ],
+    "font_px": 38
+  },
+  {
+    "text": "1575",
+    "box": [
+      90,
+      856,
+      161,
+      880
+    ],
+    "font_px": 38
+  },
+  {
+    "text": "1600",
+    "box": [
+      90,
+      1056,
+      163,
+      1079
+    ],
+    "font_px": 38
+  },
+  {
+    "text": "1625",
+    "box": [
+      90,
+      1256,
+      162,
+      1279
+    ],
+    "font_px": 38
+  },
+  {
+    "text": "1650",
+    "box": [
+      90,
+      1456,
+      162,
+      1479
+    ],
+    "font_px": 38
+  }
+]

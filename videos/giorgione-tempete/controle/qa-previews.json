@@ -1,0 +1,313 @@
+{
+  "phase": 2,
+  "results": [
+    {
+      "check": "JPEG FR",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "texte dans écran FR/intro",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "zone sûre FR/intro",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "écart rectangles >=8px FR/intro",
+      "passed": true,
+      "detail": "[]"
+    },
+    {
+      "check": "texte dans écran FR/giotto",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "zone sûre FR/giotto",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "écart rectangles >=8px FR/giotto",
+      "passed": true,
+      "detail": "[]"
+    },
+    {
+      "check": "texte dans écran FR/piero",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "zone sûre FR/piero",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "écart rectangles >=8px FR/piero",
+      "passed": true,
+      "detail": "[]"
+    },
+    {
+      "check": "texte dans écran FR/leonardo",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "zone sûre FR/leonardo",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "écart rectangles >=8px FR/leonardo",
+      "passed": true,
+      "detail": "[]"
+    },
+    {
+      "check": "texte dans écran FR/giorgione",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "zone sûre FR/giorgione",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "écart rectangles >=8px FR/giorgione",
+      "passed": true,
+      "detail": "[]"
+    },
+    {
+      "check": "texte dans écran FR/promotion",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "zone sûre FR/promotion",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "écart rectangles >=8px FR/promotion",
+      "passed": true,
+      "detail": "[]"
+    },
+    {
+      "check": "texte dans écran FR/credits",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "zone sûre FR/credits",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "écart rectangles >=8px FR/credits",
+      "passed": true,
+      "detail": "[]"
+    },
+    {
+      "check": "texte intégral FR",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "deux lignes maximum FR",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "durée cible FR",
+      "passed": true,
+      "detail": "99.2"
+    },
+    {
+      "check": "pause après centre FR",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "JPEG EN",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "texte dans écran EN/intro",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "zone sûre EN/intro",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "écart rectangles >=8px EN/intro",
+      "passed": true,
+      "detail": "[]"
+    },
+    {
+      "check": "texte dans écran EN/giotto",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "zone sûre EN/giotto",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "écart rectangles >=8px EN/giotto",
+      "passed": true,
+      "detail": "[]"
+    },
+    {
+      "check": "texte dans écran EN/piero",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "zone sûre EN/piero",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "écart rectangles >=8px EN/piero",
+      "passed": true,
+      "detail": "[]"
+    },
+    {
+      "check": "texte dans écran EN/leonardo",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "zone sûre EN/leonardo",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "écart rectangles >=8px EN/leonardo",
+      "passed": true,
+      "detail": "[]"
+    },
+    {
+      "check": "texte dans écran EN/giorgione",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "zone sûre EN/giorgione",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "écart rectangles >=8px EN/giorgione",
+      "passed": true,
+      "detail": "[]"
+    },
+    {
+      "check": "texte dans écran EN/promotion",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "zone sûre EN/promotion",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "écart rectangles >=8px EN/promotion",
+      "passed": true,
+      "detail": "[]"
+    },
+    {
+      "check": "texte dans écran EN/credits",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "zone sûre EN/credits",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "écart rectangles >=8px EN/credits",
+      "passed": true,
+      "detail": "[]"
+    },
+    {
+      "check": "texte intégral EN",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "deux lignes maximum EN",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "durée cible EN",
+      "passed": true,
+      "detail": "93.0"
+    },
+    {
+      "check": "pause après centre EN",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "axe continu 1920px / 200 états",
+      "passed": true,
+      "detail": "[]"
+    },
+    {
+      "check": "démo 20 secondes",
+      "passed": true,
+      "detail": "20000 ms"
+    },
+    {
+      "check": "Bebas Neue authentique",
+      "passed": true,
+      "detail": "('Bebas Neue', 'Regular')"
+    },
+    {
+      "check": "Caveat Bold authentique",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "source intègre Giotto",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "source intègre Piero della Francesca",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "source intègre Léonard de Vinci / Leonardo da Vinci",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "source intègre Giorgione",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "aucun export final avant accord",
+      "passed": true,
+      "detail": ""
+    }
+  ],
+  "passed": 61,
+  "failed": [],
+  "final_ffprobe": "not applicable — no final MP4 before approval"
+}

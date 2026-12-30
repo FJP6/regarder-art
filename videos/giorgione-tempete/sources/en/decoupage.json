@@ -1,0 +1,1011 @@
+[
+  {
+    "start": 0,
+    "end": 3.567,
+    "start_timecode": "00:00:00:00",
+    "end_timecode": "00:00:03:17",
+    "text": "A flash of lightning tears across the sky.",
+    "lines": [
+      "A flash of lightning tears",
+      "across the sky."
+    ],
+    "font_px": 70,
+    "source": "sources/assets/tempete.jpg",
+    "composition": "crop fills vertical screen",
+    "source_size": [
+      3241,
+      3624
+    ],
+    "crop_initial_xyxy": [
+      1415.72,
+      153.48,
+      2343.84,
+      1803.48
+    ],
+    "crop_final_xyxy": [
+      1415.72,
+      153.48,
+      2343.84,
+      1803.48
+    ],
+    "movement": "slow pan / zoom",
+    "curve": "smootherstep 6u^5-15u^4+10u^3 across entire sentence; screen subinterval 0/1",
+    "transition": "continuous camera; text fade 0.3s in/out",
+    "display_seconds": 3.567,
+    "music": "no embedded music; mystery",
+    "sentence": 0
+  },
+  {
+    "start": 3.567,
+    "end": 5.767,
+    "start_timecode": "00:00:03:17",
+    "end_timecode": "00:00:05:23",
+    "text": "A storm is approaching.",
+    "lines": [
+      "A storm is approaching."
+    ],
+    "font_px": 70,
+    "source": "sources/assets/tempete.jpg",
+    "composition": "crop fills vertical screen",
+    "source_size": [
+      3241,
+      3624
+    ],
+    "crop_initial_xyxy": [
+      1415.72,
+      153.48,
+      2343.84,
+      1803.48
+    ],
+    "crop_final_xyxy": [
+      1387.59,
+      103.48,
+      2371.97,
+      1853.48
+    ],
+    "movement": "slow pan / zoom",
+    "curve": "smootherstep 6u^5-15u^4+10u^3 across entire sentence; screen subinterval 0/1",
+    "transition": "continuous camera; text fade 0.3s in/out",
+    "display_seconds": 2.2,
+    "music": "no embedded music; mystery",
+    "sentence": 1
+  },
+  {
+    "start": 5.767,
+    "end": 10.467,
+    "start_timecode": "00:00:05:23",
+    "end_timecode": "00:00:10:14",
+    "text": "Yet this woman calmly nurses her child and looks towards us.",
+    "lines": [
+      "Yet this woman calmly nurses",
+      "her child and looks towards us."
+    ],
+    "font_px": 70,
+    "source": "sources/assets/tempete.jpg",
+    "composition": "crop fills vertical screen",
+    "source_size": [
+      3241,
+      3624
+    ],
+    "crop_initial_xyxy": [
+      1387.59,
+      103.48,
+      2371.97,
+      1853.48
+    ],
+    "crop_final_xyxy": [
+      1937.36,
+      1414.32,
+      3118.61,
+      3514.32
+    ],
+    "movement": "slow pan / zoom",
+    "curve": "smootherstep 6u^5-15u^4+10u^3 across entire sentence; screen subinterval 0/1",
+    "transition": "continuous camera; text fade 0.3s in/out",
+    "display_seconds": 4.7,
+    "music": "no embedded music; mystery",
+    "sentence": 2
+  },
+  {
+    "start": 10.467,
+    "end": 13.667,
+    "start_timecode": "00:00:10:14",
+    "end_timecode": "00:00:13:20",
+    "text": "On the other side, a man stands.",
+    "lines": [
+      "On the other side, a man",
+      "stands."
+    ],
+    "font_px": 70,
+    "source": "sources/assets/tempete.jpg",
+    "composition": "crop fills vertical screen",
+    "source_size": [
+      3241,
+      3624
+    ],
+    "crop_initial_xyxy": [
+      1937.36,
+      1414.32,
+      3118.61,
+      3514.32
+    ],
+    "crop_final_xyxy": [
+      0.0,
+      1324.0,
+      1293.75,
+      3624.0
+    ],
+    "movement": "slow pan / zoom",
+    "curve": "smootherstep 6u^5-15u^4+10u^3 across entire sentence; screen subinterval 0/1",
+    "transition": "continuous camera; text fade 0.3s in/out",
+    "display_seconds": 3.2,
+    "music": "no embedded music; mystery",
+    "sentence": 3
+  },
+  {
+    "start": 13.667,
+    "end": 15.867,
+    "start_timecode": "00:00:13:20",
+    "end_timecode": "00:00:15:26",
+    "text": "Between them, a river.",
+    "lines": [
+      "Between them, a river."
+    ],
+    "font_px": 70,
+    "source": "sources/assets/tempete.jpg",
+    "composition": "crop fills vertical screen",
+    "source_size": [
+      3241,
+      3624
+    ],
+    "crop_initial_xyxy": [
+      0.0,
+      1324,
+      1293.75,
+      3624
+    ],
+    "crop_final_xyxy": [
+      945.5,
+      1224,
+      2295.5,
+      3624
+    ],
+    "movement": "slow pan / zoom",
+    "curve": "smootherstep 6u^5-15u^4+10u^3 across entire sentence; screen subinterval 0/1",
+    "transition": "continuous camera; text fade 0.3s in/out",
+    "display_seconds": 2.2,
+    "music": "no embedded music; mystery",
+    "sentence": 4
+  },
+  {
+    "start": 15.867,
+    "end": 18.067,
+    "start_timecode": "00:00:15:26",
+    "end_timecode": "00:00:18:02",
+    "text": "Who are they?",
+    "lines": [
+      "Who are they?"
+    ],
+    "font_px": 70,
+    "source": "sources/assets/tempete.jpg",
+    "composition": "crop fills vertical screen",
+    "source_size": [
+      3241,
+      3624
+    ],
+    "crop_initial_xyxy": [
+      945.5,
+      1224.0,
+      2295.5,
+      3624.0
+    ],
+    "crop_final_xyxy": [
+      861.12,
+      824.4,
+      2379.88,
+      3524.4
+    ],
+    "movement": "slow pan / zoom",
+    "curve": "smootherstep 6u^5-15u^4+10u^3 across entire sentence; screen subinterval 0/1",
+    "transition": "continuous camera; text fade 0.3s in/out",
+    "display_seconds": 2.2,
+    "music": "no embedded music; mystery",
+    "sentence": 5
+  },
+  {
+    "start": 18.067,
+    "end": 22.033,
+    "start_timecode": "00:00:18:02",
+    "end_timecode": "00:00:22:01",
+    "text": "For centuries, scholars have tried to solve this mystery.",
+    "lines": [
+      "For centuries, scholars have",
+      "tried to solve this mystery."
+    ],
+    "font_px": 70,
+    "source": "sources/assets/tempete.jpg",
+    "composition": "crop fills vertical screen",
+    "source_size": [
+      3241,
+      3624
+    ],
+    "crop_initial_xyxy": [
+      861.12,
+      824.4,
+      2379.88,
+      3524.4
+    ],
+    "crop_final_xyxy": [
+      833.0,
+      824.0,
+      2408.0,
+      3624.0
+    ],
+    "movement": "slow pan / zoom",
+    "curve": "smootherstep 6u^5-15u^4+10u^3 across entire sentence; screen subinterval 0/1",
+    "transition": "continuous camera; text fade 0.3s in/out",
+    "display_seconds": 3.967,
+    "music": "no embedded music; mystery",
+    "sentence": 6
+  },
+  {
+    "start": 22.033,
+    "end": 26.367,
+    "start_timecode": "00:00:22:01",
+    "end_timecode": "00:00:26:11",
+    "text": "Some see Adam and Eve after their expulsion from Paradise.",
+    "lines": [
+      "Some see Adam and Eve after",
+      "their expulsion from Paradise."
+    ],
+    "font_px": 70,
+    "source": "sources/assets/tempete.jpg",
+    "composition": "crop fills vertical screen",
+    "source_size": [
+      3241,
+      3624
+    ],
+    "crop_initial_xyxy": [
+      833.0,
+      824,
+      2408.0,
+      3624
+    ],
+    "crop_final_xyxy": [
+      508.9,
+      824,
+      2083.9,
+      3624
+    ],
+    "movement": "slow pan / zoom",
+    "curve": "smootherstep 6u^5-15u^4+10u^3 across entire sentence; screen subinterval 0/1",
+    "transition": "continuous camera; text fade 0.3s in/out",
+    "display_seconds": 4.333,
+    "music": "no embedded music; mystery",
+    "sentence": 7
+  },
+  {
+    "start": 26.367,
+    "end": 29.8,
+    "start_timecode": "00:00:26:11",
+    "end_timecode": "00:00:29:24",
+    "text": "The lightning might then represent divine anger.",
+    "lines": [
+      "The lightning might then",
+      "represent divine anger."
+    ],
+    "font_px": 70,
+    "source": "sources/assets/tempete.jpg",
+    "composition": "crop fills vertical screen",
+    "source_size": [
+      3241,
+      3624
+    ],
+    "crop_initial_xyxy": [
+      508.9,
+      824,
+      2083.9,
+      3624
+    ],
+    "crop_final_xyxy": [
+      1289.15,
+      0,
+      2470.4,
+      2100
+    ],
+    "movement": "slow pan / zoom",
+    "curve": "smootherstep 6u^5-15u^4+10u^3 across entire sentence; screen subinterval 0/1",
+    "transition": "continuous camera; text fade 0.3s in/out",
+    "display_seconds": 3.433,
+    "music": "no embedded music; mystery",
+    "sentence": 8
+  },
+  {
+    "start": 29.8,
+    "end": 34.133,
+    "start_timecode": "00:00:29:24",
+    "end_timecode": "00:00:34:04",
+    "text": "Others see the mother as an allegory of Charity, the",
+    "lines": [
+      "Others see the mother as an",
+      "allegory of Charity, the"
+    ],
+    "font_px": 70,
+    "source": "sources/assets/tempete.jpg",
+    "composition": "crop fills vertical screen",
+    "source_size": [
+      3241,
+      3624
+    ],
+    "crop_initial_xyxy": [
+      1289.15,
+      0,
+      2470.4,
+      2100
+    ],
+    "crop_final_xyxy": [
+      1004.83,
+      212.0,
+      2495.45,
+      2862.0
+    ],
+    "movement": "slow pan / zoom",
+    "curve": "smootherstep 6u^5-15u^4+10u^3 across entire sentence; screen subinterval 0/2",
+    "transition": "continuous camera; text fade 0.3s in/out",
+    "display_seconds": 4.333,
+    "music": "no embedded music; mystery",
+    "sentence": 9
+  },
+  {
+    "start": 34.133,
+    "end": 38.833,
+    "start_timecode": "00:00:34:04",
+    "end_timecode": "00:00:38:25",
+    "text": "columns as Fortitude, and the storm as the whims of Fortune.",
+    "lines": [
+      "columns as Fortitude, and the",
+      "storm as the whims of Fortune."
+    ],
+    "font_px": 70,
+    "source": "sources/assets/tempete.jpg",
+    "composition": "crop fills vertical screen",
+    "source_size": [
+      3241,
+      3624
+    ],
+    "crop_initial_xyxy": [
+      1004.83,
+      212.0,
+      2495.45,
+      2862.0
+    ],
+    "crop_final_xyxy": [
+      720.5,
+      424,
+      2520.5,
+      3624
+    ],
+    "movement": "slow pan / zoom",
+    "curve": "smootherstep 6u^5-15u^4+10u^3 across entire sentence; screen subinterval 1/2",
+    "transition": "continuous camera; text fade 0.3s in/out",
+    "display_seconds": 4.7,
+    "music": "no embedded music; mystery",
+    "sentence": 9
+  },
+  {
+    "start": 38.833,
+    "end": 42.633,
+    "start_timecode": "00:00:38:25",
+    "end_timecode": "00:00:42:19",
+    "text": "Yet no interpretation has gained universal acceptance.",
+    "lines": [
+      "Yet no interpretation has",
+      "gained universal acceptance."
+    ],
+    "font_px": 70,
+    "source": "sources/assets/tempete.jpg",
+    "composition": "crop fills vertical screen",
+    "source_size": [
+      3241,
+      3624
+    ],
+    "crop_initial_xyxy": [
+      720.5,
+      424,
+      2520.5,
+      3624
+    ],
+    "crop_final_xyxy": [
+      636.12,
+      124,
+      2604.88,
+      3624
+    ],
+    "movement": "slow pan / zoom",
+    "curve": "smootherstep 6u^5-15u^4+10u^3 across entire sentence; screen subinterval 0/1",
+    "transition": "continuous camera; text fade 0.3s in/out",
+    "display_seconds": 3.8,
+    "music": "no embedded music; mystery",
+    "sentence": 10
+  },
+  {
+    "start": 42.633,
+    "end": 44.833,
+    "start_timecode": "00:00:42:19",
+    "end_timecode": "00:00:44:25",
+    "text": "Now, look again.",
+    "lines": [
+      "Now, look again."
+    ],
+    "font_px": 70,
+    "source": "sources/assets/tempete.jpg",
+    "composition": "crop fills vertical screen",
+    "source_size": [
+      3241,
+      3624
+    ],
+    "crop_initial_xyxy": [
+      636.12,
+      124,
+      2604.88,
+      3624
+    ],
+    "crop_final_xyxy": [
+      601.25,
+      0,
+      2639.75,
+      3624
+    ],
+    "movement": "slow pan / zoom",
+    "curve": "smootherstep 6u^5-15u^4+10u^3 across entire sentence; screen subinterval 0/1",
+    "transition": "continuous camera; text fade 0.3s in/out",
+    "display_seconds": 2.2,
+    "music": "no embedded music; mystery",
+    "sentence": 11
+  },
+  {
+    "start": 44.833,
+    "end": 47.733,
+    "start_timecode": "00:00:44:25",
+    "end_timecode": "00:00:47:22",
+    "text": "Where has Giorgione placed his figures?",
+    "lines": [
+      "Where has Giorgione placed his",
+      "figures?"
+    ],
+    "font_px": 70,
+    "source": "sources/assets/tempete.jpg",
+    "composition": "crop fills vertical screen",
+    "source_size": [
+      3241,
+      3624
+    ],
+    "crop_initial_xyxy": [
+      601.25,
+      0,
+      2639.75,
+      3624
+    ],
+    "crop_final_xyxy": [
+      601.25,
+      0,
+      2639.75,
+      3624
+    ],
+    "movement": "slow pan / zoom",
+    "curve": "smootherstep 6u^5-15u^4+10u^3 across entire sentence; screen subinterval 0/1",
+    "transition": "continuous camera; text fade 0.3s in/out",
+    "display_seconds": 2.9,
+    "music": "no embedded music; revelation",
+    "sentence": 12
+  },
+  {
+    "start": 47.733,
+    "end": 50.2,
+    "start_timecode": "00:00:47:22",
+    "end_timecode": "00:00:50:06",
+    "text": "The man on the left.",
+    "lines": [
+      "The man on the left."
+    ],
+    "font_px": 70,
+    "source": "sources/assets/tempete.jpg",
+    "composition": "crop fills vertical screen",
+    "source_size": [
+      3241,
+      3624
+    ],
+    "crop_initial_xyxy": [
+      601.25,
+      0,
+      2639.75,
+      3624
+    ],
+    "crop_final_xyxy": [
+      0.0,
+      624,
+      1687.5,
+      3624
+    ],
+    "movement": "slow pan / zoom",
+    "curve": "smootherstep 6u^5-15u^4+10u^3 across entire sentence; screen subinterval 0/1",
+    "transition": "continuous camera; text fade 0.3s in/out",
+    "display_seconds": 2.467,
+    "music": "no embedded music; revelation",
+    "sentence": 13
+  },
+  {
+    "start": 50.2,
+    "end": 52.667,
+    "start_timecode": "00:00:50:06",
+    "end_timecode": "00:00:52:20",
+    "text": "The woman on the right.",
+    "lines": [
+      "The woman on the right."
+    ],
+    "font_px": 70,
+    "source": "sources/assets/tempete.jpg",
+    "composition": "crop fills vertical screen",
+    "source_size": [
+      3241,
+      3624
+    ],
+    "crop_initial_xyxy": [
+      0.0,
+      624,
+      1687.5,
+      3624
+    ],
+    "crop_final_xyxy": [
+      1553.5,
+      624,
+      3241.0,
+      3624
+    ],
+    "movement": "slow pan / zoom",
+    "curve": "smootherstep 6u^5-15u^4+10u^3 across entire sentence; screen subinterval 0/1",
+    "transition": "continuous camera; text fade 0.3s in/out",
+    "display_seconds": 2.467,
+    "music": "no embedded music; revelation",
+    "sentence": 14
+  },
+  {
+    "start": 52.667,
+    "end": 54.867,
+    "start_timecode": "00:00:52:20",
+    "end_timecode": "00:00:54:26",
+    "text": "And in the centre?",
+    "lines": [
+      "And in the centre?"
+    ],
+    "font_px": 70,
+    "source": "sources/assets/tempete.jpg",
+    "composition": "full artwork contained over blurred authentic background",
+    "source_size": [
+      3241,
+      3624
+    ],
+    "crop_initial_xyxy": [
+      0,
+      0,
+      3241,
+      3624
+    ],
+    "crop_final_xyxy": [
+      0,
+      0,
+      3241,
+      3624
+    ],
+    "movement": "hold",
+    "curve": "smootherstep 6u^5-15u^4+10u^3 across entire sentence; screen subinterval 0/1",
+    "transition": "continuous camera; text fade 0.3s in/out",
+    "display_seconds": 2.2,
+    "music": "no embedded music; revelation",
+    "sentence": 15
+  },
+  {
+    "start": 54.867,
+    "end": 57.367,
+    "text": "",
+    "source": "sources/assets/tempete.jpg",
+    "crop_initial_xyxy": [
+      0,
+      0,
+      3241,
+      3624
+    ],
+    "crop_final_xyxy": [
+      0,
+      0,
+      3241,
+      3624
+    ],
+    "movement": "hold",
+    "curve": "none",
+    "transition": "none",
+    "display_seconds": 2.5,
+    "music": "breathing space, no effects"
+  },
+  {
+    "start": 57.367,
+    "end": 60.2,
+    "start_timecode": "00:00:57:11",
+    "end_timecode": "00:01:00:06",
+    "text": "A river, a bridge, a city.",
+    "lines": [
+      "A river, a bridge, a city."
+    ],
+    "font_px": 70,
+    "source": "sources/assets/tempete.jpg",
+    "composition": "crop fills vertical screen",
+    "source_size": [
+      3241,
+      3624
+    ],
+    "crop_initial_xyxy": [
+      601.25,
+      0.0,
+      2639.75,
+      3624.0
+    ],
+    "crop_final_xyxy": [
+      776.75,
+      275.76,
+      2464.25,
+      3275.76
+    ],
+    "movement": "slow pan / zoom",
+    "curve": "smootherstep 6u^5-15u^4+10u^3 across entire sentence; screen subinterval 0/1",
+    "transition": "continuous camera; text fade 0.3s in/out",
+    "display_seconds": 2.833,
+    "music": "no embedded music; revelation",
+    "sentence": 16
+  },
+  {
+    "start": 60.2,
+    "end": 63.0,
+    "start_timecode": "00:01:00:06",
+    "end_timecode": "00:01:03:00",
+    "text": "Vegetation, light, a threatening sky.",
+    "lines": [
+      "Vegetation, light, a",
+      "threatening sky."
+    ],
+    "font_px": 70,
+    "source": "sources/assets/tempete.jpg",
+    "composition": "crop fills vertical screen",
+    "source_size": [
+      3241,
+      3624
+    ],
+    "crop_initial_xyxy": [
+      776.75,
+      275.76,
+      2464.25,
+      3275.76
+    ],
+    "crop_final_xyxy": [
+      776.75,
+      0.0,
+      2464.25,
+      3000.0
+    ],
+    "movement": "slow pan / zoom",
+    "curve": "smootherstep 6u^5-15u^4+10u^3 across entire sentence; screen subinterval 0/1",
+    "transition": "continuous camera; text fade 0.3s in/out",
+    "display_seconds": 2.8,
+    "music": "no embedded music; revelation",
+    "sentence": 17
+  },
+  {
+    "start": 63.0,
+    "end": 66.567,
+    "start_timecode": "00:01:03:00",
+    "end_timecode": "00:01:06:17",
+    "text": "In early sixteenth-century Venice, Giorgione gives",
+    "lines": [
+      "In early sixteenth-century",
+      "Venice, Giorgione gives"
+    ],
+    "font_px": 70,
+    "source": "sources/assets/tempete.jpg",
+    "composition": "full artwork contained over blurred authentic background",
+    "source_size": [
+      3241,
+      3624
+    ],
+    "crop_initial_xyxy": [
+      0,
+      0,
+      3241,
+      3624
+    ],
+    "crop_final_xyxy": [
+      0,
+      0,
+      3241,
+      3624
+    ],
+    "movement": "hold",
+    "curve": "smootherstep 6u^5-15u^4+10u^3 across entire sentence; screen subinterval 0/2",
+    "transition": "continuous camera; text fade 0.3s in/out",
+    "display_seconds": 3.567,
+    "music": "no embedded music; revelation",
+    "sentence": 18
+  },
+  {
+    "start": 66.567,
+    "end": 68.767,
+    "start_timecode": "00:01:06:17",
+    "end_timecode": "00:01:08:23",
+    "text": "landscape a new importance.",
+    "lines": [
+      "landscape a new importance."
+    ],
+    "font_px": 70,
+    "source": "sources/assets/tempete.jpg",
+    "composition": "full artwork contained over blurred authentic background",
+    "source_size": [
+      3241,
+      3624
+    ],
+    "crop_initial_xyxy": [
+      0,
+      0,
+      3241,
+      3624
+    ],
+    "crop_final_xyxy": [
+      0,
+      0,
+      3241,
+      3624
+    ],
+    "movement": "hold",
+    "curve": "smootherstep 6u^5-15u^4+10u^3 across entire sentence; screen subinterval 1/2",
+    "transition": "continuous camera; text fade 0.3s in/out",
+    "display_seconds": 2.2,
+    "music": "no embedded music; revelation",
+    "sentence": 18
+  },
+  {
+    "start": 68.767,
+    "end": 72.7,
+    "start_timecode": "00:01:08:23",
+    "end_timecode": "00:01:12:21",
+    "text": "The figures alone no longer tell the whole story.",
+    "lines": [
+      "The figures alone no longer tell",
+      "the whole story."
+    ],
+    "font_px": 70,
+    "source": "sources/assets/tempete.jpg",
+    "composition": "full artwork contained over blurred authentic background",
+    "source_size": [
+      3241,
+      3624
+    ],
+    "crop_initial_xyxy": [
+      0,
+      0,
+      3241,
+      3624
+    ],
+    "crop_final_xyxy": [
+      0,
+      0,
+      3241,
+      3624
+    ],
+    "movement": "hold",
+    "curve": "smootherstep 6u^5-15u^4+10u^3 across entire sentence; screen subinterval 0/1",
+    "transition": "continuous camera; text fade 0.3s in/out",
+    "display_seconds": 3.933,
+    "music": "no embedded music; revelation",
+    "sentence": 19
+  },
+  {
+    "start": 72.7,
+    "end": 75.8,
+    "start_timecode": "00:01:12:21",
+    "end_timecode": "00:01:15:24",
+    "text": "Nature itself creates tension and emotion.",
+    "lines": [
+      "Nature itself creates tension",
+      "and emotion."
+    ],
+    "font_px": 70,
+    "source": "sources/assets/tempete.jpg",
+    "composition": "full artwork contained over blurred authentic background",
+    "source_size": [
+      3241,
+      3624
+    ],
+    "crop_initial_xyxy": [
+      0,
+      0,
+      3241,
+      3624
+    ],
+    "crop_final_xyxy": [
+      0,
+      0,
+      3241,
+      3624
+    ],
+    "movement": "hold",
+    "curve": "smootherstep 6u^5-15u^4+10u^3 across entire sentence; screen subinterval 0/1",
+    "transition": "continuous camera; text fade 0.3s in/out",
+    "display_seconds": 3.1,
+    "music": "no embedded music; revelation",
+    "sentence": 20
+  },
+  {
+    "start": 75.8,
+    "end": 79.0,
+    "start_timecode": "00:01:15:24",
+    "end_timecode": "00:01:19:00",
+    "text": "Landscape is no longer merely a backdrop.",
+    "lines": [
+      "Landscape is no longer merely",
+      "a backdrop."
+    ],
+    "font_px": 70,
+    "source": "sources/assets/tempete.jpg",
+    "composition": "full artwork contained over blurred authentic background",
+    "source_size": [
+      3241,
+      3624
+    ],
+    "crop_initial_xyxy": [
+      0,
+      0,
+      3241,
+      3624
+    ],
+    "crop_final_xyxy": [
+      0,
+      0,
+      3241,
+      3624
+    ],
+    "movement": "hold",
+    "curve": "smootherstep 6u^5-15u^4+10u^3 across entire sentence; screen subinterval 0/1",
+    "transition": "continuous camera; text fade 0.3s in/out",
+    "display_seconds": 3.2,
+    "music": "no embedded music; contemplation",
+    "sentence": 21
+  },
+  {
+    "start": 79.0,
+    "end": 81.467,
+    "start_timecode": "00:01:19:00",
+    "end_timecode": "00:01:21:14",
+    "text": "It becomes the main character.",
+    "lines": [
+      "It becomes the main",
+      "character."
+    ],
+    "font_px": 70,
+    "source": "sources/assets/tempete.jpg",
+    "composition": "full artwork contained over blurred authentic background",
+    "source_size": [
+      3241,
+      3624
+    ],
+    "crop_initial_xyxy": [
+      0,
+      0,
+      3241,
+      3624
+    ],
+    "crop_final_xyxy": [
+      0,
+      0,
+      3241,
+      3624
+    ],
+    "movement": "hold",
+    "curve": "smootherstep 6u^5-15u^4+10u^3 across entire sentence; screen subinterval 0/1",
+    "transition": "continuous camera; text fade 0.3s in/out",
+    "display_seconds": 2.467,
+    "music": "no embedded music; contemplation",
+    "sentence": 22
+  },
+  {
+    "start": 81.467,
+    "end": 86.167,
+    "start_timecode": "00:01:21:14",
+    "end_timecode": "00:01:26:05",
+    "text": "What if, for five centuries, we have been looking at the",
+    "lines": [
+      "What if, for five centuries, we",
+      "have been looking at the"
+    ],
+    "font_px": 70,
+    "source": "sources/assets/tempete.jpg",
+    "composition": "full artwork contained over blurred authentic background",
+    "source_size": [
+      3241,
+      3624
+    ],
+    "crop_initial_xyxy": [
+      0,
+      0,
+      3241,
+      3624
+    ],
+    "crop_final_xyxy": [
+      0,
+      0,
+      3241,
+      3624
+    ],
+    "movement": "hold",
+    "curve": "smootherstep 6u^5-15u^4+10u^3 across entire sentence; screen subinterval 0/2",
+    "transition": "continuous camera; text fade 0.3s in/out",
+    "display_seconds": 4.7,
+    "music": "no embedded music; contemplation",
+    "sentence": 23
+  },
+  {
+    "start": 86.167,
+    "end": 90.5,
+    "start_timecode": "00:01:26:05",
+    "end_timecode": "00:01:30:15",
+    "text": "figures for something we should have seen in the landscape?",
+    "lines": [
+      "figures for something we should",
+      "have seen in the landscape?"
+    ],
+    "font_px": 70,
+    "source": "sources/assets/tempete.jpg",
+    "composition": "full artwork contained over blurred authentic background",
+    "source_size": [
+      3241,
+      3624
+    ],
+    "crop_initial_xyxy": [
+      0,
+      0,
+      3241,
+      3624
+    ],
+    "crop_final_xyxy": [
+      0,
+      0,
+      3241,
+      3624
+    ],
+    "movement": "hold",
+    "curve": "smootherstep 6u^5-15u^4+10u^3 across entire sentence; screen subinterval 1/2",
+    "transition": "continuous camera; text fade 0.3s in/out",
+    "display_seconds": 4.333,
+    "music": "no embedded music; contemplation",
+    "sentence": 23
+  },
+  {
+    "start": 90.5,
+    "end": 93.0,
+    "text": "",
+    "source": "sources/assets/tempete.jpg",
+    "crop_initial_xyxy": [
+      0,
+      0,
+      3241,
+      3624
+    ],
+    "crop_final_xyxy": [
+      0,
+      0,
+      3241,
+      3624
+    ],
+    "movement": "hold",
+    "curve": "none",
+    "transition": "none",
+    "display_seconds": 2.5,
+    "music": "quiet unresolved ending"
+  }
+]
