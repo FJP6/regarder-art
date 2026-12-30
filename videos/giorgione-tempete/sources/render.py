@@ -166,7 +166,7 @@ def plan():
   (R/f'sources/{lang}/decoupage.json').write_text(json.dumps(screens,ensure_ascii=False,indent=2))
   fields=['start','end','text','source','crop_initial_xyxy','crop_final_xyxy','movement','curve','transition','display_seconds','music']
   with (R/f'sources/{lang}/decoupage.csv').open('w') as f:
-   w=csv.DictWriter(f,fieldnames=fields,extrasaction='ignore');w.writeheader();w.writerows(screens)
+   w=csv.DictWriter(f,fieldnames=fields,extrasaction='ignore',lineterminator='\n');w.writeheader();w.writerows(screens)
   assert ' '.join(s['text'] for s in screens if s['text'])==' '.join(sentences)
   report[lang]={'duration_readable_seconds':round(t,2),'target_max_seconds':100,'within_target':t<=100,'screens':len(screens),'words':len(' '.join(sentences).split())}
   # Anchored narration demonstration using actual crop, no overlaid top/middle captions.
